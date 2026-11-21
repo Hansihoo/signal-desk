@@ -116,7 +116,8 @@
     "olala-v1-mini-model-guide",
     "olala-v1-summarise-model-guide",
     "olala-v1-translate-model-guide",
-    "tencent-wemm-video-model-guide"
+    "tencent-wemm-video-model-guide",
+    "inkling-2-mini-model-guide"
   ],
   "batches": [
     {
@@ -618,6 +619,16 @@
       "id": "ai-model-guides-2026-11-21-live-api",
       "input": "ai_model_guides.2026-11-21.live-api.json",
       "quality": "ai_model_guides.2026-11-21.live-api.quality.json"
+    },
+    {
+      "id": "ai-model-guides-2026-11-22",
+      "input": "ai_model_guides.2026-11-22.json",
+      "quality": "ai_model_guides.2026-11-22.quality.json"
+    },
+    {
+      "id": "ai-model-guides-2026-11-22-edit",
+      "input": "ai_model_guides.2026-11-22.edit.json",
+      "quality": "ai_model_guides.2026-11-22.edit.quality.json"
     }
   ]
 }

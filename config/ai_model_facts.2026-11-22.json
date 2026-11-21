@@ -1,0 +1,728 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "inkling2mini-eval-0-0",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "DeepSWE v1.1 / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; mini-swe-agent v2.4.6; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "mini-swe-agent v2.4.6",
+        "평가 점수": 48.2,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-0-1",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "DeepSWE v1.1 / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; mini-swe-agent v2.4.6; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "mini-swe-agent v2.4.6",
+        "평가 점수": 42.2,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-0-2",
+      "model": "Beam 1.0",
+      "provider": "Reflection",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "DeepSWE v1.1 / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; mini-swe-agent v2.4.6; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "mini-swe-agent v2.4.6",
+        "평가 점수": 44.4,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-1-0",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "SWEBench Pro v2 (Hard) / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; mini-swe-agent v2.4.6; 발표그림51과제, 전체실행로그미확인; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "mini-swe-agent v2.4.6; 발표그림51과제, 전체실행로그미확인",
+        "평가 점수": 77.9,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-1-1",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "SWEBench Pro v2 (Hard) / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; mini-swe-agent v2.4.6; 발표그림51과제, 전체실행로그미확인; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "mini-swe-agent v2.4.6; 발표그림51과제, 전체실행로그미확인",
+        "평가 점수": 73.8,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-1-2",
+      "model": "Beam 1.0",
+      "provider": "Reflection",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "SWEBench Pro v2 (Hard) / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; mini-swe-agent v2.4.6; 발표그림51과제, 전체실행로그미확인; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "mini-swe-agent v2.4.6; 발표그림51과제, 전체실행로그미확인",
+        "평가 점수": 77.2,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-2-0",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Terminal Bench v2.1 / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; Mini는pi v0.83.0; 타모델상세설정미확인; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "Mini는pi v0.83.0; 타모델상세설정미확인",
+        "평가 점수": 71.6,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-2-1",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Terminal Bench v2.1 / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; Mini는pi v0.83.0; 타모델상세설정미확인; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "Mini는pi v0.83.0; 타모델상세설정미확인",
+        "평가 점수": 73.0,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-2-2",
+      "model": "Beam 1.0",
+      "provider": "Reflection",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Terminal Bench v2.1 / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; Mini는pi v0.83.0; 타모델상세설정미확인; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "Mini는pi v0.83.0; 타모델상세설정미확인",
+        "평가 점수": 80.1,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-3-0",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "BrowseComp / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; Mini는compaction사용; 타모델압축설정미확인; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "Mini는compaction사용; 타모델압축설정미확인",
+        "평가 점수": 79.0,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-3-1",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "BrowseComp / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; Mini는compaction사용; 타모델압축설정미확인; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "Mini는compaction사용; 타모델압축설정미확인",
+        "평가 점수": 61.6,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-3-2",
+      "model": "Beam 1.0",
+      "provider": "Reflection",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "BrowseComp / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; Mini는compaction사용; 타모델압축설정미확인; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "Mini는compaction사용; 타모델압축설정미확인",
+        "평가 점수": 76.8,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-4-0",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "OmniDocBench v1.6 / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 문서해석; 상세Harness미공개; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "문서해석; 상세Harness미공개",
+        "평가 점수": 92.8,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-4-1",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "OmniDocBench v1.6 / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 문서해석; 상세Harness미공개; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "문서해석; 상세Harness미공개",
+        "평가 점수": 91.5,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-5-0",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "GPQA Diamond / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 상세추론예산미공개; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "상세추론예산미공개",
+        "평가 점수": 86.6,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-5-1",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "GPQA Diamond / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 상세추론예산미공개; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "상세추론예산미공개",
+        "평가 점수": 90.5,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-5-2",
+      "model": "Beam 1.0",
+      "provider": "Reflection",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "GPQA Diamond / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 상세추론예산미공개; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "상세추론예산미공개",
+        "평가 점수": 90.5,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-6-0",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "AA-Omniscience v1.1 score / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 제3자지수의공급자재인용; 음수가능; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "제3자지수의공급자재인용; 음수가능",
+        "평가 점수": -8.6,
+        "평가 단위": "원점수",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-6-1",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "AA-Omniscience v1.1 score / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 제3자지수의공급자재인용; 음수가능; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "제3자지수의공급자재인용; 음수가능",
+        "평가 점수": -6.4,
+        "평가 단위": "원점수",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-6-2",
+      "model": "Beam 1.0",
+      "provider": "Reflection",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "AA-Omniscience v1.1 score / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 제3자지수의공급자재인용; 음수가능; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "제3자지수의공급자재인용; 음수가능",
+        "평가 점수": 2.3,
+        "평가 단위": "원점수",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-7-0",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "AA-Omniscience v1.1 non-hallucination rate / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 제3자평가의정의에따르는비율; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "제3자평가의정의에따르는비율",
+        "평가 점수": 63.4,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-7-1",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "AA-Omniscience v1.1 non-hallucination rate / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 제3자평가의정의에따르는비율; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "제3자평가의정의에따르는비율",
+        "평가 점수": 71.4,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-7-2",
+      "model": "Beam 1.0",
+      "provider": "Reflection",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "AA-Omniscience v1.1 non-hallucination rate / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 제3자평가의정의에따르는비율; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "제3자평가의정의에따르는비율",
+        "평가 점수": 59.0,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-8-0",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "GDPVal-AA v2.1 / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 제3자평가의공급자재인용; %아님; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "제3자평가의공급자재인용; %아님",
+        "평가 점수": 1319.0,
+        "평가 단위": "원점수",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-8-1",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "GDPVal-AA v2.1 / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 제3자평가의공급자재인용; %아님; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "제3자평가의공급자재인용; %아님",
+        "평가 점수": 1427.0,
+        "평가 단위": "원점수",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-8-2",
+      "model": "Beam 1.0",
+      "provider": "Reflection",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "GDPVal-AA v2.1 / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 제3자평가의공급자재인용; %아님; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "제3자평가의공급자재인용; %아님",
+        "평가 점수": 1177.0,
+        "평가 단위": "원점수",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-9-0",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "JobBench / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 직무벤치마크;상세설정미공개; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "직무벤치마크;상세설정미공개",
+        "평가 점수": 49.6,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-9-1",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "JobBench / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 직무벤치마크;상세설정미공개; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "직무벤치마크;상세설정미공개",
+        "평가 점수": 33.4,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-9-2",
+      "model": "Beam 1.0",
+      "provider": "Reflection",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "JobBench / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; 직무벤치마크;상세설정미공개; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "직무벤치마크;상세설정미공개",
+        "평가 점수": 43.6,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-10-0",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "ComplexConstraints v1.1 / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; openhands v1.45.0;발표설명과카드비교불일치; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "openhands v1.45.0;발표설명과카드비교불일치",
+        "평가 점수": 33.4,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-10-1",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "ComplexConstraints v1.1 / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; openhands v1.45.0;발표설명과카드비교불일치; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "openhands v1.45.0;발표설명과카드비교불일치",
+        "평가 점수": 30.1,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-eval-10-2",
+      "model": "Beam 1.0",
+      "provider": "Reflection",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "ComplexConstraints v1.1 / TML Mini release 2026-11-20",
+        "condition": "Thinking Machines공급자표; openhands v1.45.0;발표설명과카드비교불일치; 전체temperature/추론effort/토큰예산/분산미확인. 외부지수는원기관독립대조미수행.",
+        "harness": "openhands v1.45.0;발표설명과카드비교불일치",
+        "평가 점수": 42.9,
+        "평가 단위": "%",
+        "측정 주체": "Thinking Machines Lab의공식표 (AA지수는제3자결과재인용)"
+      }
+    },
+    {
+      "id": "inkling2mini-spec",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Inkling 2 Mini / release 2026-11-20",
+        "condition": "2026-11-22 KST 공식 발표, 모델 카드, 공개 가중치 설정과 파일 목록, Tinker 요금과 종료 정책 및 라이선스 연결을 확인했다. 발표일은 11월 20일이다. 공급자 표의 외부 평가를 원기관 자료와 독립 대조하지 않았으며, 전체 평가의 추론 예산, temperature, 반복 분산은 미확인이다. 한국어 성능, 지역별 계정 접근, 독립 출력 상한, 실제 추론 속도와 메모리 및 청구는 검증하지 않았다. 가변루프 연구 결과는 별도 모델에 관한 것이다.",
+        "status": "공개 가중치 / Tinker sampling 및 학습",
+        "access": "Hugging Face / Tinker / Playground",
+        "effort": "고정3회루프; effort연속설정별도",
+        "context": 1048576,
+        "전체 파라미터 B": 26.4,
+        "기본 활성 파라미터 B": 3.4,
+        "루프 포함 유효 활성 B": 5.4,
+        "문맥 tokens": 1048576,
+        "입력": "텍스트, 이미지",
+        "출력": "텍스트",
+        "정밀도": "20층NVFP4,마지막4층MXFP8",
+        "라이선스": "Apache2.0선언 + 별도Model AUP연결",
+        "표준 입력 USD / 100만 토큰": 0.15,
+        "표준 출력 USD / 100만 토큰": 0.5,
+        "references": [
+          "https://huggingface.co/thinkingmachines/Inkling-2-Mini/raw/main/config.json",
+          "https://huggingface.co/api/models/thinkingmachines/Inkling-2-Mini",
+          "https://huggingface.co/thinkingmachines/Inkling-2-Mini/raw/main/README.md",
+          "https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/",
+          "https://thinkingmachines.ai/model-acceptable-use-policy/"
+        ],
+        "parameters": 26.4,
+        "active_parameters": 3.4,
+        "release": "2026-11-20"
+      }
+    },
+    {
+      "id": "inkling2mini-local",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 제공 조건",
+        "suite": "Inkling 2 Mini / open weights local",
+        "condition": "공급자지원설명; 실속도/메모리재현미수행; 최대1M문맥상주량보장아님",
+        "access": "자체운영",
+        "체크포인트 약 GB": 20,
+        "Apple silicon 지원 메모리 최소 GB": 32,
+        "다른 GPU 권장 VRAM GB": 32,
+        "소프트웨어": "Apple Ollama/Exo; NVIDIA SGLang/vLLM등; 런타임별신규지원조건"
+      }
+    },
+    {
+      "id": "inkling2mini-price-compare-inkling-2-mini-65536",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "Tinker Training sampling standard / 65536",
+        "condition": "USD per1M tokens; Tinker호스트Training/sampling; 캐시적중만; Train은forward/backward,training-client forward-only도같은단가. Serverless Beta별도목록에Mini없음; 실제청구/지역접근미검증.",
+        "access": "Tinker Training / sampling",
+        "모델 ID": "thinkingmachines/Inkling-2-Mini",
+        "입력 USD / 100만 토큰": 0.15,
+        "캐시 입력 USD / 100만 토큰": 0.015,
+        "출력 USD / 100만 토큰": 0.5,
+        "학습 USD / 100만 토큰": 0.75,
+        "학습 문맥 tokens": 65536,
+        "추론 문맥": "1M"
+      }
+    },
+    {
+      "id": "inkling2mini-price-compare-inkling-2-mini-262144",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "Tinker Training sampling standard / 262144",
+        "condition": "USD per1M tokens; Tinker호스트Training/sampling; 캐시적중만; Train은forward/backward,training-client forward-only도같은단가. Serverless Beta별도목록에Mini없음; 실제청구/지역접근미검증.",
+        "access": "Tinker Training / sampling",
+        "모델 ID": "thinkingmachines/Inkling-2-Mini:peft:262144",
+        "입력 USD / 100만 토큰": 0.15,
+        "캐시 입력 USD / 100만 토큰": 0.015,
+        "출력 USD / 100만 토큰": 0.5,
+        "학습 USD / 100만 토큰": 1.5,
+        "학습 문맥 tokens": 262144,
+        "추론 문맥": "1M"
+      }
+    },
+    {
+      "id": "inkling2mini-price-compare-qwen3.8-27b-65536",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "Tinker Training sampling standard / 65536",
+        "condition": "USD per1M tokens; Tinker호스트Training/sampling; 캐시적중만; Train은forward/backward,training-client forward-only도같은단가. Serverless Beta별도목록에Mini없음; 실제청구/지역접근미검증.",
+        "access": "Tinker Training / sampling",
+        "모델 ID": "Qwen/Qwen3.8-27B",
+        "입력 USD / 100만 토큰": 0.6975,
+        "캐시 입력 USD / 100만 토큰": 0.1395,
+        "출력 USD / 100만 토큰": 5.595,
+        "학습 USD / 100만 토큰": 4.103,
+        "학습 문맥 tokens": 65536,
+        "추론 문맥": "표의Context열64K/256K;1M표시없음"
+      }
+    },
+    {
+      "id": "inkling2mini-price-compare-qwen3.8-27b-262144",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "Tinker Training sampling standard / 262144",
+        "condition": "USD per1M tokens; Tinker호스트Training/sampling; 캐시적중만; Train은forward/backward,training-client forward-only도같은단가. Serverless Beta별도목록에Mini없음; 실제청구/지역접근미검증.",
+        "access": "Tinker Training / sampling",
+        "모델 ID": "Qwen/Qwen3.8-27B:peft:262144",
+        "입력 USD / 100만 토큰": 0.6975,
+        "캐시 입력 USD / 100만 토큰": 0.1395,
+        "출력 USD / 100만 토큰": 5.595,
+        "학습 USD / 100만 토큰": 7.46,
+        "학습 문맥 tokens": 262144,
+        "추론 문맥": "표의Context열64K/256K;1M표시없음"
+      }
+    },
+    {
+      "id": "inkling2mini-screenspot-inkling-2-mini-0",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "ScreenSpot Pro / original / TML Mini release 2026-11-20",
+        "condition": "공급자표; Python사용여부구분; 전체추론effort/temperature/예산/분산미확인",
+        "harness": "original; no Python",
+        "평가 점수": 76.5,
+        "평가 단위": "%"
+      }
+    },
+    {
+      "id": "inkling2mini-screenspot-inkling-2-mini-1",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "ScreenSpot Pro / with Python / TML Mini release 2026-11-20",
+        "condition": "공급자표; Python사용여부구분; 전체추론effort/temperature/예산/분산미확인",
+        "harness": "Python tool",
+        "평가 점수": 87.7,
+        "평가 단위": "%"
+      }
+    },
+    {
+      "id": "inkling2mini-screenspot-qwen3.8-27b-0",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "ScreenSpot Pro / original / TML Mini release 2026-11-20",
+        "condition": "공급자표; Python사용여부구분; 전체추론effort/temperature/예산/분산미확인",
+        "harness": "original; no Python",
+        "평가 점수": 57.6,
+        "평가 단위": "%"
+      }
+    },
+    {
+      "id": "inkling2mini-screenspot-qwen3.8-27b-1",
+      "model": "Qwen3.8-27B",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "ScreenSpot Pro / with Python / TML Mini release 2026-11-20",
+        "condition": "공급자표; Python사용여부구분; 전체추론effort/temperature/예산/분산미확인",
+        "harness": "Python tool",
+        "평가 점수": 78.9,
+        "평가 단위": "%"
+      }
+    },
+    {
+      "id": "inkling2mini-conflict",
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+      "checked_on": "2026-11-22",
+      "fields": {
+        "kind": "공식 근거 불일치",
+        "suite": "ComplexConstraints v1.1 / announcement vs card",
+        "condition": "출시발표는Mini가Qwen에뒤진다고설명하지만카드표는Mini33.4/Qwen30.1; 불일치미해결,상대열세확정금지",
+        "원문 설명": "Mini33.4%가Qwen보다낮다는출시설명",
+        "카드 Mini %": 33.4,
+        "카드 Qwen %": 30.1,
+        "references": [
+          "https://thinkingmachines.ai/model-card/inkling-2-mini/"
+        ]
+      }
+    }
+  ]
+}

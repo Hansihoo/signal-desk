@@ -144,7 +144,8 @@
     "olala-v1-mini-model-guide",
     "olala-v1-summarise-model-guide",
     "olala-v1-translate-model-guide",
-    "tencent-wemm-video-model-guide"
+    "tencent-wemm-video-model-guide",
+    "inkling-2-mini-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -544,6 +545,10 @@
     "tencent-wemm-video-model-guide": [
       "b8ac2ccb5e72e37fd827e3a2fd1b934102124944247febb3425c0a5485971921",
       "306b8a63e3df7519822e53aface09aa44543744d81c9d946fafbabd85786631c"
+    ],
+    "inkling-2-mini-model-guide": [
+      "dc8aabc246626c9c9aece1b845e1cb6f87d60dc454594ba8300b84e9fd586fba",
+      "976e3de571251063a574d16fe2ecbaa432831456da3e460ff4a18d7c62bdbf76"
     ]
   },
   "model_introduction_editions": {
@@ -882,6 +887,10 @@
     "tencent-wemm-video-model-guide": [
       "b8ac2ccb5e72e37fd827e3a2fd1b934102124944247febb3425c0a5485971921",
       "306b8a63e3df7519822e53aface09aa44543744d81c9d946fafbabd85786631c"
+    ],
+    "inkling-2-mini-model-guide": [
+      "dc8aabc246626c9c9aece1b845e1cb6f87d60dc454594ba8300b84e9fd586fba",
+      "976e3de571251063a574d16fe2ecbaa432831456da3e460ff4a18d7c62bdbf76"
     ]
   },
   "model_introduction_purpose_editions": {
@@ -1209,6 +1218,10 @@
     "tencent-wemm-video-model-guide": [
       "b8ac2ccb5e72e37fd827e3a2fd1b934102124944247febb3425c0a5485971921",
       "306b8a63e3df7519822e53aface09aa44543744d81c9d946fafbabd85786631c"
+    ],
+    "inkling-2-mini-model-guide": [
+      "dc8aabc246626c9c9aece1b845e1cb6f87d60dc454594ba8300b84e9fd586fba",
+      "976e3de571251063a574d16fe2ecbaa432831456da3e460ff4a18d7c62bdbf76"
     ]
   },
   "model_introduction_reader_editions": {
@@ -1489,6 +1502,10 @@
     "tencent-wemm-video-model-guide": [
       "b8ac2ccb5e72e37fd827e3a2fd1b934102124944247febb3425c0a5485971921",
       "306b8a63e3df7519822e53aface09aa44543744d81c9d946fafbabd85786631c"
+    ],
+    "inkling-2-mini-model-guide": [
+      "dc8aabc246626c9c9aece1b845e1cb6f87d60dc454594ba8300b84e9fd586fba",
+      "976e3de571251063a574d16fe2ecbaa432831456da3e460ff4a18d7c62bdbf76"
     ]
   }
 }
