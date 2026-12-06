@@ -25,6 +25,41 @@ their dates and sandboxed iframe behavior stay intact. Additional authored guide
 count as pages; model observations and historical editions do not. See
 [the authoring repair record](RESEARCH_AUTHORING_REPAIR.2026-10-09.md).
 
+## Personal investigations
+
+Personal investigations use the `personal-research` CLI before public configuration or
+database initialization. Source discovery is performed for the named question in the
+Codex chat. The command reuses `research_workflow.collect_originals`. The dark shell
+follows the [Signal Desk capture in Theo Git](https://github.com/theo-s-han/research-analysis/blob/993d22166c36a4f0123c314eaaba52f1111166ef/content/agent-work-system/assets/media/signal-desk-model-library.png).
+The sidebar exposes Personal, Research, and Business Planning as peer groups.
+Investigation history is a secondary link at the bottom. Saved question titles
+appear in the right-hand investigation index.
+The home uses the configured GeekNews, Hacker News RSS and HNRSS newest feeds.
+Explicit `--refresh-community` reuses the agent-news collector against the private
+database and raw folder. Rendering merges dated posts from the last seven days into
+one newest-first timeline, grouped by Korean calendar day. It takes up to ten posts
+per community and filters that list by source. Failed feeds retain saved entries.
+The collection status disclosure shows the last successful fetch and any failure.
+Before writing the home, the renderer translates uncached English titles that will
+appear in the timeline. A subprocess runs the installed NLLB-200 model on CPU inside
+the personal store, independent of the main Python environment. Its SQLite cache
+keys translations by canonical source URL, exact title and model revision. Matching reviewed
+titles in `community-translations.json` take precedence. If translation fails,
+the home displays the original title and a status. Links still open the original
+discussion or post.
+Its read-only catalog links report and model pages using `site/research-data.json`.
+It merges current source records with saved briefing snapshots, deduplicates normalized
+URLs with current metadata preferred, and places links under their topics. A report's
+earlier editions open from that report's row. The topic search filters saved titles and
+source labels in the reader. The index fragment stores the selection.
+The investigation index has its own `#investigations` route. Both embedded and standalone
+investigation reports navigate back to that list.
+Its SQLite database, source snapshots, index and offline result pages
+reside in the Git-ignored `data/personal-research/` directory. Daily opportunity briefings with structured findings render a title-only index, standalone item pages, and a source-check page. Findings link to source
+excerpts and acquisition hashes. A failed refresh retains the last successful text and
+marks earlier findings for rechecking. Public snapshots select other paths and refuse a
+database containing `personal_requests`.
+
 ## Business working-data boundary
 
 Public business reports follow the existing validated report → SQLite revisions →

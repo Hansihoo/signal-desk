@@ -171,7 +171,25 @@ def main(argv=None):
     agent_news.add_argument('--input', help='reviewed newsroom article JSON')
     agent_news.add_argument('--output', help='write collection result JSON for changed-only workflow')
 
+    from . import personal_research
+    personal = sub.add_parser("personal-research", help="collect or read local research on a personal question")
+    personal.add_argument("--question", help="question to create or continue")
+    personal.add_argument("--source", nargs=2, action="append", metavar=("TITLE", "URL"), default=[])
+    personal.add_argument("--finding", nargs=3, action="append", metavar=("URL", "EXCERPT", "ANSWER"), default=[])
+    personal.add_argument("--refresh", action="store_true", help="refetch all sources saved for this question")
+    personal.add_argument("--refresh-community", action="store_true", help="refresh the local community dashboard")
     args = parser.parse_args(argv)
+    if args.command == "personal-research":
+        try:
+            result = personal_research.run(args.question, args.source, args.finding, args.refresh,
+                                           refresh_community=args.refresh_community)
+            print(result["path"])
+            for problem in result["errors"]:
+                print(problem, file=sys.stderr)
+            return int(bool(result["errors"]))
+        except (OSError, ValueError, sqlite3.Error) as exc:
+            print("personal-research: %s" % exc, file=sys.stderr)
+            return 1
     if args.command in ("research-plan", "research-check", "research-audit"):
         from .research_cli import handle
         try:
@@ -414,7 +432,8 @@ def main(argv=None):
             for failure in result["failures"]:
                 print("source warning: %s" % failure, file=sys.stderr)
         if not args.no_render:
-            html_path = render_ai_news_html(conn, args.html, args.per_page, args.width, args.page, days=args.days)
+            html_path = render_ai_news_html(conn, args.html, args.per_page, args.width, args.page,
+                                            days=args.days, limit=args.limit)
             print("Wrote %s" % html_path)
             if not args.no_image:
                 image_path = args.image or "reports/ai-news-page%d.png" % args.page
@@ -422,7 +441,7 @@ def main(argv=None):
                 print("Wrote %s" % image_path)
         if args.command in ("issues", "issue", "이슈"):
             print()
-            print(format_ai_issue_summary(conn, limit=args.limit, days=args.days))
+            print(format_ai_issue_summary(conn, limit=args.limit, days=args.days, per_page=args.per_page))
         return 0
     if args.command == "jobs":
         fetched_any = False

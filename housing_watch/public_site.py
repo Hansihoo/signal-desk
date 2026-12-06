@@ -150,7 +150,6 @@ def build_public_site(conn, output_path="site", health=None, topics=None):
         if not saved.is_file():
             raise ValueError("Missing archived briefing: %s" % entry["date"])
         _write_page(saved.parent / "index.html", json.loads(saved.read_text(encoding="utf-8")), history, "../../", archived=True)
-    render_ai_news_html(conn, str(output / "ai-news.html"), per_page=6, days=7)
     # Explicitly omit private profile filtering from the public housing page.
     render_brief_html(conn, str(output / "brief.html"), hide_profile_excluded=False, use_profile=False)
     (output / ".nojekyll").write_text("", encoding="utf-8")
@@ -158,6 +157,7 @@ def build_public_site(conn, output_path="site", health=None, topics=None):
     write_research_data(output / "research-data.json", research_data)
     report = next(report for report in research_data["reports"] if report["id"] == research_data["featured_report_id"])
     build_briefing_preview(output, snapshot, report, research_data, standalone=False)
+    render_ai_news_html(conn, str(output / "ai-news.html"), per_page=6, days=7)
     return {"path": str(output / "index.html"), "items": len(entries), "archives": len(history), "health": health or []}
 
 

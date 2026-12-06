@@ -84,6 +84,22 @@ public feeds through `config/research_topics.json`; see `RESEARCH_HUB.md` for in
 and the current free-hosting envelope. Pages does not collect user submissions or run
 analytics; GitHub's hosting infrastructure still records visitor IPs for security.
 
+## Reading data from another project
+
+Start with the [research home](https://hansihoo.github.io/signal-desk/preview/index.html)
+for news and reports, or the [collection library](https://hansihoo.github.io/signal-desk/)
+to browse the wider catalog. Use the published JSON files from another app.
+
+| Public export | Contents |
+| --- | --- |
+| [library.json](https://hansihoo.github.io/signal-desk/library.json) | Array of AI and general news and housing notices. |
+| [research-data.json](https://hansihoo.github.io/signal-desk/research-data.json) | Versioned object with `reports`, `report_history`, `model_ledger`, `model_pages` and the public `source_records`. |
+| [topics.json](https://hansihoo.github.io/signal-desk/topics.json) | Array of topic metadata for the public collection library. |
+| [status.json](https://hansihoo.github.io/signal-desk/status.json) | Catalog generation date, record count and source health. |
+
+The personal investigation reader and database are stored locally at
+`data/personal-research/index.html` and `data/personal-research/research.sqlite`.
+
 ## Durable state
 
 Generated databases, raw responses, HTML, and reports stay out of source commits.

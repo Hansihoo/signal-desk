@@ -20,6 +20,11 @@ Additional MVP domains now exist for weekly big news, AI developer news, and nor
 
 Public site: [Signal Desk](https://hansihoo.github.io/signal-desk/).
 
+For another project, use the public [collection catalog](https://hansihoo.github.io/signal-desk/library.json)
+for AI, general news and housing records, or [research data](https://hansihoo.github.io/signal-desk/research-data.json)
+for reports, editions and model research. The [publishing guide](docs/PUBLISHING.md#reading-data-from-another-project)
+lists the related endpoints and the local path for personal research.
+
 AI research serves developers and managers learning to use AI and assessing changes
 to products, organizations and the labor market. Agents follow [research operations](docs/AI_RESEARCH_OPERATIONS.md),
 [the source catalog](docs/AI_RESEARCH_SOURCES.md) and [the review log](docs/ai/AI_RESEARCH_REVIEW_LOG.md).
@@ -177,11 +182,43 @@ Generated local outputs:
 - AI developer briefing HTML: `site/ai-news.html`
 - AI developer briefing images: `reports/ai-news-page1.png`, `reports/ai-news-page2.png`, `reports/ai-news-page3.png`
 - AI developer news raw snapshots: `data/raw/ai_news/`
+- `python -m housing_watch publish --collect` refreshes the public sources, Theo's
+  saved model documents and the linked local HTML. Open `site/ai-news.html` for the
+  three weekly issue tabs and the Theo library, or `site/preview/index.html` for
+  the newsroom. This command builds local files. The weekly view uses publication
+  dates (first discovery for undated items) before selecting cards. The Theo
+  library keeps earlier reference documents with their own source dates.
 - cumulative model comparison: `site/preview/ai-models.html` and `site/research/ai/models/index.html`
 - model ledger JSON: `data/ai-models.json` (`python -m housing_watch ai-models --collect`)
 - imported jobs raw snapshots: `data/raw/jobs/`
 
 Generated files are ignored by git. Recreate them with the commands above.
+
+### 개인 조사
+
+이 채팅에 “○○을 조사해줘”라고 요청하면 Codex가 질문에 맞는 출처를 찾아 원문을 수집하고,
+근거 구절과 답변을 연결해 HTML로 저장한다. 이전 질문을 다시 요청하면 출처와 결과를 갱신할 수 있다.
+개인 화면은 `data/personal-research/index.html`에서 연다. **홈**은 GeekNews와 Hacker News의 최근 7일 글을 날짜별 최신순으로 보여준다. 출처별로 최대 10개가 표시되고, 상단에서 출처를 고를 수 있다. 왼쪽의 **개인**, **리서치**, **사업기획**에서 주제를 선택하면 기존 보고서와 수집한 원문을 볼 수 있다. 주제 안에서 제목과 출처를 검색할 수 있다. 메뉴 맨 아래의 **조사 기록**을 누르면 개인 요청 목록과 결과, 출처를 확인할 수 있다. 작은 화면에서는 상단 **메뉴**로 탐색한다.
+개인 자료는 프로젝트 안의 전용 SQLite와 폴더에 보관하며 Git과 공개 사이트 백업에서 제외된다.
+
+Codex의 **Signal Desk 개인 기회 브리핑**은 한국시간 오전 7시마다 이 저장소에서 실행된다. 개인 화면의 **조사 기록**에서 `개인 기회 브리핑 | YYYY-MM-DD`를 열면 된다. 접수 중이고 저장된 경험과 맞는 이직·외주·사업 기회를 먼저 확인할 수 있다. 상세 필수조건이 확인되지 않은 항목은 조건 확인 대상으로 표시하고, 1인 AI 수익화 사례는 뒤에서 확인할 수 있다. 채용 탐색은 개인지식베이스의 등록 프로젝트와 구현 기록을 읽기 전용으로 조회하는 데서 시작한다. 프로젝트별 기능을 검색어로 바꾸고, 공고의 실제 업무와 직접 맞는 구현 경험 및 확인할 필수조건을 함께 표시한다. 기업 공식 채용 목록과 계열사 공고를 먼저 확인하고, 기업 기술 블로그·개발자 커뮤니티에서 발견한 단서는 공식 접수 경로까지 확인한다. 채용 플랫폼은 누락을 보완하는 데 사용한다. [확인할 출처](docs/AI_RESEARCH_SOURCES.md#개인-기회-브리핑의-채용-출처) 외주 프로젝트 정보는 공개 공고의 내용을 사용한다.
+
+개인 기회 브리핑의 날짜 화면은 항목 제목만 표시하는 목차다. 상세 페이지에서 업무, 자격, 개인 적합도, 다음 행동과 원문을 읽고 목차로 돌아갈 수 있다. 수집 범위와 실패 내역은 출처 확인 기록에서 본다. 새 브리핑을 작성할 때는 항목마다 `--finding`을 사용한다. 답변 첫 줄은 `# 항목 제목`, 둘째 줄은 `지원·제안`, `개인 프로젝트`, `프로그램·사례`, `보류·종료` 중 하나로 작성한다. 본문 절은 `## 소제목`으로 열고, 수집한 원문을 추가할 때는 한 줄에 `근거 URL`을 붙인다.
+
+커뮤니티를 갱신하면 홈에 들어올 새 영어 제목을 로컬에서 자동 번역한다. 번역 결과는 원문 URL, 제목, 모델 버전별로 개인 SQLite에 저장한다. `data/personal-research/community-translations.json`에 있는 검토된 제목은 자동 번역보다 우선한다. 제목에 마우스를 올리면 영어 원문을 볼 수 있고, 제목 링크는 해당 커뮤니티 글을 연다.
+
+```powershell
+python -m housing_watch personal-research --question "조사할 질문" --source "출처 제목" "https://example.org/source"
+python -m housing_watch personal-research --question "조사할 질문" --finding "https://example.org/source" "저장된 원문의 실제 구절" "구절이 뒷받침하는 답변"
+python -m housing_watch personal-research --question "조사할 질문" --refresh
+python -m housing_watch personal-research --refresh-community
+python -m housing_watch personal-research
+```
+
+다른 PC에서 번역 환경을 처음 설치할 때는 Python 3.11 이상으로 `python -m housing_watch.community_translation --install`을 실행한다. Windows에서 기본 Python이 3.8이면 `py -3.11 -m housing_watch.community_translation --install`을 쓴다. 설치 후에는 기존 갱신 명령으로 번역까지 처리한다. 개인용 비상업 번역 모델 NLLB-200과 실행 환경은 개인 저장 폴더의 `translation-runtime/`에 둔다. 모델 다운로드는 약 630MB다. [Meta NLLB-200 모델](https://huggingface.co/facebook/nllb-200-distilled-600M) · [로컬 실행용 모델 배포본](https://huggingface.co/mydubber-org/nllb-200-distilled-600M-ct2-int8)
+
+출처 탐색은 채팅에서 진행한다. CLI로 질문만 등록하면 접수 상태가 되며, `--source`가 지정한 모든 원문을 수집한다.
+수집기는 공개 HTML·텍스트·Markdown·JSON을 지원한다. 실패한 출처와 근거가 바뀐 답변은 결과 화면에서 확인할 수 있다.
 
 Natural request shortcut:
 

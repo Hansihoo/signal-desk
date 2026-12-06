@@ -42,6 +42,11 @@ Then state:
 - Update `docs/ai/WORK_LOG.md` for meaningful implementation or verification work.
 - Keep docs useful for a future Codex agent that cannot inspect your memory.
 
+## Remote Delivery
+
+- Theo has authorized standing delivery for this repository. After verifying each completed Signal Desk change, commit the intended source and documentation changes and push them to `origin/main` before handing off. Check the remote commit and the GitHub Pages workflow when the change triggers deployment.
+- Keep private investigation and business data, personal profiles, credentials, and generated local artifacts out of commits, Pages, and public release snapshots. Follow the existing public export contract in `docs/PUBLISHING.md`.
+
 ## AI Research Discovery and Freshness
 
 Before planning, collecting, expanding or reviewing AI/development/market/workforce
@@ -126,6 +131,20 @@ python -m unittest discover -s tests
 ```
 
 ## Theo Natural Requests
+
+- A personal investigation (for example `○○을 조사해줘`, `○○ 관련 이슈 뽑아줘`, a comparison or a follow-up on a named subject)
+  uses `personal-research` in this project. Find sources for the actual question with the available search
+  tools when the user supplies no URLs. Open promising originals, gather the evidence needed for the answer,
+  and keep links that failed or changed in the investigation. The public AI feed list and the separate AI
+  model Git catalog do not supply the default topics for a personal request.
+- Store the question and each selected original with `personal-research --question Q --source TITLE URL`
+  (repeat `--source`). Read the stored text, then supply each supported finding with
+  `--question Q --finding URL "exact supporting excerpt" "answer in Korean"`. Reuse the same question
+  for follow-ups. For a refresh, search again for newly relevant sources and use `--refresh` to revisit
+  the saved sources. Explain any gaps. Deliver the resulting local HTML link and the answer.
+- Personal requests, originals, and HTML belong under `data/personal-research/`. This is a local
+  store inside the project. Keep personal contents out of public reports, publishing, release snapshots
+  and tracked work logs. Use synthetic examples for tests.
 
 - When Theo says `이슈 뽑아줘`, treat it as: collect the latest 7 days of AI developer issues, render the 3-page AI Developer Brief, and report the grouped text summary.
 - Default command:

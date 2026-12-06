@@ -281,7 +281,7 @@ def render_editorial(output, snapshot, featured, research_data=None, standalone=
             "__BUSINESS_LINK__": '<a href="%sbusiness.html">사업</a>' % prefix if any(item["topic_id"] == "business" for item in reports) else "",
             "__HOME_CURRENT__": ' aria-current="page"' if active == "home" else ""})
     from .newsroom import newsroom_home, write_news_pages
-    values = dict(_report_replacements(featured), __NEWSROOM__=newsroom_home(snapshot,reports), __REPORT_URL__=_escape(featured["id"] + ".html"),
+    values = dict(_report_replacements(featured), __NEWSROOM__=newsroom_home(snapshot,reports,weekly_brief=not standalone), __REPORT_URL__=_escape(featured["id"] + ".html"),
         __HEADLINE__=_headline(featured["title"]), __RECENT_UPDATES__=_recent_updates(reports, research_data),
         __HERO_VISUAL__=_hero(featured, featured["id"] + ".html"), __TOPIC_FEATURES__=_topic_features(reports),
         __REPORT_COUNT__=str(len(reports)), __BOARD_TOOLS__=_board_tools(reports),

@@ -8,6 +8,7 @@ from unittest.mock import patch
 from housing_watch.ai_brief import build_ai_news_pages, format_ai_issue_summary, render_ai_news_html
 from housing_watch.ai_news import categorize_ai_news, filter_recent_ai_items, parse_ai_feed
 from housing_watch.db import connect, init_db, latest_ai_news_items, upsert_news_items
+from housing_watch.signal_review import sync_candidates
 
 
 RSS_SAMPLE = """<?xml version="1.0" encoding="UTF-8"?>
@@ -128,10 +129,65 @@ class AINewsTests(unittest.TestCase):
         self.assertIn("개발자 영향", html_text)
         self.assertIn("원문 보기", html_text)
 
-        with patch("housing_watch.ai_news.now_utc", return_value=datetime(2026, 6, 20, tzinfo=timezone.utc)):
+        with patch("housing_watch.ai_brief.now_utc", return_value=datetime(2026, 6, 20, tzinfo=timezone.utc)):
             summary = format_ai_issue_summary(conn, limit=6, days=7)
         self.assertIn("최근 7일 AI 이슈", summary)
         self.assertIn("GPT coding model", summary)
+
+    def test_weekly_brief_filters_before_ranking_and_preserves_theo_library(self):
+        conn = connect(":memory:")
+        self.addCleanup(conn.close)
+        init_db(conn)
+        old = [_sample_item("ai_old", "Expired %d" % n, "AI 개발", 200) for n in range(70)]
+        recent = dict(_sample_item("ai_release", "Recent update", "AI 개발", 50), published_at="2026-07-01")
+        duplicate = dict(recent, source_id="ai_other", external_id="same-url", url=recent["url"] + "?utm_source=rss")
+        theo = dict(old[0], source_id="ai_theo_model_research", external_id="guide", title="A & B guide")
+        undated = dict(_sample_item("ai_undated", "Just discovered", "연구", 60),
+                       published_at="", collected_at="2026-07-01T02:00:00Z")
+        future = dict(_sample_item("ai_future", "Future update", "AI 개발", 300), published_at="2026-08-01")
+        upsert_news_items(conn, old + [recent, duplicate, theo, undated, future], dedupe_by_title=False)
+        with tempfile.TemporaryDirectory() as tmp, patch("housing_watch.ai_brief.now_utc",
+                return_value=datetime(2026, 7, 2, tzinfo=timezone.utc)):
+            output = Path(tmp) / "weekly.html"
+            render_ai_news_html(conn, output, days=7)
+            page = output.read_text(encoding="utf-8")
+            summary = format_ai_issue_summary(conn, days=7)
+        self.assertEqual(page.count('<details class="news-card">'), 2)
+        self.assertEqual(page.count('<h3>Recent update</h3>'), 1)
+        self.assertIn("발표일 미상 · 최초 수집 2026-07-01", page)
+        self.assertNotIn("Expired", summary)
+        self.assertNotIn("Future update", page)
+        self.assertIn("최근 7일 AI 이슈 2건", summary)
+        self.assertIn("Theo 자료 1건", page)
+        self.assertIn("A &amp; B guide", page)
+        self.assertNotIn("A & B guide", summary)
+
+    def test_reviewed_event_collapses_across_urls_only_for_matching_editions(self):
+        conn = connect(":memory:")
+        self.addCleanup(conn.close)
+        init_db(conn)
+        articles = [_sample_item("ai_feed", title, "연구", 100) for title in ("Release note", "Same change")]
+        upsert_news_items(conn, articles, dedupe_by_title=False)
+        sync_candidates(conn)
+        for row in conn.execute("SELECT * FROM signal_candidates").fetchall():
+            review = dict(decision="important", event_key="model-launch", event_change="launch",
+                          reviewed_at="2026-06-19", summary="검토한 변경", impact="검토한 영향")
+            conn.execute("INSERT INTO signal_reviews VALUES (?,?,?,?,?,?,?,?)",
+                         (row["id"], row["id"], row["fingerprint"], review["reviewed_at"],
+                          review["decision"], review["event_key"], "", json.dumps(review)))
+        with tempfile.TemporaryDirectory() as tmp:
+            output = Path(tmp) / "news.html"
+            render_ai_news_html(conn, output)
+            page = output.read_text(encoding="utf-8")
+            self.assertEqual(page.count('<details class="news-card">'), 1)
+            self.assertIn("원문 검토 · 중요", page)
+            changed = dict(articles[0], title="Updated release note", content_hash="new-edition")
+            upsert_news_items(conn, [changed], dedupe_by_title=False)
+            sync_candidates(conn)
+            render_ai_news_html(conn, output)
+            page = output.read_text(encoding="utf-8")
+            self.assertEqual(page.count('<details class="news-card">'), 2)
+            self.assertEqual(page.count("원문 검토 기록 없음"), 1)
 
 
 def _sample_item(source_id, title, category, score):

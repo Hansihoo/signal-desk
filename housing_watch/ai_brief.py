@@ -1,10 +1,15 @@
 import html
 import json
+import re
+from datetime import timedelta
 from pathlib import Path
 
-from .ai_news import filter_recent_ai_items
-from .db import latest_ai_news_items
-from .timeutil import iso_utc
+from .ai_news import categorize_ai_news, summarize_ai_news
+from .db import ensure_news_schema
+from .model_research import SOURCE_ID as THEO_RESEARCH
+from .research_topics import public_url
+from .signal_review import canonical_url
+from .timeutil import iso_utc, now_utc
 
 
 PAGE_DEFINITIONS = [
@@ -14,53 +19,91 @@ PAGE_DEFINITIONS = [
 ]
 
 
-def render_ai_news_html(conn, output_path="site/ai-news.html", per_page=6, max_width=645, active_page=1, days=None):
+def _brief_candidates(conn, days):
+    ensure_news_schema(conn)
+    query = "SELECT * FROM news_items WHERE source_id GLOB 'ai_*' AND source_id != ?"
+    params = [THEO_RESEARCH]
+    if days:
+        now = now_utc()
+        # A missing publication date can only qualify on first discovery.
+        query += """ AND julianday(COALESCE(NULLIF(published_at, ''), first_seen_at))
+                     BETWEEN julianday(?) AND julianday(?)"""
+        params.extend([(now - timedelta(days=days)).isoformat(), now.isoformat()])
+    query += " ORDER BY score DESC, julianday(published_at) DESC, id DESC"
+    rows = [_enrich_item(dict(row)) for row in conn.execute(query, params)]
+    primary = {"official", "official/community", "open-source"}
+    rows.sort(key=lambda item: (not item["published_at"], item["_payload"].get("source_tier") not in primary))
+    reviews = _current_reviews(conn)
+    seen = set()
+    seen_events = set()
+    candidates = []
+    for item in rows:
+        try:
+            url = canonical_url(item["url"])
+        except ValueError:
+            continue
+        if url in seen:
+            continue
+        seen.add(url)
+        review = reviews.get(url)
+        if review:
+            if review["decision"] in ("duplicate", "out_of_scope"):
+                continue
+            event = (review["event_key"], review["event_change"])
+            if review["decision"] == "important":
+                if event in seen_events:
+                    continue
+                seen_events.add(event)
+            item["_review"] = review
+        if item["category"] == "에이전트 소식":
+            item["category"] = ("AI 개발" if item["_payload"].get("news_kind") == "release"
+                                else categorize_ai_news(item["title"]))
+        candidates.append(item)
+    return candidates
+
+
+def render_ai_news_html(conn, output_path="site/ai-news.html", per_page=6, max_width=645, active_page=1,
+                        days=None, limit=None):
     per_page = max(1, int(per_page or 1))
     active_page = min(3, max(1, int(active_page or 1)))
-    items = latest_ai_news_items(conn, limit=max(per_page * 8, 60))
-    if days:
-        items = filter_recent_ai_items(items, days=days)
-    pages = build_ai_news_pages(items, per_page)
-    html_text = _html_page(pages, per_page, max_width, active_page, days)
+    days = max(1, int(days)) if days else None
+    pages = build_ai_news_pages(_brief_candidates(conn, days), per_page, limit)
     output = Path(output_path)
+    research = conn.execute("SELECT * FROM news_items WHERE source_id=? ORDER BY published_at DESC, title",
+                            (THEO_RESEARCH,))
+    research_links = _research_links(research, output.parent)
+    html_text = _html_page(pages, per_page, max_width, active_page, days, research_links,
+                           (output.parent / "preview/news.html").is_file())
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(html_text, encoding="utf-8")
     return str(output)
 
 
-def format_ai_issue_summary(conn, limit=18, days=7):
+def _current_reviews(conn):
+    tables = {row[0] for row in conn.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+    if not {"signal_candidates", "signal_reviews"} <= tables:
+        return {}
+    rows = conn.execute("""
+        SELECT c.url, r.document FROM signal_reviews r JOIN signal_candidates c
+          ON c.id=r.candidate_id AND c.fingerprint=r.fingerprint
+        ORDER BY r.reviewed_at, r.id
+        """)
+    return {url: json.loads(document) for url, document in rows}
+
+
+def format_ai_issue_summary(conn, limit=18, days=7, per_page=None):
     limit = max(1, int(limit or 1))
     days = max(1, int(days or 1))
-    items = latest_ai_news_items(conn, limit=max(limit * 3, 60))
-    items = filter_recent_ai_items(items, days=days)[:limit]
-    lines = ["최근 %d일 AI 이슈 %d건" % (days, len(items))]
-    assigned = set()
-    for page_index, (title, categories) in enumerate(PAGE_DEFINITIONS, start=1):
-        selected = []
-        for item_index, item in enumerate(items):
-            if item_index in assigned:
-                continue
-            if item.get("category") in categories:
-                selected.append(item)
-                assigned.add(item_index)
+    pages = build_ai_news_pages(_brief_candidates(conn, days), limit if per_page is None else max(1, per_page), limit)
+    count = sum(len(page["items"]) for page in pages)
+    lines = ["최근 %d일 AI 이슈 %d건" % (days, count)]
+    for page in pages:
+        selected = page["items"]
         if not selected:
             continue
         lines.append("")
-        lines.append("%d. %s" % (page_index, title))
+        lines.append("%d. %s" % (page["number"], page["title"]))
         for item in selected:
-            lines.append(
-                "- [%s] %s - %s"
-                % (
-                    item.get("category") or "AI",
-                    item.get("title_ko") or item.get("title") or "",
-                    _short_text(item.get("summary_ko") or "", 120),
-                )
-            )
-    leftovers = [item for item_index, item in enumerate(items) if item_index not in assigned]
-    if leftovers:
-        lines.append("")
-        lines.append("기타")
-        for item in leftovers:
             lines.append(
                 "- [%s] %s - %s"
                 % (
@@ -72,36 +115,55 @@ def format_ai_issue_summary(conn, limit=18, days=7):
     return "\n".join(lines)
 
 
-def build_ai_news_pages(items, per_page=6):
-    enriched = [_enrich_item(item) for item in items]
-    assigned = set()
-    pages = []
-    for page_index, (title, categories) in enumerate(PAGE_DEFINITIONS, start=1):
-        selected = []
-        for item_index, item in enumerate(enriched):
-            if item_index in assigned:
-                continue
-            if item.get("category") in categories:
-                selected.append(item)
-                assigned.add(item_index)
-            if len(selected) >= per_page:
-                break
-        pages.append({"number": page_index, "title": title, "categories": categories, "items": selected})
-
-    for page in pages:
-        if len(page["items"]) >= per_page:
+def build_ai_news_pages(items, per_page=6, limit=None):
+    pages = [{"number": index, "title": title, "categories": categories, "items": []}
+             for index, (title, categories) in enumerate(PAGE_DEFINITIONS, start=1)]
+    by_category = {category: page for page in pages for category in page["categories"]}
+    remaining = per_page * len(pages) if limit is None else max(1, limit)
+    represented = set()
+    deferred = []
+    for item in items:
+        page = by_category.get(item.get("category"))
+        if not page or len(page["items"]) >= per_page:
             continue
-        for item_index, item in enumerate(enriched):
-            if item_index in assigned:
-                continue
-            page["items"].append(item)
-            assigned.add(item_index)
-            if len(page["items"]) >= per_page:
+        source = (page["number"], item.get("source_name") or item.get("source_id"))
+        if source in represented:
+            deferred.append((page, item))
+            continue
+        represented.add(source)
+        page["items"].append(item if "_payload" in item else _enrich_item(item))
+        remaining -= 1
+        if not remaining:
+            return pages
+    for page, item in deferred:
+        if len(page["items"]) < per_page:
+            page["items"].append(item if "_payload" in item else _enrich_item(item))
+            remaining -= 1
+            if not remaining:
                 break
     return pages
 
 
-def _html_page(pages, per_page, max_width, active_page, days=None):
+def _research_links(rows, output_dir):
+    links = []
+    for row in rows:
+        payload = _enrich_item(dict(row))["_payload"]
+        url = public_url(row["url"])
+        if not url:
+            continue
+        slug = row["external_id"]
+        local = "preview/model-guides/%s.html" % slug
+        archived = re.fullmatch(r"[a-z0-9][a-z0-9-]{0,95}", slug) and (output_dir / local).is_file()
+        original = ' · <a href="%s">Theo 원문</a>' % html.escape(url, quote=True) if archived else ''
+        links.append('<li><a href="%s">%s</a><small>%s · 자료 수정 %s · 원자료 기준 %s%s</small></li>' % (
+            html.escape(local if archived else url, quote=True), html.escape(row["title"]),
+            html.escape(payload.get("upstream_category") or "Theo 자료"),
+            html.escape(payload.get("updated_at") or "미표기"),
+            html.escape(payload.get("reference_date") or "미표기"), original))
+    return links
+
+
+def _html_page(pages, per_page, max_width, active_page, days, research, newsroom):
     page_buttons = "\n".join(_page_button(page, active_page) for page in pages)
     page_sections = "\n".join(_page_section(page, active_page) for page in pages)
     total = sum(len(page["items"]) for page in pages)
@@ -335,6 +397,14 @@ def _html_page(pages, per_page, max_width, active_page, days=None):
       font-size: 12px;
       line-height: 1.5;
     }}
+    .reading-nav {{ display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 10px 0; }}
+    .reading-nav a, .research a {{ color: var(--blue); }}
+    .reading-nav a {{ font-size: 13px; }}
+    .research {{ margin: 20px 0 12px; border-top: 1px solid var(--line); }}
+    .research h2 {{ font-size: 16px; margin: 14px 0; }}
+    .research ul {{ padding-left: 20px; margin: 0; }}
+    .research li {{ margin-bottom: 14px; overflow-wrap: anywhere; }}
+    .research small {{ display: block; color: var(--muted); margin-top: 3px; }}
     footer {{
       margin-top: 12px;
       color: var(--muted);
@@ -349,7 +419,8 @@ def _html_page(pages, per_page, max_width, active_page, days=None):
     <header>
       <div class="kicker">Signal Desk</div>
       <h1>AI Developer Brief</h1>
-      <p class="lead">유명 LLM, AI 개발 도구, 오픈소스 릴리스, 연구 흐름을 개발자 관점으로 압축했습니다.</p>
+      <p class="lead">{range_label} · 모델 발표, 개발 도구 업데이트와 연구 소식</p>
+      <nav class="reading-nav" aria-label="관련 자료">{reading_links}</nav>
     </header>
     <div class="metrics">
       <div class="metric"><b>3</b><span>페이지</span></div>
@@ -360,6 +431,7 @@ def _html_page(pages, per_page, max_width, active_page, days=None):
       {page_buttons}
     </nav>
     {page_sections}
+    <section class="research" id="theo-research"><h2>Theo 모델·벤치마크 자료</h2>{research_section}</section>
     <footer>{range_label}<br>생성시각: {generated_at}</footer>
   </main>
   <script>
@@ -391,7 +463,10 @@ def _html_page(pages, per_page, max_width, active_page, days=None):
         total=total,
         page_buttons=page_buttons,
         page_sections=page_sections,
-        range_label=html.escape("범위: 최근 %d일" % days if days else "범위: 저장된 AI 이슈"),
+        range_label=html.escape("최근 %d일" % days if days else "저장된 AI 이슈"),
+        reading_links=('<a href="#theo-research">Theo 자료 %d건</a>' % len(research))
+                      + ('<a href="preview/news.html">한국어 뉴스룸</a>' if newsroom else ''),
+        research_section=("<ul>%s</ul>" % "".join(research) if research else '<p class="empty">저장된 Theo 자료가 없습니다.</p>'),
         generated_at=html.escape(generated_at),
     )
 
@@ -429,18 +504,29 @@ def _page_section(page, active_page):
 
 def _news_card(item):
     payload = item.get("_payload", {})
+    review = item.get("_review", {})
+    review_labels = {"important": "중요", "already_known": "기존 소식", "duplicate": "중복",
+                     "out_of_scope": "범위 밖", "follow_up": "후속 확인", "unconfirmed": "미확인"}
+    status = ("원문 검토 · %s · %s" % (review_labels[review["decision"]], _date_label(review["reviewed_at"]))
+              if review else "원문 검토 기록 없음")
     detail = payload.get("detail") or "원문을 열어 자세한 변경 범위를 확인하세요."
+    summary = item.get("summary_ko") or ""
+    if summary == summarize_ai_news(item["title"], detail, item["category"], item.get("source_name")):
+        summary = payload.get("detail") or ""
+    if summary.startswith("원문 요약이 짧습니다."):
+        summary = ""
     impact = payload.get("developer_impact") or "개발 흐름과 기술 선택에 참고할 만한 신호입니다."
     action = payload.get("action_needed") or "원문과 관련 릴리스 노트를 확인하세요."
     source = item.get("source_name") or "-"
-    date = _date_label(item.get("published_at") or "")
+    date = _date_label(item["published_at"]) if item.get("published_at") else "발표일 미상 · 최초 수집 " + _date_label(item.get("first_seen_at"))
     return """<details class="news-card">
   <summary>
     <div class="headline-row"><span class="category">{category}</span><span class="source">{source} · {date}</span></div>
     <h3>{title}</h3>
-    <p class="summary-text">{summary}</p>
+    {summary}
   </summary>
   <div class="detail">
+    <div class="detail-row"><b>검토 상태</b><span>{status}</span></div>
     <div class="detail-row"><b>영향</b><span>{impact}</span></div>
     <div class="detail-row"><b>상세</b><span>{detail}</span></div>
     <div class="detail-row"><b>확인</b><span>{action}</span></div>
@@ -451,8 +537,10 @@ def _news_card(item):
         source=html.escape(source),
         date=html.escape(date),
         title=html.escape(item.get("title_ko") or item.get("title") or ""),
-        summary=html.escape(item.get("summary_ko") or ""),
-        impact=html.escape(impact),
+        summary=('<p class="summary-text">%s</p>' % html.escape(_short_text(review.get("summary") or summary, 180))
+                 if review.get("summary") or summary else ''),
+        status=html.escape(status),
+        impact=html.escape(review.get("impact") or impact),
         detail=html.escape(_short_text(detail, 520)),
         action=html.escape(action),
         url=html.escape(item.get("url") or "#", quote=True),
@@ -465,7 +553,7 @@ def _enrich_item(item):
         payload = json.loads(item.get("raw_payload") or "{}")
     except (TypeError, ValueError):
         payload = {}
-    enriched["_payload"] = payload
+    enriched["_payload"] = payload if isinstance(payload, dict) else {}
     return enriched
 
 

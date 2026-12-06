@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 
 # Local generated data
+data/personal-research/
 data/*.sqlite
 data/*.sqlite-*
 data/research.json
@@ -14,6 +15,8 @@ data/raw/*
 # Generated reports and rendered output
 reports/*.md
 reports/fde-study-share.html
+reports/refresh-*.json
+reports/refresh-*.log
 reports/**/*.png
 reports/research-teaching-2026-10-09/
 reports/ai-writing-games-2026-10-09/

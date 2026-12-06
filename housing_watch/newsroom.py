@@ -183,7 +183,7 @@ def _home_explore(rows, articles, watches, reports):
     </nav>'''%(companies,topic_links)
 
 
-def newsroom_home(snapshot, reports=()):
+def newsroom_home(snapshot, reports=(), weekly_brief=False):
     data=snapshot.get('newsroom',{});articles=readable_articles(data)
     rows=source_rows(snapshot)
     releases=[a for a in articles if _article_kind(a)=='release'][:3]
@@ -204,10 +204,10 @@ def newsroom_home(snapshot, reports=()):
     discovery_html=''.join(_story_card(a) for a in more)
     return '''<section class="news-masthead"><div class="news-intro"><p class="eyebrow">SIGNAL DESK / AI & AGENTS</p><h1>AI와 에이전트 소식.</h1><p>주요 기업의 발표와 도구 업데이트, 업무에 필요한 맥락을 읽습니다.</p></div>
     <form class="home-news-search" action="news.html" method="get"><label class="sr-only" for="home-news-query">AI 소식 검색</label><input id="home-news-query" type="search" name="q" placeholder="기업·도구·소식 검색"><button type="submit">검색</button></form>
-    <nav class="news-nav" aria-label="소식 탐색"><a href="#latest-news">주목할 소식</a><a href="#latest-sources">최신 소식</a><a href="#agent-releases">도구 업데이트</a><a href="#board">리서치 보고서</a><a href="ai-models.html">모델 비교표</a></nav></section>
+    <nav class="news-nav" aria-label="소식 탐색"><a href="#latest-news">주목할 소식</a><a href="#latest-sources">최신 소식</a><a href="#agent-releases">도구 업데이트</a>%s<a href="#board">리서치 보고서</a><a href="ai-models.html">모델 비교표</a></nav></section>
     <div class="news-front">%s<section id="latest-news"><div class="news-section-title"><h2>주목할 소식</h2><a href="news.html">전체 보기 ↗</a></div><div class="news-stories">%s</div></section>
     <aside class="news-rail" aria-label="최신 소식과 도구 업데이트"><section id="latest-sources"><div class="news-section-title"><h2>최신 소식</h2><a href="news.html">더 보기 ↗</a></div><ol class="release-list latest-list">%s</ol></section><section id="agent-releases"><div class="news-section-title"><h2>도구 업데이트</h2><a href="news.html?kind=release">더 보기 ↗</a></div><ol class="release-list">%s</ol></section><a class="watch-health" href="news.html#watch-status">%s <span>탐지 현황 ↗</span></a></aside></div>
-    <section class="news-discoveries"><div class="news-section-title"><h2>더 읽을 소식</h2><a href="news.html">한국어 기사 더 보기 ↗</a></div><div class="news-discovery-grid">%s</div><p class="news-caption"><a href="news-sources.html">새로 탐지한 원문 목록 ↗</a> · 원어 제목으로 제공하며 링크는 출처로 바로 연결됩니다.</p></section>'''%(_home_explore(rows,articles,watches,reports),card_html,latest_html,release_html,_e(status),discovery_html)
+    <section class="news-discoveries"><div class="news-section-title"><h2>더 읽을 소식</h2><a href="news.html">한국어 기사 더 보기 ↗</a></div><div class="news-discovery-grid">%s</div><p class="news-caption"><a href="news-sources.html">새로 탐지한 원문 목록 ↗</a> · 원어 제목으로 제공하며 링크는 출처로 바로 연결됩니다.</p></section>'''%(('<a href="../ai-news.html">주간 이슈·Theo 자료</a>' if weekly_brief else ''),_home_explore(rows,articles,watches,reports),card_html,latest_html,release_html,_e(status),discovery_html)
 
 
 def article_body(a,older=None):

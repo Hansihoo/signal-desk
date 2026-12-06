@@ -58,6 +58,19 @@ FDE, AI 엔지니어, 데이터·도메인 역할은 관련 회사의 공식 채
 새 질문에 맞는 원출처를 발견하면 정확한 주소, 역할, 제한과 접근 조건을 확인한 뒤 이 목록을 갱신한다.
 미확인 채용 API나 피드 주소는 만들어 적지 않는다. 유료·로그인 자료는 실제 접근 가능 범위를 먼저 기록한다.
 
+## 개인 기회 브리핑의 채용 출처
+
+매일 오전 7시 예약은 등록 프로젝트에서 확인된 기능을 검색어로 바꾼 뒤 기업 공식 목록부터 직접 확인한다. 공고 상세의 업무, 자격, 마감과 회사가 공개한 접수 경로를 확인했을 때만 지원 검토로 올린다.
+
+| 우선순위 | 출처 | 확인 범위 |
+| --- | --- | --- |
+| 공식 채용 목록 | [삼성](https://www.samsungcareers.com/hr/) · [SK](https://www.skcareers.com/Recruit) · [LG](https://careers.lg.com/) · [현대자동차](https://talent.hyundai.com/apply/applyList.hc) · [네이버](https://recruit.navercorp.com/rcrt/list.do) · [네이버클라우드](https://recruit.navercloudcorp.com/rcrt/list.do) · [카카오](https://careers.kakao.com/jobs) | 경력·수시 채용과 관련 계열사의 실제 상세를 확인한다. LG는 [LG유플러스 채용정보](https://careers.lg.com/channel/detail/lgu/job_openings), [LG CNS 채용공고](https://connect.lgcns.com/kr/careers/apply) 등의 계열사 경로도 확인한다. LG와 현대자동차의 공개 목록은 브라우저에서 열람을 확인했다. |
+| 분야별 추가 확인 | [KT](https://recruit.kt.com/) · [롯데](https://recruit.lotte.co.kr/) · [넷마블](https://career.netmarble.com/) · [우아한형제들](https://career.woowahan.com/) 및 관련 AI 기업 | 그날의 구현 기능과 맞는 팀을 찾는다. 회사 사이트가 직접 연결하는 별도 접수 시스템을 포함한다. |
+| 회사·커뮤니티의 채용 단서 | [NAVER D2](https://d2.naver.com/home) · [카카오테크](https://tech.kakao.com/) · [우아한형제들 기술블로그](https://techblog.woowahan.com/) · [GeekNews](https://news.hada.io/) · [OKKY 일자리 뉴스](https://okky.kr/spaces/job) · [Ask HN](https://news.ycombinator.com/ask)의 최신 Who is hiring? | 공개 팀 글, 기술 행사, 채용담당자 공개 글에서 단서를 찾고 실제 공고나 접수처를 확인한다. 해외 원격은 한국에서 지원 가능한지 본다. |
+| 채용 플랫폼 | 잡코리아 · 사람인 · 캐치 · 원티드 | 앞선 경로에서 찾지 못한 후보를 보완한다. 기업 공고가 확인되면 그 링크를 대표로 사용한다. |
+
+목록이 자바스크립트, 로그인 또는 접근 제한 때문에 표시되지 않으면 공개 브라우저 화면이나 공식 도메인의 검색 결과를 사용한다. 목록·상세 확인, 일부 확인, 관련 후보 없음, 접근 실패 또는 미확인을 기록한다. 인덱스 일부나 팀 글을 본 경우에는 기업 채용 전체를 확인한 것으로 세지 않는다.
+
 ## 수집기 연결 시 남길 항목
 
 2026-10-10 해커톤 수동 조사에서 공식 행사 규정·주최 회고·정부/대학 공고와 MDN/Node.js/GitHub/모델 개발 문서를 사용했다. 정확한35개 URL, 원문 날짜·수집·검토 범위는 [검토 기록](ai/AI_RESEARCH_REVIEW_LOG.md)과 [조사 문서](AI_HACKATHONS.2026-10-10.md)에 남겼다. `ai-hackathons-2026` 보고서 발행이며 새 수집기나 예약 실행 연결은 아니다. 원문 확보에 실패한 해양과학 후보는 보류했다.

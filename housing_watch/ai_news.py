@@ -192,8 +192,9 @@ def collect_ai_news(conn, limit=24, raw_dir="data/raw/ai_news", days=7):
     failures.extend(agent_result['failures'])
     if not result['fetched'] and not model_result and not ledger_result and not pages_result and not agent_result['fetched']:
         raise AINewsFetchError("no AI news source returned items: " + "; ".join(failures))
-    from .signal_review import sync_candidates
+    from .signal_review import apply_publication, sync_candidates
     sync_candidates(conn)
+    apply_publication(conn)
     return {
         "source_id": "ai_news_bundle",
         "raw_path": result['raw_path'],
