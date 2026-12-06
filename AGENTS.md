@@ -141,7 +141,9 @@ python -m unittest discover -s tests
   (repeat `--source`). Read the stored text, then supply each supported finding with
   `--question Q --finding URL "exact supporting excerpt" "answer in Korean"`. Reuse the same question
   for follow-ups. For a refresh, search again for newly relevant sources and use `--refresh` to revisit
-  the saved sources. Explain any gaps. Deliver the resulting local HTML link and the answer.
+  the saved sources. Explain any gaps. Use **우와앙아 리서치** (`data/personal-research/index.html`) as
+  the entry point for personal investigations, opportunity briefings and publication records. Link
+  to the result alongside that home when answering a specific investigation.
 - Personal requests, originals, and HTML belong under `data/personal-research/`. This is a local
   store inside the project. Keep personal contents out of public reports, publishing, release snapshots
   and tracked work logs. Use synthetic examples for tests.

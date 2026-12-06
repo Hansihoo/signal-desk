@@ -47,13 +47,15 @@ keys translations by canonical source URL, exact title and model revision. Match
 titles in `community-translations.json` take precedence. If translation fails,
 the home displays the original title and a status. Links still open the original
 discussion or post.
-Its read-only catalog links report and model pages using `site/research-data.json`.
-It merges current source records with saved briefing snapshots, deduplicates normalized
-URLs with current metadata preferred, and places links under their topics. A report's
-earlier editions open from that report's row. The topic search filters saved titles and
-source labels in the reader. The index fragment stores the selection.
-The investigation index has its own `#investigations` route. Both embedded and standalone
-investigation reports navigate back to that list.
+우와앙아 리서치 indexes local `site/library.json`, `site/research-data.json` and dated
+briefings. `--refresh-library` fetches the existing Pages collection catalog, archive index,
+and report/model metadata into `data/personal-research/public-library.json`. A successful
+refresh replaces that cache under the reader's write lock. A failed refresh keeps the saved
+catalog in use. The view merges sources by canonical URL, prefers current local metadata
+for duplicate sources, and links to the exact local or published edition. Earlier report
+and model editions open from the parent row. Topic search matches titles and source labels.
+The `#investigations` route lists personal records and links to dated public or locally
+saved briefings in a publication section. Embedded and standalone investigations return there.
 Its SQLite database, source snapshots, index and offline result pages
 reside in the Git-ignored `data/personal-research/` directory. Daily opportunity briefings with structured findings render a title-only index, standalone item pages, and a source-check page. Findings link to source
 excerpts and acquisition hashes. A failed refresh retains the last successful text and

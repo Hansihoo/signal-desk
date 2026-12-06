@@ -178,11 +178,12 @@ def main(argv=None):
     personal.add_argument("--finding", nargs=3, action="append", metavar=("URL", "EXCERPT", "ANSWER"), default=[])
     personal.add_argument("--refresh", action="store_true", help="refetch all sources saved for this question")
     personal.add_argument("--refresh-community", action="store_true", help="refresh the local community dashboard")
+    personal.add_argument("--refresh-library", action="store_true", help="import the public Signal Desk catalog into the local reader")
     args = parser.parse_args(argv)
     if args.command == "personal-research":
         try:
             result = personal_research.run(args.question, args.source, args.finding, args.refresh,
-                                           refresh_community=args.refresh_community)
+                                           refresh_community=args.refresh_community, refresh_library=args.refresh_library)
             print(result["path"])
             for problem in result["errors"]:
                 print(problem, file=sys.stderr)

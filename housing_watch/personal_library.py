@@ -5,6 +5,7 @@ import os
 import re
 from html import escape
 from urllib.parse import quote
+from urllib.request import Request, urlopen
 
 from .ai_news import categorize_ai_news
 from .signal_review import canonical_url
@@ -49,6 +50,46 @@ SOURCE_TITLES = (
 )
 LEGACY_TOPICS = {"청약·주거": "housing", "주거": "housing", "주간 뉴스": "news", "AI 개발": "ai"}
 COMMUNITY_PUBLISHERS = {"GeekNews", "Hacker News", "HNRSS / Hacker News"}
+PUBLIC_SITE = "https://hansihoo.github.io/signal-desk/"
+PUBLIC_CACHE = "public-library.json"
+
+
+def _download_json(path):
+    request = Request(PUBLIC_SITE + path, headers={"User-Agent": "SignalDesk/1.0"})
+    with urlopen(request, timeout=45) as response:
+        return json.load(response)
+
+
+def fetch_public_catalog():
+    sources = _download_json("library.json")
+    archives = _download_json("archive/index.json")
+    data = _download_json("research-data.json")
+    if (not isinstance(sources, list) or not sources or
+            not isinstance(archives, list) or not archives or
+            not isinstance(data, dict) or data.get("schema_version") != 1):
+        raise ValueError("공개 자료의 내보내기 형식이 올바르지 않습니다.")
+
+    def metadata(rows, fields):
+        return [{field: row[field] for field in fields} for row in rows]
+
+    def model_metadata(rows):
+        return [{"slug": row["slug"], "revision": row["revision"], "document": {
+            "title": row["document"]["title"], "updated_on": row["document"].get("updated_on", ""),
+        }} for row in rows]
+
+    try:
+        return {
+            "generated_at": data["generated_at"], "source_records": sources,
+            "archives": metadata(archives, ("date",)),
+            "reports": metadata(data["reports"], ("id", "title", "topic_path", "checked_on")),
+            "report_versions": metadata(data["report_versions"], ("id", "revision")),
+            "report_history": [{"id": row["id"], "revision": row["revision"],
+                                "document": {"checked_on": row["document"]["checked_on"]}}
+                               for row in data["report_history"]],
+            "model_pages": {kind: model_metadata(data["model_pages"][kind]) for kind in ("pages", "history")},
+        }
+    except (KeyError, TypeError) as exc:
+        raise ValueError("공개 자료에 필요한 발행 정보가 누락됐습니다.") from exc
 
 
 def _read_json(path, default):
@@ -96,17 +137,12 @@ def _source_section(item):
             "오픈소스": "open-source", "API/플랫폼": "open-source"}.get(category, "tools")
 
 
-def _saved_snapshots(site):
-    entries = sorted(_read_json(site / "archive/index.json", []), key=lambda item: item["date"], reverse=True)
-    for item in entries:
-        date = item["date"]
-        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
-            yield _read_json(site / "archive" / date / "briefing.json", {})
+def _archive_dates(entries):
+    return {item["date"] for item in entries if re.fullmatch(r"\d{4}-\d{2}-\d{2}", item["date"])}
 
 
-def _source_rows(data, snapshots):
+def _source_rows(*batches):
     targets = {}
-    batches = [data.get("source_records", ()), *(snapshot.get("items", ()) for snapshot in snapshots)]
     for batch in batches:
         for item in batch:
             try:
@@ -127,48 +163,92 @@ def _item(title, href, meta="", external=False, editions=()):
             f'<div><a href="{escape(href, quote=True)}"{target}>{escape(title)}</a>{history}</div></li>')
 
 
-def render(root):
-    """Show current and archived material under the topics used by the local reader."""
+def _edition_index(local, published, key):
+    editions = {}
+    for online, rows in ((False, local), (True, published)):
+        for row in rows:
+            if re.fullmatch(r"[a-z0-9-]+", row[key]) and isinstance(row["revision"], int):
+                editions.setdefault(row[key], {})[row["revision"]] = (row["document"], online)
+    return editions
+
+
+def render(root, public):
+    """Index original pages and saved public records without changing their contents."""
     site = root.parent.parent / "site"
     data = _read_json(site / "research-data.json", {})
-    reports = sorted(data.get("reports", ()), key=lambda report: (report["checked_on"], report["id"]), reverse=True)
-    snapshots = list(_saved_snapshots(site))
+    local_dates = _archive_dates(_read_json(site / "archive/index.json", []))
+    remote_dates = _archive_dates(public.get("archives", ()))
+    snapshots = [_read_json(site / "archive" / day / "briefing.json", {}) for day in sorted(local_dates, reverse=True)]
     rows = {key: {"reports": [], "sources": []} for _, topics in MENU for key, _ in topics}
 
-    def local_href(path):
+    def href_for(path, online=False, prefer_online=False):
         target = site / path
-        if target.is_file():
+        if not prefer_online and target.is_file():
             return quote(os.path.relpath(target, root).replace(os.sep, "/"), safe="/")
-        return ""
+        return PUBLIC_SITE + path if online else ""
 
-    def add(section, title, path, date="", editions=()):
-        href = local_href(path)
+    def add(section, title, path, date="", editions=(), online=False, prefer_online=False):
+        href = href_for(path, online, prefer_online)
         if href:
             rows[section]["reports"].append(_item(title, href, date, editions=editions))
 
-    history = {}
-    for edition in sorted(data.get("report_history", ()), key=lambda row: row["revision"], reverse=True):
-        key, revision = edition["id"], edition["revision"]
-        if re.fullmatch(r"[a-z0-9-]+", key) and isinstance(revision, int):
-            url = local_href(f"preview/history/{key}-r{revision}.html")
+    def earlier(editions, revision, local_revision, current_path, edition_path, date_key):
+        links = []
+        for number, (document, online) in sorted(editions.items(), reverse=True):
+            if number == revision:
+                continue
+            path = current_path if number == local_revision else edition_path.format(number)
+            url = href_for(path) or href_for(edition_path.format(number), online)
             if url:
-                date = edition["document"]["checked_on"]
-                history.setdefault(key, []).append((f"{date} · {revision}차", url))
+                date = document.get(date_key)
+                links.append((f"{date} · {number}차" if date else f"{number}차", url))
+        return links
 
-    add("models", "주요 LLM·코딩 모델 통합 비교", "preview/ai-models.html", "원본 통합표")
-    add("models", "Theo 원문과 모델별 가이드", "preview/ai-model-guides.html", "조사 원문")
-    for model in data.get("model_pages", {}).get("pages", ()):
-        slug = model["slug"]
+    add("models", "주요 LLM·코딩 모델 통합 비교", "preview/ai-models.html", "원본 통합표", online=bool(public))
+    add("models", "Theo 원문과 모델별 가이드", "preview/ai-model-guides.html", "조사 원문", online=bool(public))
+    add("tools", "주간 AI 이슈", "ai-news.html", "브리핑", online=bool(public))
+    add("tools", "AI 뉴스룸", "preview/news.html", "기사 목록", online=bool(public))
+    add("housing", "청약 주택 요약", "brief.html", "브리핑", online=bool(public))
+    add("housing", "청약·임대 공고 상세", "latest.html", "공고 자료")
+    add("business", "사업기획 조사 모음", "preview/business.html", "사업기획", online=bool(public))
+    add("programs", "개발 기회·지원 프로그램", "research/opportunities/index.html", "지원 자료", online=bool(public))
+
+    local_models, public_models = data.get("model_pages", {}), public.get("model_pages", {})
+    local_pages = {row["slug"]: row for row in local_models.get("pages", ())}
+    public_pages = {row["slug"]: row for row in public_models.get("pages", ())}
+    model_history = _edition_index(local_models.get("history", ()), public_models.get("history", ()), "slug")
+    for slug in dict.fromkeys([*local_pages, *public_pages]):
         if re.fullmatch(r"[a-z0-9-]+", slug):
+            original = local_pages.get(slug, {})
+            published = public_pages.get(slug, {})
+            local_revision = original.get("revision", 0)
+            newer = not original or published.get("revision", 0) > local_revision
+            model = published if newer else original
             doc = model["document"]
-            add("models", doc["title"], f"preview/model-guides/{slug}.html", doc.get("updated_on", "Theo 원문"))
+            path = f"preview/model-guides/{slug}.html"
+            editions = earlier(model_history.get(slug, {}), model.get("revision"), local_revision, path,
+                               f"preview/model-guides/{slug}-r{{}}.html", "updated_on")
+            add("models", doc["title"], path, doc.get("updated_on") or "Theo 원문", editions, slug in public_pages, newer)
 
-    for report in reports:
-        report_id = report["id"]
+    local_reports = {row["id"]: row for row in data.get("reports", ())}
+    public_reports = {row["id"]: row for row in public.get("reports", ())}
+    local_versions = {row["id"]: row["revision"] for row in data.get("report_versions", ())}
+    public_versions = {row["id"]: row["revision"] for row in public.get("report_versions", ())}
+    newer_reports = {key for key in public_reports
+                     if key not in local_reports or public_versions.get(key, 0) > local_versions.get(key, 0)}
+    reports = {**local_reports, **{key: public_reports[key] for key in newer_reports}}
+    history = _edition_index(data.get("report_history", ()), public.get("report_history", ()), "id")
+    for report_id in sorted(reports, key=lambda key: (reports[key]["checked_on"], key), reverse=True):
         if re.fullmatch(r"[a-z0-9-]+", report_id):
+            report = reports[report_id]
+            local_revision = local_versions.get(report_id)
+            revision = public_versions.get(report_id) if report_id in newer_reports else local_revision
+            path = f"preview/{report_id}.html"
+            editions = earlier(history.get(report_id, {}), revision, local_revision, path,
+                               f"preview/history/{report_id}-r{{}}.html", "checked_on")
             for section in _report_sections(report):
-                add(section, report["title"], f"preview/{report_id}.html", report["checked_on"],
-                    history.get(report_id, ()))
+                add(section, report["title"], path, report["checked_on"], editions,
+                    report_id in public_reports, report_id in newer_reports)
 
     seen_articles = set()
     for snapshot in snapshots:
@@ -179,7 +259,9 @@ def render(root):
                 add(_source_section(article), article["title"], f"preview/articles/{article_id}.html",
                     article["published_on"])
 
-    for item in _source_rows(data, snapshots):
+    local_sources = _read_json(site / "library.json", [])
+    for item in _source_rows(local_sources, data.get("source_records", ()), public.get("source_records", ()),
+                             *(snapshot.get("items", ()) for snapshot in snapshots)):
         date = item.get("published_at")
         basis = date[:10] if date else "발행일 미기재"
         source = item.get("publisher") or item.get("source")
@@ -198,4 +280,13 @@ def render(root):
                       '<p data-catalog-empty role="status" hidden>검색 결과가 없습니다.</p>')
             content = search + groups if groups else '<p>저장된 자료가 없습니다.</p>'
             sections.append(f'<section id="{key}" class="catalog-panel"><h1>{label}</h1>{content}</section>')
-    return '<main class="catalog">' + "".join(sections) + '</main>'
+    publications = []
+    for day in sorted(local_dates | remote_dates, reverse=True):
+        href = href_for(f"archive/{day}/index.html", day in remote_dates)
+        if href:
+            publications.append((day + " 일일 브리핑", href))
+    for report in sorted((site.parent / "reports").glob("????-W??.md"), reverse=True):
+        if re.fullmatch(r"\d{4}-W\d{2}", report.stem) and report.is_file():
+            href = quote(os.path.relpath(report, root).replace(os.sep, "/"), safe="/")
+            publications.append((report.stem + " 주간 주거 보고서", href))
+    return '<main class="catalog">' + "".join(sections) + '</main>', publications

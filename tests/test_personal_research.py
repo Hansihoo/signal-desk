@@ -93,6 +93,8 @@ class PersonalResearchTests(unittest.TestCase):
         first = personal_research.run("First <question>", root=self.root)["path"]
         second = personal_research.run("Second question", root=self.root)["path"]
         home = index.read_text(encoding="utf-8")
+        self.assertIn("<title>우와앙아 리서치</title>", home)
+        self.assertIn('aria-hidden="true"></span>우와앙아 리서치</a>', home)
         self.assertIn("커뮤니티 최신 글", home)
         self.assertNotIn('<article class="report">', home)
         self.assertIn('<iframe id="research-reader" title="조사 결과와 출처" hidden>', home)
@@ -163,6 +165,63 @@ class PersonalResearchTests(unittest.TestCase):
         self.assertNotIn("Older housing source", models)
         self.assertNotIn("Private request", library)
         self.assertEqual((preview / "public-report.html").read_text(encoding="utf-8"), "public original")
+
+    def test_public_import_keeps_local_records_and_links_missing_public_editions(self):
+        site = self.project / "site"
+        local_archive = site / "archive/2026-12-01"
+        local_archive.mkdir(parents=True)
+        (local_archive.parent / "index.json").write_text('[{"date": "2026-12-01"}]', encoding="utf-8")
+        (local_archive / "index.html").write_text("Local archive", encoding="utf-8")
+        (site / "library.json").write_text(json.dumps([
+            {"title": "Local housing", "url": "https://example.org/local", "topic_id": "housing"},
+        ]), encoding="utf-8")
+        original = {"title": "Model v2", "updated_on": "2026-12-03", "html": "Full model document"}
+        public = {
+            "library.json": [
+                {"title": "Published housing", "url": "https://example.org/local?utm_source=test", "topic_id": "housing"},
+                {"title": "Published release", "url": "https://example.org/new", "topic_id": "ai"},
+            ],
+            "archive/index.json": [{"date": "2026-12-02"}, {"date": "2026-12-01"}],
+            "research-data.json": {
+                "schema_version": 1, "generated_at": "2026-12-04T00:00:00Z",
+                "reports": [{"id": "grant", "title": "Published grant", "topic_path": ["사업", "국책사업"],
+                             "checked_on": "2026-12-04"}],
+                "report_versions": [{"id": "grant", "revision": 2}],
+                "report_history": [
+                    {"id": "grant", "revision": rev, "document": {"checked_on": f"2026-12-0{rev}"}}
+                    for rev in (1, 2)
+                ],
+                "model_pages": {"pages": [{"slug": "model", "revision": 2, "document": original}],
+                                "history": [{"slug": "model", "revision": 1, "document": original}]},
+            },
+        }
+        private = personal_research.run("Private request", root=self.root)["path"]
+        with patch("housing_watch.personal_library._download_json", side_effect=public.__getitem__):
+            result = personal_research.run(root=self.root, refresh_library=True)
+        self.assertEqual(result["errors"], [])
+        cache = self.root / "public-library.json"
+        before = cache.read_bytes()
+        self.assertNotIn(b"Full model document", before)
+        self.assertNotIn(b"Private request", before)
+
+        def assert_reader():
+            home = (self.root / "index.html").read_text(encoding="utf-8")
+            library = (self.root / "library.html").read_text(encoding="utf-8")
+            self.assertIn(private.name, home)
+            self.assertIn('href="../../site/archive/2026-12-01/index.html"', home)
+            self.assertIn('href="https://hansihoo.github.io/signal-desk/archive/2026-12-02/index.html"', home)
+            for text in ("Local housing", "Published release", "Published grant", "Model v2",
+                         "/preview/history/grant-r1.html", "/preview/model-guides/model-r1.html"):
+                self.assertIn(text, library)
+            self.assertNotIn("Published housing", library)
+            self.assertNotIn("/preview/history/grant-r2.html", library)
+
+        assert_reader()
+        with patch("housing_watch.personal_library._download_json", side_effect=OSError("offline")):
+            failed = personal_research.run(root=self.root, refresh_library=True)
+        self.assertIn("offline", failed["errors"][0])
+        self.assertEqual(cache.read_bytes(), before)
+        assert_reader()
 
     def test_community_home_shows_recent_posts_and_keeps_last_fetch_after_failure(self):
         now = datetime.now(timezone.utc)

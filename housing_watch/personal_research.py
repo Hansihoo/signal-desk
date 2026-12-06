@@ -16,6 +16,7 @@ from .timeutil import KST, iso_utc
 
 
 ROOT = Path(__file__).resolve().parent.parent / "data" / "personal-research"
+NAME = "우와앙아 리서치"
 STYLE = Path(__file__).with_name("personal_research.css")
 READER = Path(__file__).with_name("personal_research.js")
 CATALOG = Path(__file__).with_name("personal_library.js")
@@ -74,11 +75,17 @@ def _page(title, body, css, page_class, script=""):
 <style>{css}</style></head><body class="{page_class}">{body}{script}</body></html>'''
 
 
-def _index_page(entries, css, home):
+def _index_page(entries, css, home, publications):
     request_links = _request_links(entries)
     request_list = f'<ul>{request_links}</ul>' if request_links else '<p>아직 등록된 조사 요청이 없습니다.</p>'
+    published_links = "".join(
+        f'<li><a class="topic" href="{escape(href, quote=True)}" target="_blank" rel="noopener">'
+        f'<span class="topic-title">{escape(title)}</span></a></li>' for title, href in publications
+    )
+    published = (f'<section><h2>발행 기록</h2><ul>{published_links}</ul></section>'
+                 if published_links else "")
     body = f'''<header class="masthead">
-  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Signal Desk</a>
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>{NAME}</a>
   <div class="masthead-controls">
     <button class="back" type="button" hidden>‹ 조사 기록</button>
     <button class="menu-toggle" type="button" aria-controls="research-menu" aria-expanded="false">메뉴</button>
@@ -89,13 +96,13 @@ def _index_page(entries, css, home):
   <main id="research-detail">
     {home}
     <section id="investigations" aria-labelledby="investigations-title">
-      <h1 id="investigations-title">조사 기록</h1>{request_list}
+      <h1 id="investigations-title">조사 기록</h1>{request_list}{published}
     </section>
     <iframe id="research-reader" title="조사 결과와 출처" hidden></iframe>
   </main>
 </div>'''
     script = '<script>' + READER.read_text(encoding="utf-8") + '</script>'
-    return _page("개인 조사 · Signal Desk", body, css, "library", script)
+    return _page(NAME, body, css, "library", script)
 
 
 def _request_body(row, root, css):
@@ -135,7 +142,7 @@ def _request_body(row, root, css):
             f'<section><h2>출처</h2>{source_list}</section></article>')
 
 
-def _render(conn, root, request_id):
+def _render(conn, root, request_id, public_import):
     # Serialize HTML writes with updates so an older writer cannot replace a newer index.
     with conn:
         conn.execute("BEGIN IMMEDIATE")
@@ -151,15 +158,20 @@ def _render(conn, root, request_id):
             panel = '<script>if (window.self !== window.top) document.body.classList.add("in-reader");</script>'
             page = _page(entry["question"], back + _request_body(entry, root, css), css, "report-page", panel)
             _write(report_path, page)
-        content = personal_library.render(root)
+        cache = root / personal_library.PUBLIC_CACHE
+        public = personal_library._read_json(cache, {})
+        if public_import and public_import["generated_at"] >= public.get("generated_at", ""):
+            _write(cache, json.dumps(public_import, ensure_ascii=False))
+            public = public_import
+        content, publications = personal_library.render(root, public)
         search = '<script>' + CATALOG.read_text(encoding="utf-8") + '</script>'
-        _write(root / "library.html", _page("주제별 자료 · Signal Desk", content, css, "library-catalog", search))
-        _write(root / "index.html", _index_page(entries, css, personal_community.render(conn, root)))
+        _write(root / "library.html", _page(f"주제별 자료 · {NAME}", content, css, "library-catalog", search))
+        _write(root / "index.html", _index_page(entries, css, personal_community.render(conn, root), publications))
     return root / ((request_id or "index") + ".html")
 
 
 def run(question=None, sources=(), findings=(), refresh=False, *, root=None, fetcher=fetch_original,
-        refresh_community=False):
+        refresh_community=False, refresh_library=False):
     root = ROOT if root is None else Path(root)
     question = (question or "").strip()
     if not question and (sources or findings or refresh):
@@ -171,6 +183,12 @@ def run(question=None, sources=(), findings=(), refresh=False, *, root=None, fet
     request_id = _key(question) if question else None
     root.mkdir(parents=True, exist_ok=True)
     errors = []
+    public_import = None
+    if refresh_library:
+        try:
+            public_import = personal_library.fetch_public_catalog()
+        except (OSError, ValueError) as exc:
+            errors.append(f"공개 자료 갱신 실패 · {exc}")
     with closing(sqlite3.connect(str(root / "research.sqlite"), timeout=60)) as conn:
         conn.row_factory = sqlite3.Row
         conn.execute("""CREATE TABLE IF NOT EXISTS personal_requests(
@@ -220,5 +238,5 @@ def run(question=None, sources=(), findings=(), refresh=False, *, root=None, fet
                     conn.execute("UPDATE personal_requests SET sources=?,findings=?,updated_at=? WHERE id=?",
                                  (json.dumps(saved, ensure_ascii=False), json.dumps(answers, ensure_ascii=False),
                                   iso_utc(), request_id))
-        path = _render(conn, root, request_id)
+        path = _render(conn, root, request_id, public_import)
     return {"path": path, "errors": errors}
