@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "claude-opus-5-6-spec",
+      "model": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "source_url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "checked_on": "2026-12-22",
+      "fields": {
+        "kind": "사양",
+        "suite": "Claude Platform 공식 모델 사양",
+        "condition": "Anthropic 직접 API, 공급자의 1M/128K 표기. 클라우드별 ID·계정별 접근 요건은 별도다.",
+        "context": 1000000,
+        "최대 출력 원문": "128K tokens",
+        "모델 ID": "claude-opus-5-6",
+        "입력": "텍스트·이미지",
+        "출력": "텍스트",
+        "기본 추론": "medium",
+        "release": "2026-12-21",
+        "status": "제공 중",
+        "access": "직접 Claude API·AWS·Google Cloud·Microsoft Foundry, Claude 유료 플랜",
+        "종료 예정 하한": "2027-12-21"
+      }
+    },
+    {
+      "id": "claude-opus-5-6-api-price",
+      "model": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "checked_on": "2026-12-22",
+      "fields": {
+        "kind": "요금",
+        "suite": "Claude API 전역 표준 및 캐시",
+        "unit": "USD / 100만 토큰",
+        "provider_price_unit": "USD / MTok",
+        "currency": "USD",
+        "condition": "직접 API 전역 기준. 캐시 쓰기 보존 시간과 적중 읽기를 별도 과금한다.",
+        "입력 USD / 100만 토큰": 4,
+        "출력 USD / 100만 토큰": 20,
+        "캐시 읽기 USD / 100만 토큰": 0.2,
+        "캐시 쓰기(5분) USD / 100만 토큰": 5,
+        "캐시 쓰기(1시간) USD / 100만 토큰": 8
+      }
+    },
+    {
+      "id": "claude-opus-5-6-batch-price",
+      "model": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "checked_on": "2026-12-22",
+      "fields": {
+        "kind": "요금",
+        "suite": "Claude Message Batches 표준",
+        "unit": "USD / 100만 토큰",
+        "provider_price_unit": "USD / MTok",
+        "currency": "USD",
+        "condition": "비동기 Batch 표준 입력·출력 요율. 캐시와 파트너 비용은 별도다.",
+        "배치 입력 USD / 100만 토큰": 2.0,
+        "배치 출력 USD / 100만 토큰": 10.0
+      }
+    },
+    {
+      "id": "claude-opus-5-6-frontiercode",
+      "model": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "source_url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=218",
+      "checked_on": "2026-12-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "FrontierCode 2.0 Main",
+        "평가 점수": 57.6,
+        "평가 단위": "%",
+        "측정 주체": "Cognition",
+        "추론 설정": "Xhigh",
+        "Harness": "Claude Code",
+        "condition": "132과제×5회 평균 mean@5. 신판은 Xhigh 최고점, 전작은 Max. 일반 보호를 적용했으며 신판 두 모델의 대체 호출은 없었다. 기존 점수도 같은 평가판으로 11월 재채점했다."
+      }
+    },
+    {
+      "id": "claude-opus-5-6-terminalbench",
+      "model": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "source_url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=218",
+      "checked_on": "2026-12-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Terminal-Bench 4.1",
+        "평가 점수": 73.0,
+        "평가 단위": "%",
+        "측정 주체": "Anthropic",
+        "추론 설정": "Max",
+        "Harness": "Claude Code 간소화 환경",
+        "condition": "오프라인 환경에서 66과제×10회, 각 모델 660시도. 안전 조건에 따라 대체 모델을 호출할 수 있는 시스템의 결과다. Anthropic은 신판의 표준오차를 각각 1.7%p와 1.8%p로 보고했다."
+      }
+    },
+    {
+      "id": "claude-opus-5-6-automationbench",
+      "model": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "source_url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=218",
+      "checked_on": "2026-12-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "AutomationBench 1.5",
+        "평가 점수": 63.0,
+        "평가 단위": "%",
+        "측정 주체": "Zapier",
+        "추론 설정": "Max",
+        "Harness": "공식 해당 절에 구현판 미명시",
+        "condition": "비공개 100과제, 과제별 5회를 모두 통과해야 성공(pass^5). 신판 두 모델의 대체 호출·거절은 없었다. 이전 1.0.6과 점수는 비교하지 않는다."
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6-spec",
+      "model": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "source_url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+      "checked_on": "2026-12-22",
+      "fields": {
+        "kind": "사양",
+        "suite": "Claude Platform 공식 모델 사양",
+        "condition": "Anthropic 직접 API, 공급자의 1M/128K 표기. 클라우드별 ID·계정별 접근 요건은 별도다.",
+        "context": 1000000,
+        "최대 출력 원문": "128K tokens",
+        "모델 ID": "claude-sonnet-5-6",
+        "입력": "텍스트·이미지",
+        "출력": "텍스트",
+        "기본 추론": "medium",
+        "release": "2026-12-21",
+        "status": "제공 중",
+        "access": "직접 Claude API·AWS·Google Cloud·Microsoft Foundry, Claude 무료 기본·유료",
+        "종료 예정 하한": "2027-12-21"
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6-api-price",
+      "model": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "checked_on": "2026-12-22",
+      "fields": {
+        "kind": "요금",
+        "suite": "Claude API 전역 표준 및 캐시",
+        "unit": "USD / 100만 토큰",
+        "provider_price_unit": "USD / MTok",
+        "currency": "USD",
+        "condition": "직접 API 전역 기준. 캐시 쓰기 보존 시간과 적중 읽기를 별도 과금한다.",
+        "입력 USD / 100만 토큰": 2,
+        "출력 USD / 100만 토큰": 10,
+        "캐시 읽기 USD / 100만 토큰": 0.1,
+        "캐시 쓰기(5분) USD / 100만 토큰": 2.5,
+        "캐시 쓰기(1시간) USD / 100만 토큰": 4
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6-batch-price",
+      "model": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "checked_on": "2026-12-22",
+      "fields": {
+        "kind": "요금",
+        "suite": "Claude Message Batches 표준",
+        "unit": "USD / 100만 토큰",
+        "provider_price_unit": "USD / MTok",
+        "currency": "USD",
+        "condition": "비동기 Batch 표준 입력·출력 요율. 캐시와 파트너 비용은 별도다.",
+        "배치 입력 USD / 100만 토큰": 1.0,
+        "배치 출력 USD / 100만 토큰": 5.0
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6-frontiercode",
+      "model": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "source_url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=218",
+      "checked_on": "2026-12-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "FrontierCode 2.0 Main",
+        "평가 점수": 52.1,
+        "평가 단위": "%",
+        "측정 주체": "Cognition",
+        "추론 설정": "Xhigh",
+        "Harness": "Claude Code",
+        "condition": "132과제×5회 평균 mean@5. 신판은 Xhigh 최고점, 전작은 Max. 일반 보호를 적용했으며 신판 두 모델의 대체 호출은 없었다. 기존 점수도 같은 평가판으로 11월 재채점했다."
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6-terminalbench",
+      "model": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "source_url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=218",
+      "checked_on": "2026-12-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Terminal-Bench 4.1",
+        "평가 점수": 67.9,
+        "평가 단위": "%",
+        "측정 주체": "Anthropic",
+        "추론 설정": "Max",
+        "Harness": "Claude Code 간소화 환경",
+        "condition": "오프라인 환경에서 66과제×10회, 각 모델 660시도. 안전 조건에 따라 대체 모델을 호출할 수 있는 시스템의 결과다. Anthropic은 신판의 표준오차를 각각 1.7%p와 1.8%p로 보고했다."
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6-automationbench",
+      "model": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "source_url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=218",
+      "checked_on": "2026-12-22",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "AutomationBench 1.5",
+        "평가 점수": 50.0,
+        "평가 단위": "%",
+        "측정 주체": "Zapier",
+        "추론 설정": "Max",
+        "Harness": "공식 해당 절에 구현판 미명시",
+        "condition": "비공개 100과제, 과제별 5회를 모두 통과해야 성공(pass^5). 신판 두 모델의 대체 호출·거절은 없었다. 이전 1.0.6과 점수는 비교하지 않는다."
+      }
+    }
+  ]
+}

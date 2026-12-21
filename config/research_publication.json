@@ -117,7 +117,9 @@
     "olala-v1-summarise-model-guide",
     "olala-v1-translate-model-guide",
     "tencent-wemm-video-model-guide",
-    "inkling-2-mini-model-guide"
+    "inkling-2-mini-model-guide",
+    "claude-opus-5-6-model-guide",
+    "claude-sonnet-5-6-model-guide"
   ],
   "batches": [
     {
@@ -629,6 +631,11 @@
       "id": "ai-model-guides-2026-11-22-edit",
       "input": "ai_model_guides.2026-11-22.edit.json",
       "quality": "ai_model_guides.2026-11-22.edit.quality.json"
+    },
+    {
+      "id": "claude-5-6-models-2026-12-22",
+      "input": "research_reports.2026-12-22.claude-5-6.json",
+      "quality": "research_quality.2026-12-22.claude-5-6.json"
     }
   ]
 }

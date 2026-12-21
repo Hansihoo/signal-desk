@@ -1,0 +1,791 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "claude-opus-5-6-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-22",
+      "title": "Claude Opus 5.6 — 장기 코딩 성능과 데이터 보존 조건",
+      "description": "Opus 5.5에서 옮길 때 달라진 성능과 API 조건을 경쟁 모델과 비교한다.",
+      "deck": "Anthropic이 12월 21일 Claude Opus 5.6을 출시했다. FrontierCode 2.0에서 57.6%로 Opus 5.5보다 10.3%p 높았다. 표준 토큰 단가는 같다. 직접 API의 30일 데이터 보존과 적격 조직의 무보존 예외가 도입 조건이다.",
+      "scope": "전작·경쟁 모델, 공식 평가 조건, 표준 API 요금과 제공",
+      "source_note": "공식 공개는 2026-12-21, 원문 확인은 2026-12-22 KST에 했다.",
+      "summary": [
+        {
+          "kind": "judgment",
+          "label": "요약",
+          "text": "Opus 5.5보다 나은 코드 수정·자동화가 필요한 경우 시험 가치가 있다. 대화 이력과 데이터 보존 조건을 맞출 수 있는지, 같은 단가에서 작업당 사용량이 어떻게 변하는지 별도로 확인해야 한다.",
+          "source_ids": [
+            "launch",
+            "system-card",
+            "rates",
+            "opus-changes"
+          ]
+        }
+      ],
+      "highlights": [
+        "Opus 5.5보다 나은 코드 수정·자동화가 필요한 경우 시험 가치가 있다. 대화 이력과 데이터 보존 조건을 맞출 수 있는지, 같은 단가에서 작업당 사용량이 어떻게 변하는지 별도로 확인해야 한다."
+      ],
+      "metrics": [],
+      "datasets": [],
+      "references": [
+        {
+          "id": "launch",
+          "title": "Anthropic 출시 발표 및 비교표",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "claude-list",
+          "title": "Anthropic 사양과 모델 ID·제공 경로",
+          "url": "https://platform.claude.com/docs/en/models/overview",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "rates",
+          "title": "Anthropic API 공식 요금",
+          "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "lifecycle",
+          "title": "Anthropic 모델 수명주기",
+          "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "system-card",
+          "title": "Anthropic 합동 시스템 카드 8장",
+          "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+          "description": "비교표 218~219쪽 및 평가 방법 223~225·251쪽을 확인했다."
+        },
+        {
+          "id": "astra",
+          "title": "OpenAI GPT-6.3 Astra 공식 카드",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "neon",
+          "title": "Google Gemini Neon 공식 카드",
+          "url": "https://aistudio.google.com/docs/models/gemini-4-neon.md",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "google-rates",
+          "title": "Google Gemini API 공식 요금",
+          "url": "https://aistudio.google.com/docs/pricing.md",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "opus",
+          "title": "Anthropic Claude Opus 5.6 개별 사양",
+          "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "opus-changes",
+          "title": "Anthropic Claude Opus 5.6 변경과 제한",
+          "url": "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "kind": "judgment",
+            "label": "채택 조건",
+            "text": "Opus 5.5보다 나은 코드 수정·자동화가 필요한 경우 시험 가치가 있다. 대화 이력과 데이터 보존 조건을 맞출 수 있는지, 같은 단가에서 작업당 사용량이 어떻게 변하는지 별도로 확인해야 한다.",
+            "source_ids": [
+              "system-card",
+              "rates",
+              "opus-changes"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "한국 계정의 실제 호출과 결제, 독립 재현과 사람 독해 시험은 실시하지 않았다. 공개 점수는 측정 주체와 평가 환경을 포함한 결과다.",
+          "source_ids": [
+            "launch",
+            "system-card"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "이전 Claude와 경쟁 모델",
+          "columns": [
+            "모델",
+            "사양",
+            "공개 평가",
+            "표준 입력 / 출력 (USD/100만 토큰)",
+            "제공 범위"
+          ],
+          "note": "2026년 12월 22일 KST 확인. Anthropic과 경쟁사 공식 사양·요금을 병기했다. 시스템 카드가 인용한 경쟁 점수는 개발사나 평가 운영자의 결과이며 도구와 추론 설정이 다를 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "Claude Opus 5.6",
+                "1M 토큰 문맥·최대 출력 128K, 텍스트·이미지 입력과 텍스트 출력",
+                "FrontierCode 57.6% · Terminal 73.0% · 자동화 63%",
+                "4 / 20",
+                "직접 Claude API·AWS·Google Cloud·Microsoft Foundry, Claude 유료 플랜"
+              ],
+              "source_ids": [
+                "opus",
+                "claude-list",
+                "rates",
+                "launch",
+                "system-card"
+              ]
+            },
+            {
+              "values": [
+                "Claude Opus 5.5",
+                "1M 토큰 문맥·최대 출력 128K",
+                "FrontierCode 47.3% · Terminal 69.2% · 자동화 27%",
+                "4 / 20",
+                "기존 Claude API 모델"
+              ],
+              "source_ids": [
+                "claude-list",
+                "rates",
+                "system-card"
+              ]
+            },
+            {
+              "values": [
+                "Claude Sonnet 5.6",
+                "1M 토큰 문맥·최대 출력 128K, 텍스트·이미지 입력과 텍스트 출력",
+                "FrontierCode 52.1% · Terminal 67.9% · 자동화 50%",
+                "2 / 10",
+                "Claude API·주요 클라우드"
+              ],
+              "source_ids": [
+                "claude-list",
+                "rates",
+                "system-card"
+              ]
+            },
+            {
+              "values": [
+                "GPT-6.3 Astra",
+                "문맥 1,050,000, 최대 입력 922,000·최대 출력 128,000",
+                "FrontierCode 44.1% · Terminal 67.3% · 자동화 45%",
+                "8 / 40 (입력 272,000토큰 이하)",
+                "OpenAI API"
+              ],
+              "source_ids": [
+                "astra",
+                "system-card",
+                "launch"
+              ]
+            },
+            {
+              "values": [
+                "Gemini 4 Neon",
+                "공유 문맥 1,048,576, 동기 출력 65,536, 장문 모드 별도",
+                "FrontierCode 46.2% · Terminal 65.2% · 자동화 71%",
+                "3 / 15",
+                "Gemini API 유료 Standard"
+              ],
+              "source_ids": [
+                "neon",
+                "google-rates",
+                "system-card",
+                "launch"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "benchmark-conditions",
+          "title": "평가판과 실행 조건",
+          "columns": [
+            "평가와 측정 주체",
+            "이 모델",
+            "이전 판",
+            "조건"
+          ],
+          "note": "시스템 카드 표 8.1.A 및 §8.4, §8.5, §8.14.5. 백분율의 정의와 실행 도구가 서로 다르다.",
+          "rows": [
+            {
+              "values": [
+                "FrontierCode 2.0 Main · Cognition",
+                "57.6% · Xhigh",
+                "47.3%",
+                "Claude Code. 132과제×5회 평균 mean@5. 신판은 Xhigh 최고점, 전작은 Max. 일반 보호를 적용했으며 신판 두 모델의 대체 호출은 없었다. 기존 점수도 같은 평가판으로 11월 재채점했다."
+              ],
+              "source_ids": [
+                "system-card",
+                "launch"
+              ]
+            },
+            {
+              "values": [
+                "Terminal-Bench 4.1 · Anthropic",
+                "73.0% · Max",
+                "69.2%",
+                "Claude Code 간소화 환경. 오프라인 환경에서 66과제×10회, 각 모델 660시도. 안전 조건에 따라 대체 모델을 호출할 수 있는 시스템의 결과다. Anthropic은 신판의 표준오차를 각각 1.7%p와 1.8%p로 보고했다."
+              ],
+              "source_ids": [
+                "system-card",
+                "launch"
+              ]
+            },
+            {
+              "values": [
+                "AutomationBench 1.5 · Zapier",
+                "63.0% · Max",
+                "27.0%",
+                "공식 해당 절에 구현판 미명시. 비공개 100과제, 과제별 5회를 모두 통과해야 성공(pass^5). 신판 두 모델의 대체 호출·거절은 없었다. 이전 1.0.6과 점수는 비교하지 않는다."
+              ],
+              "source_ids": [
+                "system-card",
+                "launch"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "api-prices",
+          "title": "Claude API 표준과 캐시 요금",
+          "columns": [
+            "구분",
+            "USD / 100만 토큰",
+            "제공 조건"
+          ],
+          "note": "직접 API 전역 라우팅 기준. 파트너·지역·구독·별도 도구 요금은 이 표의 범위 밖이다.",
+          "rows": [
+            {
+              "values": [
+                "표준 입력 / 출력",
+                "4 / 20",
+                "전체 1M 문맥에 같은 토큰 단가"
+              ],
+              "source_ids": [
+                "rates",
+                "launch"
+              ]
+            },
+            {
+              "values": [
+                "캐시 쓰기 5분 / 1시간 / 읽기",
+                "5 / 8 / 0.20",
+                "읽기는 캐시 적중에 적용"
+              ],
+              "source_ids": [
+                "rates"
+              ]
+            },
+            {
+              "values": [
+                "Batch 입력 / 출력",
+                "2 / 10",
+                "비동기 Batch 요청에 적용"
+              ],
+              "source_ids": [
+                "rates"
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "model-overview",
+          "title": "모델 개요와 이용 범위",
+          "lead": "모델 식별자와 서비스의 제공 범위를 구분한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "입력과 출력",
+              "text": "API 식별자는 claude-opus-5-6다. 문맥은 공급자 표기 1M, 최대 출력은 128K이며, 이미지와 텍스트를 받고 텍스트를 출력한다. 공식 지식 기준은 2026년 10월이다. 파라미터 수와 다운로드 가중치는 이번 공개 경로에서 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "opus",
+                "claude-list"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "제공 경로와 모델 수명",
+              "text": "직접 Claude API·AWS·Google Cloud·Microsoft Foundry, Claude 유료 플랜. 지역·계정·요청 한도는 경로별로 다르다. 모델은 활성 상태이며 Anthropic은 2027년 12월 21일보다 이르게 종료하지 않을 예정이라고 밝힌다. 확정 종료일은 공개되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "launch",
+                "lifecycle",
+                "opus"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "전작과 경쟁 모델 대비 성능",
+          "lead": "평가마다 점수가 가리키는 작업과 실행 조건이 다르다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "향상된 평가",
+              "text": "공급자 카드에서 Opus 5.5 대비 도구를 쓴 BenchCAD 2.1은 65.3%에서 91.4%로 올랐다. Terminal-Bench도 69.2%에서 73.0%로 상승했지만 새 모델 시도의 13.5%에 대체 모델 사용이 영향을 줬다. Cognition의 FrontierCode에서 Fable 5.2는 Xhigh 50.2%, Opus 5.6은 Xhigh 57.6%였다.",
+              "kind": "fact",
+              "source_ids": [
+                "system-card",
+                "launch"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "낮거나 차이가 작은 평가",
+              "text": "Zapier의 자동화 평가에서는 Gemini 4 Neon의 71%가 Opus의 63%보다 높았다. AA-Briefcase v1.1도 Opus 5.6의 1758 Elo가 5.5의 1789 Elo보다 낮았다. 장기 작업에서 개선된 코드 수정 점수와 실제 문서 결과를 따로 판단할 근거다.",
+              "kind": "fact",
+              "source_ids": [
+                "system-card",
+                "launch"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "비교할 수 있는 범위",
+              "text": "FrontierCode는 Cognition이 실행하고 Claude 과제당 비용은 Anthropic이 자사 공개 단가로 계산했다. Terminal-Bench는 시도에 대체 모델까지 포함할 수 있으며 인터넷을 차단했다. Zapier의 1.5 점수는 다섯 번 모두 성공한 과제만 센다. 세 평가를 같은 성공률이나 현업 점수로 볼 수 없다.",
+              "kind": "judgment",
+              "source_ids": [
+                "system-card",
+                "launch"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pricing-and-transition",
+          "title": "가격과 API 전환 조건",
+          "lead": "같은 토큰 단가라도 요청당 토큰과 클라우드 제공 범위는 달라질 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "이전 API와의 차이",
+              "text": "기본 추론 강도는 5.5와 같은 medium이다. 직접 API는 무보존 이용 자격이 없는 조직에 30일 보존을 요구한다. 초기 대화나 도구 목록을 바꾸면 요청이 실패할 수 있고 엄격한 JSON 출력도 형식 없이 종료하는 상태가 생겼다. 추론 요약은 각 추론이 끝난 뒤 도착한다.",
+              "kind": "fact",
+              "source_ids": [
+                "opus-changes",
+                "opus"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "표준 단가",
+              "text": "직접 Claude API 전역 표준은 입력 100만 토큰당 USD 4, 출력 100만 토큰당 USD 20로 전작과 같다. 표준 요금과 캐시·Batch, 파트너별 요금을 따로 비교해야 요청 비용의 차이를 설명할 수 있다.",
+              "kind": "fact",
+              "source_ids": [
+                "rates",
+                "launch"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claude-sonnet-5-6-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-22",
+      "title": "Claude Sonnet 5.6 — 코딩·업무 평가와 기본 추론 변화",
+      "description": "Sonnet 5.5에서 옮길 때 달라진 성능과 API 조건을 경쟁 모델과 비교한다.",
+      "deck": "Anthropic이 12월 21일 Claude Sonnet 5.6을 출시했다. Claude 무료 플랜의 기본 모델이 됐다. FrontierCode는 Sonnet 5.5를 앞섰지만 Terminal-Bench 4.1은 67.9%로 이전 판의 68.8%보다 낮다. 표준 API 단가는 이전과 같다.",
+      "scope": "전작·경쟁 모델, 공식 평가 조건, 표준 API 요금과 제공",
+      "source_note": "공식 공개는 2026-12-21, 원문 확인은 2026-12-22 KST에 했다.",
+      "summary": [
+        {
+          "kind": "judgment",
+          "label": "요약",
+          "text": "예산 제약이 있는 코드 수정·일반 자동화에서 같은 단가로 개선된 후보가 된다. Terminal·문서 평가의 반대 결과와 기본 추론 변경을 포함해 이전 판과 작업당 비용 및 성공률을 비교하는 편이 타당하다.",
+          "source_ids": [
+            "launch",
+            "system-card",
+            "rates",
+            "sonnet-changes"
+          ]
+        }
+      ],
+      "highlights": [
+        "예산 제약이 있는 코드 수정·일반 자동화에서 같은 단가로 개선된 후보가 된다. Terminal·문서 평가의 반대 결과와 기본 추론 변경을 포함해 이전 판과 작업당 비용 및 성공률을 비교하는 편이 타당하다."
+      ],
+      "metrics": [],
+      "datasets": [],
+      "references": [
+        {
+          "id": "launch",
+          "title": "Anthropic 출시 발표 및 비교표",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "claude-list",
+          "title": "Anthropic 사양과 모델 ID·제공 경로",
+          "url": "https://platform.claude.com/docs/en/models/overview",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "rates",
+          "title": "Anthropic API 공식 요금",
+          "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "lifecycle",
+          "title": "Anthropic 모델 수명주기",
+          "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "system-card",
+          "title": "Anthropic 합동 시스템 카드 8장",
+          "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+          "description": "비교표 218~219쪽 및 평가 방법 223~225·251쪽을 확인했다."
+        },
+        {
+          "id": "astra",
+          "title": "OpenAI GPT-6.3 Astra 공식 카드",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "neon",
+          "title": "Google Gemini Neon 공식 카드",
+          "url": "https://aistudio.google.com/docs/models/gemini-4-neon.md",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "google-rates",
+          "title": "Google Gemini API 공식 요금",
+          "url": "https://aistudio.google.com/docs/pricing.md",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "sonnet",
+          "title": "Anthropic Claude Sonnet 5.6 개별 사양",
+          "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        },
+        {
+          "id": "sonnet-changes",
+          "title": "Anthropic Claude Sonnet 5.6 변경과 제한",
+          "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6",
+          "description": "2026-12-22 KST에 관련 공개절을 확인했다."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "kind": "judgment",
+            "label": "채택 조건",
+            "text": "예산 제약이 있는 코드 수정·일반 자동화에서 같은 단가로 개선된 후보가 된다. Terminal·문서 평가의 반대 결과와 기본 추론 변경을 포함해 이전 판과 작업당 비용 및 성공률을 비교하는 편이 타당하다.",
+            "source_ids": [
+              "system-card",
+              "rates",
+              "sonnet-changes"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "한국 계정의 실제 호출과 결제, 독립 재현과 사람 독해 시험은 실시하지 않았다. 공개 점수는 측정 주체와 평가 환경을 포함한 결과다.",
+          "source_ids": [
+            "launch",
+            "system-card"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "이전 Claude와 경쟁 모델",
+          "columns": [
+            "모델",
+            "사양",
+            "공개 평가",
+            "표준 입력 / 출력 (USD/100만 토큰)",
+            "제공 범위"
+          ],
+          "note": "2026년 12월 22일 KST 확인. Anthropic과 경쟁사 공식 사양·요금을 병기했다. 시스템 카드가 인용한 경쟁 점수는 개발사나 평가 운영자의 결과이며 도구와 추론 설정이 다를 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "Claude Sonnet 5.6",
+                "1M 토큰 문맥·최대 출력 128K, 텍스트·이미지 입력과 텍스트 출력",
+                "FrontierCode 52.1% · Terminal 67.9% · 자동화 50%",
+                "2 / 10",
+                "직접 Claude API·AWS·Google Cloud·Microsoft Foundry, Claude 무료 기본·유료"
+              ],
+              "source_ids": [
+                "sonnet",
+                "claude-list",
+                "rates",
+                "launch",
+                "system-card"
+              ]
+            },
+            {
+              "values": [
+                "Claude Sonnet 5.5",
+                "1M 토큰 문맥·최대 출력 128K",
+                "FrontierCode 42.2% · Terminal 68.8% · 자동화 35%",
+                "2 / 10",
+                "기존 Claude API 모델"
+              ],
+              "source_ids": [
+                "claude-list",
+                "rates",
+                "system-card"
+              ]
+            },
+            {
+              "values": [
+                "Claude Opus 5.6",
+                "1M 토큰 문맥·최대 출력 128K, 텍스트·이미지 입력과 텍스트 출력",
+                "FrontierCode 57.6% · Terminal 73.0% · 자동화 63%",
+                "4 / 20",
+                "Claude API·주요 클라우드"
+              ],
+              "source_ids": [
+                "claude-list",
+                "rates",
+                "system-card"
+              ]
+            },
+            {
+              "values": [
+                "GPT-6.3 Astra",
+                "문맥 1,050,000, 최대 입력 922,000·최대 출력 128,000",
+                "FrontierCode 44.1% · Terminal 67.3% · 자동화 45%",
+                "8 / 40 (입력 272,000토큰 이하)",
+                "OpenAI API"
+              ],
+              "source_ids": [
+                "astra",
+                "system-card",
+                "launch"
+              ]
+            },
+            {
+              "values": [
+                "Gemini 4 Neon",
+                "공유 문맥 1,048,576, 동기 출력 65,536, 장문 모드 별도",
+                "FrontierCode 46.2% · Terminal 65.2% · 자동화 71%",
+                "3 / 15",
+                "Gemini API 유료 Standard"
+              ],
+              "source_ids": [
+                "neon",
+                "google-rates",
+                "system-card",
+                "launch"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "benchmark-conditions",
+          "title": "평가판과 실행 조건",
+          "columns": [
+            "평가와 측정 주체",
+            "이 모델",
+            "이전 판",
+            "조건"
+          ],
+          "note": "시스템 카드 표 8.1.A 및 §8.4, §8.5, §8.14.5. 백분율의 정의와 실행 도구가 서로 다르다.",
+          "rows": [
+            {
+              "values": [
+                "FrontierCode 2.0 Main · Cognition",
+                "52.1% · Xhigh",
+                "42.2%",
+                "Claude Code. 132과제×5회 평균 mean@5. 신판은 Xhigh 최고점, 전작은 Max. 일반 보호를 적용했으며 신판 두 모델의 대체 호출은 없었다. 기존 점수도 같은 평가판으로 11월 재채점했다."
+              ],
+              "source_ids": [
+                "system-card",
+                "launch"
+              ]
+            },
+            {
+              "values": [
+                "Terminal-Bench 4.1 · Anthropic",
+                "67.9% · Max",
+                "68.8%",
+                "Claude Code 간소화 환경. 오프라인 환경에서 66과제×10회, 각 모델 660시도. 안전 조건에 따라 대체 모델을 호출할 수 있는 시스템의 결과다. Anthropic은 신판의 표준오차를 각각 1.7%p와 1.8%p로 보고했다."
+              ],
+              "source_ids": [
+                "system-card",
+                "launch"
+              ]
+            },
+            {
+              "values": [
+                "AutomationBench 1.5 · Zapier",
+                "50.0% · Max",
+                "35.0%",
+                "공식 해당 절에 구현판 미명시. 비공개 100과제, 과제별 5회를 모두 통과해야 성공(pass^5). 신판 두 모델의 대체 호출·거절은 없었다. 이전 1.0.6과 점수는 비교하지 않는다."
+              ],
+              "source_ids": [
+                "system-card",
+                "launch"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "api-prices",
+          "title": "Claude API 표준과 캐시 요금",
+          "columns": [
+            "구분",
+            "USD / 100만 토큰",
+            "제공 조건"
+          ],
+          "note": "직접 API 전역 라우팅 기준. 파트너·지역·구독·별도 도구 요금은 이 표의 범위 밖이다.",
+          "rows": [
+            {
+              "values": [
+                "표준 입력 / 출력",
+                "2 / 10",
+                "전체 1M 문맥에 같은 토큰 단가"
+              ],
+              "source_ids": [
+                "rates",
+                "launch"
+              ]
+            },
+            {
+              "values": [
+                "캐시 쓰기 5분 / 1시간 / 읽기",
+                "2.5 / 4 / 0.10",
+                "읽기는 캐시 적중에 적용"
+              ],
+              "source_ids": [
+                "rates"
+              ]
+            },
+            {
+              "values": [
+                "Batch 입력 / 출력",
+                "1 / 5",
+                "비동기 Batch 요청에 적용"
+              ],
+              "source_ids": [
+                "rates"
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "model-overview",
+          "title": "모델 개요와 이용 범위",
+          "lead": "모델 식별자와 서비스의 제공 범위를 구분한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "입력과 출력",
+              "text": "API 식별자는 claude-sonnet-5-6다. 문맥은 공급자 표기 1M, 최대 출력은 128K이며, 이미지와 텍스트를 받고 텍스트를 출력한다. 공식 지식 기준은 2026년 10월이다. 파라미터 수와 다운로드 가중치는 이번 공개 경로에서 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "sonnet",
+                "claude-list"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "제공 경로와 모델 수명",
+              "text": "직접 Claude API·AWS·Google Cloud·Microsoft Foundry, Claude 무료 기본·유료. 지역·계정·요청 한도는 경로별로 다르다. 모델은 활성 상태이며 Anthropic은 2027년 12월 21일보다 이르게 종료하지 않을 예정이라고 밝힌다. 확정 종료일은 공개되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "launch",
+                "lifecycle",
+                "sonnet"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "전작과 경쟁 모델 대비 성능",
+          "lead": "평가마다 점수가 가리키는 작업과 실행 조건이 다르다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "향상된 평가",
+              "text": "FrontierCode 2.0은 42.2%에서 52.1%로 9.9%p, Zapier 자동화는 35%에서 50%로 15%p 올랐다. 도구를 허용한 BenchCAD 2.1도 60.9%에서 82.0%로 개선됐다. FrontierCode 신판 최고 결과는 Xhigh이며 기본 추론 설정의 점수가 아니다.",
+              "kind": "fact",
+              "source_ids": [
+                "system-card",
+                "launch"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "낮거나 차이가 작은 평가",
+              "text": "Terminal-Bench 4.1은 0.9%p 낮았지만 신판 표준오차가 약 1.8%p라 차이를 우열로 단정하기 어렵다. Gemini 4 Neon의 자동화 71%가 Sonnet의 50%보다 높고, AA-Briefcase v1.1에서는 새 판 1733 Elo가 전작 1804 Elo보다 낮았다.",
+              "kind": "fact",
+              "source_ids": [
+                "system-card",
+                "launch"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "비교할 수 있는 범위",
+              "text": "FrontierCode는 Cognition이 실행하고 Claude 과제당 비용은 Anthropic이 자사 공개 단가로 계산했다. Terminal-Bench는 시도에 대체 모델까지 포함할 수 있으며 인터넷을 차단했다. Zapier의 1.5 점수는 다섯 번 모두 성공한 과제만 센다. 세 평가를 같은 성공률이나 현업 점수로 볼 수 없다.",
+              "kind": "judgment",
+              "source_ids": [
+                "system-card",
+                "launch"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pricing-and-transition",
+          "title": "가격과 API 전환 조건",
+          "lead": "같은 토큰 단가라도 요청당 토큰과 클라우드 제공 범위는 달라질 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "이전 API와의 차이",
+              "text": "기본 추론 강도가 5.5의 high에서 medium으로 내려갔다. 5.6은 적응형 추론이 항상 켜져 있어 이전의 끄기 설정을 그대로 보내면 오류가 난다. 추론 블록도 출력 한도를 사용한다. 이전 대화와 도구 변경 및 엄격한 JSON 결과에도 새 오류 조건이 생겼다.",
+              "kind": "fact",
+              "source_ids": [
+                "sonnet-changes",
+                "sonnet"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "표준 단가",
+              "text": "직접 Claude API 전역 표준은 입력 100만 토큰당 USD 2, 출력 100만 토큰당 USD 10로 전작과 같다. 표준 요금과 캐시·Batch, 파트너별 요금을 따로 비교해야 요청 비용의 차이를 설명할 수 있다.",
+              "kind": "fact",
+              "source_ids": [
+                "rates",
+                "launch"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

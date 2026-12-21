@@ -244,6 +244,10 @@
     {
       "id": "ai-model-facts-2026-11-22",
       "path": "ai_model_facts.2026-11-22.json"
+    },
+    {
+      "id": "claude-5-6-model-facts-2026-12-22",
+      "path": "ai_model_facts.2026-12-22.claude-5-6.json"
     }
   ]
 }
