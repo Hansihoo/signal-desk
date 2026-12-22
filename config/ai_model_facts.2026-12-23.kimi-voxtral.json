@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "kimi-k3-2-flash-spec",
+      "model": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "source_url": "https://platform.kimi.ai/docs/pricing/chat",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "사양",
+        "suite": "Kimi 공식 모델 사양 및 제공",
+        "condition": "2026-12-22 앱 순차 배포. Kimi API Platform 요금 문서에 공개 API 미제공 명시. 가중치·라이선스·최대 출력·수명은 미확인.",
+        "context": 1048576,
+        "모델 ID": "kimi-k3.2-flash (요금표 표기)",
+        "입력": "텍스트, 이미지, 영상",
+        "출력": "텍스트",
+        "release": "2026-12-22",
+        "status": "앱 제공, 공개 API와 가중치 예정",
+        "access": "Kimi 웹·모바일 앱·Work·Code 순차 배포"
+      }
+    },
+    {
+      "id": "kimi-k3-2-flash-api-price",
+      "model": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "source_url": "https://platform.kimi.ai/docs/pricing/chat",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "요금",
+        "suite": "Kimi API 공개 예고 표준 및 캐시",
+        "unit": "USD / 100만 토큰",
+        "provider_price_unit": "USD / MTok",
+        "currency": "USD",
+        "condition": "발표된 Kimi 직접 API 예정 가격. 공개 API 미제공이며 판매자 접촉이나 청구를 확인하지 않았다. 캐시 TTL 기본 5분.",
+        "status": "예고, 공개 API 미제공",
+        "입력 USD / 100만 토큰": 0.3,
+        "출력 USD / 100만 토큰": 1.2,
+        "캐시 읽기 USD / 100만 토큰": 0.006,
+        "캐시 쓰기(5분) USD / 100만 토큰": 0.3,
+        "캐시 쓰기(1시간) USD / 100만 토큰": 0.6
+      }
+    },
+    {
+      "id": "kimi-k3-2-flash-terminal-bench-4-1",
+      "model": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "source_url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "평가",
+        "suite": "Terminal-Bench 4.1 · Moonshot",
+        "unit": "점 (공급자 원표)",
+        "condition": "Moonshot, Max, temperature 1.0, top-p 0.95, Claude Code Harness. 이 발표표에서 표본·반복 수 미공개.",
+        "평가 점수": 60.6,
+        "effort": "max",
+        "harness": "claude-code"
+      }
+    },
+    {
+      "id": "kimi-k3-2-flash-officeqa-pro-v2",
+      "model": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "source_url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "평가",
+        "suite": "OfficeQA Pro v2 · Moonshot",
+        "unit": "점 (공급자 원표)",
+        "condition": "Moonshot, Max, temperature 1.0, top-p 0.95. 문서 시험의 하네스·표본·반복은 발표표 미공개.",
+        "평가 점수": 56.7,
+        "effort": "max"
+      }
+    },
+    {
+      "id": "kimi-k3-2-flash-gdp-pdf-aa-v1-1",
+      "model": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "source_url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "평가",
+        "suite": "GDP.pdf v1.1 – AA · Moonshot 표",
+        "unit": "점 (공급자 원표)",
+        "condition": "Moonshot 출시 비교표, Max. 이 표의 하네스·표본·반복 수 미공개.",
+        "평가 점수": 49,
+        "effort": "max"
+      }
+    },
+    {
+      "id": "kimi-k3-2-flash-intelligence-index-v5-1",
+      "model": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "source_url": "https://artificialanalysis.ai/es/articles/kimi-k3-2-flash",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "평가",
+        "suite": "Artificial Analysis Intelligence Index v5.1",
+        "unit": "지수 점",
+        "condition": "Artificial Analysis의 독립 종합 평가. K3.1 Pro 43, DeepSeek V4.1 Flash 1214 Max 38. Moonshot 평가 하네스와 구분.",
+        "평가 점수": 43
+      }
+    },
+    {
+      "id": "kimi-k3-2-flash-frontiercode-aa-2-0",
+      "model": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "source_url": "https://artificialanalysis.ai/es/articles/kimi-k3-2-flash",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "평가",
+        "suite": "FrontierCode-AA 2.0 · Artificial Analysis",
+        "unit": "%",
+        "condition": "Artificial Analysis가 보고한 코딩 과제. K3.1 Pro 25%. Moonshot 제공사 코딩표와 별도.",
+        "평가 점수": 30
+      }
+    },
+    {
+      "id": "voxtral-mini-transcribe-3-1-spec",
+      "model": "Voxtral Mini Transcribe 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "사양",
+        "suite": "Voxtral 3.1 공식 모델과 제공",
+        "condition": "Mistral Premier 카드, API·AI Studio 공개 미리보기. 한국 계정별 테스트와 지역 적용 미확인. 수명주기는 활성, 확정 종료일 미확인.",
+        "모델 ID": "voxtral-mini-transcribe-3-1",
+        "입력": "녹음 음성",
+        "출력": "텍스트",
+        "release": "2026-12-21",
+        "status": "공개 미리보기",
+        "access": "Mistral API, AI Studio",
+        "context": 64000,
+        "문맥 원문": "64K",
+        "지원 언어": 54,
+        "API 파일 한도 원문": "2 GB",
+        "AI Studio 파일 한도 원문": "1 GB"
+      }
+    },
+    {
+      "id": "voxtral-mini-transcribe-3-1-api-standard-price",
+      "model": "Voxtral Mini Transcribe 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "요금",
+        "suite": "Mistral API 공개 미리보기 표준",
+        "unit": "USD / 음성 분",
+        "provider_price_unit": "USD / Min",
+        "currency": "USD",
+        "condition": "입력 음성 길이 분 기준의 발표 표준 단가. 실제 기업 청구와 추가 서비스는 별도.",
+        "입력 USD / 분": 0.0035
+      }
+    },
+    {
+      "id": "voxtral-mini-transcribe-3-1-dais-2-transcription",
+      "model": "Voxtral Mini Transcribe 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://research.withdavid.ai/blog/dais",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "평가",
+        "suite": "David AI DAIS-2: 21개 언어 전사",
+        "unit": "% 오류율",
+        "condition": "대화 화자 채널별 전사. 한국어·일본어·중국어·태국어는 글자, 베트남어는 음절, 나머지는 단어. 낮을수록 좋음. 화자 분리 표와 다름.",
+        "평가 점수": 8.95
+      }
+    },
+    {
+      "id": "voxtral-mini-transcribe-3-1-aa-wer-nonstreaming",
+      "model": "Voxtral Mini Transcribe 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://artificialanalysis.ai/speech-to-text/non-streaming/",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "평가",
+        "suite": "Artificial Analysis 비실시간 AA-WER",
+        "unit": "% AA-WER",
+        "condition": "비실시간 음성 전사. 평가 운영자 공개 Index의 입력 유형과 비중은 DAIS-2와 다름. 낮을수록 좋음.",
+        "평가 점수": 1.98
+      }
+    },
+    {
+      "id": "voxtral-small-transcribe-3-1-spec",
+      "model": "Voxtral Small Transcribe 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "사양",
+        "suite": "Voxtral 3.1 공식 모델과 제공",
+        "condition": "Mistral Premier 카드, API·AI Studio 공개 미리보기. 한국 계정별 테스트와 지역 적용 미확인. 수명주기는 활성, 확정 종료일 미확인.",
+        "모델 ID": "voxtral-small-transcribe-3-1",
+        "입력": "녹음 음성",
+        "출력": "텍스트",
+        "release": "2026-12-21",
+        "status": "공개 미리보기",
+        "access": "Mistral API, AI Studio",
+        "context": 64000,
+        "문맥 원문": "64K",
+        "지원 언어": 54,
+        "API 파일 한도 원문": "2 GB",
+        "AI Studio 파일 한도 원문": "1 GB"
+      }
+    },
+    {
+      "id": "voxtral-small-transcribe-3-1-api-standard-price",
+      "model": "Voxtral Small Transcribe 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "요금",
+        "suite": "Mistral API 공개 미리보기 표준",
+        "unit": "USD / 음성 분",
+        "provider_price_unit": "USD / Min",
+        "currency": "USD",
+        "condition": "입력 음성 길이 분 기준의 발표 표준 단가. 실제 기업 청구와 추가 서비스는 별도.",
+        "입력 USD / 분": 0.004
+      }
+    },
+    {
+      "id": "voxtral-small-transcribe-3-1-dais-2-transcription",
+      "model": "Voxtral Small Transcribe 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://research.withdavid.ai/blog/dais",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "평가",
+        "suite": "David AI DAIS-2: 21개 언어 전사",
+        "unit": "% 오류율",
+        "condition": "대화 화자 채널별 전사. 한국어·일본어·중국어·태국어는 글자, 베트남어는 음절, 나머지는 단어. 낮을수록 좋음. 화자 분리 표와 다름.",
+        "평가 점수": 8.84
+      }
+    },
+    {
+      "id": "voxtral-small-transcribe-3-1-aa-wer-nonstreaming",
+      "model": "Voxtral Small Transcribe 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://artificialanalysis.ai/speech-to-text/non-streaming/",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "평가",
+        "suite": "Artificial Analysis 비실시간 AA-WER",
+        "unit": "% AA-WER",
+        "condition": "비실시간 음성 전사. 평가 운영자 공개 Index의 입력 유형과 비중은 DAIS-2와 다름. 낮을수록 좋음.",
+        "평가 점수": 1.96
+      }
+    },
+    {
+      "id": "voxtral-mini-transcribe-realtime-3-1-spec",
+      "model": "Voxtral Mini Transcribe Realtime 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "사양",
+        "suite": "Voxtral 3.1 공식 모델과 제공",
+        "condition": "Mistral Premier 카드, API·AI Studio 공개 미리보기. 한국 계정별 테스트와 지역 적용 미확인. 수명주기는 활성, 확정 종료일 미확인.",
+        "모델 ID": "voxtral-mini-transcribe-realtime-3-1",
+        "입력": "음성 파일 또는 실시간 입력",
+        "출력": "텍스트",
+        "release": "2026-12-21",
+        "status": "공개 미리보기",
+        "access": "Mistral API, AI Studio",
+        "context": 64000,
+        "문맥 원문": "64K",
+        "언어·방언": 46,
+        "공급자 지연 원문": "sub-500ms"
+      }
+    },
+    {
+      "id": "voxtral-mini-transcribe-realtime-3-1-api-standard-price",
+      "model": "Voxtral Mini Transcribe Realtime 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "요금",
+        "suite": "Mistral API 공개 미리보기 표준",
+        "unit": "USD / 음성 분",
+        "provider_price_unit": "USD / Min",
+        "currency": "USD",
+        "condition": "입력 음성 길이 분 기준의 발표 표준 단가. 실제 기업 청구와 추가 서비스는 별도.",
+        "입력 USD / 분": 0.008
+      }
+    },
+    {
+      "id": "voxtral-mini-transcribe-realtime-3-1-reported-latency-bound",
+      "model": "Voxtral Mini Transcribe Realtime 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "평가",
+        "suite": "Mistral 실시간 전사 지연 안내",
+        "condition": "Mistral 카드 표기는 <500 ms다. 표본·측정 구간·백분위와 측정 장소는 공개 카드 미공개. 전체 음성 응답 지연과 다름.",
+        "unit": "ms",
+        "공급자 지연 원문": "<500 ms",
+        "상한 경계(미포함)": 500
+      }
+    },
+    {
+      "id": "voxtral-mini-tts-3-1-spec",
+      "model": "Voxtral Mini TTS 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "사양",
+        "suite": "Voxtral 3.1 공식 모델과 제공",
+        "condition": "Mistral Premier 카드, API·AI Studio 공개 미리보기. 한국 계정별 테스트와 지역 적용 미확인. 수명주기는 활성, 확정 종료일 미확인.",
+        "모델 ID": "voxtral-mini-tts-3-1",
+        "입력": "텍스트",
+        "출력": "음성",
+        "release": "2026-12-21",
+        "status": "공개 미리보기",
+        "access": "Mistral API, AI Studio",
+        "지원 언어": 39,
+        "기본 음성 수": 43,
+        "방언 원문": "50+ dialects"
+      }
+    },
+    {
+      "id": "voxtral-mini-tts-3-1-api-standard-price",
+      "model": "Voxtral Mini TTS 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "요금",
+        "suite": "Mistral API 공개 미리보기 표준",
+        "unit": "USD / 100만 입력 문자",
+        "provider_price_unit": "USD / M Chars",
+        "currency": "USD",
+        "condition": "입력 문자 수 기준의 발표 표준 단가. 실제 기업 청구와 추가 서비스는 별도.",
+        "입력 USD / 100만 문자": 13
+      }
+    },
+    {
+      "id": "voxtral-mini-tts-3-1-provider-voice-elo",
+      "model": "Voxtral Mini TTS 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "평가",
+        "suite": "AA Provider Voice Arena (기본 음성)",
+        "unit": "Elo",
+        "condition": "2026-12-23 확인. 모델 기본 음성 8종, 1,775 표본, 95% 구간 1327~1361. 3위이며 동시 비교군 순위 범위는 1~5.",
+        "평가 점수": 1344
+      }
+    },
+    {
+      "id": "voxtral-mini-tts-3-1-controlled-voice-elo",
+      "model": "Voxtral Mini TTS 3.1",
+      "provider": "Mistral AI",
+      "source_url": "https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice",
+      "checked_on": "2026-12-23",
+      "fields": {
+        "kind": "평가",
+        "suite": "AA Controlled Voice Arena (동일 참조 음성)",
+        "unit": "Elo",
+        "condition": "2026-12-23 확인. 같은 참조 음성, 1,652 표본, 95% 구간 1152~1184. 10위(순위 범위 9~13). 기본 음성과 별도 산식.",
+        "평가 점수": 1168
+      }
+    }
+  ]
+}

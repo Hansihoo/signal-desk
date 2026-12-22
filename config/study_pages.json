@@ -147,7 +147,12 @@
     "tencent-wemm-video-model-guide",
     "inkling-2-mini-model-guide",
     "claude-opus-5-6-model-guide",
-    "claude-sonnet-5-6-model-guide"
+    "claude-sonnet-5-6-model-guide",
+    "kimi-k3-2-flash-model-guide",
+    "voxtral-mini-transcribe-3-1-model-guide",
+    "voxtral-small-transcribe-3-1-model-guide",
+    "voxtral-mini-transcribe-realtime-3-1-model-guide",
+    "voxtral-mini-tts-3-1-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -557,6 +562,21 @@
     ],
     "claude-sonnet-5-6-model-guide": [
       "dbbf9f475bdb47cb48ba2f06aa81ed6f838297caa1f1dfed5403bab4bd025b15"
+    ],
+    "kimi-k3-2-flash-model-guide": [
+      "2c6af11e4b94a05ffed264037a1de7749e4d201ba30af1aac721f037a1eb3f3a"
+    ],
+    "voxtral-mini-transcribe-3-1-model-guide": [
+      "201dc3d532051c5b2e95403c4a5d80f1f63cbe82241f5d879c031d67c3f39357"
+    ],
+    "voxtral-small-transcribe-3-1-model-guide": [
+      "6317bd1f694b78b45856b6acb761ded3384a88737277cabab768b466b852c012"
+    ],
+    "voxtral-mini-transcribe-realtime-3-1-model-guide": [
+      "63da6ce9686537a9b5e1d5df4347419a5d319bde8874ab84ecc394da15fea741"
+    ],
+    "voxtral-mini-tts-3-1-model-guide": [
+      "fd90c55abfc3ac265b7fbd3075cb5aae2e8cebd9cf8c0782bf7d5bf692b0f664"
     ]
   },
   "model_introduction_editions": {
@@ -905,6 +925,21 @@
     ],
     "claude-sonnet-5-6-model-guide": [
       "dbbf9f475bdb47cb48ba2f06aa81ed6f838297caa1f1dfed5403bab4bd025b15"
+    ],
+    "kimi-k3-2-flash-model-guide": [
+      "2c6af11e4b94a05ffed264037a1de7749e4d201ba30af1aac721f037a1eb3f3a"
+    ],
+    "voxtral-mini-transcribe-3-1-model-guide": [
+      "201dc3d532051c5b2e95403c4a5d80f1f63cbe82241f5d879c031d67c3f39357"
+    ],
+    "voxtral-small-transcribe-3-1-model-guide": [
+      "6317bd1f694b78b45856b6acb761ded3384a88737277cabab768b466b852c012"
+    ],
+    "voxtral-mini-transcribe-realtime-3-1-model-guide": [
+      "63da6ce9686537a9b5e1d5df4347419a5d319bde8874ab84ecc394da15fea741"
+    ],
+    "voxtral-mini-tts-3-1-model-guide": [
+      "fd90c55abfc3ac265b7fbd3075cb5aae2e8cebd9cf8c0782bf7d5bf692b0f664"
     ]
   },
   "model_introduction_purpose_editions": {
@@ -1242,6 +1277,21 @@
     ],
     "claude-sonnet-5-6-model-guide": [
       "dbbf9f475bdb47cb48ba2f06aa81ed6f838297caa1f1dfed5403bab4bd025b15"
+    ],
+    "kimi-k3-2-flash-model-guide": [
+      "2c6af11e4b94a05ffed264037a1de7749e4d201ba30af1aac721f037a1eb3f3a"
+    ],
+    "voxtral-mini-transcribe-3-1-model-guide": [
+      "201dc3d532051c5b2e95403c4a5d80f1f63cbe82241f5d879c031d67c3f39357"
+    ],
+    "voxtral-small-transcribe-3-1-model-guide": [
+      "6317bd1f694b78b45856b6acb761ded3384a88737277cabab768b466b852c012"
+    ],
+    "voxtral-mini-transcribe-realtime-3-1-model-guide": [
+      "63da6ce9686537a9b5e1d5df4347419a5d319bde8874ab84ecc394da15fea741"
+    ],
+    "voxtral-mini-tts-3-1-model-guide": [
+      "fd90c55abfc3ac265b7fbd3075cb5aae2e8cebd9cf8c0782bf7d5bf692b0f664"
     ]
   },
   "model_introduction_reader_editions": {

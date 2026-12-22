@@ -1,0 +1,1506 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "kimi-k3-2-flash-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Kimi K3.2 Flash — 긴 문맥과 낮은 예고 단가, 공개 API는 대기",
+      "description": "Kimi K3.1 Pro 및 DeepSeek V4.1 Flash와 앱 제공 범위, 보고서 이해 성능, API 요금을 비교한다.",
+      "deck": "Moonshot이 12월 22일 웹과 앱부터 배포를 시작했다. 입력 문맥은 1,048,576토큰이며 이미지와 영상을 읽는다. API는 100만 토큰당 입력 $0.30, 출력 $1.20을 예고했으며 공개 API와 가중치는 확인일 현재 제공되지 않는다.",
+      "scope": "모델 개요, 이전 판과 경쟁 API의 공식 사양·평가·요금·제공 비교",
+      "source_note": "공식 출시일 2026-12-22. 공식 원문, 공개 평가와 표준 요금의 확인일 2026-12-23 KST.",
+      "summary": [
+        {
+          "kind": "judgment",
+          "label": "요약",
+          "text": "짧은 지연과 낮은 단가가 필요한 후보지만 현재 확인 가능한 것은 Kimi 앱의 제공과 공개 평가다. 공개 API 도입 판단에는 실제 요청 한도, 같은 작업에서의 출력 토큰 수와 지연, 데이터 처리·운영 조건이 필요하다.",
+          "source_ids": [
+            "launch",
+            "rates",
+            "table",
+            "aa"
+          ]
+        }
+      ],
+      "highlights": [
+        "짧은 지연과 낮은 단가가 필요한 후보지만 현재 확인 가능한 것은 Kimi 앱의 제공과 공개 평가다. 공개 API 도입 판단에는 실제 요청 한도, 같은 작업에서의 출력 토큰 수와 지연, 데이터 처리·운영 조건이 필요하다."
+      ],
+      "metrics": [],
+      "datasets": [],
+      "references": [
+        {
+          "id": "launch",
+          "title": "Moonshot의 Kimi K3.2 Flash 공개",
+          "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+          "description": "공급자의 발표 시점, 공개 채널과 제공 예정 항목을 대조했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "table",
+          "title": "Moonshot의 벤치마크 표와 평가 설정",
+          "url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp",
+          "description": "발표의 비교표 이미지와 하단 평가 설정을 직접 판독했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "rates",
+          "title": "Kimi API의 모델별 요금과 제공 상태",
+          "url": "https://platform.kimi.ai/docs/pricing/chat",
+          "description": "가격 문서의 원문 토큰 단위와 현재 직접 API 제공 상태를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "models",
+          "title": "Kimi API 모델 목록과 수명주기",
+          "url": "https://platform.kimi.ai/docs/models",
+          "description": "현재 API 목록과 전작의 식별자 및 제공 상태를 대조했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "deep",
+          "title": "DeepSeek의 서비스 사양과 피크·오프피크 단가",
+          "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "description": "DeepSeek 직접 API 모델과 피크·오프피크 단가를 비교했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "aa",
+          "title": "Artificial Analysis의 Kimi K3.2 Flash 평가",
+          "url": "https://artificialanalysis.ai/es/articles/kimi-k3-2-flash",
+          "description": "별도 평가 운영자의 종합 지수와 코딩 과제의 반대 결과를 대조했다. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "kind": "judgment",
+            "label": "도입 판단",
+            "text": "짧은 지연과 낮은 단가가 필요한 후보지만 현재 확인 가능한 것은 Kimi 앱의 제공과 공개 평가다. 공개 API 도입 판단에는 실제 요청 한도, 같은 작업에서의 출력 토큰 수와 지연, 데이터 처리·운영 조건이 필요하다.",
+            "source_ids": [
+              "launch",
+              "rates",
+              "table",
+              "aa"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공개 앱의 실사용과 유료 호출, 한국 결제·정책 적용, 독립 재현과 사람 독해 시험을 수행하지 않았다. 가중치·라이선스가 공개될 때까지 자체 호스팅 가능 여부를 확정할 수 없다.",
+          "source_ids": [
+            "launch",
+            "rates",
+            "table",
+            "aa"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "이전 판과 경쟁 API 비교",
+          "columns": [
+            "모델",
+            "사양",
+            "공개 평가",
+            "표준 요금",
+            "제공 범위"
+          ],
+          "note": "2026년 12월 23일 KST 확인. 같은 단위와 서비스 경로를 사용한 경우만 비용을 비교한다.",
+          "rows": [
+            {
+              "values": [
+                "Kimi K3.2 Flash",
+                "1,048,576토큰 문맥. 텍스트·이미지·영상 입력, 텍스트 출력. 최대 출력 미공개.",
+                "AA 지수 v5.1 43점. 공급자 OfficeQA Pro v2 56.7.",
+                "$0.30 / $1.20 예고. 공개 API 미제공.",
+                "Kimi 웹·모바일·Work·Code에 순차 배포. 가중치 예고."
+              ],
+              "source_ids": [
+                "launch",
+                "rates",
+                "table",
+                "aa"
+              ]
+            },
+            {
+              "values": [
+                "Kimi K3.1 Pro",
+                "1,048,576토큰 문맥. 시각 입력을 지원하는 3T급 모델.",
+                "AA 지수 v5.1 43점. FrontierCode-AA 2.0 25%.",
+                "$2.00 / $10.00 표준. 별도 Batch 제공.",
+                "Kimi 직접 API에 모델 ID 등록."
+              ],
+              "source_ids": [
+                "rates",
+                "models",
+                "aa"
+              ]
+            },
+            {
+              "values": [
+                "DeepSeek V4.1 Flash 1214",
+                "공식 1M 문맥, 최대 출력 384K, 시각 입력 지원.",
+                "AA 지수 v5.1 38점(Max). Moonshot의 OfficeQA Pro v2 48.0.",
+                "피크 $0.30 / $1.20, 오프피크 $0.15 / $0.60.",
+                "DeepSeek 직접 API의 deepseek-flash로 제공."
+              ],
+              "source_ids": [
+                "deep",
+                "table",
+                "aa"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evaluation-conditions",
+          "title": "평가판과 측정 조건",
+          "columns": [
+            "평가",
+            "값과 원 단위",
+            "측정 조건"
+          ],
+          "note": "2026년 12월 23일 KST 확인. 공개 평가의 시험 환경과 하네스가 실제 운영 상황과 다를 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "Terminal-Bench 4.1",
+                "Flash 60.6, DeepSeek Flash 1214 61.1, Opus 5.5 66.4",
+                "Moonshot 비교표. Flash Max, temperature 1.0, top-p 0.95, Claude Code. 표본·반복 수와 비교군의 개별 실행 조건은 표에서 미공개."
+              ],
+              "source_ids": [
+                "table"
+              ]
+            },
+            {
+              "values": [
+                "OfficeQA Pro v2 / GDP.pdf v1.1–AA",
+                "Flash 56.7 / 49.0, DeepSeek Flash 1214 48.0 / 38.8, Opus 5.5 62.2 / 39.4",
+                "Moonshot 발표 표. Max 기준이지만 문서 평가의 과제별 도구·표본·시도 수는 미공개. 두 평가의 점수는 서로 다른 척도다."
+              ],
+              "source_ids": [
+                "table"
+              ]
+            },
+            {
+              "values": [
+                "Intelligence Index v5.1 / FrontierCode-AA 2.0",
+                "Flash 43 / 30%, K3.1 Pro 43 / 25%",
+                "Artificial Analysis 별도 측정. 제공사 코딩 하네스 결과와 직접 비교할 수 없는 독립 지표다."
+              ],
+              "source_ids": [
+                "aa"
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "model-overview",
+          "title": "1M 문맥과 앱 제공 범위",
+          "lead": "Flash는 Kimi의 첫 속도·비용 중심 계열이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공식 입력과 문맥",
+              "text": "Kimi 가격 문서의 K3 계열 문맥은 1,048,576토큰이다. Flash는 텍스트 외에 이미지와 영상을 모델에 직접 넣을 수 있고 출력은 텍스트다. 파라미터, 파일별 크기와 영상 길이, 응답의 최대 출력 토큰은 출시 때 확인한 공개 자료에 명시되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "launch",
+                "rates",
+                "aa"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "제품과 API를 구별하는 이유",
+              "text": "발표 당일 웹, 모바일, Work 및 Code에서 순차 배포를 시작했고 모든 이용자에게 도달하는 데 최대 12시간을 안내했다. 직접 플랫폼 요금 문서는 공개 API 미제공을 명시한다. 앱의 지역별·한국 계정 한도, 예고한 가중치의 라이선스와 날짜, 종료 일정은 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "launch",
+                "rates",
+                "models"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "전작과 경쟁 모델의 평가 차이",
+          "lead": "문서 이해에서 앞선 항목과 코딩에서 뒤진 항목이 함께 보인다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "별도 평가에서 본 전작과의 차이",
+              "text": "Artificial Analysis의 종합 지수에서 두 Kimi는 43점으로 같다. FrontierCode-AA 2.0에선 Flash가 30%로 Pro의 25%보다 높았다. 이 결과와 별개로 Moonshot은 더 까다로운 과제에서 Pro가 여전히 강하다고 설명한다.",
+              "kind": "fact",
+              "source_ids": [
+                "aa",
+                "launch"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "문서 쪽의 강점과 반대 결과",
+              "text": "Moonshot 표의 GDP.pdf v1.1–AA에서 Flash는 49.0으로 DeepSeek 38.8과 Opus 5.5 39.4보다 높았다. OfficeQA Pro v2에서는 56.7로 DeepSeek 48.0보다 높지만 Opus 5.5 62.2보다 낮다. PDF에 흩어진 근거 연결과 사무 과제의 정확도를 하나의 순위로 합칠 근거는 없다.",
+              "kind": "judgment",
+              "source_ids": [
+                "table"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "코딩 시험과 토큰 비용의 한계",
+              "text": "Flash의 Terminal-Bench 4.1은 60.6으로 같은 발표표의 DeepSeek 61.1보다 약간 낮다. 이 표를 실무 코드 품질이나 요청당 비용으로 환산할 수 없다. Artificial Analysis는 해당 평가에서 Flash가 Pro보다 생성 토큰을 더 많이 썼다고 보고했다. 단가만으로 비용 우위를 판단하면 실행량 차이를 놓칠 수 있다.",
+              "kind": "fact",
+              "source_ids": [
+                "table",
+                "aa"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "availability",
+          "title": "표준 API 예고 단가와 캐시 요금",
+          "lead": "가격이 공개됐지만 실제 공개 호출과 결제는 시작하지 않았다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "입력·출력의 단위",
+              "text": "100만 토큰 기준 일반 입력은 $0.30, 출력은 $1.20, 캐시 적중 입력은 $0.006이다. 캐시 쓰기는 5분 $0.30과 1시간 $0.60으로 각각 표시한다. 둘은 서로 다른 보존 조건이며 일반 입력이나 캐시 적중과 합치지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "launch",
+                "rates"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "비교 API의 차이",
+              "text": "K3.1 Pro 기본 단가는 일반 입력 $2.00과 출력 $10.00이다. DeepSeek V4.1 Flash 1214의 피크 가격은 이번 Kimi의 예고 가격과 같지만 오프피크 단가는 더 낮고 공개 API를 이미 제공한다. 지역과 시간, 토큰 사용량 및 공급자 서비스 조건을 구분해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "rates",
+                "deep"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voxtral-mini-transcribe-3-1-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Voxtral Mini Transcribe 3.1 — 분당 $0.0035의 녹음 전사",
+      "description": "녹음 파일 전사 Mini 3.0에서 달라진 오류율과 Small, Scribe와의 비용 차이를 비교한다.",
+      "deck": "Mistral은 12월 21일 Mini 3.1을 공개 미리보기로 배포했다. 녹음을 텍스트로 바꾸는 모델로 54개 언어를 지원하며 분당 $0.0035다. David AI의 DAIS-2 오류율은 8.95%로 직전 15.48%보다 낮다.",
+      "scope": "모델 개요, 이전 판과 경쟁 API의 공식 사양·평가·요금·제공 비교",
+      "source_note": "공식 출시일 2026-12-21. 공식 원문, 공개 평가와 표준 요금의 확인일 2026-12-23 KST.",
+      "summary": [
+        {
+          "kind": "judgment",
+          "label": "요약",
+          "text": "Mini 3.1은 전작 가격을 유지하면서 DAIS-2 오류율을 낮췄다. Small과의 차이가 작은 공개 평균만으로 버전을 정하기 어렵고 Scribe v3의 직접 요금은 더 낮으므로, 선택 언어와 화자 작업에 드는 검수 시간을 함께 보는 편이 맞다.",
+          "source_ids": [
+            "release",
+            "model",
+            "dais",
+            "competitor"
+          ]
+        }
+      ],
+      "highlights": [
+        "Mini 3.1은 전작 가격을 유지하면서 DAIS-2 오류율을 낮췄다. Small과의 차이가 작은 공개 평균만으로 버전을 정하기 어렵고 Scribe v3의 직접 요금은 더 낮으므로, 선택 언어와 화자 작업에 드는 검수 시간을 함께 보는 편이 맞다."
+      ],
+      "metrics": [],
+      "datasets": [],
+      "references": [
+        {
+          "id": "release",
+          "title": "Mistral의 Voxtral 3.1 공개 미리보기 발표",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+          "description": "공식 모델 구분, 공개 미리보기의 기능과 표준 단가를 대조했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "base",
+          "title": "Mistral의 Voxtral 3.0 발표와 표준 요금",
+          "url": "https://mistral.ai/news/voxtral-3/",
+          "description": "이전 버전의 기능과 같은 단위의 당시 공급자 표준 단가를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "legal",
+          "title": "Mistral의 Voxtral 3 모델 버전 및 수명주기",
+          "url": "https://legal.mistral.ai/ai-governance/models/voxtral-3/",
+          "description": "공급자가 공개한 날짜, 현행 상태와 확정 종료일 미표기를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "model",
+          "title": "Mistral Mini Transcribe 3.1 모델 사양",
+          "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+          "description": "모델 카드의 정확한 기능, 입력 유형 및 제공 형태를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "sibling",
+          "title": "Mistral Small Transcribe 3.1 모델 사양",
+          "url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+          "description": "동일 계열의 다른 역할 및 모델 카드의 범위를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "competitor",
+          "title": "ElevenLabs API 표준 단가",
+          "url": "https://elevenlabs.io/pricing/api",
+          "description": "경쟁 API의 자체 표준 단위와 별도 과금 조건을 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "eleven",
+          "title": "ElevenLabs의 모델과 평가 방법",
+          "url": "https://elevenlabs.io/docs/overview/models",
+          "description": "경쟁 모델의 제공 기능과 별도 평가 기준을 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "dais",
+          "title": "David AI DAIS-2 다국어 대화 음성 평가",
+          "url": "https://research.withdavid.ai/blog/dais",
+          "description": "운영자의 전사 표에서 21개 언어, 동일 판과 채널 조건의 수치를 대조했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "aawer",
+          "title": "Artificial Analysis 비실시간 전사 AA-WER",
+          "url": "https://artificialanalysis.ai/speech-to-text/non-streaming/",
+          "description": "비실시간 AA-WER 표의 각 모델 수치와 지표의 다른 구성 조건을 대조했다. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "kind": "judgment",
+            "label": "도입 판단",
+            "text": "Mini 3.1은 전작 가격을 유지하면서 DAIS-2 오류율을 낮췄다. Small과의 차이가 작은 공개 평균만으로 버전을 정하기 어렵고 Scribe v3의 직접 요금은 더 낮으므로, 선택 언어와 화자 작업에 드는 검수 시간을 함께 보는 편이 맞다.",
+            "source_ids": [
+              "release",
+              "model",
+              "dais",
+              "competitor"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 및 평가 운영자가 공개한 표를 검토했다. 한국어 실제 녹음의 받아쓰기·화자 태그, 배치 처리 시간과 계약별 보존·청구, 독자 시험은 확인하지 않았다.",
+          "source_ids": [
+            "release",
+            "model",
+            "dais",
+            "competitor"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "이전 판과 경쟁 API 비교",
+          "columns": [
+            "모델",
+            "사양",
+            "공개 평가",
+            "표준 요금",
+            "제공 범위"
+          ],
+          "note": "2026년 12월 23일 KST 확인. 같은 단위와 서비스 경로를 사용한 경우만 비용을 비교한다.",
+          "rows": [
+            {
+              "values": [
+                "Voxtral Mini Transcribe 3.1",
+                "파일 전사 54개 언어, 64K 문맥 표기, 화자 분리와 장시간 파일.",
+                "DAIS-2 8.95%, AA-WER 1.98%.",
+                "$0.0035/분",
+                "Mistral API·AI Studio 공개 미리보기."
+              ],
+              "source_ids": [
+                "model",
+                "release",
+                "dais",
+                "aawer"
+              ]
+            },
+            {
+              "values": [
+                "Voxtral Mini Transcribe 3.0",
+                "이전 파일 전사판. 화자·시간 표시 지원.",
+                "DAIS-2 15.48%.",
+                "$0.0035/분",
+                "Mistral 이전 버전, 법무 목록 활성."
+              ],
+              "source_ids": [
+                "base",
+                "legal",
+                "dais"
+              ]
+            },
+            {
+              "values": [
+                "Voxtral Small Transcribe 3.1",
+                "파일 전사 54개 언어, 64K 문맥 표기.",
+                "DAIS-2 8.84%, AA-WER 1.96%.",
+                "$0.004/분",
+                "Mistral API·AI Studio 공개 미리보기."
+              ],
+              "source_ids": [
+                "sibling",
+                "release",
+                "dais",
+                "aawer"
+              ]
+            },
+            {
+              "values": [
+                "ElevenLabs Scribe v3",
+                "녹음 파일 전사, 90개 이상 언어, 화자·시간 표시.",
+                "DAIS-2 14.06%, AA-WER 1.87%.",
+                "$0.20/시간, 추가 기능 별도.",
+                "ElevenLabs 직접 API."
+              ],
+              "source_ids": [
+                "eleven",
+                "competitor",
+                "dais",
+                "aawer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evaluation-conditions",
+          "title": "평가판과 측정 조건",
+          "columns": [
+            "평가",
+            "이 모델",
+            "비교 대상",
+            "측정 조건"
+          ],
+          "note": "2026년 12월 23일 KST 확인. 공개 평가의 시험 환경과 하네스가 실제 운영 상황과 다를 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "DAIS-2",
+                "8.95%",
+                "15.48% (3.0), 8.84% (Small 3.1), 14.06% (Scribe v3)",
+                "David AI. 21개 언어의 비대본 대화, 전사 표는 화자 채널을 각각 제출. 한국어를 포함한 일부 언어는 글자, 베트남어는 음절, 그 외는 단어를 센다. 화자별 분리 결과와 전사 점수는 다른 표다."
+              ],
+              "source_ids": [
+                "dais"
+              ]
+            },
+            {
+              "values": [
+                "비실시간 AA-WER",
+                "1.98%",
+                "Scribe v3 1.87%",
+                "Artificial Analysis의 비실시간 API 시험. 녹음 종류와 비중, 오류 집계가 DAIS-2와 다르다. 숫자가 낮을수록 해당 평가의 전사 오류가 적다."
+              ],
+              "source_ids": [
+                "aawer"
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "model-overview",
+          "title": "녹음 파일 전사와 3.1의 변경",
+          "lead": "입력 녹음의 말과 화자 구간을 텍스트로 구조화하는 파일 전사판이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "API 파일 한도와 언어 처리",
+              "text": "API 식별자는 voxtral-mini-transcribe-3-1이다. 모델 카드의 64K는 문맥 표기이다. Mistral은 긴 파일의 상한을 API 2GB, AI Studio 1GB로 따로 표시한다. 음성 길이와 실제 입력 바이트, 언어 후보를 지정하는 기능은 서로 다른 조건이다.",
+              "kind": "fact",
+              "source_ids": [
+                "model",
+                "release"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "이전 버전에서 달라진 기능",
+              "text": "3.1은 언어 후보 2~5개 지정과 광둥어 지원, 파일 전사에서 화자 참조 기능을 추가했다. 화자 참조는 어느 구간을 누가 말했는지 붙이는 데 쓰며 문장 전사의 정확도를 대신하지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "base",
+                "release",
+                "model"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "전사 시험에서의 강점과 반대 결과",
+          "lead": "두 외부 평가는 다른 시험 조건에서 각각 비교해야 한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "여러 언어의 대화 시험",
+              "text": "DAIS-2에서 Mini 3.1의 8.95%가 3.0의 15.48%보다 낮았다. Small 3.1의 8.84%와는 차이가 0.11%p다. David AI가 언어별로 단위와 채널을 맞춰 낸 집계이며 전체 회의에서 화자 전환까지 맞힌 비율로 해석할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "dais"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "다른 시험에서는 순위가 바뀐다",
+              "text": "DAIS-2에서는 이 모델이 Scribe v3의 14.06%보다 낮지만 비실시간 AA-WER에서는 Scribe v3 1.87%가 이 모델 1.98%보다 낮다. 평가에서 다룬 음성의 성격과 오류 산식이 다르므로, 값 자체를 교차해 빼거나 한국어 서비스 품질로 외삽하지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "dais",
+                "aawer",
+                "eleven"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "availability",
+          "title": "공개 미리보기와 분당 비용",
+          "lead": "전사 음원의 분과 API 제공 범위를 확인한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "요금 단위와 저장 조건",
+              "text": "Mistral 발표의 기준은 음성 1분당 $0.0035이며 3.0의 표준 단가와 같다. 경쟁 Scribe v3의 기본 가격은 시간당 $0.20이다. 화자·언어 보정의 사용 조건, 저장과 요청 한도, 계약별 할인은 표준 단가에 포함된 사실로 간주하지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "release",
+                "base",
+                "competitor"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "버전 상태",
+              "text": "Mistral API와 AI Studio의 공개 미리보기이며, 모델 수명주기 표에서 3.1을 활성으로 표시한다. Premier 표기가 있는 전사판의 공개 가중치나 직접 사내 배포 경로, 한국 계약의 처리 위치와 확정 종료일은 확인하지 못했다.",
+              "kind": "fact",
+              "source_ids": [
+                "model",
+                "legal",
+                "release"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voxtral-small-transcribe-3-1-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Voxtral Small Transcribe 3.1 — 다국어 전사 정확도와 비용",
+      "description": "녹음 전사 Small 3.0, Mini 3.1 및 Scribe v3를 언어와 오류율, 요금으로 비교한다.",
+      "deck": "Mistral은 12월 21일 Small 3.1을 공개 미리보기로 배포했다. 녹음을 텍스트로 바꾸는 모델로 54개 언어를 지원하며 분당 $0.004다. David AI의 DAIS-2 오류율은 8.84%로 직전 16.16%보다 낮다.",
+      "scope": "모델 개요, 이전 판과 경쟁 API의 공식 사양·평가·요금·제공 비교",
+      "source_note": "공식 출시일 2026-12-21. 공식 원문, 공개 평가와 표준 요금의 확인일 2026-12-23 KST.",
+      "summary": [
+        {
+          "kind": "judgment",
+          "label": "요약",
+          "text": "동일 DAIS-2에서 가장 낮은 오류율을 보인 Mistral 파일 전사판이지만 Mini와의 차이는 0.11%p다. 필요한 언어와 화자 구간 기준으로 상대 오류율과 수동 검수 시간을 비교해야 추가 단가의 가치를 판단할 수 있다.",
+          "source_ids": [
+            "release",
+            "model",
+            "dais",
+            "competitor"
+          ]
+        }
+      ],
+      "highlights": [
+        "동일 DAIS-2에서 가장 낮은 오류율을 보인 Mistral 파일 전사판이지만 Mini와의 차이는 0.11%p다. 필요한 언어와 화자 구간 기준으로 상대 오류율과 수동 검수 시간을 비교해야 추가 단가의 가치를 판단할 수 있다."
+      ],
+      "metrics": [],
+      "datasets": [],
+      "references": [
+        {
+          "id": "release",
+          "title": "Mistral의 Voxtral 3.1 공개 미리보기 발표",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+          "description": "공식 모델 구분, 공개 미리보기의 기능과 표준 단가를 대조했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "base",
+          "title": "Mistral의 Voxtral 3.0 발표와 표준 요금",
+          "url": "https://mistral.ai/news/voxtral-3/",
+          "description": "이전 버전의 기능과 같은 단위의 당시 공급자 표준 단가를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "legal",
+          "title": "Mistral의 Voxtral 3 모델 버전 및 수명주기",
+          "url": "https://legal.mistral.ai/ai-governance/models/voxtral-3/",
+          "description": "공급자가 공개한 날짜, 현행 상태와 확정 종료일 미표기를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "model",
+          "title": "Mistral Small Transcribe 3.1 모델 사양",
+          "url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+          "description": "모델 카드의 정확한 기능, 입력 유형 및 제공 형태를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "sibling",
+          "title": "Mistral Mini Transcribe 3.1 모델 사양",
+          "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+          "description": "동일 계열의 다른 역할 및 모델 카드의 범위를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "competitor",
+          "title": "ElevenLabs API 표준 단가",
+          "url": "https://elevenlabs.io/pricing/api",
+          "description": "경쟁 API의 자체 표준 단위와 별도 과금 조건을 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "eleven",
+          "title": "ElevenLabs의 모델과 평가 방법",
+          "url": "https://elevenlabs.io/docs/overview/models",
+          "description": "경쟁 모델의 제공 기능과 별도 평가 기준을 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "dais",
+          "title": "David AI DAIS-2 다국어 대화 음성 평가",
+          "url": "https://research.withdavid.ai/blog/dais",
+          "description": "운영자의 전사 표에서 21개 언어, 동일 판과 채널 조건의 수치를 대조했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "aawer",
+          "title": "Artificial Analysis 비실시간 전사 AA-WER",
+          "url": "https://artificialanalysis.ai/speech-to-text/non-streaming/",
+          "description": "비실시간 AA-WER 표의 각 모델 수치와 지표의 다른 구성 조건을 대조했다. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "kind": "judgment",
+            "label": "도입 판단",
+            "text": "동일 DAIS-2에서 가장 낮은 오류율을 보인 Mistral 파일 전사판이지만 Mini와의 차이는 0.11%p다. 필요한 언어와 화자 구간 기준으로 상대 오류율과 수동 검수 시간을 비교해야 추가 단가의 가치를 판단할 수 있다.",
+            "source_ids": [
+              "release",
+              "model",
+              "dais",
+              "competitor"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 및 평가 운영자가 공개한 표를 검토했다. 한국어 실제 녹음의 받아쓰기·화자 태그, 배치 처리 시간과 계약별 보존·청구, 독자 시험은 확인하지 않았다.",
+          "source_ids": [
+            "release",
+            "model",
+            "dais",
+            "competitor"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "이전 판과 경쟁 API 비교",
+          "columns": [
+            "모델",
+            "사양",
+            "공개 평가",
+            "표준 요금",
+            "제공 범위"
+          ],
+          "note": "2026년 12월 23일 KST 확인. 같은 단위와 서비스 경로를 사용한 경우만 비용을 비교한다.",
+          "rows": [
+            {
+              "values": [
+                "Voxtral Small Transcribe 3.1",
+                "파일 전사 54개 언어, 64K 문맥 표기, 화자 분리와 장시간 파일.",
+                "DAIS-2 8.84%, AA-WER 1.96%.",
+                "$0.004/분",
+                "Mistral API·AI Studio 공개 미리보기."
+              ],
+              "source_ids": [
+                "model",
+                "release",
+                "dais",
+                "aawer"
+              ]
+            },
+            {
+              "values": [
+                "Voxtral Small Transcribe 3.0",
+                "이전 파일 전사판. 화자·시간 표시 지원.",
+                "DAIS-2 16.16%.",
+                "$0.004/분",
+                "Mistral 이전 버전, 법무 목록 활성."
+              ],
+              "source_ids": [
+                "base",
+                "legal",
+                "dais"
+              ]
+            },
+            {
+              "values": [
+                "Voxtral Mini Transcribe 3.1",
+                "파일 전사 54개 언어, 64K 문맥 표기.",
+                "DAIS-2 8.95%, AA-WER 1.98%.",
+                "$0.0035/분",
+                "Mistral API·AI Studio 공개 미리보기."
+              ],
+              "source_ids": [
+                "sibling",
+                "release",
+                "dais",
+                "aawer"
+              ]
+            },
+            {
+              "values": [
+                "ElevenLabs Scribe v3",
+                "녹음 파일 전사, 90개 이상 언어, 화자·시간 표시.",
+                "DAIS-2 14.06%, AA-WER 1.87%.",
+                "$0.20/시간, 추가 기능 별도.",
+                "ElevenLabs 직접 API."
+              ],
+              "source_ids": [
+                "eleven",
+                "competitor",
+                "dais",
+                "aawer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evaluation-conditions",
+          "title": "평가판과 측정 조건",
+          "columns": [
+            "평가",
+            "이 모델",
+            "비교 대상",
+            "측정 조건"
+          ],
+          "note": "2026년 12월 23일 KST 확인. 공개 평가의 시험 환경과 하네스가 실제 운영 상황과 다를 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "DAIS-2",
+                "8.84%",
+                "16.16% (3.0), 8.95% (Mini 3.1), 14.06% (Scribe v3)",
+                "David AI. 21개 언어의 비대본 대화, 전사 표는 화자 채널을 각각 제출. 한국어를 포함한 일부 언어는 글자, 베트남어는 음절, 그 외는 단어를 센다. 화자별 분리 결과와 전사 점수는 다른 표다."
+              ],
+              "source_ids": [
+                "dais"
+              ]
+            },
+            {
+              "values": [
+                "비실시간 AA-WER",
+                "1.96%",
+                "Scribe v3 1.87%",
+                "Artificial Analysis의 비실시간 API 시험. 녹음 종류와 비중, 오류 집계가 DAIS-2와 다르다. 숫자가 낮을수록 해당 평가의 전사 오류가 적다."
+              ],
+              "source_ids": [
+                "aawer"
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "model-overview",
+          "title": "녹음 파일 전사와 3.1의 변경",
+          "lead": "입력 녹음의 말과 화자 구간을 텍스트로 구조화하는 파일 전사판이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "API 파일 한도와 언어 처리",
+              "text": "API 식별자는 voxtral-small-transcribe-3-1이다. 모델 카드의 64K는 문맥 표기이다. Mistral은 긴 파일의 상한을 API 2GB, AI Studio 1GB로 따로 표시한다. 음성 길이와 실제 입력 바이트, 언어 후보를 지정하는 기능은 서로 다른 조건이다.",
+              "kind": "fact",
+              "source_ids": [
+                "model",
+                "release"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "이전 버전에서 달라진 기능",
+              "text": "3.1은 언어 후보 2~5개 지정과 광둥어 지원, 파일 전사에서 화자 참조 기능을 추가했다. 화자 참조는 어느 구간을 누가 말했는지 붙이는 데 쓰며 문장 전사의 정확도를 대신하지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "base",
+                "release",
+                "model"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "전사 시험에서의 강점과 반대 결과",
+          "lead": "두 외부 평가는 다른 시험 조건에서 각각 비교해야 한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "여러 언어의 대화 시험",
+              "text": "DAIS-2에서 Small 3.1의 8.84%가 3.0의 16.16%보다 낮았다. Mini 3.1의 8.95%와는 차이가 0.11%p다. David AI가 언어별로 단위와 채널을 맞춰 낸 집계이며 전체 회의에서 화자 전환까지 맞힌 비율로 해석할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "dais"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "다른 시험에서는 순위가 바뀐다",
+              "text": "DAIS-2에서는 이 모델이 Scribe v3의 14.06%보다 낮지만 비실시간 AA-WER에서는 Scribe v3 1.87%가 이 모델 1.96%보다 낮다. 평가에서 다룬 음성의 성격과 오류 산식이 다르므로, 값 자체를 교차해 빼거나 한국어 서비스 품질로 외삽하지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "dais",
+                "aawer",
+                "eleven"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "availability",
+          "title": "공개 미리보기와 분당 비용",
+          "lead": "전사 음원의 분과 API 제공 범위를 확인한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "요금 단위와 저장 조건",
+              "text": "Mistral 발표의 기준은 음성 1분당 $0.004이며 3.0의 표준 단가와 같다. 경쟁 Scribe v3의 기본 가격은 시간당 $0.20이다. 화자·언어 보정의 사용 조건, 저장과 요청 한도, 계약별 할인은 표준 단가에 포함된 사실로 간주하지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "release",
+                "base",
+                "competitor"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "버전 상태",
+              "text": "Mistral API와 AI Studio의 공개 미리보기이며, 모델 수명주기 표에서 3.1을 활성으로 표시한다. Premier 표기가 있는 전사판의 공개 가중치나 직접 사내 배포 경로, 한국 계약의 처리 위치와 확정 종료일은 확인하지 못했다.",
+              "kind": "fact",
+              "source_ids": [
+                "model",
+                "legal",
+                "release"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voxtral-mini-transcribe-realtime-3-1-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Voxtral Mini Transcribe Realtime 3.1 — 말이 끝나는 시점과 실시간 전사",
+      "description": "종료 감지와 요청 즉시 전사 확정 기능을 3.0 및 Scribe v3 Live의 성능·단가와 비교한다.",
+      "deck": "Mistral이 12월 21일 실시간 전사 3.1을 공개 미리보기로 출시했다. 46개 언어·방언을 지원하며 초벌 전사 지연을 500ms 미만으로 안내한다. 음성 분당 $0.008이며 모델이 발화 종료를 감지하거나 서비스가 중간 확정을 요청할 수 있다.",
+      "scope": "모델 개요, 이전 판과 경쟁 API의 공식 사양·평가·요금·제공 비교",
+      "source_note": "공식 출시일 2026-12-21. 공식 원문, 공개 평가와 표준 요금의 확인일 2026-12-23 KST.",
+      "summary": [
+        {
+          "kind": "judgment",
+          "label": "요약",
+          "text": "응답 지연을 줄이는 기능이 필요할 때 비교할 만하다. 500ms 미만 표기로 전체 응답 시간이나 중간 끊김률을 보장할 수 없고, 공개 단가도 Scribe v3 Live보다 높다. 같은 음원에서 발화 끝까지 기다리는 비율과 첫 글자·확정 지연을 구분해야 한다.",
+          "source_ids": [
+            "release",
+            "model",
+            "eleven",
+            "competitor"
+          ]
+        }
+      ],
+      "highlights": [
+        "응답 지연을 줄이는 기능이 필요할 때 비교할 만하다. 500ms 미만 표기로 전체 응답 시간이나 중간 끊김률을 보장할 수 없고, 공개 단가도 Scribe v3 Live보다 높다. 같은 음원에서 발화 끝까지 기다리는 비율과 첫 글자·확정 지연을 구분해야 한다."
+      ],
+      "metrics": [],
+      "datasets": [],
+      "references": [
+        {
+          "id": "release",
+          "title": "Mistral의 Voxtral 3.1 공개 미리보기 발표",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+          "description": "공식 모델 구분, 공개 미리보기의 기능과 표준 단가를 대조했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "base",
+          "title": "Mistral의 Voxtral 3.0 발표와 표준 요금",
+          "url": "https://mistral.ai/news/voxtral-3/",
+          "description": "이전 버전의 기능과 같은 단위의 당시 공급자 표준 단가를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "legal",
+          "title": "Mistral의 Voxtral 3 모델 버전 및 수명주기",
+          "url": "https://legal.mistral.ai/ai-governance/models/voxtral-3/",
+          "description": "공급자가 공개한 날짜, 현행 상태와 확정 종료일 미표기를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "model",
+          "title": "Mistral Mini Transcribe Realtime 3.1 모델 사양",
+          "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+          "description": "모델 카드의 정확한 기능, 입력 유형 및 제공 형태를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "sibling",
+          "title": "Mistral Mini Transcribe 3.1 모델 사양",
+          "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+          "description": "동일 계열의 다른 역할 및 모델 카드의 범위를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "competitor",
+          "title": "ElevenLabs API 표준 단가",
+          "url": "https://elevenlabs.io/pricing/api",
+          "description": "경쟁 API의 자체 표준 단위와 별도 과금 조건을 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "eleven",
+          "title": "ElevenLabs의 모델과 평가 방법",
+          "url": "https://elevenlabs.io/docs/overview/models",
+          "description": "경쟁 모델의 제공 기능과 별도 평가 기준을 확인했다. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "kind": "judgment",
+            "label": "도입 판단",
+            "text": "응답 지연을 줄이는 기능이 필요할 때 비교할 만하다. 500ms 미만 표기로 전체 응답 시간이나 중간 끊김률을 보장할 수 없고, 공개 단가도 Scribe v3 Live보다 높다. 같은 음원에서 발화 끝까지 기다리는 비율과 첫 글자·확정 지연을 구분해야 한다.",
+            "source_ids": [
+              "release",
+              "model",
+              "eleven",
+              "competitor"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "실시간 연결·결제와 한국어 대화의 끊김률·출력 확정 지연, 실제 운영 환경의 독립 측정은 하지 않았다.",
+          "source_ids": [
+            "release",
+            "model",
+            "eleven",
+            "competitor"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "이전 판과 경쟁 API 비교",
+          "columns": [
+            "모델",
+            "사양",
+            "공개 평가",
+            "표준 요금",
+            "제공 범위"
+          ],
+          "note": "2026년 12월 23일 KST 확인. 같은 단위와 서비스 경로를 사용한 경우만 비용을 비교한다.",
+          "rows": [
+            {
+              "values": [
+                "Voxtral Mini Transcribe Realtime 3.1",
+                "실시간 음성→텍스트. 46개 언어·방언, 64K 문맥. 발화 종료 감지·즉시 확정.",
+                "공급자 지연 <500ms. WER와 측정 분포 미공개.",
+                "$0.008/분",
+                "Mistral API·AI Studio 공개 미리보기."
+              ],
+              "source_ids": [
+                "model",
+                "release"
+              ]
+            },
+            {
+              "values": [
+                "Voxtral Mini Transcribe Realtime 3.0",
+                "이전 실시간 전사와 발화 종료 감지.",
+                "버전 간 같은 시험의 정확도·지연 비교 미확인.",
+                "$0.008/분",
+                "Mistral 이전 활성판."
+              ],
+              "source_ids": [
+                "base",
+                "legal"
+              ]
+            },
+            {
+              "values": [
+                "Voxtral Mini Transcribe 3.1",
+                "녹음 파일 전사 54개 언어, 64K 문맥.",
+                "실시간 종단 지연과 비교 불가.",
+                "$0.0035/분",
+                "Mistral 공개 미리보기."
+              ],
+              "source_ids": [
+                "sibling",
+                "release"
+              ]
+            },
+            {
+              "values": [
+                "ElevenLabs Scribe v3 Live",
+                "실시간 전사와 발화 종료 기반 확정.",
+                "ElevenLabs의 Earnings-22 WER 3.91%. Mistral과 동일 시험 결과 미확인.",
+                "$0.22/시간",
+                "ElevenLabs 직접 실시간 전사 API."
+              ],
+              "source_ids": [
+                "competitor",
+                "eleven"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evaluation-conditions",
+          "title": "평가판과 측정 조건",
+          "columns": [
+            "평가",
+            "값과 원 단위",
+            "측정 조건"
+          ],
+          "note": "2026년 12월 23일 KST 확인. 공개 평가의 시험 환경과 하네스가 실제 운영 상황과 다를 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "실시간 전사 지연",
+                "<500ms",
+                "Mistral 모델 카드의 상한 표기다. 표본, 지역, 스트리밍 단말, 지연의 백분위 및 측정 시작·종료점은 해당 카드에 명시되지 않았다."
+              ],
+              "source_ids": [
+                "model",
+                "release"
+              ]
+            },
+            {
+              "values": [
+                "Earnings-22 WER",
+                "Scribe v3 Live 3.91%, Scribe v2 Realtime 5.99%",
+                "ElevenLabs 내부 발표의 영어 금융 통화 평가. Voxtral 3.1 값으로 전용할 수 없다."
+              ],
+              "source_ids": [
+                "eleven"
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "model-overview",
+          "title": "발화 처리와 종료 감지",
+          "lead": "음성 답변을 합성하는 대신 입력 음성을 받아쓰기하는 구성 요소다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "실시간 결과를 언제 확정하나",
+              "text": "API 식별자는 voxtral-mini-transcribe-realtime-3-1이다. 듣는 중 텍스트를 보내고, 발화 종료를 감지하거나 요청을 받아 현재까지의 전사를 확정하는 기능을 지원한다. 3.0에도 발화 종료 감지가 있었고 요청에 따른 확정이 3.1의 확인된 변화다.",
+              "kind": "fact",
+              "source_ids": [
+                "model",
+                "release",
+                "base"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "언어와 출력 경계",
+              "text": "모델 카드에는 46개 언어·방언과 64K 문맥, 화자 분리와 다중 언어 지정이 표시된다. 후속 답변 생성이나 음성 합성은 별도 모델이다. 녹음 파일 전사 모델의 54개 언어와 API 2GB 상한을 실시간 세션에 옮겨 쓰지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "model",
+                "release",
+                "sibling"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "공급자 지연 표기의 해석",
+          "lead": "첫 전사, 발화 끝 확정, 답변이 들리기 시작하는 시점이 다를 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "적용할 수 있는 부분",
+              "text": "말이 끝나는 때를 감지하고 필요할 때 결과를 확정할 수 있어 응답 개시를 조절하기 쉽다. 공급자 <500ms 안내에는 지역·네트워크·P50/P95 등 시험 조건이 없어 실서비스 응답 시간으로 사용할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "model",
+                "release"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "가격과 반대 근거",
+              "text": "Scribe v3 Live도 발화 완료 후 결과 확정을 지원한다. 공개 단가는 시간당 $0.22로 Mistral의 시간 환산 $0.48보다 낮다. ElevenLabs는 자체 영어 금융 음성에서 3.91% WER를 발표했지만 Voxtral과 같은 환경의 결과가 없어 어느 쪽이 전체 서비스에서 빠르거나 정확하다고 단정하기 어렵다.",
+              "kind": "judgment",
+              "source_ids": [
+                "eleven",
+                "competitor",
+                "release"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "availability",
+          "title": "실시간 음성 분 단가와 제공 범위",
+          "lead": "표준 요금과 대화형 서비스 총비용을 구분한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "분당 $0.008의 범위",
+              "text": "발표 단가는 전사용 음성 1분 기준이다. 같은 공급자의 이전 Realtime 판과 단가는 같다. 음성 답변이나 추론 모델의 별도 사용, 환경별 지연과 추가 요건은 전사 단가의 일부가 아니다.",
+              "kind": "fact",
+              "source_ids": [
+                "release",
+                "base"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "모델 수명",
+              "text": "Mistral API와 AI Studio 공개 미리보기이며 모델 수명주기 표에서 활성이다. 한국 계정의 실제 동시 세션 한도, 세션 길이, 처리 지역·보존 조건과 확정 종료일은 이번 확인에서 판정하지 못했다.",
+              "kind": "fact",
+              "source_ids": [
+                "model",
+                "legal",
+                "release"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voxtral-mini-tts-3-1-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Voxtral Mini TTS 3.1 — 기본 목소리 선호와 음성 합성 단가",
+      "description": "Voxtral 3.0과 Eleven v4의 음성 선호도, 언어와 표준 문자 단가를 비교한다.",
+      "deck": "12월 21일 공개 미리보기로 나온 Voxtral Mini TTS 3.1은 39개 언어, 50개 넘는 방언과 기본 목소리 43종을 안내한다. 100만 입력 문자당 $13이다. 기본 음성 선호 시험과 같은 참조 음성을 사용한 시험의 순위가 다르다.",
+      "scope": "모델 개요, 이전 판과 경쟁 API의 공식 사양·평가·요금·제공 비교",
+      "source_note": "공식 출시일 2026-12-21. 공식 원문, 공개 평가와 표준 요금의 확인일 2026-12-23 KST.",
+      "summary": [
+        {
+          "kind": "judgment",
+          "label": "요약",
+          "text": "기본 목소리로 여러 언어를 합성할 때 공개 단가 대비 검토 가치가 있다. 다른 목소리 조건에서도 같은 품질 순위로 이어지지 않고 Eleven v4와의 Elo 신뢰구간이 겹친다. 언어·발음·말투와 도입 환경을 따로 확인해야 한다.",
+          "source_ids": [
+            "release",
+            "model",
+            "provider",
+            "competitor"
+          ]
+        }
+      ],
+      "highlights": [
+        "기본 목소리로 여러 언어를 합성할 때 공개 단가 대비 검토 가치가 있다. 다른 목소리 조건에서도 같은 품질 순위로 이어지지 않고 Eleven v4와의 Elo 신뢰구간이 겹친다. 언어·발음·말투와 도입 환경을 따로 확인해야 한다."
+      ],
+      "metrics": [],
+      "datasets": [],
+      "references": [
+        {
+          "id": "release",
+          "title": "Mistral의 Voxtral 3.1 공개 미리보기 발표",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+          "description": "공식 모델 구분, 공개 미리보기의 기능과 표준 단가를 대조했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "base",
+          "title": "Mistral의 Voxtral 3.0 발표와 표준 요금",
+          "url": "https://mistral.ai/news/voxtral-3/",
+          "description": "이전 버전의 기능과 같은 단위의 당시 공급자 표준 단가를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "legal",
+          "title": "Mistral의 Voxtral 3 모델 버전 및 수명주기",
+          "url": "https://legal.mistral.ai/ai-governance/models/voxtral-3/",
+          "description": "공급자가 공개한 날짜, 현행 상태와 확정 종료일 미표기를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "model",
+          "title": "Mistral Mini TTS 3.1 모델 사양",
+          "url": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+          "description": "모델 카드의 정확한 기능, 입력 유형 및 제공 형태를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "competitor",
+          "title": "ElevenLabs API 표준 단가",
+          "url": "https://elevenlabs.io/pricing/api",
+          "description": "경쟁 API의 자체 표준 단위와 별도 과금 조건을 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "eleven",
+          "title": "ElevenLabs의 모델과 평가 방법",
+          "url": "https://elevenlabs.io/docs/overview/models",
+          "description": "경쟁 모델의 제공 기능과 별도 평가 기준을 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "provider",
+          "title": "Artificial Analysis Provider Voice Arena",
+          "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
+          "description": "기본 음성 표의 Elo, 표본과 신뢰구간을 대조했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "control",
+          "title": "Artificial Analysis Controlled Voice Arena",
+          "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice",
+          "description": "동일 참조 음성 표의 Elo와 별도 척도를 확인했다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "method",
+          "title": "Artificial Analysis TTS 평가 방법",
+          "url": "https://artificialanalysis.ai/methodology/text-to-speech",
+          "description": "음성 샘플 조성과 독립적으로 맞춘 두 Elo 평가를 구분했다. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "kind": "judgment",
+            "label": "도입 판단",
+            "text": "기본 목소리로 여러 언어를 합성할 때 공개 단가 대비 검토 가치가 있다. 다른 목소리 조건에서도 같은 품질 순위로 이어지지 않고 Eleven v4와의 Elo 신뢰구간이 겹친다. 언어·발음·말투와 도입 환경을 따로 확인해야 한다.",
+            "source_ids": [
+              "release",
+              "model",
+              "provider",
+              "competitor"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "같은 음성 샘플을 재생해 독립 청취, API 청구, 한국어 발음과 3.1 미리보기 계약을 직접 시험하지 않았다.",
+          "source_ids": [
+            "release",
+            "model",
+            "provider",
+            "competitor"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "이전 판과 경쟁 API 비교",
+          "columns": [
+            "모델",
+            "사양",
+            "공개 평가",
+            "표준 요금",
+            "제공 범위"
+          ],
+          "note": "2026년 12월 23일 KST 확인. 같은 단위와 서비스 경로를 사용한 경우만 비용을 비교한다.",
+          "rows": [
+            {
+              "values": [
+                "Voxtral Mini TTS 3.1",
+                "문자→음성. 39개 언어, 50개 이상 방언, 기본 음성 43종.",
+                "기본 음성 1344 Elo, 동일 참조 음성 1168 Elo.",
+                "$13/100만 문자",
+                "Mistral API·AI Studio 공개 미리보기."
+              ],
+              "source_ids": [
+                "model",
+                "release",
+                "provider",
+                "control"
+              ]
+            },
+            {
+              "values": [
+                "Voxtral Mini TTS 3.0",
+                "이전 합성판, 출시 당시 35개 이상 언어.",
+                "기본 음성 1212 Elo, 동일 참조 음성 1075 Elo.",
+                "$13/100만 문자",
+                "Mistral 이전 버전, 수명주기 표 활성."
+              ],
+              "source_ids": [
+                "base",
+                "legal",
+                "provider",
+                "control"
+              ]
+            },
+            {
+              "values": [
+                "Eleven v4",
+                "문자→음성. API 요청 최대 10,000문자.",
+                "기본 음성 1341 Elo. 두 신뢰구간 겹침.",
+                "$0.08/1,000문자(환산 $80/100만 문자).",
+                "ElevenLabs 직접 API."
+              ],
+              "source_ids": [
+                "competitor",
+                "eleven",
+                "provider"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evaluation-conditions",
+          "title": "평가판과 측정 조건",
+          "columns": [
+            "평가",
+            "값과 원 단위",
+            "측정 조건"
+          ],
+          "note": "2026년 12월 23일 KST 확인. 공개 평가의 시험 환경과 하네스가 실제 운영 상황과 다를 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "Provider Voice Arena",
+                "1344 Elo, 3위, 95% 신뢰구간 1327~1361",
+                "1,775 표본, 이 모델 기본 음성 8종. Eleven v4 1341(1328~1354). 사용자 블라인드 선호 투표."
+              ],
+              "source_ids": [
+                "provider",
+                "method"
+              ]
+            },
+            {
+              "values": [
+                "Controlled Voice Arena",
+                "1168 Elo, 10위, 95% 신뢰구간 1152~1184",
+                "1,652 표본. 같은 참조 음성을 사용한 별개 표로 기본 음성 순위와 절대 점수는 합산하지 않는다."
+              ],
+              "source_ids": [
+                "control",
+                "method"
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "model-overview",
+          "title": "문자 입력과 기본 음성 구성",
+          "lead": "목소리 선택과 발음 제어가 확대된 합성 모델이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "3.0에서 달라진 음성 구성",
+              "text": "식별자는 voxtral-mini-tts-3-1이다. 출시 노트는 기본 음성 7종이 추가돼 총 43종과 39개 언어를 제공한다고 설명한다. 언어 지정과 일시 멈춤, 스트리밍 세션에서 발음 힌트를 제공한다. 3.0이 특정 언어에서 어떤 발음을 냈는지까지 공개 표로 확인되지는 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "release",
+                "base",
+                "model"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "음성 합성의 제공 조건",
+              "text": "Mistral 모델 카드는 파일 생성과 실시간 스트리밍을 안내한다. 음성 사용권과 서비스 지역·계정별 기능이 단가만으로 보장되지는 않는다. 법무 목록에는 모델 3.1 활성으로 표시되며 확정 종료일은 미공개다.",
+              "kind": "fact",
+              "source_ids": [
+                "model",
+                "legal",
+                "release"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "기본 음성과 같은 참조 음성의 선호도",
+          "lead": "청취자 비교와 발음 정확도 시험은 서로 다르다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "기본 음성 선택에서의 강점",
+              "text": "Provider Voice에서 3.1은 1344 Elo로 이전 1212보다 높다. Eleven v4는 1341이며 95% 구간이 겹친다. 음성 조합을 듣고 고르는 비교이므로 발표 시점에서 두 업체 사이의 확정된 품질 차이로 표현할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "provider",
+                "method"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "조건을 맞추면 순위가 달라진다",
+              "text": "동일 참조 음성을 쓰는 Controlled Voice에선 1168 Elo로 10위다. 전작 1075보다 상승했지만 3.1의 기본 음성 3위가 그대로 재현되지는 않는다. 두 표는 투표와 기준점이 분리돼 음성 하나의 발음 점수나 단순한 차이로 합산할 수 없다.",
+              "kind": "judgment",
+              "source_ids": [
+                "control",
+                "method"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "availability",
+          "title": "입력 문자 단가와 계약 범위",
+          "lead": "비교표의 환산 단위와 공급자의 실제 청구 단위를 구분한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "100만 문자와 1,000문자",
+              "text": "Mistral 가격은 입력 100만 문자당 $13으로 3.0과 같다. Eleven v4는 1,000문자당 $0.08로 공식 표기하며 환산하면 $80이다. 체감가격에는 구독 크레딧과 계약 조건이 달라질 수 있고, 분당 전사 요금이나 반환 음성 길이로 해석하지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "release",
+                "base",
+                "competitor"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "한국 계정에서 확인할 사항",
+              "text": "두 회사의 공개 비교에서 API 접근을 확인했으나, 동일한 한국어 원고의 숫자·고유명사 발음, 조직의 이용 권한이나 경로별 오디오 처리 위치를 직접 확인하지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "model",
+                "eleven",
+                "method"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
