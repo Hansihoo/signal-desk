@@ -158,7 +158,22 @@
     "gemini-transcribe-live-1-model-guide",
     "gemini-decision-2-model-guide",
     "lyria-4-model-guide",
-    "google-nano-banana-3-model-guide"
+    "google-nano-banana-3-model-guide",
+    "subq-snap-1-3-model-guide",
+    "amazon-ergo-1-model-guide",
+    "nvidia-nemotron-labs-image-30b-a3b-model-guide",
+    "flux-3-1-image-model-guide",
+    "deepl-aure-v2-model-guide",
+    "solar-mini-4-5-model-guide",
+    "ternary-bonsai-2-5-27b-model-guide",
+    "inclusionai-ling-3-2-air-model-guide",
+    "kvae-3-0-tokenizer-model-guide",
+    "gemini-helium",
+    "minimax-m4-model-guide",
+    "salesforce-koa-decisions",
+    "skill-venus-embedding-model-guide",
+    "nandibert-model-guide",
+    "embeddingnandi-model-guide"
   ],
   "batches": [
     {
@@ -690,6 +705,11 @@
       "id": "model-backfill-guides-2-2026-12-23",
       "input": "research_reports.2026-12-23.model-backfill-2.json",
       "quality": "research_quality.2026-12-23.model-backfill-2.json"
+    },
+    {
+      "id": "model-backfill-guides-3-2026-12-23",
+      "input": "research_reports.2026-12-23.model-backfill-3.json",
+      "quality": "research_quality.2026-12-23.model-backfill-3.json"
     }
   ]
 }

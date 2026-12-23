@@ -186,7 +186,22 @@
     "gemini-transcribe-live-1-model-guide",
     "gemini-decision-2-model-guide",
     "lyria-4-model-guide",
-    "google-nano-banana-3-model-guide"
+    "google-nano-banana-3-model-guide",
+    "subq-snap-1-3-model-guide",
+    "amazon-ergo-1-model-guide",
+    "nvidia-nemotron-labs-image-30b-a3b-model-guide",
+    "flux-3-1-image-model-guide",
+    "deepl-aure-v2-model-guide",
+    "solar-mini-4-5-model-guide",
+    "ternary-bonsai-2-5-27b-model-guide",
+    "inclusionai-ling-3-2-air-model-guide",
+    "kvae-3-0-tokenizer-model-guide",
+    "gemini-helium",
+    "minimax-m4-model-guide",
+    "salesforce-koa-decisions",
+    "skill-venus-embedding-model-guide",
+    "nandibert-model-guide",
+    "embeddingnandi-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -713,6 +728,51 @@
     ],
     "google-nano-banana-3-model-guide": [
       "9608ba7cb2181034d6aef6e4f7d104adc9164388f63a9520c121166c55259d9a"
+    ],
+    "subq-snap-1-3-model-guide": [
+      "2d0abfffe3c167d875cb17eda3d81689641b146d00ca0deadd51344bf502b718"
+    ],
+    "amazon-ergo-1-model-guide": [
+      "30ece86b5c7608c9812d7fea497ae07d8c61d9eeefe554f0155f954074dd1a10"
+    ],
+    "nvidia-nemotron-labs-image-30b-a3b-model-guide": [
+      "0ca48c6e2316bbd5d13732ce063d1dbc86983a65a0ddf60b4ada5bf69bf61cb2"
+    ],
+    "flux-3-1-image-model-guide": [
+      "d57255ce224048450151475b43f96921b0f82274beb9bd20995482dec1eb14af"
+    ],
+    "deepl-aure-v2-model-guide": [
+      "1d6d6a5a350e11f2963b184a24228756826e64d8f635267bf4f9622c4fddde4d"
+    ],
+    "solar-mini-4-5-model-guide": [
+      "21f61f62576a881af4c90fbfb5b7dbe13c4cb7e9b2e102536c4f44b5df186eb7"
+    ],
+    "ternary-bonsai-2-5-27b-model-guide": [
+      "f1d4e88f4417ed47c1dd7683729e69652e7bcec3f6358a05a41c0c476ae47eb9"
+    ],
+    "inclusionai-ling-3-2-air-model-guide": [
+      "4ec6a0a0e2fa3a9ef516490e56eca4d58dfa54ae8bb53191970bdc71d0606522"
+    ],
+    "kvae-3-0-tokenizer-model-guide": [
+      "d86bd012a193147bf1e10536b4cd365c3fabf8a7c54a97a5412dd1413804c5f1"
+    ],
+    "gemini-helium": [
+      "d15aef1ffede47f6e45aa360a9f5322517ee26ba0ffed2b3a33ec7986df9eae9"
+    ],
+    "minimax-m4-model-guide": [
+      "9e5deefdc62ecd4c6d8ce56838f9c7505ef135bb7969fd8b898fe9a4f91308b0"
+    ],
+    "salesforce-koa-decisions": [
+      "c354475ad8cb2954195b66e36c8207ec9cda0300eba972c89bc00bd665213609"
+    ],
+    "skill-venus-embedding-model-guide": [
+      "47143f30c59b9b8654e0b88418b621b161784cdbdbd4a2a70710abeae8b8ac8a"
+    ],
+    "nandibert-model-guide": [
+      "d560f9c1630bf7827da620112c2ab2203776c52c33eb0c36ab68d19b56a1fc8a"
+    ],
+    "embeddingnandi-model-guide": [
+      "b4711975af7dda0ff52f04e88e02a4072e219fcef132cad6007a9bdae15cfc54"
     ]
   },
   "model_introduction_editions": {
@@ -1178,6 +1238,51 @@
     ],
     "google-nano-banana-3-model-guide": [
       "9608ba7cb2181034d6aef6e4f7d104adc9164388f63a9520c121166c55259d9a"
+    ],
+    "subq-snap-1-3-model-guide": [
+      "2d0abfffe3c167d875cb17eda3d81689641b146d00ca0deadd51344bf502b718"
+    ],
+    "amazon-ergo-1-model-guide": [
+      "30ece86b5c7608c9812d7fea497ae07d8c61d9eeefe554f0155f954074dd1a10"
+    ],
+    "nvidia-nemotron-labs-image-30b-a3b-model-guide": [
+      "0ca48c6e2316bbd5d13732ce063d1dbc86983a65a0ddf60b4ada5bf69bf61cb2"
+    ],
+    "flux-3-1-image-model-guide": [
+      "d57255ce224048450151475b43f96921b0f82274beb9bd20995482dec1eb14af"
+    ],
+    "deepl-aure-v2-model-guide": [
+      "1d6d6a5a350e11f2963b184a24228756826e64d8f635267bf4f9622c4fddde4d"
+    ],
+    "solar-mini-4-5-model-guide": [
+      "21f61f62576a881af4c90fbfb5b7dbe13c4cb7e9b2e102536c4f44b5df186eb7"
+    ],
+    "ternary-bonsai-2-5-27b-model-guide": [
+      "f1d4e88f4417ed47c1dd7683729e69652e7bcec3f6358a05a41c0c476ae47eb9"
+    ],
+    "inclusionai-ling-3-2-air-model-guide": [
+      "4ec6a0a0e2fa3a9ef516490e56eca4d58dfa54ae8bb53191970bdc71d0606522"
+    ],
+    "kvae-3-0-tokenizer-model-guide": [
+      "d86bd012a193147bf1e10536b4cd365c3fabf8a7c54a97a5412dd1413804c5f1"
+    ],
+    "gemini-helium": [
+      "d15aef1ffede47f6e45aa360a9f5322517ee26ba0ffed2b3a33ec7986df9eae9"
+    ],
+    "minimax-m4-model-guide": [
+      "9e5deefdc62ecd4c6d8ce56838f9c7505ef135bb7969fd8b898fe9a4f91308b0"
+    ],
+    "salesforce-koa-decisions": [
+      "c354475ad8cb2954195b66e36c8207ec9cda0300eba972c89bc00bd665213609"
+    ],
+    "skill-venus-embedding-model-guide": [
+      "47143f30c59b9b8654e0b88418b621b161784cdbdbd4a2a70710abeae8b8ac8a"
+    ],
+    "nandibert-model-guide": [
+      "d560f9c1630bf7827da620112c2ab2203776c52c33eb0c36ab68d19b56a1fc8a"
+    ],
+    "embeddingnandi-model-guide": [
+      "b4711975af7dda0ff52f04e88e02a4072e219fcef132cad6007a9bdae15cfc54"
     ]
   },
   "model_introduction_purpose_editions": {
@@ -1632,6 +1737,51 @@
     ],
     "google-nano-banana-3-model-guide": [
       "9608ba7cb2181034d6aef6e4f7d104adc9164388f63a9520c121166c55259d9a"
+    ],
+    "subq-snap-1-3-model-guide": [
+      "2d0abfffe3c167d875cb17eda3d81689641b146d00ca0deadd51344bf502b718"
+    ],
+    "amazon-ergo-1-model-guide": [
+      "30ece86b5c7608c9812d7fea497ae07d8c61d9eeefe554f0155f954074dd1a10"
+    ],
+    "nvidia-nemotron-labs-image-30b-a3b-model-guide": [
+      "0ca48c6e2316bbd5d13732ce063d1dbc86983a65a0ddf60b4ada5bf69bf61cb2"
+    ],
+    "flux-3-1-image-model-guide": [
+      "d57255ce224048450151475b43f96921b0f82274beb9bd20995482dec1eb14af"
+    ],
+    "deepl-aure-v2-model-guide": [
+      "1d6d6a5a350e11f2963b184a24228756826e64d8f635267bf4f9622c4fddde4d"
+    ],
+    "solar-mini-4-5-model-guide": [
+      "21f61f62576a881af4c90fbfb5b7dbe13c4cb7e9b2e102536c4f44b5df186eb7"
+    ],
+    "ternary-bonsai-2-5-27b-model-guide": [
+      "f1d4e88f4417ed47c1dd7683729e69652e7bcec3f6358a05a41c0c476ae47eb9"
+    ],
+    "inclusionai-ling-3-2-air-model-guide": [
+      "4ec6a0a0e2fa3a9ef516490e56eca4d58dfa54ae8bb53191970bdc71d0606522"
+    ],
+    "kvae-3-0-tokenizer-model-guide": [
+      "d86bd012a193147bf1e10536b4cd365c3fabf8a7c54a97a5412dd1413804c5f1"
+    ],
+    "gemini-helium": [
+      "d15aef1ffede47f6e45aa360a9f5322517ee26ba0ffed2b3a33ec7986df9eae9"
+    ],
+    "minimax-m4-model-guide": [
+      "9e5deefdc62ecd4c6d8ce56838f9c7505ef135bb7969fd8b898fe9a4f91308b0"
+    ],
+    "salesforce-koa-decisions": [
+      "c354475ad8cb2954195b66e36c8207ec9cda0300eba972c89bc00bd665213609"
+    ],
+    "skill-venus-embedding-model-guide": [
+      "47143f30c59b9b8654e0b88418b621b161784cdbdbd4a2a70710abeae8b8ac8a"
+    ],
+    "nandibert-model-guide": [
+      "d560f9c1630bf7827da620112c2ab2203776c52c33eb0c36ab68d19b56a1fc8a"
+    ],
+    "embeddingnandi-model-guide": [
+      "b4711975af7dda0ff52f04e88e02a4072e219fcef132cad6007a9bdae15cfc54"
     ]
   },
   "model_introduction_reader_editions": {
@@ -2018,6 +2168,51 @@
     ],
     "google-nano-banana-3-model-guide": [
       "9608ba7cb2181034d6aef6e4f7d104adc9164388f63a9520c121166c55259d9a"
+    ],
+    "subq-snap-1-3-model-guide": [
+      "2d0abfffe3c167d875cb17eda3d81689641b146d00ca0deadd51344bf502b718"
+    ],
+    "amazon-ergo-1-model-guide": [
+      "30ece86b5c7608c9812d7fea497ae07d8c61d9eeefe554f0155f954074dd1a10"
+    ],
+    "nvidia-nemotron-labs-image-30b-a3b-model-guide": [
+      "0ca48c6e2316bbd5d13732ce063d1dbc86983a65a0ddf60b4ada5bf69bf61cb2"
+    ],
+    "flux-3-1-image-model-guide": [
+      "d57255ce224048450151475b43f96921b0f82274beb9bd20995482dec1eb14af"
+    ],
+    "deepl-aure-v2-model-guide": [
+      "1d6d6a5a350e11f2963b184a24228756826e64d8f635267bf4f9622c4fddde4d"
+    ],
+    "solar-mini-4-5-model-guide": [
+      "21f61f62576a881af4c90fbfb5b7dbe13c4cb7e9b2e102536c4f44b5df186eb7"
+    ],
+    "ternary-bonsai-2-5-27b-model-guide": [
+      "f1d4e88f4417ed47c1dd7683729e69652e7bcec3f6358a05a41c0c476ae47eb9"
+    ],
+    "inclusionai-ling-3-2-air-model-guide": [
+      "4ec6a0a0e2fa3a9ef516490e56eca4d58dfa54ae8bb53191970bdc71d0606522"
+    ],
+    "kvae-3-0-tokenizer-model-guide": [
+      "d86bd012a193147bf1e10536b4cd365c3fabf8a7c54a97a5412dd1413804c5f1"
+    ],
+    "gemini-helium": [
+      "d15aef1ffede47f6e45aa360a9f5322517ee26ba0ffed2b3a33ec7986df9eae9"
+    ],
+    "minimax-m4-model-guide": [
+      "9e5deefdc62ecd4c6d8ce56838f9c7505ef135bb7969fd8b898fe9a4f91308b0"
+    ],
+    "salesforce-koa-decisions": [
+      "c354475ad8cb2954195b66e36c8207ec9cda0300eba972c89bc00bd665213609"
+    ],
+    "skill-venus-embedding-model-guide": [
+      "47143f30c59b9b8654e0b88418b621b161784cdbdbd4a2a70710abeae8b8ac8a"
+    ],
+    "nandibert-model-guide": [
+      "d560f9c1630bf7827da620112c2ab2203776c52c33eb0c36ab68d19b56a1fc8a"
+    ],
+    "embeddingnandi-model-guide": [
+      "b4711975af7dda0ff52f04e88e02a4072e219fcef132cad6007a9bdae15cfc54"
     ]
   }
 }

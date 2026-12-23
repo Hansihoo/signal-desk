@@ -1,0 +1,2680 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "subq-snap-1-3-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "SubQ Snap 1.3 — 선택지 확대와 이전 API ID의 자동 전환",
+      "description": "SubQ는 Snap 1.3에서 384K 문맥을 유지하고 한 번에 묻는 질문과 후보 수를 늘렸다.",
+      "deck": "SubQ는 Snap 1.3에서 384K 문맥을 유지하고 한 번에 묻는 질문과 후보 수를 늘렸다. 1.2와 1.1 요청도 현재 1.3으로 연결된다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "후보를 묶어 판별할 수 있는 규모가 커졌다. 이전 별칭 그대로 호출해도 판정 확률 자체는 달라질 수 있으므로 넘기는 기준을 재검토할 수 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "SubQ는 Snap 1.3에서 384K 문맥을 유지하고 한 번에 묻는 질문과 후보 수를 늘렸다. 1.2와 1.1 요청도 현재 1.3으로 연결된다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://docs.subq.ai/using-the-api/release-notes/",
+          "title": "SubQ API 출시와 퇴역",
+          "description": "현재 사용 ID와 이전 별칭·문맥. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://subq.ai/subq-snap-1-3",
+          "title": "SubQ 발표 평가표",
+          "description": "AA v2.1 재인용, JevBench와 확률 보정의 공급자 측정. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.subq.ai/using-the-api/release-notes/",
+          "title": "SubQ 입력 가격",
+          "description": "출시 요율의 텍스트·이미지 입력 차이와 현재 제품 페이지 예외를 구분. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "후보를 묶어 판별할 수 있는 규모가 커졌다. 이전 별칭 그대로 호출해도 판정 확률 자체는 달라질 수 있으므로 넘기는 기준을 재검토할 수 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "12월 7일의 점수와 공식 릴리스 조건이다. 현행 무료 표기 적용 범위와 실제 API 호출 비용은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "같은 문맥에서 늘어난 한도",
+          "lead": "공급자 발표의 새 한도는 질문 256개, 옵션 2,500개, 이미지 16개다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "같은 문맥에서 늘어난 한도",
+              "text": "예전 1.2 질문 한도는 발표 자료마다 값이 달라 새 한도의 이전 대비 배수는 확정하지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "동률과 확률 보정",
+          "lead": "JevBench에서 d1.3-ultra와 90.48점으로 같았다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "동률과 확률 보정",
+              "text": "합성 385건의 KL은 Snap 0.071, d1.3-ultra 0.101, Jev 1.14 0.081이었다. KL 차이가 비교군 모두에서 유의했던 것은 아니다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "출시 단가와 현재 청구",
+          "lead": "릴리스 문서는 텍스트와 이미지 입력의 청구 단위를 구분한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "출시 단가와 현재 청구",
+              "text": "모델 페이지의 무료 표기와 출시 단가의 적용 대상이 구분되지 않아 실제 계정 청구에는 별도 확인이 필요하다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Snap 1.3",
+                "384K 문맥 · 256질문 · 이미지 16개 공표",
+                "AA 77점 · 136ms, JevBench 90.48",
+                "발표 텍스트 $0.04/100만, 이미지 $0.08, 출력 무료"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Snap 1.2",
+                "같은 문맥 · 이전 별칭은 1.3으로 라우팅",
+                "AA 73점 · 166ms, JevBench 88.74",
+                "당시 텍스트 $0.04/100만"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "d1.3-ultra",
+                "공급자 비교 모델",
+                "JevBench 90.48 · 합성 확률 KL 0.101",
+                "동일 API 판매 조건 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amazon-ergo-1-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Amazon Ergo-1.0 — Bedrock 제공과 코딩 과제별 순위",
+      "description": "Amazon의 공개 가중치 모델 Ergo는 1.1T 전체 중 토큰당 55B를 사용한다.",
+      "deck": "Amazon의 공개 가중치 모델 Ergo는 1.1T 전체 중 토큰당 55B를 사용한다. DeepSWE에서 74.2%로 GPT-6 Astra보다 높았으나 Kimi K3.1 Pro는 앞섰다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "코딩 평가를 하나의 순위로 묶으면 Ergo의 장단점을 놓친다. 실제 실행 환경과 과제 길이가 맞는 비교값을 선택하는 편이 정확하다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "Amazon의 공개 가중치 모델 Ergo는 1.1T 전체 중 토큰당 55B를 사용한다. DeepSWE에서 74.2%로 GPT-6 Astra보다 높았으나 Kimi K3.1 Pro는 앞섰다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "title": "Amazon Ergo 공식 발표",
+          "description": "1.1T/55B, 기반 체크포인트 문맥과 API 제한, 공개 가중치. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "title": "Amazon Ergo 비교표",
+          "description": "Amazon FMR 내부와 외부 코딩 시험 표, pass@1 및 모델별 값. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+          "title": "AWS Bedrock 모델과 가격",
+          "description": "직접 API 제공 SKU·지역 및 문서에서 표시하는 단가 조건. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "코딩 평가를 하나의 순위로 묶으면 Ergo의 장단점을 놓친다. 실제 실행 환경과 과제 길이가 맞는 비교값을 선택하는 편이 정확하다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "AWS·Amazon 발표에 따른 증거다. 공급자의 광고 문구와 독립 리더보드, 모델 가중치와 서비스 호출을 구분했다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "모델 크기와 Bedrock 한도",
+          "lead": "가중치 구성의 1M 문맥과 Bedrock 서비스가 문서로 제시하는 최대 요청 범위는 따로 적용된다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 크기와 Bedrock 한도",
+              "text": "AWS의 제공 SKU와 공개 가중치 사용 조건도 구분한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "외부와 내부 코딩 결과",
+          "lead": "DeepSWE의 성공률이 Astra보다 높았지만 Terminal-Bench 4.0에서는 뒤졌다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "외부와 내부 코딩 결과",
+              "text": "Amazon 내부 긴 작업 시험에서 20.5%였고 Astra는 44.9%였다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "호스팅 적용 범위",
+          "lead": "AWS가 구분하는 미국 경로와 Global CRIS의 단가·제공 지역을 그대로 적용해야 한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "호스팅 적용 범위",
+              "text": "개발자용 직접 비용은 공개 가중치를 실행할 때의 연산비와 별개다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Ergo-1.0",
+                "1.1T 전체/55B 활성 · 체크포인트 1M",
+                "DeepSWE 74.2% · Terminal 4.0 46.2% · 내부 AI SWE 65.4%",
+                "Bedrock US·Global CRIS, 가중치 사용 조건 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Kimi K3.1 Pro",
+                "대형 공개 가중치 비교군",
+                "77.9% · 63.3% · 58.6%",
+                "공급자 과금 조건 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "GPT-6 Astra",
+                "Amazon 평가의 OpenAI 비교판",
+                "71.2% · 58.3% · 80.8%",
+                "OpenAI 직접 API 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nvidia-nemotron-labs-image-30b-a3b-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Nemotron-Labs-Image 30B-A3B — 이미지 생성 가중치와 전체 에이전트 결과의 차이",
+      "description": "NVIDIA가 공개한 이미지 생성 가중치와 별도 VisualCreation 시스템 결과를 구분했다.",
+      "deck": "NVIDIA가 공개한 이미지 생성 가중치와 별도 VisualCreation 시스템 결과를 구분했다. WISE는 모델 단독 46.30%, GPT-6 보조 시스템 91.50%였으며 두 수치는 같은 배포판의 성능이 아니다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "생성 모델을 바로 사용할 때는 단독 점수가 직접 근거다. 여러 번 생성하고 후보를 평가하는 시스템을 검토한다면 추가 자원과 실험 조건을 함께 봐야 한다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "highlights": [
+        "NVIDIA가 공개한 이미지 생성 가중치와 별도 VisualCreation 시스템 결과를 구분했다. WISE는 모델 단독 46.30%, GPT-6 보조 시스템 91.50%였으며 두 수치는 같은 배포판의 성능이 아니다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B/raw/main/README.md",
+          "title": "NVIDIA 공개 이미지 가중치",
+          "description": "단독 30B / 활성 3B 계열, 공개 파일과 라이선스. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://arxiv.org/html/2611.31358v1",
+          "title": "NVIDIA VisualCreation 논문 표 6~10",
+          "description": "단독 생성과 보조 모델이 포함된 시스템의 공식 원표, 보고 누락 범위. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "생성 모델을 바로 사용할 때는 단독 점수가 직접 근거다. 여러 번 생성하고 후보를 평가하는 시스템을 검토한다면 추가 자원과 실험 조건을 함께 봐야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "논문 판 v1 표 6–10의 확인이다. 전체 도구의 일반 공개·독립 재현은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "체크포인트의 역할",
+          "lead": "공개된 가중치는 이미지 생성 모델이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "체크포인트의 역할",
+              "text": "논문에서는 추가로 계획·생성 후보 평가 등을 거치는 VisualCreation의 결과를 별도 행으로 표시한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "모델 단독과 도구 포함",
+          "lead": "GenEval2에서 단독 31.71%와 GPT-6 결합 65.43%를 혼용하면 공개된 모델의 성능을 과대평가한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 단독과 도구 포함",
+              "text": "BizGenEval에서 공개 단독 점수는 표에 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "상용 접근과 비용",
+          "lead": "공개 가중치의 배포 조건, 보조 모델의 접근과 실행비를 따로 확인해야 한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "상용 접근과 비용",
+              "text": "동일한 시스템인지 확인되지 않은 서비스에는 공개표를 그대로 적용할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Nemotron-Labs-Image 단독",
+                "30B 전체·3B 활성 · 자기회귀 이미지 생성",
+                "GenEval 80.97% · GenEval2 31.71% · WISE 46.30%",
+                "공개 가중치 · 단독 표준 API 요금 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "VisualCreation + Nemotron",
+                "같은 생성 모델에 별도 보조 시스템",
+                "86.40% · 52.56% · 88.60%",
+                "사용한 전체 실행 시스템의 공개 상태 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "VisualCreation + GPT-6",
+                "외부 GPT-6 보조 구성",
+                "92.86% · 65.43% · 91.50%",
+                "모델과 도구의 요금 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flux-3-1-image-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "FLUX 3.1 Image — Fast와 Quality의 해상도별 차등 가격",
+      "description": "BFL은 FLUX 3.1 Image의 Fast와 Quality를 별도 모델로 제공한다.",
+      "deck": "BFL은 FLUX 3.1 Image의 Fast와 Quality를 별도 모델로 제공한다. 1K 정가는 각각 $0.015와 $0.03이고, 12월 31일까지 제시된 25% 할인 단가가 별도로 있다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "가격표 기준 Fast는 높은 처리량, Quality는 글자나 세부 표현 요구가 있을 때 비교할 모델이다. 직접 테스트에서 모드별 재생성과 수정 비용까지 포함할 수 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "BFL은 FLUX 3.1 Image의 Fast와 Quality를 별도 모델로 제공한다. 1K 정가는 각각 $0.015와 $0.03이고, 12월 31일까지 제시된 25% 할인 단가가 별도로 있다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://docs.bfl.ml/flux_3_1/flux31_image_overview.md",
+          "title": "BFL FLUX 3.1 Image 공식 안내",
+          "description": "Fast·Quality 생성 및 참조 이미지 편집. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://bfl.ai/pricing",
+          "title": "BFL 해상도별 현재 요금",
+          "description": "두 정식 모드와 이전 FLUX3, Klein의 출력 이미지 단가. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://bfl.ai/blog/flux-3-1",
+          "title": "BFL 모델 출시",
+          "description": "공급자의 Fast 성능과 Quality 품질 설명, 실측과 구분. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "가격표 기준 Fast는 높은 처리량, Quality는 글자나 세부 표현 요구가 있을 때 비교할 모델이다. 직접 테스트에서 모드별 재생성과 수정 비용까지 포함할 수 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공식 기능과 가격표를 확인했다. 이미지 차트의 지연과 실사용 품질은 독립 검증하지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "같은 작업의 두 모드",
+          "lead": "생성, 참조 이미지 편집과 출력 크기 조절을 지원한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "같은 작업의 두 모드",
+              "text": "제공사는 Fast를 처리량, Quality를 글자와 세부 표현이 중요한 일에 배치했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "해상도와 요금의 영향",
+          "lead": "Fast와 Quality의 4K 표준 차이는 $0.17이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "해상도와 요금의 영향",
+              "text": "할인 기간에는 각각 $0.0825와 $0.21이다. 할인 기간이 끝나면 표준가를 사용한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "이전 세대와 배포",
+          "lead": "이전 FLUX3와 Klein도 같은 가격표에 있지만 같은 처리를 보장하는 상위·하위 설정은 아니다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "이전 세대와 배포",
+              "text": "해상도와 가중치 공개 조건이 모델마다 다르다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "FLUX 3.1 Image Fast",
+                "생성·편집 · 처리량 중심",
+                "공급자의 모드 비교 · 독립 실측 없음",
+                "1K $0.015 · 2K $0.04 · 4K $0.11"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "FLUX 3.1 Image Quality",
+                "생성·편집 · 타이포그래피·세부 표현",
+                "공급자 주장 · 그림의 숫자는 별도 확인",
+                "1K $0.03 · 2K $0.06 · 4K $0.28"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "FLUX 3 Image",
+                "직전 세대 생성·편집",
+                "동일 초기 설정의 공개 실측 미확인",
+                "1K $0.048 · 2K $0.10 · 4K $0.607"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "FLUX 3 Image Klein",
+                "5.6B 공개 가중치 계열",
+                "작은 별도 모델",
+                "1K $0.009 · 2K $0.014 · 4K $0.036"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepl-aure-v2-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "DeepL Aure v2 — 실시간 번역의 낮아진 지연과 제한된 언어",
+      "description": "DeepL는 Voice 고객에게 Aure v2를 제공한다.",
+      "deck": "DeepL는 Voice 고객에게 Aure v2를 제공한다. 공식 자체 시험은 이전 Aure보다 중앙 번역 지연이 50% 낮았고, 초기 제공 언어 6개에 한국어가 포함됐다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "회의 흐름을 따라가는 지연 개선의 근거가 있지만 언어쌍과 앱을 바꾸면 실제 결과가 달라질 수 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "DeepL는 Voice 고객에게 Aure v2를 제공한다. 공식 자체 시험은 이전 Aure보다 중앙 번역 지연이 50% 낮았고, 초기 제공 언어 6개에 한국어가 포함됐다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://www.deepl.com/en/press-release/aure-v2",
+          "title": "DeepL Aure v2 출시",
+          "description": "지원 언어 6개와 회의·대면·API 자동 경로. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://www.deepl.com/en/press-release/aure-v2",
+          "title": "DeepL 자체 지연·오류 시험",
+          "description": "11월 내부 비교, 1분 생음성·10언어쌍 및 앱 오버헤드 제외. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://www.deepl.com/en/products/voice",
+          "title": "DeepL Voice 제품 안내",
+          "description": "제품/API 제공 조건과 공개 정가의 한계. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "회의 흐름을 따라가는 지연 개선의 근거가 있지만 언어쌍과 앱을 바꾸면 실제 결과가 달라질 수 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자의 공개 내부 시험이다. 테스트의 절대 지연, 한국어 오류와 가격 조건은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "언어별 배포",
+          "lead": "초기 여섯 언어는 DeepL Voice 회의·대면과 Voice API에서 지원 언어에 따라 자동 적용된다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "언어별 배포",
+              "text": "1분의 짧은 음성 시험과 실제 회의는 통화 품질과 대화 길이가 다르다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "지연과 오류 범위",
+          "lead": "영어→일본어 오류 32% 상대 감소는 한국어 수치가 아니다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "지연과 오류 범위",
+              "text": "중앙 지연과 최악 지연, 앱 연결을 포함한 종단간 지연도 구분해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "독립 모델 가격과 제품 비용",
+          "lead": "회사나 기관은 Voice 제품 가격과 API 계약을 확인해야 한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "독립 모델 가격과 제품 비용",
+              "text": "출시 원문에는 모델 전용 공개 종량 요금이 제시되지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Aure v2",
+                "영어·독일어·프랑스어·스페인어·일본어·한국어",
+                "이전 Aure 대비 중앙 지연 50% 감소",
+                "DeepL Voice·API 지원 언어 자동 적용"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Aure",
+                "이전 음성 번역판",
+                "지연 비교 기준",
+                "기존 DeepL Voice 제품 경로"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Gemini 3.5 Live Translate",
+                "Google의 직접 음성 번역 비교군",
+                "영→일 오류가 Aure v2보다 높았다는 DeepL 내부 상대 비교",
+                "Google 직접 API 및 요율 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-mini-4-5-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Solar Mini 4.5 — 별칭 전환과 연장된 프리뷰 할인",
+      "description": "Upstage Solar Mini 4.5는 34B 전체·3B 활성 모델로 기존 별칭을 이어받는다.",
+      "deck": "Upstage Solar Mini 4.5는 34B 전체·3B 활성 모델로 기존 별칭을 이어받는다. 표준 입력·출력 단가는 유지되고, 12월 16일 공지로 새 70% 할인 기간이 적용됐다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "별칭만 유지하는 연동에서는 실제 새 모델이 적용될 수 있다. 보고된 할인 단가를 장기 예산에 그대로 반영하면 비용 비교가 왜곡된다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "Upstage Solar Mini 4.5는 34B 전체·3B 활성 모델로 기존 별칭을 이어받는다. 표준 입력·출력 단가는 유지되고, 12월 16일 공지로 새 70% 할인 기간이 적용됐다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+          "title": "Upstage 모델 카드",
+          "description": "판 261203·별칭, 512K 문맥·128K 출력. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://www.upstage.ai/blog/en/solar-mini-4-5",
+          "title": "Upstage 새 모델 평가와 향후 할인",
+          "description": "공급자 자체 비교 범위와 12월 16일 할인 변경. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+          "title": "Upstage 정가",
+          "description": "표준 입출력·캐시 및 실제 표시의 한시 적용. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "별칭만 유지하는 연동에서는 실제 새 모델이 적용될 수 있다. 보고된 할인 단가를 장기 예산에 그대로 반영하면 비용 비교가 왜곡된다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 가격과 카드 확인이다. 기업별 계약 비용과 한글 문서 재현 성능은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "기존 별칭과 명시 버전",
+          "lead": "고정 버전 solar-mini-4-5-261203과 최신 서비스 별칭을 구분한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "기존 별칭과 명시 버전",
+              "text": "한국어 문서와 에이전트 작업을 비교할 때 호출한 버전을 확인할 수 있다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "공급자 평가의 전제",
+          "lead": "공급자는 FP8 단일 GPU 실행과 1요청 B200 처리량을 각각 보고했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공급자 평가의 전제",
+              "text": "장비가 다르고 부하가 달라질 경우 공개 지연이 곧 운영 지연은 아니다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "현재 할인과 표준가",
+          "lead": "90% 할인은 12월 15일 UTC에 끝났다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "현재 할인과 표준가",
+              "text": "70% 할인은 Upstage Console과 OpenRouter에서 1월 6일 UTC까지다. 공개한 표준가와 분리해서 비교한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Solar Mini 4.5",
+                "34B/3B · 512K 입력 문맥 및 128K 출력",
+                "공급자 모델판 비교 · 작업별 점수의 범위 별도",
+                "$0.10/$0.40/$0.01 표준 · $0.03/$0.12/$0.003 행사"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Solar Mini 4",
+                "35B/3B 이전 제공판 · 512K",
+                "기존 라우팅 및 평가 기준",
+                "정가 $0.10/$0.40/$0.01"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "MiniMax M3.1 Flash",
+                "타사 모델 · 공식 문맥 1M",
+                "같은 실행 환경의 비교 결과 미확인",
+                "별도 MiniMax API 단가"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ternary-bonsai-2-5-27b-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Ternary Bonsai 2.5 27B — 같은 5.93GB에서 달라진 코딩 성능",
+      "description": "PrismML은 전작과 같은 1.76비트·5.93GB 가중치 형식을 유지하면서 코딩 평가를 개선했다.",
+      "deck": "PrismML은 전작과 같은 1.76비트·5.93GB 가중치 형식을 유지하면서 코딩 평가를 개선했다. 16비트 원본과의 격차는 벤치마크별로 다르다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "메모리를 제한하면서 저장소 수준 코딩을 수행할 후보로 볼 수 있다. 긴 시퀀스의 처리량과 생성 시간은 같은 런타임에서 검토해야 한다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "highlights": [
+        "PrismML은 전작과 같은 1.76비트·5.93GB 가중치 형식을 유지하면서 코딩 평가를 개선했다. 16비트 원본과의 격차는 벤치마크별로 다르다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "title": "PrismML GGUF 모델 카드",
+          "description": "Qwen3.8 기반과 262K 문맥, 공개 가중치 및 자체 호스팅 조건. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "title": "PrismML 모델 비교 원표",
+          "description": "같은 제공사의 코드 실행과 처리량, 원본 및 전작의 비교. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "메모리를 제한하면서 저장소 수준 코딩을 수행할 후보로 볼 수 있다. 긴 시퀀스의 처리량과 생성 시간은 같은 런타임에서 검토해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "PrismML 자체 측정과 GGUF 카드 설정이다. 공급자별 API 단가와 독립 운영 결과는 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "같은 파일 크기의 의미",
+          "lead": "파일은 전작과 같은 크기지만, 운영 메모리는 문맥 사용량과 KV 캐시에 따라 달라진다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "같은 파일 크기의 의미",
+              "text": "프롬프트 길이와 추론 노력도 별개다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "과제별 개선 폭",
+          "lead": "전작과 비교해 DeepSWE에서 0.0%에서 27.0%로 올랐고 SWE Verified는 60.8%에서 75.6%였다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "과제별 개선 폭",
+              "text": "모든 코드 지표에서 FP16과 같은 성능을 낸 것은 아니다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "모델 권리와 자체 비용",
+          "lead": "공개 가중치에는 자체 실행 장비와 런타임이 필요하다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 권리와 자체 비용",
+              "text": "파일 가격과 서비스를 호출할 때의 사용량 요금은 직접 비교할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Bonsai 2.5 27B",
+                "1.76bit, 5.93GB · 262K",
+                "Terminal 2.1 60.1% · SWE Verified 75.6% · DeepSWE 27.0%",
+                "Apache 2.0 공개 가중치"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "Bonsai 2 27B",
+                "1.76bit, 5.93GB · 이전판",
+                "52.8% · 60.8% · 0.0%",
+                "이전 공개 형식"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "Qwen3.8 27B FP16",
+                "16bit, 53.8GB · 기반 비교군",
+                "70.8% · 80.6% · 30.1%",
+                "동일 시험의 원본 판"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inclusionai-ling-3-2-air-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Ling-3.2-air — 문서 자동화 개선과 환각 필터의 통과율",
+      "description": "inclusionAI는 전작과 같은 멀티모달 구조의 공개 가중치를 냈다.",
+      "deck": "inclusionAI는 전작과 같은 멀티모달 구조의 공개 가중치를 냈다. AutomationBench-AA는 크게 향상됐지만 Harvey LAB-AA에서 환각 조건을 포함하면 전체 기준을 통과한 비율이 낮았다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "문서 처리 자동화 점수의 개선은 확인했다. 법률·전문 문서에는 원문 인용과 오류 검토가 남는다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "highlights": [
+        "inclusionAI는 전작과 같은 멀티모달 구조의 공개 가중치를 냈다. AutomationBench-AA는 크게 향상됐지만 Harvey LAB-AA에서 환각 조건을 포함하면 전체 기준을 통과한 비율이 낮았다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.2-air/raw/main/README.md",
+          "title": "inclusionAI Ling-3.2-air 카드",
+          "description": "Ling-3.0 Flash VL의 후속 공개판과 제공 경로. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.2-air/raw/main/README.md",
+          "title": "inclusionAI 업무 평가",
+          "description": "AutomationBench-AA 및 Harvey LAB-AA v1.1의 평가 항목·환각 조건. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "문서 처리 자동화 점수의 개선은 확인했다. 법률·전문 문서에는 원문 인용과 오류 검토가 남는다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 카드의 공개 평가다. 회사 내부 이미지 경로의 비교표와 실제 전문 문서의 오류율은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "같은 구조와 새 모델",
+          "lead": "공급자는 이전 Ling-3.0과 같은 기본 멀티모달 설계를 유지했다고 밝혔다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "같은 구조와 새 모델",
+              "text": "버전이 같다는 뜻은 아니므로 모델별 카드와 평가판을 구분한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "법률 평가를 읽는 법",
+          "lead": "Harvey LAB-AA v1.1에서 평가 기준 일부를 통과한 비율이 87.7%여도, 모든 조건 동시 통과는 8.3%였다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "법률 평가를 읽는 법",
+              "text": "환각 판정까지 넣으면 0.8%로 낮아졌다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "구현과 도입 조건",
+          "lead": "공개 가중치로 자체 실행할 수 있는 조건과 상용 통합의 검증은 다르다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "구현과 도입 조건",
+              "text": "문서 자동화의 성공률만으로 판단과 사실 검증을 대신하기 어렵다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Ling-3.2-air",
+                "124B/5.5B · 텍스트·이미지·영상 입력",
+                "AutomationBench-AA 61% · 기준별 법률 87.7%",
+                "공개 가중치 · 직접 API 정가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "Ling-3.0 Flash VL",
+                "이전 동일 멀티모달 계열",
+                "AutomationBench-AA 15.7%",
+                "이전 공개 가중치"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "Qwen3.8-27B",
+                "공식 카드의 외부 대조군",
+                "일부 코드 지표의 순위가 다름",
+                "별도 API·가중치 조건"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kvae-3-0-tokenizer-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "KVAE 3.0 — 이미지·영상·스테레오 토크나이저의 복원 지표",
+      "description": "Kandinsky Lab의 KVAE는 시각·오디오 데이터를 생성 모델에 넣기 위한 잠재표현으로 바꾼다.",
+      "deck": "Kandinsky Lab의 KVAE는 시각·오디오 데이터를 생성 모델에 넣기 위한 잠재표현으로 바꾼다. 2D 3.0은 이전판보다 작으며 일부 복원 지표와 생성기 평가가 개선됐다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "토크나이저 모델 크기와 복원 유사도를 함께 조정할 수 있다. 지표 하나로 실제 영상·이미지·음원 생성 품질을 모두 설명하기는 어렵다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "Kandinsky Lab의 KVAE는 시각·오디오 데이터를 생성 모델에 넣기 위한 잠재표현으로 바꾼다. 2D 3.0은 이전판보다 작으며 일부 복원 지표와 생성기 평가가 개선됐다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/kandinskylab/KVAE-2D-3.0/raw/main/README.md",
+          "title": "Kandinsky KVAE 2D 공식 카드",
+          "description": "이미지용 85.6M과 공개 체크포인트. 이전 2D판 대비 규모 감소. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/kandinskylab/KVAE-2D-3.0/raw/main/README.md",
+          "title": "COCO·FD-CLIP 비교 원표",
+          "description": "같은 이미지 복원 비교와 별도 Kandinsky 5 생성 시험. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://huggingface.co/kandinskylab/KVAE-3D-3.0/raw/main/README.md",
+          "title": "영상용 KVAE 공식 카드",
+          "description": "영상 잠재표현과 같은 데이터의 복원 조건. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/kandinskylab/KVAE-Audio-Stereo/raw/main/README.md",
+          "title": "스테레오 KVAE 공식 카드",
+          "description": "스테레오 음원 잠재표현 및 생성기 별도 평가. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "토크나이저 모델 크기와 복원 유사도를 함께 조정할 수 있다. 지표 하나로 실제 영상·이미지·음원 생성 품질을 모두 설명하기는 어렵다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 모델 카드의 제한된 공개 시험이다. 라이선스 세부와 상용 재배포, 독립 생성 성능 전체는 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "잠재표현과 입력 종류",
+          "lead": "이미지, 영상과 스테레오 오디오에 다른 모델을 쓴다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "잠재표현과 입력 종류",
+              "text": "이미지 가중치가 작아져도 전체 이미지 생성기의 파일 크기나 처리량은 별개다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "복원 평가의 다른 기준",
+          "lead": "COCO 5,000장 시험에서 새 2D판의 PSNR과 SSIM은 전작과 FLUX.2보다 높았다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "복원 평가의 다른 기준",
+              "text": "LPIPS는 FLUX.2의 0.0167이 더 낮아 유리했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "생성 평가의 적용 범위",
+          "lead": "FD-CLIP은 토크나이저를 넣어 별도로 학습한 생성기의 출력에 대한 값이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "생성 평가의 적용 범위",
+              "text": "100K·200K 학습 단계와 이미지 해상도를 맞춰 비교해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "KVAE-2D-3.0",
+                "85.6M · 32채널",
+                "COCO PSNR 32.18dB · SSIM 0.9070 · LPIPS 0.0258",
+                "이미지 공개 토크나이저"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "KVAE-2D-2.1",
+                "218.4M · 32채널",
+                "32.15dB · 0.9057 · 0.0264",
+                "이전 비교판"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "FLUX.2 VAE",
+                "공급자 비교 모델",
+                "31.37dB · 0.8924 · 0.0167",
+                "FLUX 이미지 API 가격과 구별"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "KVAE-3D / KVAE-Audio-Stereo",
+                "영상 또는 스테레오용 별도 가중치",
+                "별도 데이터와 지표",
+                "공개 카드별 배포 조건"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gemini-helium",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Gemini Helium — Hydrogen과 같은 API 가격에서 개선된 코드 평가",
+      "description": "Google의 Gemini Helium은 1M 문맥과 Hydrogen과 같은 표준 단가를 공개했다.",
+      "deck": "Google의 Gemini Helium은 1M 문맥과 Hydrogen과 같은 표준 단가를 공개했다. Artificial Analysis v5.1에서 xhigh 55점으로 Hydrogen xhigh 50점보다 높았으나 환각률은 높아졌다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "코드와 터미널 과제에는 개선 근거가 있으나 지식 질문의 신뢰도 조건은 별도로 보아야 한다. 조직 운용에서는 기본 high와 xhigh의 비용 차이도 비교할 수 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "Google의 Gemini Helium은 1M 문맥과 Hydrogen과 같은 표준 단가를 공개했다. Artificial Analysis v5.1에서 xhigh 55점으로 Hydrogen xhigh 50점보다 높았으나 환각률은 높아졌다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "title": "Google Gemini Helium 출시",
+          "description": "Gemini API 공개, 앱·AI Studio·Antigravity 등 각 채널의 배포. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://artificialanalysis.ai/articles/gemini-helium",
+          "title": "Artificial Analysis Helium 평가",
+          "description": "외부 평가자의 xhigh·high와 이전 모델의 점수·비용 및 환각률 비교. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://aistudio.google.com/docs/pricing.md",
+          "title": "Google 출시 표준 요금",
+          "description": "Google API 표준 입력·출력, 캐시 단가와 별도 평가 작업 비용. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "코드와 터미널 과제에는 개선 근거가 있으나 지식 질문의 신뢰도 조건은 별도로 보아야 한다. 조직 운용에서는 기본 high와 xhigh의 비용 차이도 비교할 수 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 공개와 제3자 평가를 대조했다. 공통 앱의 지역별 실제 적용과 유료 호출 실험은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "같은 단가로 달라진 성능",
+          "lead": "Helium xhigh의 55점은 Hydrogen xhigh 50점보다 높다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "같은 단가로 달라진 성능",
+              "text": "Google은 앱 채널과 개발자 API의 출시 조건을 각각 안내했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "결과가 엇갈린 부분",
+          "lead": "AA의 Terminal-Bench 4.1 xhigh는 62% 대 55%지만 Omniscience 환각률은 Helium 18% 대 Hydrogen 8%였다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "결과가 엇갈린 부분",
+              "text": "낮은 추론 수준에서는 AA가 더 높은 환각률을 보고했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "토큰 단가와 과제 비용",
+          "lead": "Helium과 Hydrogen의 표준 입출력 단가는 같다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "토큰 단가와 과제 비용",
+              "text": "AA의 xhigh 과제 평균은 Helium $3.80, Hydrogen $3.61로 달랐다. 생성량과 추론 수준이 같아야 실제 비용이 같은 방향으로 움직인다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Gemini Helium",
+                "1M 문맥 · Gemini API 공개",
+                "AA v5.1 xhigh 55, high 50 · xhigh 환각률 18%",
+                "$1.50 입력, $0.075 캐시 읽기, $7.50 출력/100만"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Gemini 4 Hydrogen",
+                "1M급 문맥 · 이전판",
+                "AA v5.1 xhigh 50 · 환각률 8%",
+                "같은 표준 입력·출력 단가"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Claude Opus 5.5",
+                "최대 노력의 AA 비교판",
+                "AA v5.1 Max 55",
+                "AA 평가 작업당 $11.99 · 서비스 정가 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minimax-m4-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "MiniMax M4 — 정식 API와 높은 기본 추론 설정",
+      "description": "MiniMax M4의 2.74T 모델은 66B 활성과 100만 토큰 문맥을 명시한다.",
+      "deck": "MiniMax M4의 2.74T 모델은 66B 활성과 100만 토큰 문맥을 명시한다. 종량 API는 텍스트 입력 100만 토큰당 $0.80, 출력 $3.10으로 이전 Flash보다 높다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "단가가 낮은 기존 Flash와 비교할 때는 실제 과제당 성능과 추론 출력량을 함께 비교해야 한다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "MiniMax M4의 2.74T 모델은 66B 활성과 100만 토큰 문맥을 명시한다. 종량 API는 텍스트 입력 100만 토큰당 $0.80, 출력 $3.10으로 이전 Flash보다 높다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "title": "MiniMax 공식 저장소",
+          "description": "100만 토큰 문맥, 공식 모델 보고와 가중치 구분. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://platform.minimax.io/docs/api-reference/text-anthropic-api",
+          "title": "MiniMax API 추론 옵션",
+          "description": "low·medium·high·xhigh·max와 제공 경로를 확인. 모델별 추론 조건. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://platform.minimax.io/docs/guides/pricing-paygo",
+          "title": "MiniMax 종량 가격",
+          "description": "Standard 종량의 일반 입력, 출력, 캐시 읽기. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "단가가 낮은 기존 Flash와 비교할 때는 실제 과제당 성능과 추론 출력량을 함께 비교해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "유료 호출과 라이선스 세부의 독립 검증은 수행하지 않았다. 시험의 서로 다른 실행 도구를 하나의 코딩 점수로 합치지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "100만 문맥과 용량",
+          "lead": "모델의 전체 파라미터와 매 토큰 활성 파라미터를 구분한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "100만 문맥과 용량",
+              "text": "가중치 구현 공개와 호스팅 API에서 호출할 수 있는 조건은 각각의 공식 안내를 따른다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "추론 옵션과 출력",
+          "lead": "추론 단계는 low부터 max까지 표시된다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "추론 옵션과 출력",
+              "text": "기본 추론이 높은 모델은 생성되는 추론과 응답 토큰이 늘 수 있으므로 그 비용을 일반 출력과 함께 포함해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "종량 요금과 빠른 등급",
+          "lead": "표준 M4, M4 Highspeed와 기존 M3.1 Flash는 다른 가격표 행이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "종량 요금과 빠른 등급",
+              "text": "출력량이 많은 경우 모델당 같은 요청량에서도 비용이 크게 다르다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "MiniMax M4",
+                "2.74T/66B · 문맥 1M",
+                "기본 Max의 결과, 다른 노력과 비교 별도",
+                "$0.80 입력 / $3.10 출력 / $0.05 캐시 읽기"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "MiniMax M3.1 Flash",
+                "문맥 1M · 이전 제공 모델",
+                "정식 API 비교판",
+                "$0.15 / $0.60 / $0.015"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "MiniMax M4 Highspeed",
+                "같은 계열의 별도 서비스 등급",
+                "처리량의 별도 공급 조건",
+                "$1.60 / $6.20 / $0.10"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salesforce-koa-decisions",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Salesforce Koa Decisions — 프리뷰 평가와 정식 유료 제공의 구분",
+      "description": "Salesforce의 Koa Decisions 프리뷰는 독립 Decision Index v2.1에서 81점이었다.",
+      "deck": "Salesforce의 Koa Decisions 프리뷰는 독립 Decision Index v2.1에서 81점이었다. Gemini Decision 2보다 점수가 높았고 전체 과제 시간은 길었다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "Agentforce 안에서 분류나 자격 판단 기능을 쓰는 경우 비교할 만하다. 종합 지수 차이만으로 모든 고객·문서 처리의 속도가 개선되지는 않는다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "highlights": [
+        "Salesforce의 Koa Decisions 프리뷰는 독립 Decision Index v2.1에서 81점이었다. Gemini Decision 2보다 점수가 높았고 전체 과제 시간은 길었다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://www.salesforce.com/news/stories/koa-decisions-salesforce-decision-models/",
+          "title": "Salesforce Koa 공식 발표",
+          "description": "Agentforce용 결정 모델과 이전 분류 기능 차이. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview/",
+          "title": "Artificial Analysis 12월 Koa 공개 평가",
+          "description": "외부 지수 v2.1, 전체 시간과 논문 하위군 지연을 구분. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "Agentforce 안에서 분류나 자격 판단 기능을 쓰는 경우 비교할 만하다. 종합 지수 차이만으로 모든 고객·문서 처리의 속도가 개선되지는 않는다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "독립 평가자가 시험한 프리뷰 건이다. 정식 제공, 가격 및 국내 계정 적용은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "Agentforce의 판정 경로",
+          "lead": "생성 모델 응답과 별개로 후보 판단이나 분류를 수행하는 경로다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "Agentforce의 판정 경로",
+              "text": "평가기관이 사용한 Agentforce Labs API 프리뷰의 접근과 정식 상용 범위는 구분한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "점수와 시간의 교환",
+          "lead": "Decision Index 81점과 과제당 251ms는 동일 표의 종합값이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "점수와 시간의 교환",
+              "text": "Gemini Decision 2보다 2점 높았지만 123ms보다 느렸다. 논문 하위 과제와 작은 답변 선택의 지연은 별도로 봐야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "공개 가격의 한계",
+          "lead": "무료 사용은 제한형 프리뷰에서 확인됐다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공개 가격의 한계",
+              "text": "유료 표준 API의 과금 기준과 일반 조직에서의 사용 한도는 별도다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Koa Decisions",
+                "128K 카드 표기 · Agentforce Labs 프리뷰",
+                "81점 · 251ms/과제",
+                "평가 환경 제한 무료. 정식 가격 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "Gemini Decision 2",
+                "Google의 구조화 판별 모델",
+                "79점 · 123ms/과제",
+                "다른 서비스의 제공 방식과 단가 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "GLiDE v1.3",
+                "AA 집계 비교판",
+                "79점 · 351ms/과제",
+                "같은 프리뷰 제공 방식 확인 범위 밖"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skill-venus-embedding-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Skill-Venus Embedding — 업무 지침 검색용 소형 임베딩",
+      "description": "Skill-Venus 0.6B는 도구나 작업 지침을 검색하도록 추가학습한 모델이다.",
+      "deck": "Skill-Venus 0.6B는 도구나 작업 지침을 검색하도록 추가학습한 모델이다. 공급자 시험에서 Qwen3 0.6B보다 필요한 자료를 상위 다섯 개에 더 많이 포함했다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "기존 검색에서 필요한 지침을 놓치는 문제가 반복되는 경우 검색 모델을 비교할 수 있다. 최종 실행 정확도와 검색은 시험을 분리해야 한다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "highlights": [
+        "Skill-Venus 0.6B는 도구나 작업 지침을 검색하도록 추가학습한 모델이다. 공급자 시험에서 Qwen3 0.6B보다 필요한 자료를 상위 다섯 개에 더 많이 포함했다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B/raw/main/README.md",
+          "title": "inclusionAI Skill-Venus 공식 카드",
+          "description": "Qwen 계열의 검색용 추가학습 및 공개 접근. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B/raw/main/README.md",
+          "title": "SkillBench와 SkillRet 검색 평가",
+          "description": "두 자료셋의 Hit@5, Recall@5, nDCG@5 비교. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "기존 검색에서 필요한 지침을 놓치는 문제가 반복되는 경우 검색 모델을 비교할 수 있다. 최종 실행 정확도와 검색은 시험을 분리해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 검증 데이터의 공식 수치다. 실제 프로젝트 지침과 한국어 질의 결과, 호스팅 요금은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "검색 입력의 역할",
+          "lead": "입력 질의와 업무 지침의 이름·설명·본문을 벡터로 비교한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "검색 입력의 역할",
+              "text": "기존 기반 모델의 최대 문맥과 이번 검색 설정의 8,192토큰은 별도다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "상위 다섯 개의 지표",
+          "lead": "Recall@5는 관련 항목을 얼마나 회수했는지를 나타낸다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "상위 다섯 개의 지표",
+              "text": "업무 지침 둘 중 SkillRet의 85.04%가 높지만 Venus-S는 33.05%로, 데이터 집합을 바꿔 결과를 그대로 기대하기 어렵다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "활용 범위와 비용",
+          "lead": "가중치 자체를 공개했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "활용 범위와 비용",
+              "text": "검색 후 올바른 지침을 실제로 실행하고 결과를 검토하는 작업은 임베딩의 평가 범위 밖이다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Skill-Venus-Embedding",
+                "0.6B · 검색 설정 8,192토큰·1,024차원",
+                "Venus-S Recall@5 33.05% · SkillRet 85.04%",
+                "공개 가중치"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "Qwen3-Embedding-0.6B",
+                "범용 임베딩 기반 · 카드 입력 상한 별도",
+                "23.11% · 59.76%",
+                "공개 가중치"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "BM25",
+                "텍스트 일치 기반의 비학습 검색",
+                "29.45% · 35.96%",
+                "라이선스와 실행 환경 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nandibert-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "NandiBERT — 작은 양방향 인코더의 영어·Indic 성능",
+      "description": "FrontiersMind의 150M과 450M 인코더는 영어와 Indic 언어를 지원한다.",
+      "deck": "FrontiersMind의 150M과 450M 인코더는 영어와 Indic 언어를 지원한다. 450M은 공급자의 영어 및 Indic 평균에서 높았고, 150M의 인도계 슬롯과 QA는 일부 경쟁군보다 낮았다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "작은 모델과 더 긴 문맥을 비교할 수 있다. 평균 하나보다 배포 대상 언어·과제에 맞는 지표를 먼저 확인하는 편이 정확하다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "highlights": [
+        "FrontiersMind의 150M과 450M 인코더는 영어와 Indic 언어를 지원한다. 450M은 공급자의 영어 및 Indic 평균에서 높았고, 150M의 인도계 슬롯과 QA는 일부 경쟁군보다 낮았다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/FrontiersMind/NandiBERT-150M/raw/main/README.md",
+          "title": "FrontiersMind NandiBERT 150M 카드",
+          "description": "150급 양방향 인코더와 길이·라이선스 표기. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/FrontiersMind/NandiBERT-450M/raw/main/README.md",
+          "title": "NandiBERT 450M 카드와 평가",
+          "description": "450급 인코더, 별도로 구성한 Indic 및 영어 지표 표. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "작은 모델과 더 긴 문맥을 비교할 수 있다. 평균 하나보다 배포 대상 언어·과제에 맞는 지표를 먼저 확인하는 편이 정확하다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "크기별 모델카드의 공급자 시험이다. 별도 토큰 API 정가 및 조직 데이터의 한국어 결과는 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "양방향 인코더의 입력",
+          "lead": "문서와 문장의 표현을 얻는 양방향 모델이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "양방향 인코더의 입력",
+              "text": "기존 Nandi-Mini 계열의 일반 텍스트 생성과 입력·출력 형식이 다르다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "크기별 평가 차이",
+          "lead": "450M의 평균은 150M보다 높지만 각 모델 카드의 비교 설정이 다를 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "크기별 평가 차이",
+              "text": "150M의 Indic 슬롯 F1 54.0, QA 46.0은 150M 카드의 비교 IndicBERT보다 낮았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "공개 파일과 비용",
+          "lead": "인코더 파라미터와 전체 체크포인트에 저장된 추가 파라미터를 구분한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공개 파일과 비용",
+              "text": "긴 입력은 실제 배치 길이와 하드웨어에 따라 비용이 달라진다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "NandiBERT 150M",
+                "인코더 146M · 최대 입력 16,384",
+                "영어 평균 62.20 · Indic 평균 67.37",
+                "공개 가중치"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "NandiBERT 450M",
+                "인코더 445M · 최대 입력 32,768",
+                "영어 평균 63.34 · Indic 평균 73.23",
+                "공개 가중치"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "IndicBERT-v2",
+                "150급 카드 비교 모델",
+                "Indic 평균 66.57 · 슬롯 58.1 · QA 48.3",
+                "해당 카드의 제3자 비교"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "embeddingnandi-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "EmbeddingNandi — 언어·코드 검색과 벡터 차원 축소",
+      "description": "EmbeddingNandi는 NandiBERT 계열을 검색 임베딩용으로 추가학습한 모델이다.",
+      "deck": "EmbeddingNandi는 NandiBERT 계열을 검색 임베딩용으로 추가학습한 모델이다. 450M판은 공급자 MTEB의 세 분야 평균에서 150M보다 높았지만 영어 부문에서는 더 높은 Qwen 비교값이 있다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "Indic 언어와 코드가 중요한 검색에서 비교 후보다. 영어 검색과 제약된 색인에서는 문서 종류·차원별 근거를 각각 비교할 수 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "highlights": [
+        "EmbeddingNandi는 NandiBERT 계열을 검색 임베딩용으로 추가학습한 모델이다. 450M판은 공급자 MTEB의 세 분야 평균에서 150M보다 높았지만 영어 부문에서는 더 높은 Qwen 비교값이 있다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-150M/raw/main/README.md",
+          "title": "EmbeddingNandi 150M 카드",
+          "description": "검색용 추가학습, 입력 길이와 축소 가능한 벡터. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-450M/raw/main/README.md",
+          "title": "EmbeddingNandi 450M 평가",
+          "description": "MTEB 영어·코드·Indic 평균 및 별도 MRL 부분집합. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "Indic 언어와 코드가 중요한 검색에서 비교 후보다. 영어 검색과 제약된 색인에서는 문서 종류·차원별 근거를 각각 비교할 수 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 MTEB 비교이며 한국어 색인, 동일한 서비스 가격 및 실제 검색 지연은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "문서 임베딩의 차원",
+          "lead": "긴 입력의 표현을 단일 검색 벡터로 만든다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "문서 임베딩의 차원",
+              "text": "벡터를 줄이면 색인 저장량은 감소하지만 공개 결과에서 작은 차원은 검색 성능 일부를 잃는다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "언어와 코드의 순서",
+          "lead": "450M은 코드와 Indic 평균에서 강했고 영어 평균은 Qwen3-Embedding 0.6B의 70.09보다 낮았다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "언어와 코드의 순서",
+              "text": "전체 세 영역 평균과 차원 축소의 28개 하위 과제는 다른 집계다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "가중치와 운영",
+          "lead": "공개 체크포인트로 자체 임베딩 서비스를 구성할 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "가중치와 운영",
+              "text": "벡터 크기는 실제 인덱스 압축 및 근사 검색 운영비와 따로 보아야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "EmbeddingNandi-450M",
+                "445M · 최대 입력 32,768 · 1024차원에서 축소",
+                "영어 67.61 · 코드 78.42 · Indic 76.62 · 평균 74.22",
+                "Apache 2.0 카드 공개"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "EmbeddingNandi-150M",
+                "146M · 최대 입력 16,384 · 768차원에서 축소",
+                "65.85 · 75.80 · 74.33 · 71.99",
+                "Apache 2.0 카드 공개"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "Qwen3-Embedding 0.6B",
+                "범용 비교 모델",
+                "70.09 · 74.88 · 64.10 · 69.69",
+                "공개 가중치"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

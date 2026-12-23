@@ -1,0 +1,2265 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Amazon 12/1 발표표의 자체 측정. 공개평가판과 내부 FMR-Bench를 분리; 정확한 effort, token budget, Harness/commit은 관련절 미표기. 독립 재현 아님.",
+        "harness": "관련절정확판미표기",
+        "kind": "공식 평가",
+        "suite": "Terminal-Bench4.0",
+        "unit": "%",
+        "원문 값": "46.2",
+        "측정 주체": "Amazon FMR",
+        "평가": "pass@1",
+        "평가 점수": 46.2
+      },
+      "id": "ergo-comparison-terminal-bench4-0-amazon-ergo-1-0",
+      "model": "Amazon Ergo-1.0",
+      "provider": "Amazon발표표 비교",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Amazon 12/1 발표표의 자체 측정. 공개평가판과 내부 FMR-Bench를 분리; 정확한 effort, token budget, Harness/commit은 관련절 미표기. 독립 재현 아님.",
+        "harness": "관련절정확판미표기",
+        "kind": "공식 평가",
+        "suite": "FMR-AI-SWE",
+        "unit": "%",
+        "원문 값": "65.4",
+        "측정 주체": "Amazon FMR",
+        "평가": "pass@1",
+        "평가 점수": 65.4
+      },
+      "id": "ergo-comparison-fmr-ai-swe-amazon-ergo-1-0",
+      "model": "Amazon Ergo-1.0",
+      "provider": "Amazon발표표 비교",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Amazon 12/1 발표표의 자체 측정. 공개평가판과 내부 FMR-Bench를 분리; 정확한 effort, token budget, Harness/commit은 관련절 미표기. 독립 재현 아님.",
+        "harness": "관련절정확판미표기",
+        "kind": "공식 평가",
+        "suite": "DeepSWE",
+        "unit": "%",
+        "원문 값": "74.2",
+        "측정 주체": "Amazon FMR",
+        "평가": "pass@1",
+        "평가 점수": 74.2
+      },
+      "id": "ergo-comparison-deepswe-amazon-ergo-1-0",
+      "model": "Amazon Ergo-1.0",
+      "provider": "Amazon발표표 비교",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Amazon 12/1 발표표의 자체 측정. 공개평가판과 내부 FMR-Bench를 분리; 정확한 effort, token budget, Harness/commit은 관련절 미표기. 독립 재현 아님.",
+        "harness": "관련절정확판미표기",
+        "kind": "공식 평가",
+        "suite": "FMR-Ultra-Long-Horizon",
+        "unit": "%",
+        "원문 값": "20.5",
+        "측정 주체": "Amazon FMR",
+        "평가": "pass@1",
+        "평가 점수": 20.5
+      },
+      "id": "ergo-comparison-fmr-ultra-long-horizon-amazon-ergo-1-0",
+      "model": "Amazon Ergo-1.0",
+      "provider": "Amazon발표표 비교",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "DeepL내부2026-11;1분녹음10언어쌍/사람검증전사/공개API·앱overhead제외.상대감소율이며절대ms아님.",
+        "harness": "DeepL internal public API study",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "% relative reduction",
+        "상대 감소율(%)": 50,
+        "평가": "Aure대비중앙번역지연"
+      },
+      "id": "aure2-delay",
+      "model": "Aure v2",
+      "provider": "DeepL",
+      "source_url": "https://www.deepl.com/en/press-release/aure-v2"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "동일내부연구;영→일Gemini3.5LiveTranslate대비.한국어오류율/절대정확도아님.",
+        "harness": "DeepL internal public API study",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "% relative error reduction",
+        "상대 감소율(%)": 32,
+        "평가": "영→일번역오류"
+      },
+      "id": "aure2-errors",
+      "model": "Aure v2",
+      "provider": "DeepL",
+      "source_url": "https://www.deepl.com/en/press-release/aure-v2"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API모델ID": "미확인",
+        "condition": "11월26일출시;6언어지원경로자동활성화.발화언어명시선택·자동감지미지원별도조건.",
+        "kind": "사양",
+        "suite": "신규모델원문2026-11-26",
+        "가중치": "미확인",
+        "입출력": "speech-to-speech",
+        "정가": "미확인",
+        "제공": "Voice회의/대면/API",
+        "지원언어": "en,de,fr,es,ja,ko"
+      },
+      "id": "aure2-spec",
+      "model": "Aure v2",
+      "provider": "DeepL",
+      "source_url": "https://www.deepl.com/en/press-release/aure-v2"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자표의반대결과;harrier270M75.35보다낮음.전체suite평균우위와구분.",
+        "harness": "150M혼합출처조건;높을수록좋음",
+        "kind": "공식 평가",
+        "suite": "MTEB2.26.19 full suites",
+        "unit": "원문 점수",
+        "원문 값": "53.95",
+        "측정 주체": "FrontiersMind",
+        "평가": "150-indic-sts",
+        "평가 점수": 53.95
+      },
+      "id": "embeddingnandi150-indic-sts",
+      "model": "EmbeddingNandi-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Nandi150 float32/16384;비교군기존공개MTEB값+일부Indic재측정.450M전원재평가와구분.영어41/Code12/Indic20과제.평균은3suite동일비중,73과제동일비중아님.높을수록좋음;독립재현아님.",
+        "harness": "MTEB library2.26.19;source종류·정밀도·각길이조건유지",
+        "kind": "공식 평가",
+        "suite": "MTEB2.26.19 full suites",
+        "unit": "원문 점수",
+        "원문 값": "74.33",
+        "측정 주체": "FrontiersMind",
+        "평가": "MTEB(Indic,v1)",
+        "평가 점수": 74.33
+      },
+      "id": "embeddingnandi150-indic",
+      "model": "EmbeddingNandi-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Nandi150 float32/16384;비교군기존공개MTEB값+일부Indic재측정.450M전원재평가와구분.영어41/Code12/Indic20과제.평균은3suite동일비중,73과제동일비중아님.높을수록좋음;독립재현아님.",
+        "harness": "MTEB library2.26.19;source종류·정밀도·각길이조건유지",
+        "kind": "공식 평가",
+        "suite": "MTEB2.26.19 full suites",
+        "unit": "원문 점수",
+        "원문 값": "75.8",
+        "측정 주체": "FrontiersMind",
+        "평가": "MTEB(Code,v1)",
+        "평가 점수": 75.8
+      },
+      "id": "embeddingnandi150-code",
+      "model": "EmbeddingNandi-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Nandi150 float32/16384;비교군기존공개MTEB값+일부Indic재측정.450M전원재평가와구분.영어41/Code12/Indic20과제.평균은3suite동일비중,73과제동일비중아님.높을수록좋음;독립재현아님.",
+        "harness": "MTEB library2.26.19;source종류·정밀도·각길이조건유지",
+        "kind": "공식 평가",
+        "suite": "MTEB2.26.19 full suites",
+        "unit": "원문 점수",
+        "원문 값": "71.99",
+        "측정 주체": "FrontiersMind",
+        "평가": "세suite동일비중평균",
+        "평가 점수": 71.99
+      },
+      "id": "embeddingnandi150-three-suite-mean",
+      "model": "EmbeddingNandi-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자표의반대결과;UltraBERT57.20보다낮음.전체suite평균우위와구분.",
+        "harness": "150M혼합출처조건;높을수록좋음",
+        "kind": "공식 평가",
+        "suite": "MTEB2.26.19 full suites",
+        "unit": "원문 점수",
+        "원문 값": "49.75",
+        "측정 주체": "FrontiersMind",
+        "평가": "150-english-retrieval",
+        "평가 점수": 49.75
+      },
+      "id": "embeddingnandi150-english-retrieval",
+      "model": "EmbeddingNandi-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Nandi150 float32/16384;비교군기존공개MTEB값+일부Indic재측정.450M전원재평가와구분.영어41/Code12/Indic20과제.평균은3suite동일비중,73과제동일비중아님.높을수록좋음;독립재현아님.",
+        "harness": "MTEB library2.26.19;source종류·정밀도·각길이조건유지",
+        "kind": "공식 평가",
+        "suite": "MTEB2.26.19 full suites",
+        "unit": "원문 점수",
+        "원문 값": "65.85",
+        "측정 주체": "FrontiersMind",
+        "평가": "MTEB(eng,v2)",
+        "평가 점수": 65.85
+      },
+      "id": "embeddingnandi150-eng",
+      "model": "EmbeddingNandi-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자가모든비교모델을자체재측정.각공식MTEB loader/최대길이;Nandi450 float32(Touche2020 bf16).영어41/Code12/Indic20과제.평균은3suite동일비중,73과제동일비중아님.높을수록좋음;독립재현아님.",
+        "harness": "MTEB library2.26.19;source종류·정밀도·각길이조건유지",
+        "kind": "공식 평가",
+        "suite": "MTEB2.26.19 full suites",
+        "unit": "원문 점수",
+        "원문 값": "67.61",
+        "측정 주체": "FrontiersMind",
+        "평가": "MTEB(eng,v2)",
+        "평가 점수": 67.61
+      },
+      "id": "embeddingnandi450-eng",
+      "model": "EmbeddingNandi-450M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-450M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자가모든비교모델을자체재측정.각공식MTEB loader/최대길이;Nandi450 float32(Touche2020 bf16).영어41/Code12/Indic20과제.평균은3suite동일비중,73과제동일비중아님.높을수록좋음;독립재현아님.",
+        "harness": "MTEB library2.26.19;source종류·정밀도·각길이조건유지",
+        "kind": "공식 평가",
+        "suite": "MTEB2.26.19 full suites",
+        "unit": "원문 점수",
+        "원문 값": "78.42",
+        "측정 주체": "FrontiersMind",
+        "평가": "MTEB(Code,v1)",
+        "평가 점수": 78.42
+      },
+      "id": "embeddingnandi450-code",
+      "model": "EmbeddingNandi-450M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-450M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자가모든비교모델을자체재측정.각공식MTEB loader/최대길이;Nandi450 float32(Touche2020 bf16).영어41/Code12/Indic20과제.평균은3suite동일비중,73과제동일비중아님.높을수록좋음;독립재현아님.",
+        "harness": "MTEB library2.26.19;source종류·정밀도·각길이조건유지",
+        "kind": "공식 평가",
+        "suite": "MTEB2.26.19 full suites",
+        "unit": "원문 점수",
+        "원문 값": "74.22",
+        "측정 주체": "FrontiersMind",
+        "평가": "세suite동일비중평균",
+        "평가 점수": 74.22
+      },
+      "id": "embeddingnandi450-three-suite-mean",
+      "model": "EmbeddingNandi-450M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-450M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자가모든비교모델을자체재측정.각공식MTEB loader/최대길이;Nandi450 float32(Touche2020 bf16).영어41/Code12/Indic20과제.평균은3suite동일비중,73과제동일비중아님.높을수록좋음;독립재현아님.",
+        "harness": "MTEB library2.26.19;source종류·정밀도·각길이조건유지",
+        "kind": "공식 평가",
+        "suite": "MTEB2.26.19 full suites",
+        "unit": "원문 점수",
+        "원문 값": "76.62",
+        "측정 주체": "FrontiersMind",
+        "평가": "MTEB(Indic,v1)",
+        "평가 점수": 76.62
+      },
+      "id": "embeddingnandi450-indic",
+      "model": "EmbeddingNandi-450M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-450M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/출력 이미지1장;참조·프롬프트 문서한도 내 포함;생성/편집 같음. 1K≈1MP,2K≈4MP,4K≈16MP. 할인12월17일까지/정확시간대미공개. 세금/실청구 미확인.",
+        "kind": "공식 API 요금",
+        "suite": "BFL FLUX3.1 1K 정가",
+        "가격 유형": "정가",
+        "출력 USD / 이미지": 0.015,
+        "해상도": "1K"
+      },
+      "id": "flux31-fast-1k-standard",
+      "model": "FLUX 3.1 Image fast",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/출력 1장. 12월 31일까지 25% 할인, 종료 시간대는 공개표 미기재. 이전 12월 17일까지의 행사가는 0.055였다.",
+        "kind": "공식 API 요금",
+        "suite": "BFL FLUX3.1 4K 한시 할인",
+        "가격 유형": "한시 할인",
+        "출력 USD / 이미지": 0.0825,
+        "해상도": "4K"
+      },
+      "id": "flux31-fast-4k-promotion",
+      "model": "FLUX 3.1 Image fast",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/출력 1장. 12월 31일까지 25% 할인, 종료 시간대는 공개표 미기재. 이전 12월 17일까지의 행사가는 0.02였다.",
+        "kind": "공식 API 요금",
+        "suite": "BFL FLUX3.1 2K 한시 할인",
+        "가격 유형": "한시 할인",
+        "출력 USD / 이미지": 0.03,
+        "해상도": "2K"
+      },
+      "id": "flux31-fast-2k-promotion",
+      "model": "FLUX 3.1 Image fast",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/출력 1장. 12월 31일까지 25% 할인, 종료 시간대는 공개표 미기재. 이전 12월 17일까지의 행사가는 0.0075였다.",
+        "kind": "공식 API 요금",
+        "suite": "BFL FLUX3.1 1K 한시 할인",
+        "가격 유형": "한시 할인",
+        "출력 USD / 이미지": 0.01125,
+        "해상도": "1K"
+      },
+      "id": "flux31-fast-1k-promotion",
+      "model": "FLUX 3.1 Image fast",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/출력 이미지1장;참조·프롬프트 문서한도 내 포함;생성/편집 같음. 1K≈1MP,2K≈4MP,4K≈16MP. 할인12월17일까지/정확시간대미공개. 세금/실청구 미확인.",
+        "kind": "공식 API 요금",
+        "suite": "BFL FLUX3.1 4K 정가",
+        "가격 유형": "정가",
+        "출력 USD / 이미지": 0.11,
+        "해상도": "4K"
+      },
+      "id": "flux31-fast-4k-standard",
+      "model": "FLUX 3.1 Image fast",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/출력 이미지1장;참조·프롬프트 문서한도 내 포함;생성/편집 같음. 1K≈1MP,2K≈4MP,4K≈16MP. 할인12월17일까지/정확시간대미공개. 세금/실청구 미확인.",
+        "kind": "공식 API 요금",
+        "suite": "BFL FLUX3.1 2K 정가",
+        "가격 유형": "정가",
+        "출력 USD / 이미지": 0.04,
+        "해상도": "2K"
+      },
+      "id": "flux31-fast-2k-standard",
+      "model": "FLUX 3.1 Image fast",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/출력 1장. 12월 31일까지 25% 할인, 종료 시간대는 공개표 미기재. 이전 12월 17일까지의 행사가는 0.015였다.",
+        "kind": "공식 API 요금",
+        "suite": "BFL FLUX3.1 1K 한시 할인",
+        "가격 유형": "한시 할인",
+        "출력 USD / 이미지": 0.0225,
+        "해상도": "1K"
+      },
+      "id": "flux31-quality-1k-promotion",
+      "model": "FLUX 3.1 Image quality",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/출력 이미지1장;참조·프롬프트 문서한도 내 포함;생성/편집 같음. 1K≈1MP,2K≈4MP,4K≈16MP. 할인12월17일까지/정확시간대미공개. 세금/실청구 미확인.",
+        "kind": "공식 API 요금",
+        "suite": "BFL FLUX3.1 4K 정가",
+        "가격 유형": "정가",
+        "출력 USD / 이미지": 0.28,
+        "해상도": "4K"
+      },
+      "id": "flux31-quality-4k-standard",
+      "model": "FLUX 3.1 Image quality",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/출력 이미지1장;참조·프롬프트 문서한도 내 포함;생성/편집 같음. 1K≈1MP,2K≈4MP,4K≈16MP. 할인12월17일까지/정확시간대미공개. 세금/실청구 미확인.",
+        "kind": "공식 API 요금",
+        "suite": "BFL FLUX3.1 2K 정가",
+        "가격 유형": "정가",
+        "출력 USD / 이미지": 0.06,
+        "해상도": "2K"
+      },
+      "id": "flux31-quality-2k-standard",
+      "model": "FLUX 3.1 Image quality",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/출력 1장. 12월 31일까지 25% 할인, 종료 시간대는 공개표 미기재. 이전 12월 17일까지의 행사가는 0.03였다.",
+        "kind": "공식 API 요금",
+        "suite": "BFL FLUX3.1 2K 한시 할인",
+        "가격 유형": "한시 할인",
+        "출력 USD / 이미지": 0.045,
+        "해상도": "2K"
+      },
+      "id": "flux31-quality-2k-promotion",
+      "model": "FLUX 3.1 Image quality",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/출력 1장. 12월 31일까지 25% 할인, 종료 시간대는 공개표 미기재. 이전 12월 17일까지의 행사가는 0.14였다.",
+        "kind": "공식 API 요금",
+        "suite": "BFL FLUX3.1 4K 한시 할인",
+        "가격 유형": "한시 할인",
+        "출력 USD / 이미지": 0.21,
+        "해상도": "4K"
+      },
+      "id": "flux31-quality-4k-promotion",
+      "model": "FLUX 3.1 Image quality",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/출력 이미지1장;참조·프롬프트 문서한도 내 포함;생성/편집 같음. 1K≈1MP,2K≈4MP,4K≈16MP. 할인12월17일까지/정확시간대미공개. 세금/실청구 미확인.",
+        "kind": "공식 API 요금",
+        "suite": "BFL FLUX3.1 1K 정가",
+        "가격 유형": "정가",
+        "출력 USD / 이미지": 0.03,
+        "해상도": "1K"
+      },
+      "id": "flux31-quality-1k-standard",
+      "model": "FLUX 3.1 Image quality",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Amazon 12/1 발표표의 자체 측정. 공개평가판과 내부 FMR-Bench를 분리; 정확한 effort, token budget, Harness/commit은 관련절 미표기. 독립 재현 아님.",
+        "harness": "관련절정확판미표기",
+        "kind": "공식 평가",
+        "suite": "FMR-AI-SWE",
+        "unit": "%",
+        "원문 값": "80.8",
+        "측정 주체": "Amazon FMR",
+        "평가": "pass@1",
+        "평가 점수": 80.8
+      },
+      "id": "ergo-comparison-fmr-ai-swe-gpt-6-astra",
+      "model": "GPT-6 Astra",
+      "provider": "Amazon발표표 비교",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Amazon 12/1 발표표의 자체 측정. 공개평가판과 내부 FMR-Bench를 분리; 정확한 effort, token budget, Harness/commit은 관련절 미표기. 독립 재현 아님.",
+        "harness": "관련절정확판미표기",
+        "kind": "공식 평가",
+        "suite": "FMR-Ultra-Long-Horizon",
+        "unit": "%",
+        "원문 값": "44.9",
+        "측정 주체": "Amazon FMR",
+        "평가": "pass@1",
+        "평가 점수": 44.9
+      },
+      "id": "ergo-comparison-fmr-ultra-long-horizon-gpt-6-astra",
+      "model": "GPT-6 Astra",
+      "provider": "Amazon발표표 비교",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Amazon 12/1 발표표의 자체 측정. 공개평가판과 내부 FMR-Bench를 분리; 정확한 effort, token budget, Harness/commit은 관련절 미표기. 독립 재현 아님.",
+        "harness": "관련절정확판미표기",
+        "kind": "공식 평가",
+        "suite": "Terminal-Bench4.0",
+        "unit": "%",
+        "원문 값": "58.3",
+        "측정 주체": "Amazon FMR",
+        "평가": "pass@1",
+        "평가 점수": 58.3
+      },
+      "id": "ergo-comparison-terminal-bench4-0-gpt-6-astra",
+      "model": "GPT-6 Astra",
+      "provider": "Amazon발표표 비교",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Amazon 12/1 발표표의 자체 측정. 공개평가판과 내부 FMR-Bench를 분리; 정확한 effort, token budget, Harness/commit은 관련절 미표기. 독립 재현 아님.",
+        "harness": "관련절정확판미표기",
+        "kind": "공식 평가",
+        "suite": "DeepSWE",
+        "unit": "%",
+        "원문 값": "71.2",
+        "측정 주체": "Amazon FMR",
+        "평가": "pass@1",
+        "평가 점수": 71.2
+      },
+      "id": "ergo-comparison-deepswe-gpt-6-astra",
+      "model": "GPT-6 Astra",
+      "provider": "Amazon발표표 비교",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "AppWorld": 82.8,
+        "BFCLv3(native)": 71.8,
+        "BFCLv4": 67.7,
+        "DeepSWE1.1": 22.6,
+        "SWE-bench Verified": 75.4,
+        "Terminal-Bench2.1": 59.6,
+        "condition": "공급자vLLM/H100·GGUF→BF16공통경로;thinking/xhigh·T1 top_p.95 top_k20;pass@1/복수실행시평균;AppendixA별과제·harness.9월τ2/τ3/BFCL조건과다름.평균은과제비율아닌벤치평균.",
+        "effort": "xhigh",
+        "harness": "Terminus-2 / mini-SWE-agent / ReAct / BFCL native; benchmark-specific",
+        "kind": "공식 평가",
+        "suite": "PrismML Bonsai 2.5 coding and tool comparison 2026-11",
+        "unit": "%",
+        "τ²-Bench": 78.8,
+        "τ³-Bench": 69.6,
+        "도구5종 산술평균": 74.1,
+        "코딩3종 산술평균": 52.5
+      },
+      "id": "bonsai25-comparison-2",
+      "model": "GSQ-RCO IQ2_S",
+      "provider": "ISTA-DASLab / Qwen base",
+      "source_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "AppWorld": 46.5,
+        "BFCLv3(native)": 70.2,
+        "BFCLv4": 64.2,
+        "DeepSWE1.1": 17.7,
+        "SWE-bench Verified": 74.4,
+        "Terminal-Bench2.1": 53.4,
+        "condition": "공급자vLLM/H100·GGUF→BF16공통경로;thinking/xhigh·T1 top_p.95 top_k20;pass@1/복수실행시평균;AppendixA별과제·harness.9월τ2/τ3/BFCL조건과다름.평균은과제비율아닌벤치평균.",
+        "effort": "xhigh",
+        "harness": "Terminus-2 / mini-SWE-agent / ReAct / BFCL native; benchmark-specific",
+        "kind": "공식 평가",
+        "suite": "PrismML Bonsai 2.5 coding and tool comparison 2026-11",
+        "unit": "%",
+        "τ²-Bench": 79.5,
+        "τ³-Bench": 67.5,
+        "도구5종 산술평균": 65.6,
+        "코딩3종 산술평균": 48.5
+      },
+      "id": "bonsai25-comparison-3",
+      "model": "GSQ-RCO IQ2_XS",
+      "provider": "ISTA-DASLab / Qwen base",
+      "source_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "AppWorld": 86.1,
+        "BFCLv3(native)": 71.6,
+        "BFCLv4": 70.6,
+        "DeepSWE1.1": 27.0,
+        "SWE-bench Verified": 73.2,
+        "Terminal-Bench2.1": 66.3,
+        "condition": "공급자vLLM/H100·GGUF→BF16공통경로;thinking/xhigh·T1 top_p.95 top_k20;pass@1/복수실행시평균;AppendixA별과제·harness.9월τ2/τ3/BFCL조건과다름.평균은과제비율아닌벤치평균.",
+        "effort": "xhigh",
+        "harness": "Terminus-2 / mini-SWE-agent / ReAct / BFCL native; benchmark-specific",
+        "kind": "공식 평가",
+        "suite": "PrismML Bonsai 2.5 coding and tool comparison 2026-11",
+        "unit": "%",
+        "τ²-Bench": 77.7,
+        "τ³-Bench": 70.7,
+        "도구5종 산술평균": 75.3,
+        "코딩3종 산술평균": 55.5
+      },
+      "id": "bonsai25-comparison-1",
+      "model": "GSQ-RCO IQ3_XXS",
+      "provider": "ISTA-DASLab / Qwen base",
+      "source_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "cached_input": 0.0375,
+        "condition": "배치 전용 USD/100만 토큰. 유료 Flex도 현재 같은 숫자로 표기되나 제공 조건은 별도.",
+        "currency": "USD",
+        "input": 0.75,
+        "kind": "요금",
+        "output": 3.75,
+        "provider_price_unit": "USD / 1M tokens",
+        "suite": "Gemini API Paid Batch",
+        "unit": "USD / 1M tokens",
+        "references": [
+          "https://aistudio.google.com/docs/pricing#gemini-helium"
+        ]
+      },
+      "id": "gemini-helium-batch",
+      "model": "Gemini Helium",
+      "provider": "Google",
+      "source_url": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "cached_input": 0.075,
+        "condition": "100만 토큰당 USD. 암묵적 캐시 적중만 적용하고 출력에는 추론 토큰을 포함한다. 검색 도구 등 별도.",
+        "currency": "USD",
+        "input": 1.5,
+        "kind": "요금",
+        "output": 7.5,
+        "provider_price_unit": "USD / 1M tokens",
+        "suite": "Gemini API Paid Standard",
+        "unit": "USD / 1M tokens",
+        "references": [
+          "https://aistudio.google.com/docs/pricing#gemini-helium"
+        ]
+      },
+      "id": "gemini-helium-standard",
+      "model": "Gemini Helium",
+      "provider": "Google",
+      "source_url": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "SubQ자체평가다.JevBench는약96%가373토큰의짧은입력,합성보정은8가족385문제와95%bootstrap이다.Jev대비KL차이는유의하지않고최적선택은87%대경쟁90~91%다.Enterprise16은별도모집단이다.",
+        "kind": "공식 비교 평가",
+        "suite": "Enterprise16 HF DecisionIndex0.3",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "skill above chance",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 65.3
+      },
+      "id": "snap13-eval-3-3",
+      "model": "Jev 1.14",
+      "provider": "TypeSafe",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "SubQ자체평가다.JevBench는약96%가373토큰의짧은입력,합성보정은8가족385문제와95%bootstrap이다.Jev대비KL차이는유의하지않고최적선택은87%대경쟁90~91%다.Enterprise16은별도모집단이다.",
+        "kind": "공식 비교 평가",
+        "suite": "JevBench",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "score",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 87.88
+      },
+      "id": "snap13-eval-0-3",
+      "model": "Jev 1.14",
+      "provider": "TypeSafe",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "SubQ자체평가다.JevBench는약96%가373토큰의짧은입력,합성보정은8가족385문제와95%bootstrap이다.Jev대비KL차이는유의하지않고최적선택은87%대경쟁90~91%다.Enterprise16은별도모집단이다.",
+        "kind": "공식 비교 평가",
+        "suite": "synthetic385 second-rank probability error",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "absolute probability error",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 0.101
+      },
+      "id": "snap13-eval-2-2",
+      "model": "Jev 1.14",
+      "provider": "TypeSafe",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "SubQ자체평가다.JevBench는약96%가373토큰의짧은입력,합성보정은8가족385문제와95%bootstrap이다.Jev대비KL차이는유의하지않고최적선택은87%대경쟁90~91%다.Enterprise16은별도모집단이다.",
+        "kind": "공식 비교 평가",
+        "suite": "synthetic385 posterior KL",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "KL divergence",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 0.081
+      },
+      "id": "snap13-eval-1-2",
+      "model": "Jev 1.14",
+      "provider": "TypeSafe",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "5000장, 원본크기, 각 축32배수 중심자름, posterior mean, bf16; 낮을수록 좋음; FLUX2의0.0167보다 나쁨",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "COCO val2017 reconstruction",
+        "unit": "distance",
+        "원문 값": "0.0258",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "LPIPS AlexNet",
+        "평가 점수": 0.0258
+      },
+      "id": "kvae3-image-coco-lpips",
+      "model": "KVAE-2D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-2D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "각 VAE에서 따로 학습, 각64GPU, 영어3000prompt,256²,50steps,guidance5,shift5; VAE 단독 아님; 낮을수록 좋음; FLUX2의13.63보다 조금 나쁨",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "Kandinsky5 2B DiT generation",
+        "unit": "distance",
+        "원문 값": "13.66",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "FD-CLIP 100K steps",
+        "평가 점수": 13.66
+      },
+      "id": "kvae3-image-fdclip-100k",
+      "model": "KVAE-2D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-2D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "5000장, 원본크기, 각 축32배수 중심자름, posterior mean, bf16; 높을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "COCO val2017 reconstruction",
+        "unit": "score",
+        "원문 값": "0.9070",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "SSIM",
+        "평가 점수": 0.907
+      },
+      "id": "kvae3-image-coco-ssim",
+      "model": "KVAE-2D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-2D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "각 VAE에서 따로 학습, 각64GPU, 영어3000prompt,256²,50steps,guidance5,shift5; VAE 단독 아님; 낮을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "Kandinsky5 2B DiT generation",
+        "unit": "distance",
+        "원문 값": "12.72",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "FD-CLIP 200K steps",
+        "평가 점수": 12.72
+      },
+      "id": "kvae3-image-fdclip-200k",
+      "model": "KVAE-2D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-2D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "5000장, 원본크기, 각 축32배수 중심자름, posterior mean, bf16; 높을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "COCO val2017 reconstruction",
+        "unit": "dB",
+        "원문 값": "32.18",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "PSNR",
+        "평가 점수": 32.18
+      },
+      "id": "kvae3-image-coco-psnr",
+      "model": "KVAE-2D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-2D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "2026-11-29 확인. 발표/설명은 KVAE11/27, ModernELECTRA11/26, NandiBERT11/24. 저장소 생성/업로드와 실제 공개 전환 시각은 구별.",
+        "kind": "사양",
+        "parameters_b": 0.0856,
+        "suite": "공식 현재 카드",
+        "공간 압축": "8×8",
+        "입력/출력": "RGB 이미지/연속 잠재표현과 복원 이미지",
+        "잠재 채널": 32
+      },
+      "id": "kvae3-image-spec",
+      "model": "KVAE-2D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-2D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자 복원 실험; 생성 선호도/잠재 패치 실험과 구별; 높을수록 좋음; FLUX3-Action32.79보다 낮음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "MCL-JCV 720p reconstruction",
+        "unit": "dB",
+        "원문 값": "32.26",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "PSNR",
+        "평가 점수": 32.26
+      },
+      "id": "kvae3-video-mcl-psnr",
+      "model": "KVAE-3D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-3D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자 복원 실험; 생성 선호도/잠재 패치 실험과 구별; 낮을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "MCL-JCV 720p reconstruction",
+        "unit": "distance",
+        "원문 값": "0.161",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "LPIPS",
+        "평가 점수": 0.161
+      },
+      "id": "kvae3-video-mcl-lpips",
+      "model": "KVAE-3D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-3D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자 복원 실험; 생성 선호도/잠재 패치 실험과 구별; 높을수록 좋음; FLUX와 동률",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "MCL-JCV 720p reconstruction",
+        "unit": "score",
+        "원문 값": "0.878",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "SSIM",
+        "평가 점수": 0.878
+      },
+      "id": "kvae3-video-mcl-ssim",
+      "model": "KVAE-3D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-3D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Amazon 12/1 발표표의 자체 측정. 공개평가판과 내부 FMR-Bench를 분리; 정확한 effort, token budget, Harness/commit은 관련절 미표기. 독립 재현 아님.",
+        "harness": "관련절정확판미표기",
+        "kind": "공식 평가",
+        "suite": "FMR-AI-SWE",
+        "unit": "%",
+        "원문 값": "58.6",
+        "측정 주체": "Amazon FMR",
+        "평가": "pass@1",
+        "평가 점수": 58.6
+      },
+      "id": "ergo-comparison-fmr-ai-swe-kimi-k3-1-pro",
+      "model": "Kimi K3.1 Pro",
+      "provider": "Amazon발표표 비교",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Amazon 12/1 발표표의 자체 측정. 공개평가판과 내부 FMR-Bench를 분리; 정확한 effort, token budget, Harness/commit은 관련절 미표기. 독립 재현 아님.",
+        "harness": "관련절정확판미표기",
+        "kind": "공식 평가",
+        "suite": "DeepSWE",
+        "unit": "%",
+        "원문 값": "77.9",
+        "측정 주체": "Amazon FMR",
+        "평가": "pass@1",
+        "평가 점수": 77.9
+      },
+      "id": "ergo-comparison-deepswe-kimi-k3-1-pro",
+      "model": "Kimi K3.1 Pro",
+      "provider": "Amazon발표표 비교",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Amazon 12/1 발표표의 자체 측정. 공개평가판과 내부 FMR-Bench를 분리; 정확한 effort, token budget, Harness/commit은 관련절 미표기. 독립 재현 아님.",
+        "harness": "관련절정확판미표기",
+        "kind": "공식 평가",
+        "suite": "FMR-Ultra-Long-Horizon",
+        "unit": "%",
+        "원문 값": "13.1",
+        "측정 주체": "Amazon FMR",
+        "평가": "pass@1",
+        "평가 점수": 13.1
+      },
+      "id": "ergo-comparison-fmr-ultra-long-horizon-kimi-k3-1-pro",
+      "model": "Kimi K3.1 Pro",
+      "provider": "Amazon발표표 비교",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Amazon 12/1 발표표의 자체 측정. 공개평가판과 내부 FMR-Bench를 분리; 정확한 effort, token budget, Harness/commit은 관련절 미표기. 독립 재현 아님.",
+        "harness": "관련절정확판미표기",
+        "kind": "공식 평가",
+        "suite": "Terminal-Bench4.0",
+        "unit": "%",
+        "원문 값": "63.3",
+        "측정 주체": "Amazon FMR",
+        "평가": "pass@1",
+        "평가 점수": 63.3
+      },
+      "id": "ergo-comparison-terminal-bench4-0-kimi-k3-1-pro",
+      "model": "Kimi K3.1 Pro",
+      "provider": "Amazon발표표 비교",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "AA-Omniscience-Decision v1.1": 69,
+        "AA-Paperclip": 87,
+        "Decision Index": 81,
+        "EvalSafe-O*NET-AA": 94,
+        "condition": "Agentforce Labs 측정. 초·밀리초 단위가 다른 전체 기준과 논문 하위군을 분리했다.",
+        "kind": "공식 평가",
+        "suite": "Artificial Analysis Decision Index v2.1",
+        "논문 하위군 중앙값 초": 12.7,
+        "전체 과제 시간 ms": 251
+      },
+      "id": "salesforce-koa-decisions-decision",
+      "model": "Koa Decisions (Preview)",
+      "provider": "Salesforce",
+      "source_url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "시험한 제공 경로 기준. 일반 조직의 제공 또는 정식 운영 범위와 별도.",
+        "kind": "사양",
+        "suite": "Artificial Analysis Agentforce Labs API 프리뷰",
+        "문맥 표기": "128K 토큰",
+        "제공": "Agentforce Labs API 프리뷰",
+        "최초 공식 공개일": "2026-11-06",
+        "평가 발표일": "2026-12-17"
+      },
+      "id": "salesforce-koa-decisions-spec",
+      "model": "Koa Decisions (Preview)",
+      "provider": "Salesforce",
+      "source_url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "평가기관이 확인한 제한형 프리뷰. 단위·일반 판매 기본값을 0으로 확정하지 않았다.",
+        "kind": "요금",
+        "suite": "Agentforce Labs 프리뷰 평가 조건",
+        "평가 이용 조건": "제한이 있는 무료 프리뷰",
+        "표준 유료 요금": "미확인"
+      },
+      "id": "salesforce-koa-decisions-price",
+      "model": "Koa Decisions (Preview)",
+      "provider": "Salesforce",
+      "source_url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자표;모든행의정확한snapshot/추론예산/Harness/표본수미확인.권장sampling을평가설정으로승계안함.",
+        "harness": "원문관련절미공시",
+        "kind": "공식 평가",
+        "suite": "공식11월23일카드/원표",
+        "unit": "%",
+        "원문 값": "8.3",
+        "측정 주체": "inclusionAI 공개표/카드",
+        "평가": "Harvey LAB-AA v1.1 all-pass before material hallucination check",
+        "평가 점수": 8.3
+      },
+      "id": "ling32-eval-7",
+      "model": "Ling-3.2-air",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-air/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자표;모든행의정확한snapshot/추론예산/Harness/표본수미확인.권장sampling을평가설정으로승계안함.",
+        "harness": "원문관련절미공시",
+        "kind": "공식 평가",
+        "suite": "공식11월23일카드/원표",
+        "unit": "%",
+        "원문 값": "61",
+        "측정 주체": "inclusionAI 공개표/카드",
+        "평가": "AutomationBench-AA",
+        "평가 점수": 61
+      },
+      "id": "ling32-eval-0",
+      "model": "Ling-3.2-air",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-air/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자표;모든행의정확한snapshot/추론예산/Harness/표본수미확인.권장sampling을평가설정으로승계안함.",
+        "harness": "원문관련절미공시",
+        "kind": "공식 평가",
+        "suite": "공식11월23일카드/원표",
+        "unit": "%",
+        "원문 값": "87.7",
+        "측정 주체": "inclusionAI 공개표/카드",
+        "평가": "Harvey LAB-AA v1.1 criterion pass",
+        "평가 점수": 87.7
+      },
+      "id": "ling32-eval-6",
+      "model": "Ling-3.2-air",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-air/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자표;모든행의정확한snapshot/추론예산/Harness/표본수미확인.권장sampling을평가설정으로승계안함.",
+        "harness": "원문관련절미공시",
+        "kind": "공식 평가",
+        "suite": "공식11월23일카드/원표",
+        "unit": "%",
+        "원문 값": "0.8",
+        "측정 주체": "inclusionAI 공개표/카드",
+        "평가": "Harvey LAB-AA v1.1 all-pass after material hallucination check",
+        "평가 점수": 0.8
+      },
+      "id": "ling32-eval-8",
+      "model": "Ling-3.2-air",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-air/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/1M tokens; M Plan구독/레거시Priority아님. cache값은읽기,생성비용미확인.",
+        "kind": "공식 요금",
+        "suite": "Standard pay-as-you-go",
+        "입력 USD / 100만 토큰": 0.8,
+        "출력 USD / 100만 토큰": 3.1,
+        "캐시 읽기 USD / 100만 토큰": 0.05
+      },
+      "id": "minimax-m4-price",
+      "model": "MiniMax M4",
+      "provider": "MiniMax",
+      "source_url": "https://platform.minimax.io/docs/guides/pricing-paygo"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "temperature1/top_p.95고정,thinking토큰max_tokens포함; 모든SDK파라미터의동일동작아님.",
+        "kind": "제공 조건",
+        "suite": "Anthropic-compatible API reasoning",
+        "기본": "max",
+        "비활성": "disabled/none오류",
+        "추론 깊이": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "id": "minimax-m4-thinking",
+      "model": "MiniMax M4",
+      "provider": "MiniMax",
+      "source_url": "https://platform.minimax.io/docs/api-reference/text-anthropic-api"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자3seed평균, 분류/검색 복합평균; 전체문서 성공률이나 EdgeCoder GLUE와 동일 프로토콜 아님; 높을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "English ten-category table",
+        "unit": "원문 점수",
+        "원문 값": "71.1",
+        "측정 주체": "FrontiersMind",
+        "평가": "LongEmbed",
+        "평가 점수": 71.1
+      },
+      "id": "nandibert150-english-longembed",
+      "model": "NandiBERT-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/NandiBERT-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "해당 카드 IndicBERT 기준평균66.57;450M카드 기준65.93과 합치지 않음; 정확 seed/프로토콜 차이 미확인; 높을수록 좋음; 기준58.1보다 낮음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "Indic seven-task table,150M card edition",
+        "unit": "F1 원문 점수",
+        "원문 값": "54",
+        "측정 주체": "FrontiersMind",
+        "평가": "MASSIVE slot filling F1",
+        "평가 점수": 54.0
+      },
+      "id": "nandibert150-indic-slot",
+      "model": "NandiBERT-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/NandiBERT-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자3seed평균, 분류/검색 복합평균; 전체문서 성공률이나 EdgeCoder GLUE와 동일 프로토콜 아님; 높을수록 좋음; UltraBERT64.59보다 낮음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "English ten-category table",
+        "unit": "원문 복합 점수",
+        "원문 값": "62.20",
+        "측정 주체": "FrontiersMind",
+        "평가": "원문10항목 평균",
+        "평가 점수": 62.2
+      },
+      "id": "nandibert150-english-mean",
+      "model": "NandiBERT-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/NandiBERT-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "해당 카드 IndicBERT 기준평균66.57;450M카드 기준65.93과 합치지 않음; 정확 seed/프로토콜 차이 미확인; 높을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "Indic seven-task table,150M card edition",
+        "unit": "원문 점수",
+        "원문 값": "67.37",
+        "측정 주체": "FrontiersMind",
+        "평가": "원문7과제 평균",
+        "평가 점수": 67.37
+      },
+      "id": "nandibert150-indic-mean",
+      "model": "NandiBERT-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/NandiBERT-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "해당 카드 IndicBERT 기준평균66.57;450M카드 기준65.93과 합치지 않음; 정확 seed/프로토콜 차이 미확인; 높을수록 좋음; 기준48.3보다 낮음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "Indic seven-task table,150M card edition",
+        "unit": "F1 원문 점수",
+        "원문 값": "46",
+        "측정 주체": "FrontiersMind",
+        "평가": "IndicQA F1",
+        "평가 점수": 46.0
+      },
+      "id": "nandibert150-indic-qa",
+      "model": "NandiBERT-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/NandiBERT-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자3seed평균, 분류/검색 복합평균; 세부설정 전체 재현 안 함; 높을수록 좋음; Ettin90.8/ModernBERT90.4보다 낮음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "English ten-category table",
+        "unit": "원문 점수",
+        "원문 값": "89.9",
+        "측정 주체": "FrontiersMind",
+        "평가": "GLUE",
+        "평가 점수": 89.9
+      },
+      "id": "nandibert450-english-glue",
+      "model": "NandiBERT-450M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/NandiBERT-450M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자3seed평균, 분류/검색 복합평균; 세부설정 전체 재현 안 함; 높을수록 좋음; UltraBERT66.79보다 낮음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "English ten-category table",
+        "unit": "원문 복합 점수",
+        "원문 값": "63.34",
+        "측정 주체": "FrontiersMind",
+        "평가": "원문10항목 평균",
+        "평가 점수": 63.34
+      },
+      "id": "nandibert450-english-mean",
+      "model": "NandiBERT-450M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/NandiBERT-450M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "해당 카드 IndicBERT 기준평균65.93;150M카드 기준66.57과 합치지 않음; 정확 seed/프로토콜 차이 미확인; 높을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "Indic seven-task table,450M card edition",
+        "unit": "원문 점수",
+        "원문 값": "73.23",
+        "측정 주체": "FrontiersMind",
+        "평가": "원문7과제 평균",
+        "평가 점수": 73.23
+      },
+      "id": "nandibert450-indic-mean",
+      "model": "NandiBERT-450M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/NandiBERT-450M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자3seed평균, 분류/검색 복합평균; 세부설정 전체 재현 안 함; 높을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "English ten-category table",
+        "unit": "원문 점수",
+        "원문 값": "71.4",
+        "측정 주체": "FrontiersMind",
+        "평가": "LongEmbed",
+        "평가 점수": 71.4
+      },
+      "id": "nandibert450-english-longembed",
+      "model": "NandiBERT-450M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/NandiBERT-450M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "gpt6",
+        "harness": "VisualCreation + GPT-6 agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "모델가중치만공개;보조Harness미공개",
+        "원문 값": "94.25",
+        "평가": "UniGenBench++ EN-Long",
+        "평가 점수": 94.25
+      },
+      "id": "nemotron-image-gpt6-3",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "gpt6",
+        "harness": "VisualCreation + GPT-6 agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "모델가중치만공개;보조Harness미공개",
+        "원문 값": "97.98",
+        "평가": "LongTextBench",
+        "평가 점수": 97.98
+      },
+      "id": "nemotron-image-gpt6-4",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "standalone",
+        "harness": "Nemotron-Labs-Image standalone",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "이미지모델가중치공개",
+        "원문 값": "85.02",
+        "평가": "UniGenBench++ EN-Long",
+        "평가 점수": 85.02
+      },
+      "id": "nemotron-image-standalone-3",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "nemotron",
+        "harness": "VisualCreation + Nemotron agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "모델가중치만공개;보조Harness미공개",
+        "원문 값": "89.84",
+        "평가": "UniGenBench++ EN-Long",
+        "평가 점수": 89.84
+      },
+      "id": "nemotron-image-nemotron-3",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "gpt6",
+        "harness": "VisualCreation + GPT-6 agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "모델가중치만공개;보조Harness미공개",
+        "원문 값": "54.63",
+        "평가": "OneIG",
+        "평가 점수": 54.63
+      },
+      "id": "nemotron-image-gpt6-5",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "standalone",
+        "harness": "Nemotron-Labs-Image standalone",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "이미지모델가중치공개",
+        "원문 값": "80.97",
+        "평가": "GenEval",
+        "평가 점수": 80.97
+      },
+      "id": "nemotron-image-standalone-0",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "standalone",
+        "harness": "Nemotron-Labs-Image standalone",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "이미지모델가중치공개",
+        "원문 값": "77.64",
+        "평가": "UniGenBench++ EN",
+        "평가 점수": 77.64
+      },
+      "id": "nemotron-image-standalone-2",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "gpt6",
+        "harness": "VisualCreation + GPT-6 agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "모델가중치만공개;보조Harness미공개",
+        "원문 값": "91.5",
+        "평가": "WISE Verified",
+        "평가 점수": 91.5
+      },
+      "id": "nemotron-image-gpt6-6",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "standalone",
+        "harness": "Nemotron-Labs-Image standalone",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "이미지모델가중치공개",
+        "원문 값": "94.3",
+        "평가": "LongTextBench",
+        "평가 점수": 94.3
+      },
+      "id": "nemotron-image-standalone-4",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "standalone",
+        "harness": "Nemotron-Labs-Image standalone",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "이미지모델가중치공개",
+        "원문 값": "31.71",
+        "평가": "GenEval2 Soft-TIFA GM",
+        "평가 점수": 31.71
+      },
+      "id": "nemotron-image-standalone-1",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "nemotron",
+        "harness": "VisualCreation + Nemotron agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "모델가중치만공개;보조Harness미공개",
+        "원문 값": "52.56",
+        "평가": "GenEval2 Soft-TIFA GM",
+        "평가 점수": 52.56
+      },
+      "id": "nemotron-image-nemotron-1",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "gpt6",
+        "harness": "VisualCreation + GPT-6 agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "모델가중치만공개;보조Harness미공개",
+        "원문 값": "92.86",
+        "평가": "GenEval",
+        "평가 점수": 92.86
+      },
+      "id": "nemotron-image-gpt6-0",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "단독모델BizGenEval미보고;전체구성값만기록.",
+        "effort": "nemotron",
+        "harness": "VisualCreation + Nemotron agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표10",
+        "unit": "%",
+        "원문 값": "64.7",
+        "평가": "BizGenEval",
+        "평가 점수": 64.7
+      },
+      "id": "nemotron-image-biz-nemotron",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "standalone",
+        "harness": "Nemotron-Labs-Image standalone",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "이미지모델가중치공개",
+        "원문 값": "52.77",
+        "평가": "OneIG",
+        "평가 점수": 52.77
+      },
+      "id": "nemotron-image-standalone-5",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "nemotron",
+        "harness": "VisualCreation + Nemotron agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "모델가중치만공개;보조Harness미공개",
+        "원문 값": "54.14",
+        "평가": "OneIG",
+        "평가 점수": 54.14
+      },
+      "id": "nemotron-image-nemotron-5",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "gpt6",
+        "harness": "VisualCreation + GPT-6 agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "모델가중치만공개;보조Harness미공개",
+        "원문 값": "93.2",
+        "평가": "UniGenBench++ EN",
+        "평가 점수": 93.2
+      },
+      "id": "nemotron-image-gpt6-2",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "nemotron",
+        "harness": "VisualCreation + Nemotron agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "모델가중치만공개;보조Harness미공개",
+        "원문 값": "97",
+        "평가": "LongTextBench",
+        "평가 점수": 97
+      },
+      "id": "nemotron-image-nemotron-4",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "nemotron",
+        "harness": "VisualCreation + Nemotron agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "모델가중치만공개;보조Harness미공개",
+        "원문 값": "86.4",
+        "평가": "GenEval",
+        "평가 점수": 86.4
+      },
+      "id": "nemotron-image-nemotron-0",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "gpt6",
+        "harness": "VisualCreation + GPT-6 agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "모델가중치만공개;보조Harness미공개",
+        "원문 값": "65.43",
+        "평가": "GenEval2 Soft-TIFA GM",
+        "평가 점수": 65.43
+      },
+      "id": "nemotron-image-gpt6-1",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "nemotron",
+        "harness": "VisualCreation + Nemotron agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "모델가중치만공개;보조Harness미공개",
+        "원문 값": "88.78",
+        "평가": "UniGenBench++ EN",
+        "평가 점수": 88.78
+      },
+      "id": "nemotron-image-nemotron-2",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "nemotron",
+        "harness": "VisualCreation + Nemotron agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "모델가중치만공개;보조Harness미공개",
+        "원문 값": "88.6",
+        "평가": "WISE Verified",
+        "평가 점수": 88.6
+      },
+      "id": "nemotron-image-nemotron-6",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "단독모델BizGenEval미보고;전체구성값만기록.",
+        "effort": "gpt6",
+        "harness": "VisualCreation + GPT-6 agentic model",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표10",
+        "unit": "%",
+        "원문 값": "86",
+        "평가": "BizGenEval",
+        "평가 점수": 86
+      },
+      "id": "nemotron-image-biz-gpt6",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA논문;원문%척도·높을수록좋음.외부비교는공식보고서/leaderboard재인용.전체보조구성점수를가중치단독값으로해석안함.",
+        "effort": "standalone",
+        "harness": "Nemotron-Labs-Image standalone",
+        "kind": "공식 평가",
+        "suite": "arXiv2611.31358v1/표6~9",
+        "unit": "%",
+        "공개구성": "이미지모델가중치공개",
+        "원문 값": "46.3",
+        "평가": "WISE Verified",
+        "평가 점수": 46.3
+      },
+      "id": "nemotron-image-standalone-6",
+      "model": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://arxiv.org/html/2611.31358v1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "inclusionAI가측정한기반모델비교값;Qwen의자체측정과구분.검색top5macro%.",
+        "harness": "SkillVenus공식검색평가;독립재현미수행",
+        "kind": "공식 평가",
+        "suite": "SkillBench-Venus-S",
+        "unit": "%",
+        "원문 값": "23.11",
+        "측정 주체": "inclusionAI/Venus Team",
+        "평가": "Recall@5",
+        "평가 점수": 23.11
+      },
+      "id": "skill-venus-qwen06-skillbench-venus-s",
+      "model": "Qwen3-Embedding-0.6B",
+      "provider": "Alibaba",
+      "source_url": "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "inclusionAI가측정한기반모델비교값;Qwen의자체측정과구분.검색top5macro%.",
+        "harness": "SkillVenus공식검색평가;독립재현미수행",
+        "kind": "공식 평가",
+        "suite": "SkillRet",
+        "unit": "%",
+        "원문 값": "59.76",
+        "측정 주체": "inclusionAI/Venus Team",
+        "평가": "Recall@5",
+        "평가 점수": 59.76
+      },
+      "id": "skill-venus-qwen06-skillret",
+      "model": "Qwen3-Embedding-0.6B",
+      "provider": "Alibaba",
+      "source_url": "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "AppWorld": 93.2,
+        "BFCLv3(native)": 71.2,
+        "BFCLv4": 70.8,
+        "DeepSWE1.1": 30.1,
+        "SWE-bench Verified": 80.6,
+        "Terminal-Bench2.1": 70.8,
+        "condition": "공급자vLLM/H100·GGUF→BF16공통경로;thinking/xhigh·T1 top_p.95 top_k20;pass@1/복수실행시평균;AppendixA별과제·harness.9월τ2/τ3/BFCL조건과다름.평균은과제비율아닌벤치평균.",
+        "effort": "xhigh",
+        "harness": "Terminus-2 / mini-SWE-agent / ReAct / BFCL native; benchmark-specific",
+        "kind": "공식 평가",
+        "suite": "PrismML Bonsai 2.5 coding and tool comparison 2026-11",
+        "unit": "%",
+        "τ²-Bench": 80.6,
+        "τ³-Bench": 72.8,
+        "도구5종 산술평균": 77.7,
+        "코딩3종 산술평균": 60.5
+      },
+      "id": "bonsai25-comparison-0",
+      "model": "Qwen3.8 FP16",
+      "provider": "Qwen",
+      "source_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자macro평균%,top5.실행중질의와전체사용자요청분리.main결과full corpus;8192/float32저장·bf16평가.검색지표와작업성공률구분.",
+        "harness": "공식검색평가안내;main full corpus;독립재현미수행",
+        "kind": "공식 평가",
+        "suite": "SkillBench-Venus-S",
+        "unit": "%",
+        "원문 값": "38.5",
+        "측정 주체": "inclusionAI/Venus Team",
+        "평가": "nDCG@5",
+        "평가 점수": 38.5
+      },
+      "id": "skill-venus-skillbench-venus-s-ndcg-5",
+      "model": "Skill-Venus-Embedding-0.6B",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자macro평균%,top5.실행중질의와전체사용자요청분리.main결과full corpus;8192/float32저장·bf16평가.검색지표와작업성공률구분.",
+        "harness": "공식검색평가안내;main full corpus;독립재현미수행",
+        "kind": "공식 평가",
+        "suite": "SkillRet",
+        "unit": "%",
+        "원문 값": "85.04",
+        "측정 주체": "inclusionAI/Venus Team",
+        "평가": "Recall@5",
+        "평가 점수": 85.04
+      },
+      "id": "skill-venus-skillret-recall-5",
+      "model": "Skill-Venus-Embedding-0.6B",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자macro평균%,top5.실행중질의와전체사용자요청분리.main결과full corpus;8192/float32저장·bf16평가.검색지표와작업성공률구분.",
+        "harness": "공식검색평가안내;main full corpus;독립재현미수행",
+        "kind": "공식 평가",
+        "suite": "SkillRet",
+        "unit": "%",
+        "원문 값": "93.53",
+        "측정 주체": "inclusionAI/Venus Team",
+        "평가": "Hit@5",
+        "평가 점수": 93.53
+      },
+      "id": "skill-venus-skillret-hit-5",
+      "model": "Skill-Venus-Embedding-0.6B",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자macro평균%,top5.실행중질의와전체사용자요청분리.main결과full corpus;8192/float32저장·bf16평가.검색지표와작업성공률구분.",
+        "harness": "공식검색평가안내;main full corpus;독립재현미수행",
+        "kind": "공식 평가",
+        "suite": "SkillRet",
+        "unit": "%",
+        "원문 값": "80.89",
+        "측정 주체": "inclusionAI/Venus Team",
+        "평가": "nDCG@5",
+        "평가 점수": 80.89
+      },
+      "id": "skill-venus-skillret-ndcg-5",
+      "model": "Skill-Venus-Embedding-0.6B",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자macro평균%,top5.실행중질의와전체사용자요청분리.main결과full corpus;8192/float32저장·bf16평가.검색지표와작업성공률구분.",
+        "harness": "공식검색평가안내;main full corpus;독립재현미수행",
+        "kind": "공식 평가",
+        "suite": "SkillBench-Venus-S",
+        "unit": "%",
+        "원문 값": "55.9",
+        "측정 주체": "inclusionAI/Venus Team",
+        "평가": "Hit@5",
+        "평가 점수": 55.9
+      },
+      "id": "skill-venus-skillbench-venus-s-hit-5",
+      "model": "Skill-Venus-Embedding-0.6B",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자macro평균%,top5.실행중질의와전체사용자요청분리.main결과full corpus;8192/float32저장·bf16평가.검색지표와작업성공률구분.",
+        "harness": "공식검색평가안내;main full corpus;독립재현미수행",
+        "kind": "공식 평가",
+        "suite": "SkillBench-Venus-S",
+        "unit": "%",
+        "원문 값": "33.05",
+        "측정 주체": "inclusionAI/Venus Team",
+        "평가": "Recall@5",
+        "평가 점수": 33.05
+      },
+      "id": "skill-venus-skillbench-venus-s-recall-5",
+      "model": "Skill-Venus-Embedding-0.6B",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/1M tokens; 90%할인단가와분리. 자체운영계약/중개경로별조건미확인.",
+        "kind": "공식 요금",
+        "suite": "Standard API list price",
+        "입력 USD / 100만 토큰": 0.1,
+        "출력 USD / 100만 토큰": 0.4,
+        "캐시 입력 USD / 100만 토큰": 0.01
+      },
+      "id": "solar-mini-4-5-price-standard",
+      "model": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "source_url": "https://console.upstage.ai/docs/models/solar-mini-4-5"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "정식34B/3B, context512K와발표API입력524288을대조. 최대출력128K는원문표기보존.",
+        "context_tokens": 524288,
+        "kind": "사양",
+        "suite": "2026-12-03 정식API",
+        "모델 ID": "solar-mini-4-5-261203",
+        "전체 매개변수 B": 34,
+        "제공": "Upstage Console / OpenRouter API; 자체운영문의; 공개가중치미확인",
+        "최대 출력 원문": "128K",
+        "활성 매개변수 B": 3
+      },
+      "id": "solar-mini-4-5-spec",
+      "model": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "source_url": "https://console.upstage.ai/docs/models/solar-mini-4-5"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "이전 모델ID 요청은Snap1.3으로라우팅;같은모델/확률유지보장아님",
+        "condition": "릴리스는1.1/preview/1.2의Snap요청을1.3으로라우팅한다고명시한다.기존모델출시일을12월7일로쓰지않고같은모델/확률유지로해석하지않는다.",
+        "kind": "공식 수명주기",
+        "suite": "Snap legacy routing as of Dec7"
+      },
+      "id": "snap11-current-reroute",
+      "model": "SubQ Snap 1.1",
+      "provider": "Subquadratic",
+      "source_url": "https://docs.subq.ai/using-the-api/release-notes/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자가재인용한AA의과제당밀리초다.평가별중앙값을가중한지연이며사용자전체문서한건의처리시간이나실행재현이아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "AA Decision Index v2.1 Dec7 provider quotation latency",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "ms/task",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 166
+      },
+      "id": "snap12-latency",
+      "model": "SubQ Snap 1.2",
+      "provider": "Subquadratic",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "SubQ자체평가다.JevBench는약96%가373토큰의짧은입력,합성보정은8가족385문제와95%bootstrap이다.Jev대비KL차이는유의하지않고최적선택은87%대경쟁90~91%다.Enterprise16은별도모집단이다.",
+        "kind": "공식 비교 평가",
+        "suite": "JevBench",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "score",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 88.74
+      },
+      "id": "snap13-eval-0-1",
+      "model": "SubQ Snap 1.2",
+      "provider": "Subquadratic",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자가12월7일AA Decision Index v2.1을재인용했다.AA의방법문서는읽었지만현재동적점수/순위전수검증은아니다.정답률/일반Intelligence지수와다르다.",
+        "kind": "공식 비교 평가",
+        "suite": "AA Decision Index v2.1 Dec7 provider quotation",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "index points 0-100",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 73
+      },
+      "id": "snap12-aa",
+      "model": "SubQ Snap 1.2",
+      "provider": "Subquadratic",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "SubQ자체평가다.JevBench는약96%가373토큰의짧은입력,합성보정은8가족385문제와95%bootstrap이다.Jev대비KL차이는유의하지않고최적선택은87%대경쟁90~91%다.Enterprise16은별도모집단이다.",
+        "kind": "공식 비교 평가",
+        "suite": "JevBench",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "score",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 90.48
+      },
+      "id": "snap13-eval-0-0",
+      "model": "SubQ Snap 1.3",
+      "provider": "Subquadratic",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "SubQ자체평가다.JevBench는약96%가373토큰의짧은입력,합성보정은8가족385문제와95%bootstrap이다.Jev대비KL차이는유의하지않고최적선택은87%대경쟁90~91%다.Enterprise16은별도모집단이다.",
+        "kind": "공식 비교 평가",
+        "suite": "Enterprise16 HF DecisionIndex0.3",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "skill above chance",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 75.7
+      },
+      "id": "snap13-eval-3-0",
+      "model": "SubQ Snap 1.3",
+      "provider": "Subquadratic",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Decision API 공개 제공/기존Snap ID자동전환",
+        "condition": "문맥은원문384K토큰이며임의이진환산을하지않는다.새한도는이미지16/질문256/선택지2500이다.이전질문한도는블로그16/릴리스128로충돌하며옛Snap ID는1.3으로라우팅된다.",
+        "kind": "공식 사양",
+        "local": false,
+        "release": "2026-12-07",
+        "suite": "Snap1.3 Dec7",
+        "원문 사양": "384K tokens;K환산미확정,문맥숫자추정안함"
+      },
+      "id": "snap13-spec",
+      "model": "SubQ Snap 1.3",
+      "provider": "Subquadratic",
+      "source_url": "https://docs.subq.ai/using-the-api/release-notes/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "SubQ자체평가다.JevBench는약96%가373토큰의짧은입력,합성보정은8가족385문제와95%bootstrap이다.Jev대비KL차이는유의하지않고최적선택은87%대경쟁90~91%다.Enterprise16은별도모집단이다.",
+        "kind": "공식 비교 평가",
+        "suite": "synthetic385 second-rank probability error",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "absolute probability error",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 0.08
+      },
+      "id": "snap13-eval-2-0",
+      "model": "SubQ Snap 1.3",
+      "provider": "Subquadratic",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "SubQ자체평가다.JevBench는약96%가373토큰의짧은입력,합성보정은8가족385문제와95%bootstrap이다.Jev대비KL차이는유의하지않고최적선택은87%대경쟁90~91%다.Enterprise16은별도모집단이다.",
+        "kind": "공식 비교 평가",
+        "suite": "synthetic385 posterior KL",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "KL divergence",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 0.071
+      },
+      "id": "snap13-eval-1-0",
+      "model": "SubQ Snap 1.3",
+      "provider": "Subquadratic",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자가재인용한AA의과제당밀리초다.평가별중앙값을가중한지연이며사용자전체문서한건의처리시간이나실행재현이아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "AA Decision Index v2.1 Dec7 provider quotation latency",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "ms/task",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 136
+      },
+      "id": "snap13-latency",
+      "model": "SubQ Snap 1.3",
+      "provider": "Subquadratic",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자가12월7일AA Decision Index v2.1을재인용했다.AA의방법문서는읽었지만현재동적점수/순위전수검증은아니다.정답률/일반Intelligence지수와다르다.",
+        "kind": "공식 비교 평가",
+        "suite": "AA Decision Index v2.1 Dec7 provider quotation",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "index points 0-100",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 77
+      },
+      "id": "snap13-aa",
+      "model": "SubQ Snap 1.3",
+      "provider": "Subquadratic",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "AppWorld": 51.2,
+        "BFCLv3(native)": 70.3,
+        "BFCLv4": 64.4,
+        "DeepSWE1.1": 0.0,
+        "SWE-bench Verified": 60.8,
+        "Terminal-Bench2.1": 52.8,
+        "condition": "공급자vLLM/H100·GGUF→BF16공통경로;thinking/xhigh·T1 top_p.95 top_k20;pass@1/복수실행시평균;AppendixA별과제·harness.9월τ2/τ3/BFCL조건과다름.평균은과제비율아닌벤치평균.",
+        "effort": "xhigh",
+        "harness": "Terminus-2 / mini-SWE-agent / ReAct / BFCL native; benchmark-specific",
+        "kind": "공식 평가",
+        "suite": "PrismML Bonsai 2.5 coding and tool comparison 2026-11",
+        "unit": "%",
+        "τ²-Bench": 80.2,
+        "τ³-Bench": 69.1,
+        "도구5종 산술평균": 67.0,
+        "코딩3종 산술평균": 37.9
+      },
+      "id": "bonsai25-comparison-5",
+      "model": "Ternary Bonsai 2 27B",
+      "provider": "PrismML",
+      "source_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "PTQ1_0 file GB": 5.93,
+        "bits per weight": 1.76,
+        "condition": "5.93GB는PTQ1_0파일,전체RAM아님;image는optional mmproj/MLX FP16visiontower.전체context실제장치미검증.",
+        "context": "262K tokens",
+        "embedding/lm-head B": 2.54,
+        "kind": "공식 사양",
+        "language B": 24.35,
+        "reasoning": "xhigh(default) / medium; low unsupported",
+        "references": [
+          "https://github.com/PrismML-Eng/Bonsai-demo/blob/main/bonsai-2-5-27b-whitepaper.pdf",
+          "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-mlx-2bit",
+          "https://prismml.com/news/bonsai-2-5-27b"
+        ],
+        "release": "2026-11-24",
+        "suite": "PrismML GGUF specification 2026-11-26",
+        "total parameters B": 27.36,
+        "vision B": 0.47
+      },
+      "id": "bonsai25-spec",
+      "model": "Ternary Bonsai 2.5 27B",
+      "provider": "PrismML",
+      "source_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "AppWorld": 90.5,
+        "BFCLv3(native)": 72.6,
+        "BFCLv4": 67.2,
+        "DeepSWE1.1": 27.0,
+        "SWE-bench Verified": 75.6,
+        "Terminal-Bench2.1": 60.1,
+        "condition": "공급자vLLM/H100·GGUF→BF16공통경로;thinking/xhigh·T1 top_p.95 top_k20;pass@1/복수실행시평균;AppendixA별과제·harness.9월τ2/τ3/BFCL조건과다름.평균은과제비율아닌벤치평균.",
+        "effort": "xhigh",
+        "harness": "Terminus-2 / mini-SWE-agent / ReAct / BFCL native; benchmark-specific",
+        "kind": "공식 평가",
+        "suite": "PrismML Bonsai 2.5 coding and tool comparison 2026-11",
+        "unit": "%",
+        "τ²-Bench": 82.0,
+        "τ³-Bench": 73.9,
+        "도구5종 산술평균": 77.2,
+        "코딩3종 산술평균": 54.2
+      },
+      "id": "bonsai25-comparison-6",
+      "model": "Ternary Bonsai 2.5 27B",
+      "provider": "PrismML",
+      "source_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "AppWorld": 89.6,
+        "BFCLv3(native)": 71.5,
+        "BFCLv4": 66.2,
+        "DeepSWE1.1": 17.7,
+        "SWE-bench Verified": 71.8,
+        "Terminal-Bench2.1": 53.9,
+        "condition": "공급자vLLM/H100·GGUF→BF16공통경로;thinking/xhigh·T1 top_p.95 top_k20;pass@1/복수실행시평균;AppendixA별과제·harness.9월τ2/τ3/BFCL조건과다름.평균은과제비율아닌벤치평균.",
+        "effort": "xhigh",
+        "harness": "Terminus-2 / mini-SWE-agent / ReAct / BFCL native; benchmark-specific",
+        "kind": "공식 평가",
+        "suite": "PrismML Bonsai 2.5 coding and tool comparison 2026-11",
+        "unit": "%",
+        "τ²-Bench": 82.0,
+        "τ³-Bench": 67.2,
+        "도구5종 산술평균": 75.3,
+        "코딩3종 산술평균": 47.8
+      },
+      "id": "bonsai25-comparison-4",
+      "model": "Unsloth UD-IQ2_XS",
+      "provider": "Unsloth / Qwen base",
+      "source_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "SubQ자체평가다.JevBench는약96%가373토큰의짧은입력,합성보정은8가족385문제와95%bootstrap이다.Jev대비KL차이는유의하지않고최적선택은87%대경쟁90~91%다.Enterprise16은별도모집단이다.",
+        "kind": "공식 비교 평가",
+        "suite": "JevBench",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "score",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 90.48
+      },
+      "id": "snap13-eval-0-2",
+      "model": "d1.3-ultra",
+      "provider": "Liquid AI",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "SubQ자체평가다.JevBench는약96%가373토큰의짧은입력,합성보정은8가족385문제와95%bootstrap이다.Jev대비KL차이는유의하지않고최적선택은87%대경쟁90~91%다.Enterprise16은별도모집단이다.",
+        "kind": "공식 비교 평가",
+        "suite": "Enterprise16 HF DecisionIndex0.3",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "skill above chance",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 73.5
+      },
+      "id": "snap13-eval-3-2",
+      "model": "d1.3-ultra",
+      "provider": "Liquid AI",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "SubQ자체평가다.JevBench는약96%가373토큰의짧은입력,합성보정은8가족385문제와95%bootstrap이다.Jev대비KL차이는유의하지않고최적선택은87%대경쟁90~91%다.Enterprise16은별도모집단이다.",
+        "kind": "공식 비교 평가",
+        "suite": "synthetic385 second-rank probability error",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "absolute probability error",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 0.091
+      },
+      "id": "snap13-eval-2-1",
+      "model": "d1.3-ultra",
+      "provider": "Liquid AI",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "SubQ자체평가다.JevBench는약96%가373토큰의짧은입력,합성보정은8가족385문제와95%bootstrap이다.Jev대비KL차이는유의하지않고최적선택은87%대경쟁90~91%다.Enterprise16은별도모집단이다.",
+        "kind": "공식 비교 평가",
+        "suite": "synthetic385 posterior KL",
+        "측정 주체": "Subquadratic 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "KL divergence",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 0.101
+      },
+      "id": "snap13-eval-1-1",
+      "model": "d1.3-ultra",
+      "provider": "Liquid AI",
+      "source_url": "https://subq.ai/subq-snap-1-3"
+    }
+  ]
+}
