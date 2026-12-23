@@ -170,7 +170,23 @@
     "mistral-5-nano",
     "mistral-5-flash",
     "dr-tulu-2-model-guide",
-    "microsoft-mai-transcribe-2-5-model-guide"
+    "microsoft-mai-transcribe-2-5-model-guide",
+    "meta-muse-image-2",
+    "meta-muse-video-2",
+    "inkling-interaction",
+    "gpt-live-1-2",
+    "fish-realtime1-mini",
+    "deepseek-v4-1-flash-1214-model-guide",
+    "gpt-6-3-astra-model-guide",
+    "locai-nemotron-35-59gb",
+    "weightspace-theta-model-guide",
+    "gemini-live-duplex-1-model-guide",
+    "gemini-live-1-model-guide",
+    "gemini-transcribe-1-model-guide",
+    "gemini-transcribe-live-1-model-guide",
+    "gemini-decision-2-model-guide",
+    "lyria-4-model-guide",
+    "google-nano-banana-3-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -649,6 +665,54 @@
     ],
     "microsoft-mai-transcribe-2-5-model-guide": [
       "cfc3f3b6920d3016cffd2d54bcb96720e5ef7d67bb2acc52fd990db5fd260711"
+    ],
+    "meta-muse-image-2": [
+      "2c67a75bfbca0c34ffe001ed43c66bd2b02b405e8301b11f112a1133edb88836"
+    ],
+    "meta-muse-video-2": [
+      "32ad1609f4c0e6eb9317c7c3a84dc14e355116fd7e1472bcce997ccc1429e38e"
+    ],
+    "inkling-interaction": [
+      "31b7f5247fbf76a4d61c5160ad086494fc368d59b353ffc4c813c4a4704d013a"
+    ],
+    "gpt-live-1-2": [
+      "6bc9de21bc6e65d9469a0ffe62baabc2b69ac8bc38c372b61a51681fe7608360"
+    ],
+    "fish-realtime1-mini": [
+      "d17d9769e148a57b1f0e09250f718f5ec16aa456fbbfd81c790ea911903081b6"
+    ],
+    "deepseek-v4-1-flash-1214-model-guide": [
+      "644b5229867ec1ee1709ad03517623dbf22f47d9735e3dbed544b2b0cd16a21e"
+    ],
+    "gpt-6-3-astra-model-guide": [
+      "75cce2d2869c7d75e7b1fe4372c2fcf0b6038b0aabe570b47e48e93e6de4795f"
+    ],
+    "locai-nemotron-35-59gb": [
+      "79e6526503ad272edd44414cf6efca07f42633a96710ee7f482544cb3d5f2ac1"
+    ],
+    "weightspace-theta-model-guide": [
+      "4052e44cc1198abe90c5f5f43e1eca962333c748d4d1caa6732c2b1e04c4ba1f"
+    ],
+    "gemini-live-duplex-1-model-guide": [
+      "eab07684e4769ef1cca378a80df7110d101f52993f441f9f6a59109cfb407508"
+    ],
+    "gemini-live-1-model-guide": [
+      "0e8d73ce162c8c7d6868710625a9aefb24808eef1e627c5c565bf6bf36f7e7eb"
+    ],
+    "gemini-transcribe-1-model-guide": [
+      "982153671c002ee3d53f5b91d97049a2a4c91f0c630ed2bbe1f129b14f9c4550"
+    ],
+    "gemini-transcribe-live-1-model-guide": [
+      "bbfac775a19e3ffa0f38a7e5a01f798f103c2a6f523ce34be14375140447720f"
+    ],
+    "gemini-decision-2-model-guide": [
+      "fe2953eae3cd2b692cf8b348105c7ba9608c07a3c1fd41305efe38620ca9de63"
+    ],
+    "lyria-4-model-guide": [
+      "c23278ecfe186627b0c85212a80d1e544a5da9a1e27a1ab8aa4420cb754649bf"
+    ],
+    "google-nano-banana-3-model-guide": [
+      "9608ba7cb2181034d6aef6e4f7d104adc9164388f63a9520c121166c55259d9a"
     ]
   },
   "model_introduction_editions": {
@@ -1066,6 +1130,54 @@
     ],
     "microsoft-mai-transcribe-2-5-model-guide": [
       "cfc3f3b6920d3016cffd2d54bcb96720e5ef7d67bb2acc52fd990db5fd260711"
+    ],
+    "meta-muse-image-2": [
+      "2c67a75bfbca0c34ffe001ed43c66bd2b02b405e8301b11f112a1133edb88836"
+    ],
+    "meta-muse-video-2": [
+      "32ad1609f4c0e6eb9317c7c3a84dc14e355116fd7e1472bcce997ccc1429e38e"
+    ],
+    "inkling-interaction": [
+      "31b7f5247fbf76a4d61c5160ad086494fc368d59b353ffc4c813c4a4704d013a"
+    ],
+    "gpt-live-1-2": [
+      "6bc9de21bc6e65d9469a0ffe62baabc2b69ac8bc38c372b61a51681fe7608360"
+    ],
+    "fish-realtime1-mini": [
+      "d17d9769e148a57b1f0e09250f718f5ec16aa456fbbfd81c790ea911903081b6"
+    ],
+    "deepseek-v4-1-flash-1214-model-guide": [
+      "644b5229867ec1ee1709ad03517623dbf22f47d9735e3dbed544b2b0cd16a21e"
+    ],
+    "gpt-6-3-astra-model-guide": [
+      "75cce2d2869c7d75e7b1fe4372c2fcf0b6038b0aabe570b47e48e93e6de4795f"
+    ],
+    "locai-nemotron-35-59gb": [
+      "79e6526503ad272edd44414cf6efca07f42633a96710ee7f482544cb3d5f2ac1"
+    ],
+    "weightspace-theta-model-guide": [
+      "4052e44cc1198abe90c5f5f43e1eca962333c748d4d1caa6732c2b1e04c4ba1f"
+    ],
+    "gemini-live-duplex-1-model-guide": [
+      "eab07684e4769ef1cca378a80df7110d101f52993f441f9f6a59109cfb407508"
+    ],
+    "gemini-live-1-model-guide": [
+      "0e8d73ce162c8c7d6868710625a9aefb24808eef1e627c5c565bf6bf36f7e7eb"
+    ],
+    "gemini-transcribe-1-model-guide": [
+      "982153671c002ee3d53f5b91d97049a2a4c91f0c630ed2bbe1f129b14f9c4550"
+    ],
+    "gemini-transcribe-live-1-model-guide": [
+      "bbfac775a19e3ffa0f38a7e5a01f798f103c2a6f523ce34be14375140447720f"
+    ],
+    "gemini-decision-2-model-guide": [
+      "fe2953eae3cd2b692cf8b348105c7ba9608c07a3c1fd41305efe38620ca9de63"
+    ],
+    "lyria-4-model-guide": [
+      "c23278ecfe186627b0c85212a80d1e544a5da9a1e27a1ab8aa4420cb754649bf"
+    ],
+    "google-nano-banana-3-model-guide": [
+      "9608ba7cb2181034d6aef6e4f7d104adc9164388f63a9520c121166c55259d9a"
     ]
   },
   "model_introduction_purpose_editions": {
@@ -1472,6 +1584,54 @@
     ],
     "microsoft-mai-transcribe-2-5-model-guide": [
       "cfc3f3b6920d3016cffd2d54bcb96720e5ef7d67bb2acc52fd990db5fd260711"
+    ],
+    "meta-muse-image-2": [
+      "2c67a75bfbca0c34ffe001ed43c66bd2b02b405e8301b11f112a1133edb88836"
+    ],
+    "meta-muse-video-2": [
+      "32ad1609f4c0e6eb9317c7c3a84dc14e355116fd7e1472bcce997ccc1429e38e"
+    ],
+    "inkling-interaction": [
+      "31b7f5247fbf76a4d61c5160ad086494fc368d59b353ffc4c813c4a4704d013a"
+    ],
+    "gpt-live-1-2": [
+      "6bc9de21bc6e65d9469a0ffe62baabc2b69ac8bc38c372b61a51681fe7608360"
+    ],
+    "fish-realtime1-mini": [
+      "d17d9769e148a57b1f0e09250f718f5ec16aa456fbbfd81c790ea911903081b6"
+    ],
+    "deepseek-v4-1-flash-1214-model-guide": [
+      "644b5229867ec1ee1709ad03517623dbf22f47d9735e3dbed544b2b0cd16a21e"
+    ],
+    "gpt-6-3-astra-model-guide": [
+      "75cce2d2869c7d75e7b1fe4372c2fcf0b6038b0aabe570b47e48e93e6de4795f"
+    ],
+    "locai-nemotron-35-59gb": [
+      "79e6526503ad272edd44414cf6efca07f42633a96710ee7f482544cb3d5f2ac1"
+    ],
+    "weightspace-theta-model-guide": [
+      "4052e44cc1198abe90c5f5f43e1eca962333c748d4d1caa6732c2b1e04c4ba1f"
+    ],
+    "gemini-live-duplex-1-model-guide": [
+      "eab07684e4769ef1cca378a80df7110d101f52993f441f9f6a59109cfb407508"
+    ],
+    "gemini-live-1-model-guide": [
+      "0e8d73ce162c8c7d6868710625a9aefb24808eef1e627c5c565bf6bf36f7e7eb"
+    ],
+    "gemini-transcribe-1-model-guide": [
+      "982153671c002ee3d53f5b91d97049a2a4c91f0c630ed2bbe1f129b14f9c4550"
+    ],
+    "gemini-transcribe-live-1-model-guide": [
+      "bbfac775a19e3ffa0f38a7e5a01f798f103c2a6f523ce34be14375140447720f"
+    ],
+    "gemini-decision-2-model-guide": [
+      "fe2953eae3cd2b692cf8b348105c7ba9608c07a3c1fd41305efe38620ca9de63"
+    ],
+    "lyria-4-model-guide": [
+      "c23278ecfe186627b0c85212a80d1e544a5da9a1e27a1ab8aa4420cb754649bf"
+    ],
+    "google-nano-banana-3-model-guide": [
+      "9608ba7cb2181034d6aef6e4f7d104adc9164388f63a9520c121166c55259d9a"
     ]
   },
   "model_introduction_reader_editions": {
@@ -1810,6 +1970,54 @@
     ],
     "microsoft-mai-transcribe-2-5-model-guide": [
       "cfc3f3b6920d3016cffd2d54bcb96720e5ef7d67bb2acc52fd990db5fd260711"
+    ],
+    "meta-muse-image-2": [
+      "2c67a75bfbca0c34ffe001ed43c66bd2b02b405e8301b11f112a1133edb88836"
+    ],
+    "meta-muse-video-2": [
+      "32ad1609f4c0e6eb9317c7c3a84dc14e355116fd7e1472bcce997ccc1429e38e"
+    ],
+    "inkling-interaction": [
+      "31b7f5247fbf76a4d61c5160ad086494fc368d59b353ffc4c813c4a4704d013a"
+    ],
+    "gpt-live-1-2": [
+      "6bc9de21bc6e65d9469a0ffe62baabc2b69ac8bc38c372b61a51681fe7608360"
+    ],
+    "fish-realtime1-mini": [
+      "d17d9769e148a57b1f0e09250f718f5ec16aa456fbbfd81c790ea911903081b6"
+    ],
+    "deepseek-v4-1-flash-1214-model-guide": [
+      "644b5229867ec1ee1709ad03517623dbf22f47d9735e3dbed544b2b0cd16a21e"
+    ],
+    "gpt-6-3-astra-model-guide": [
+      "75cce2d2869c7d75e7b1fe4372c2fcf0b6038b0aabe570b47e48e93e6de4795f"
+    ],
+    "locai-nemotron-35-59gb": [
+      "79e6526503ad272edd44414cf6efca07f42633a96710ee7f482544cb3d5f2ac1"
+    ],
+    "weightspace-theta-model-guide": [
+      "4052e44cc1198abe90c5f5f43e1eca962333c748d4d1caa6732c2b1e04c4ba1f"
+    ],
+    "gemini-live-duplex-1-model-guide": [
+      "eab07684e4769ef1cca378a80df7110d101f52993f441f9f6a59109cfb407508"
+    ],
+    "gemini-live-1-model-guide": [
+      "0e8d73ce162c8c7d6868710625a9aefb24808eef1e627c5c565bf6bf36f7e7eb"
+    ],
+    "gemini-transcribe-1-model-guide": [
+      "982153671c002ee3d53f5b91d97049a2a4c91f0c630ed2bbe1f129b14f9c4550"
+    ],
+    "gemini-transcribe-live-1-model-guide": [
+      "bbfac775a19e3ffa0f38a7e5a01f798f103c2a6f523ce34be14375140447720f"
+    ],
+    "gemini-decision-2-model-guide": [
+      "fe2953eae3cd2b692cf8b348105c7ba9608c07a3c1fd41305efe38620ca9de63"
+    ],
+    "lyria-4-model-guide": [
+      "c23278ecfe186627b0c85212a80d1e544a5da9a1e27a1ab8aa4420cb754649bf"
+    ],
+    "google-nano-banana-3-model-guide": [
+      "9608ba7cb2181034d6aef6e4f7d104adc9164388f63a9520c121166c55259d9a"
     ]
   }
 }

@@ -1,0 +1,830 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "deepseek-flash",
+        "condition": "2026-12-14부터 같은 Web / App / API 및 API 별칭을 사용.",
+        "kind": "사양",
+        "suite": "DeepSeek API 1214 모델판",
+        "문맥 원문": "1M 토큰",
+        "발표일": "2026-12-14",
+        "최대 출력 원문": "384K 토큰"
+      },
+      "id": "deepseek-1214-model",
+      "model": "DeepSeek V4.1 Flash‑1214",
+      "provider": "DeepSeek",
+      "source_url": "https://api-docs.deepseek.com/quick_start/pricing/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "DeepSeek 평가, 1214 코딩 에이전트 실행은 Claude Code.",
+        "harness": "Claude Code",
+        "kind": "평가",
+        "suite": "Terminal-Bench 4.1",
+        "원문 단위": "100 기준 점수",
+        "평가 점수": 61.1
+      },
+      "id": "deepseek-1214-terminal-4-1",
+      "model": "DeepSeek V4.1 Flash‑1214",
+      "provider": "DeepSeek",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "USD / 1M 입력 토큰 (캐시 미적중)": 0.3,
+        "USD / 1M 입력 토큰 (캐시 적중)": 0.006,
+        "USD / 1M 출력 토큰": 1.2,
+        "condition": "중국 공휴일 제외 월~금 UTC 01:00~04:00 및 06:00~10:00",
+        "kind": "요금",
+        "suite": "DeepSeek Flash peak"
+      },
+      "id": "deepseek-1214-peak",
+      "model": "DeepSeek V4.1 Flash‑1214",
+      "provider": "DeepSeek",
+      "source_url": "https://api-docs.deepseek.com/quick_start/pricing/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "DeepSeek 평가, 인터넷 비사용 공식 82문항 부분집합.",
+        "kind": "평가",
+        "suite": "OSWorld V2.1 공식 오프라인 부분집합",
+        "원문 단위": "100 기준 점수",
+        "평가 점수": 83.3
+      },
+      "id": "deepseek-1214-osworld-2-1-offline",
+      "model": "DeepSeek V4.1 Flash‑1214",
+      "provider": "DeepSeek",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "DeepSeek 평가, 1214 코딩 에이전트 실행은 Claude Code.",
+        "harness": "Claude Code",
+        "kind": "평가",
+        "suite": "Terminal-Bench Science 0.1",
+        "원문 단위": "100 기준 점수",
+        "평가 점수": 46.5
+      },
+      "id": "deepseek-1214-science-0-1",
+      "model": "DeepSeek V4.1 Flash‑1214",
+      "provider": "DeepSeek",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "USD / 1M 입력 토큰 (캐시 미적중)": 0.15,
+        "USD / 1M 입력 토큰 (캐시 적중)": 0.003,
+        "USD / 1M 출력 토큰": 0.6,
+        "condition": "공식 표 혼잡 구간을 제외한 시간",
+        "kind": "요금",
+        "suite": "DeepSeek Flash offpeak"
+      },
+      "id": "deepseek-1214-offpeak",
+      "model": "DeepSeek V4.1 Flash‑1214",
+      "provider": "DeepSeek",
+      "source_url": "https://api-docs.deepseek.com/quick_start/pricing/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "DeepSeek 평가, 1214 코딩 에이전트 실행은 Claude Code.",
+        "harness": "Claude Code",
+        "kind": "평가",
+        "suite": "SWE-sweep",
+        "원문 단위": "100 기준 점수",
+        "평가 점수": 13.1
+      },
+      "id": "deepseek-1214-swe-sweep",
+      "model": "DeepSeek V4.1 Flash‑1214",
+      "provider": "DeepSeek",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Fish Audio API·조건부 공개 가중치",
+        "condition": "세션 연결부터 종료까지. 세션마다 초 올림. Chat Completions는 토큰 기반으로 별도.",
+        "currency": "USD",
+        "kind": "요금",
+        "provider_price_unit": "USD / 세션 시간",
+        "release": "2026-12-14",
+        "status": "제공 중",
+        "suite": "Fish Audio WebSocket 표준",
+        "unit": "USD / 세션 시간",
+        "표준 USD / 세션 시간": 1.2
+      },
+      "id": "fish-realtime1-mini-session",
+      "model": "Fish Audio Realtime1-Mini",
+      "provider": "Fish Audio",
+      "source_url": "https://docs.fish.audio/features/fish-realtime"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "gpt-live-1.2",
+        "access": "OpenAI Live API",
+        "condition": "텍스트·음성 입출력, 영상 입력만. 최신 카드에 API 문맥 수치 미표기.",
+        "kind": "사양",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "OpenAI API 모델 카드",
+        "영상": "실시간 입력"
+      },
+      "id": "gpt-live-1-2-spec",
+      "model": "GPT-Live-1.2",
+      "provider": "OpenAI",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "WebRTC 대기 USD / 분": 0.02,
+        "access": "OpenAI Live API",
+        "condition": "초 단위 상태별 집계. 대기는 WebRTC에서 모델 추론이 일시 중지된 경우만 적용. 후면 추론 및 도구 과금 별도.",
+        "currency": "USD",
+        "kind": "요금",
+        "provider_price_unit": "USD / 세션 분",
+        "references": [
+          "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+        ],
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "OpenAI Live API 표준",
+        "unit": "USD / 세션 분",
+        "영상 활성 USD / 분": 0.07,
+        "음성 활성 USD / 분": 0.05
+      },
+      "id": "gpt-live-1-2-session",
+      "model": "GPT-Live-1.2",
+      "provider": "OpenAI",
+      "source_url": "https://developers.openai.com/api/docs/guides/voice-latency-cost"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "ChatGPT Free·Go",
+        "condition": "동시 듣기·말하기. 영상 미지원. 공개 API 미제공.",
+        "kind": "사양",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "OpenAI 12월 18일 시스템 카드",
+        "가격": "Free·Go 플랜 포함"
+      },
+      "id": "gpt-live-1-2-quip-spec",
+      "model": "GPT-Live-1.2 Quip",
+      "provider": "OpenAI",
+      "source_url": "https://deploymentsafety.openai.com/gpt-live-1-2"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "OpenAI 출시 표의 값. 표에 모든 경쟁 모델의 하니스·추론 강도 및 재시도 설정은 명시되지 않음.",
+        "kind": "평가",
+        "suite": "Vals Index v2.3",
+        "원문 단위": "%",
+        "평가 점수": 71.7
+      },
+      "id": "gpt-6-3-astra-vals-2-3",
+      "model": "GPT‑6.3 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "gpt-6.3-astra",
+        "condition": "Responses·Chat Completions. 직접 음성 및 영상 도구의 조건은 Responses 문서.",
+        "context": 1050000,
+        "kind": "사양",
+        "suite": "GPT‑6.3 Astra 모델 문서",
+        "발표일": "2026-12-11",
+        "최대 입력 토큰": 922000,
+        "최대 출력 토큰": 128000
+      },
+      "id": "gpt-6-3-astra-model",
+      "model": "GPT‑6.3 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "USD / 1M 입력 토큰": 8,
+        "USD / 1M 출력 토큰": 40,
+        "USD / 1M 캐시 쓰기 토큰 (12시간)": 20,
+        "USD / 1M 캐시 쓰기 토큰 (30분)": 10,
+        "USD / 1M 캐시 읽기 토큰": 0.4,
+        "condition": "272,000 이하 입력 토큰. 캐시 쓰기 30분과 12시간 분리.",
+        "kind": "요금",
+        "suite": "GPT‑6.3 Astra 표준 짧은 문맥"
+      },
+      "id": "gpt-6-3-astra-short",
+      "model": "GPT‑6.3 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "OpenAI 출시 표의 값. 표에 모든 경쟁 모델의 하니스·추론 강도 및 재시도 설정은 명시되지 않음.",
+        "kind": "평가",
+        "suite": "AA Intelligence Index v5.0.2",
+        "원문 단위": "지수점",
+        "평가 점수": 64
+      },
+      "id": "gpt-6-3-astra-intelligence-5",
+      "model": "GPT‑6.3 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "USD / 1M 입력 토큰": 16,
+        "USD / 1M 출력 토큰": 60,
+        "USD / 1M 캐시 쓰기 토큰 (12시간)": 40,
+        "USD / 1M 캐시 쓰기 토큰 (30분)": 20,
+        "USD / 1M 캐시 읽기 토큰": 0.8,
+        "condition": "입력 272,000 초과 시 전체 요청 기준.",
+        "kind": "요금",
+        "suite": "GPT‑6.3 Astra 표준 긴 문맥"
+      },
+      "id": "gpt-6-3-astra-long",
+      "model": "GPT‑6.3 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "OpenAI 출시 표의 값. 표에 모든 경쟁 모델의 하니스·추론 강도 및 재시도 설정은 명시되지 않음.",
+        "kind": "평가",
+        "suite": "FrontierCode-AA 2.0",
+        "원문 단위": "%",
+        "평가 점수": 48.4
+      },
+      "id": "gpt-6-3-astra-frontiercode-2",
+      "model": "GPT‑6.3 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "OpenAI 출시 표의 값. 표에 모든 경쟁 모델의 하니스·추론 강도 및 재시도 설정은 명시되지 않음.",
+        "kind": "평가",
+        "suite": "Terminal-Bench 4.1",
+        "원문 단위": "%",
+        "평가 점수": 67.3
+      },
+      "id": "gpt-6-3-astra-terminal-4-1",
+      "model": "GPT‑6.3 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "gemini-decision-2",
+        "USD / 1M 입력 토큰": 0.1,
+        "condition": "공유 입력 1회와 질문의 지시 토큰 과금. 출력 토큰 미생성, Batch·캐시 미지원.",
+        "kind": "요금",
+        "suite": "Gemini Decisions API 표준",
+        "발표일": "2026-12-15",
+        "출력 토큰 수": 0
+      },
+      "id": "gemini-decision-2-price",
+      "model": "Gemini Decision 2",
+      "provider": "Google",
+      "source_url": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "USD / 1M 음성 입력 토큰": 3,
+        "USD / 1M 음성 출력 토큰": 12,
+        "USD / 1M 이미지·영상 입력 토큰": 1,
+        "USD / 1M 캐시 음성 입력 토큰": 0.15,
+        "USD / 1M 캐시 이미지·영상 입력 토큰": 0.05,
+        "USD / 1M 캐시 텍스트 입력 토큰": 0.0375,
+        "USD / 1M 텍스트 입력 토큰": 0.75,
+        "USD / 1M 텍스트 출력 토큰": 4.5,
+        "condition": "표준, 이미지·영상 입력 100만 토큰당. 암묵적 캐시, 적용되는 경우.",
+        "kind": "요금",
+        "suite": "Gemini Live 1 유료 토큰"
+      },
+      "id": "gemini-live-1-standard",
+      "model": "Gemini Live 1",
+      "provider": "Google",
+      "source_url": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "gemini-live-1",
+        "condition": "Gemini API·AI Studio·Gemini App, 카드의 K 단위를 유지.",
+        "kind": "사양",
+        "suite": "Gemini Live 1 DeepMind 카드",
+        "문맥 원문": "128K 토큰",
+        "발표일": "2026-12-16",
+        "최대 출력 원문": "64K 토큰"
+      },
+      "id": "gemini-live-1-api",
+      "model": "Gemini Live 1",
+      "provider": "Google",
+      "source_url": "https://deepmind.google/models/model-cards/gemini-live-1/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Google 발표의 다국어 과제 성공률, 별도 독립 실행 없음.",
+        "kind": "평가",
+        "suite": "Sierra Tau-Bench 3.0 Voice",
+        "원문 단위": "%",
+        "평가 점수": 88
+      },
+      "id": "gemini-live-1-sierra",
+      "model": "Gemini Live 1",
+      "provider": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "gemini-live-duplex-1",
+        "USD / 1M 추론 입력 토큰": 1.5,
+        "USD / 1M 추론 출력 토큰": 7.5,
+        "USD / 1M 캐시 추론 입력 토큰": 0.075,
+        "USD / 분 (음성 세션)": 0.09,
+        "USD / 분 (음성·영상 세션 1FPS)": 0.105,
+        "condition": "v1beta Live Interactions, 세션 시간은 초 단위, 추론 토큰 별도. 현재 가격표에는 조건을 충족하는 대기 분당 $0.02가 별도 표시된다.",
+        "kind": "요금",
+        "suite": "Gemini Live Duplex 1 유료 세션",
+        "발표일": "2026-12-16",
+        "USD / 분 (조건부 대기)": 0.02
+      },
+      "id": "gemini-live-duplex-1-session",
+      "model": "Gemini Live Duplex 1",
+      "provider": "Google",
+      "source_url": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Google 발표의 네 과제 평균. 영상·한국어 시험값으로 해석하지 않음.",
+        "kind": "평가",
+        "suite": "Full-Duplex-Bench v1.5",
+        "원문 단위": "%",
+        "평가 점수": 88.4
+      },
+      "id": "gemini-live-duplex-1-interactivity",
+      "model": "Gemini Live Duplex 1",
+      "provider": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "gemini-transcribe-1",
+        "USD / 1M 음성 입력 토큰": 1.25,
+        "USD / 1M 텍스트 출력 토큰": 7.5,
+        "condition": "Gemini Developer API 유료 토큰 기준, 비스트리밍 과금.",
+        "kind": "요금",
+        "suite": "Gemini Transcribe 1 표준",
+        "발표일": "2026-12-10"
+      },
+      "id": "gemini-transcribe-1-price",
+      "model": "Gemini Transcribe 1",
+      "provider": "Google",
+      "source_url": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "gemini-transcribe-live-1",
+        "USD / 1M 음성 입력 토큰": 2.5,
+        "USD / 1M 텍스트 출력 토큰": 15,
+        "condition": "Gemini Developer API 유료 토큰 기준, 스트리밍 과금.",
+        "kind": "요금",
+        "suite": "Gemini Transcribe Live 1 표준",
+        "발표일": "2026-12-10"
+      },
+      "id": "gemini-transcribe-live-1-price",
+      "model": "Gemini Transcribe Live 1",
+      "provider": "Google",
+      "source_url": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "미국 Playground·파트너 API",
+        "condition": "음성으로 고객 응대를 수행하며 도구 선택·사용을 평가. 해당 후면 구성의 수치. 블라인드 통화 성공률과 별도.",
+        "harness": "단독",
+        "kind": "공식 평가",
+        "release": "2026-12-17",
+        "status": "프리뷰",
+        "suite": "Artificial Analysis τ-Voice 2.0 · Thinking Machines 발표표",
+        "평가 단위": "%",
+        "평가 점수": 78.9
+      },
+      "id": "inkling-interaction-tau-voice-standalone",
+      "model": "Inkling Interaction",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "미국 Playground·파트너 API",
+        "active_parameters": 11.6,
+        "condition": "대화층 단독 또는 별도 후면 위임. 311k 문맥은 Artificial Analysis 모델 카드 표기.",
+        "context": 311000,
+        "kind": "사양",
+        "parameters": 410,
+        "references": [
+          "https://artificialanalysis.ai/models/inkling-interaction"
+        ],
+        "release": "2026-12-17",
+        "status": "프리뷰",
+        "suite": "Thinking Machines 12월 17일 모델 소개",
+        "오디오 토큰화 Hz": 10
+      },
+      "id": "inkling-interaction-spec",
+      "model": "Inkling Interaction",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "Omni-Interactive": 61.2,
+        "access": "미국 Playground·파트너 API",
+        "condition": "단독 영상 상호작용. 비연속 타 모델에 저자 적응을 적용한 행이 있어 평가 조건을 동일하게 볼 수 없음.",
+        "harness": "단독",
+        "kind": "공식 평가",
+        "release": "2026-12-17",
+        "status": "프리뷰",
+        "suite": "Thinking Machines 출시판 QIVD",
+        "평가 단위": "발표표 점수",
+        "평가 점수": 80.9
+      },
+      "id": "inkling-interaction-qivd",
+      "model": "Inkling Interaction",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "미국 Playground·파트너 API",
+        "condition": "음성으로 고객 응대를 수행하며 도구 선택·사용을 평가. 해당 후면 구성의 수치. 블라인드 통화 성공률과 별도.",
+        "harness": "Inkling 2 후면",
+        "kind": "공식 평가",
+        "release": "2026-12-17",
+        "status": "프리뷰",
+        "suite": "Artificial Analysis τ-Voice 2.0 · Thinking Machines 발표표",
+        "평가 단위": "%",
+        "평가 점수": 88.4
+      },
+      "id": "inkling-interaction-tau-voice-inkling-2",
+      "model": "Inkling Interaction",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "1일 세션 한도": 15,
+        "Playground USD / 프리뷰 세션": 0,
+        "access": "미국 Playground·파트너 API",
+        "condition": "미국 18세 이상, Tinker 계정·결제수단 확인 필요. 일부 모바일 기능 제한. 일반 API 표준 요율 미공개.",
+        "kind": "요금",
+        "release": "2026-12-17",
+        "status": "프리뷰",
+        "suite": "Thinking Machines Playground 프리뷰",
+        "세션 최대 분": 6
+      },
+      "id": "inkling-interaction-playground",
+      "model": "Inkling Interaction",
+      "provider": "Thinking Machines Lab",
+      "source_url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "NVIDIA 120B-A12B NVFP4의 전문가 제거 압축본. 저장 크기는 서버 메모리와 다르다.",
+        "context": 1000000,
+        "kind": "사양",
+        "suite": "Locai 가중치 모델 카드",
+        "공식 발표일": "2026-12-18",
+        "라이선스": "OpenMDW 1.1",
+        "전체 파라미터(십억)": 93,
+        "정밀도": "NVFP4",
+        "체크포인트 GB": 58.7,
+        "활성 파라미터(십억)": 12
+      },
+      "id": "locai-nemotron-35-59gb-spec",
+      "model": "Locai-Nemotron-3.5-59GB",
+      "provider": "Locai Labs",
+      "source_url": "https://huggingface.co/locailabs/Locai-Nemotron-3.5-59GB"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "배포면의 OpenMDW 표시 및 직접 호스팅. 표준 종량 API는 확인하지 못했다.",
+        "kind": "제공 상태",
+        "suite": "Locai 공개 가중치",
+        "제공": "공개 가중치",
+        "표준 API 요금": "미확인"
+      },
+      "id": "locai-nemotron-35-59gb-availability",
+      "model": "Locai-Nemotron-3.5-59GB",
+      "provider": "Locai Labs",
+      "source_url": "https://huggingface.co/locailabs/Locai-Nemotron-3.5-59GB"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "LiveCodeBench v6": 87.1,
+        "Open-domain QA 검색 포함": 75.4,
+        "SWE-bench Verified": 68.9,
+        "SimpleQA-Verified": 4.1,
+        "condition": "공급자 평가, LiveCodeBench v6·SWE-bench Verified는 avg@3. 검색 없는 지식과 도구 포함 점수는 별도.",
+        "kind": "공식 평가",
+        "suite": "Locai 자체 평가 — 원본 NVFP4 비교"
+      },
+      "id": "locai-nemotron-35-59gb-evaluation",
+      "model": "Locai-Nemotron-3.5-59GB",
+      "provider": "Locai Labs",
+      "source_url": "https://huggingface.co/locailabs/Locai-Nemotron-3.5-59GB"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "lyria-4",
+        "condition": "v1beta, 순수 기악 업로드만 허용, 48kHz 스테레오 MP3 또는 WAV.",
+        "kind": "사양",
+        "suite": "Lyria 4 Developer API",
+        "곡 길이 원문": "약 45초~5분",
+        "발표일": "2026-12-15",
+        "입력 토큰 한도": 1048576,
+        "출력 토큰 한도": 65536
+      },
+      "id": "lyria-4-current",
+      "model": "Lyria 4",
+      "provider": "Google",
+      "source_url": "https://aistudio.google.com/docs/models/lyria-4.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "USD / 요청": 0.1,
+        "condition": "곡 생성 및 과금 대상 각 편집 요청. 차단 요청 제외.",
+        "kind": "요금",
+        "suite": "Lyria 4 표준 Developer API"
+      },
+      "id": "lyria-4-price",
+      "model": "Lyria 4",
+      "provider": "Google",
+      "source_url": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "성공해 반환된 이미지별 과금. Muse 앱·Muse Code 구독 조건과 별도.",
+        "currency": "USD",
+        "kind": "요금",
+        "provider_price_unit": "USD / returned image",
+        "suite": "Meta Model API Standard",
+        "unit": "USD / returned image",
+        "이미지당 USD": 0.01
+      },
+      "id": "meta-muse-image-2-price",
+      "model": "Muse Image 2",
+      "provider": "Meta",
+      "source_url": "https://dev.meta.ai/docs/pricing-rate-limits"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Meta의 이전 모델 대비 설명과 시연. 독립 평가판, 실행 설정, 정량 수치 미공개.",
+        "kind": "공식 평가",
+        "suite": "Meta 출시 시연 및 제품 평가 설명",
+        "공개 정량 평가": "확인되지 않음",
+        "평가 관찰": "사실성, 문자가 있는 그래픽 및 인물·상품 일관성 개선 주장"
+      },
+      "id": "meta-muse-image-2-assessment",
+      "model": "Muse Image 2",
+      "provider": "Meta",
+      "source_url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "muse-image-2.0",
+        "condition": "생성은 텍스트, 편집은 참조 이미지 10개까지. 요청 간 편집 기록은 유지되지 않는다.",
+        "kind": "사양",
+        "suite": "Muse Image 2 Model API",
+        "발표일": "2026-12-16",
+        "최대 반환 이미지": 10,
+        "최대 참조 이미지": 10,
+        "최대 출력 픽셀": 4608000
+      },
+      "id": "meta-muse-image-2-spec",
+      "model": "Muse Image 2",
+      "provider": "Meta",
+      "source_url": "https://dev.meta.ai/docs/muse-image"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "생성 및 편집·연장에 넣는 영상 길이별 USD. 출력 오디오와 참조 이미지 포함.",
+        "currency": "USD",
+        "kind": "요금",
+        "provider_price_unit": "USD / video second",
+        "suite": "Meta Model API Standard",
+        "unit": "USD / video second",
+        "생성 영상 초당 USD": 0.08,
+        "입력 영상 초당 USD": 0.08
+      },
+      "id": "meta-muse-video-2-price",
+      "model": "Muse Video 2",
+      "provider": "Meta",
+      "source_url": "https://dev.meta.ai/docs/pricing-rate-limits"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "muse-video-2.0",
+        "condition": "720p, H.264 MP4, 24fps, AAC. 입력 영상은 단일 요청 합계 30초 이내.",
+        "kind": "사양",
+        "suite": "Muse Video 2 Model API",
+        "발표일": "2026-12-16",
+        "최대 참조 영상": 5,
+        "최대 참조 오디오": 5,
+        "최대 참조 이미지": 20,
+        "최대 출력 초": 30,
+        "최소 출력 초": 4
+      },
+      "id": "meta-muse-video-2-spec",
+      "model": "Muse Video 2",
+      "provider": "Meta",
+      "source_url": "https://dev.meta.ai/docs/muse-video"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Text/Image/Video input; Image/Text output; 1K/2K output and4K/8K upscaling distinction; card current2026-12-10",
+        "context_tokens": 131072,
+        "kind": "사양",
+        "max_output_tokens": 65536,
+        "suite": "stable gemini-nano-banana-3 December2026",
+        "모델 ID": "gemini-nano-banana-3",
+        "제공": "Paid Gemini API;Batch supported; app-specific rollout separate",
+        "지원 기능": "RGBA PNG;3~6 full-canvas raster layers;segmentation;hard-mask edit;layeredSVG"
+      },
+      "id": "nano3-official-spec",
+      "model": "Nano Banana 3",
+      "provider": "Google DeepMind",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "1K 출력 USD / 장": 0.0168,
+        "2K 출력 USD / 장": 0.0252,
+        "4K 출력 USD / 장": 0.0567,
+        "8K 출력 USD / 장": 0.1701,
+        "condition": "USD/1M tokens; image per1024/2048/4096/8192-square output only; input/thinking/search extra; 4K Standard quoted0.113 rounded vs3780tokens*.00003=0.1134",
+        "kind": "공식 요금",
+        "suite": "NanoBanana3 Batch USD2026-12-10",
+        "이미지 출력 USD / 100만 토큰": 15,
+        "입력 USD / 100만 토큰": 0.75,
+        "텍스트·생각 출력 USD / 100만 토큰": 3.75
+      },
+      "id": "nano3-batch-price",
+      "model": "Nano Banana 3",
+      "provider": "Google DeepMind",
+      "source_url": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "1K 출력 USD / 장": 0.0336,
+        "2K 출력 USD / 장": 0.0504,
+        "4K 출력 USD / 장": 0.113,
+        "8K 출력 USD / 장": 0.3402,
+        "condition": "USD/1M tokens; image per1024/2048/4096/8192-square output only; input/thinking/search extra; 4K Standard quoted0.113 rounded vs3780tokens*.00003=0.1134",
+        "kind": "공식 요금",
+        "suite": "NanoBanana3 Standard USD2026-12-10",
+        "이미지 출력 USD / 100만 토큰": 30,
+        "입력 USD / 100만 토큰": 1.5,
+        "텍스트·생각 출력 USD / 100만 토큰": 7.5
+      },
+      "id": "nano3-standard-price",
+      "model": "Nano Banana 3",
+      "provider": "Google DeepMind",
+      "source_url": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "CIFAR10CNN,TinyViT,HiggsMLP;median10seeds;CNN NiNo Adam lr,other tuned; excludes shellconstraint2.81x",
+        "kind": "공식 평가",
+        "suite": "plain latent optimization geometric mean3tasks officialcard2026-12-10",
+        "단계 수 감소 배수": 1.23,
+        "단위": "x; not percent or wallclock",
+        "측정 주체": "Weight Space Labs research authors"
+      },
+      "id": "theta-1b-optimization-evaluation",
+      "model": "Theta-1B",
+      "provider": "Weight Space Labs",
+      "source_url": "https://huggingface.co/weightspacelabs/theta-3B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "supplier measurement; six-network average original77.7%; not standalone ResNet50; no external reproduction",
+        "kind": "공식 평가",
+        "suite": "six-network reconstruction and10-refinement officialcard2026-12-10",
+        "단위": "%",
+        "정제 후 top-1 %": 55.1,
+        "측정 주체": "Weight Space Labs research authors",
+        "평가 점수": 47.7
+      },
+      "id": "theta-1b-reconstruction-evaluation",
+      "model": "Theta-1B",
+      "provider": "Weight Space Labs",
+      "source_url": "https://huggingface.co/weightspacelabs/theta-3B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "CIFAR10CNN,TinyViT,HiggsMLP;median10seeds;CNN NiNo Adam lr,other tuned; excludes shellconstraint2.81x",
+        "kind": "공식 평가",
+        "suite": "plain latent optimization geometric mean3tasks officialcard2026-12-10",
+        "단계 수 감소 배수": 1.33,
+        "단위": "x; not percent or wallclock",
+        "측정 주체": "Weight Space Labs research authors"
+      },
+      "id": "theta-200m-optimization-evaluation",
+      "model": "Theta-200M",
+      "provider": "Weight Space Labs",
+      "source_url": "https://huggingface.co/weightspacelabs/theta-3B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "supplier measurement; six-network average original77.7%; not standalone ResNet50; no external reproduction",
+        "kind": "공식 평가",
+        "suite": "six-network reconstruction and10-refinement officialcard2026-12-10",
+        "단위": "%",
+        "정제 후 top-1 %": 44.6,
+        "측정 주체": "Weight Space Labs research authors",
+        "평가 점수": 37.9
+      },
+      "id": "theta-200m-reconstruction-evaluation",
+      "model": "Theta-200M",
+      "provider": "Weight Space Labs",
+      "source_url": "https://huggingface.co/weightspacelabs/theta-3B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "supplier measurement; six-network average original77.7%; not standalone ResNet50; no external reproduction",
+        "kind": "공식 평가",
+        "suite": "six-network reconstruction and10-refinement officialcard2026-12-10",
+        "단위": "%",
+        "정제 후 top-1 %": 65.3,
+        "측정 주체": "Weight Space Labs research authors",
+        "평가 점수": 55.0
+      },
+      "id": "theta-3b-reconstruction-evaluation",
+      "model": "Theta-3B",
+      "provider": "Weight Space Labs",
+      "source_url": "https://huggingface.co/weightspacelabs/theta-3B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "CIFAR10CNN,TinyViT,HiggsMLP;median10seeds;CNN NiNo Adam lr,other tuned; excludes shellconstraint2.81x",
+        "kind": "공식 평가",
+        "suite": "plain latent optimization geometric mean3tasks officialcard2026-12-10",
+        "단계 수 감소 배수": 1.46,
+        "단위": "x; not percent or wallclock",
+        "측정 주체": "Weight Space Labs research authors"
+      },
+      "id": "theta-3b-optimization-evaluation",
+      "model": "Theta-3B",
+      "provider": "Weight Space Labs",
+      "source_url": "https://huggingface.co/weightspacelabs/theta-3B/raw/main/README.md"
+    }
+  ]
+}

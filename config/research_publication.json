@@ -142,7 +142,23 @@
     "mistral-5-nano",
     "mistral-5-flash",
     "dr-tulu-2-model-guide",
-    "microsoft-mai-transcribe-2-5-model-guide"
+    "microsoft-mai-transcribe-2-5-model-guide",
+    "meta-muse-image-2",
+    "meta-muse-video-2",
+    "inkling-interaction",
+    "gpt-live-1-2",
+    "fish-realtime1-mini",
+    "deepseek-v4-1-flash-1214-model-guide",
+    "gpt-6-3-astra-model-guide",
+    "locai-nemotron-35-59gb",
+    "weightspace-theta-model-guide",
+    "gemini-live-duplex-1-model-guide",
+    "gemini-live-1-model-guide",
+    "gemini-transcribe-1-model-guide",
+    "gemini-transcribe-live-1-model-guide",
+    "gemini-decision-2-model-guide",
+    "lyria-4-model-guide",
+    "google-nano-banana-3-model-guide"
   ],
   "batches": [
     {
@@ -669,6 +685,11 @@
       "id": "model-backfill-guides-2026-12-23",
       "input": "research_reports.2026-12-23.model-backfill.json",
       "quality": "research_quality.2026-12-23.model-backfill.json"
+    },
+    {
+      "id": "model-backfill-guides-2-2026-12-23",
+      "input": "research_reports.2026-12-23.model-backfill-2.json",
+      "quality": "research_quality.2026-12-23.model-backfill-2.json"
     }
   ]
 }

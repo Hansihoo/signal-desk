@@ -1,0 +1,3034 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "meta-muse-image-2",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Muse Image 2 — 반환 이미지 단가와 최대 열 장 참조",
+      "description": "Meta는 글과 참조 이미지로 생성·편집하는 Muse Image 2를 공개했다.",
+      "deck": "Meta는 글과 참조 이미지로 생성·편집하는 Muse Image 2를 공개했다. 반환한 이미지마다 $0.01로 전작과 같고, 편집은 참조 이미지 최대 열 장을 받고 요청 간 작업 이력을 저장하지 않는다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "같은 단가로 다중 참조 편집을 적용할 수 있다. 편집의 연속성, 실제 반환 장수와 글자 정확도가 모델별 사용 경험을 바꾼다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "Meta는 글과 참조 이미지로 생성·편집하는 Muse Image 2를 공개했다. 반환한 이미지마다 $0.01로 전작과 같고, 편집은 참조 이미지 최대 열 장을 받고 요청 간 작업 이력을 저장하지 않는다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://dev.meta.ai/docs/muse-image",
+          "title": "Meta 이미지 API 참조",
+          "description": "muse-image-2.0, 참조·반환 각 최대 10장과 4,608,000픽셀 한도. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2",
+          "title": "Meta Image 2 출시 비교",
+          "description": "전작 대비 사실성·인포그래픽·인물 일관성의 공급사 설명. 공식 정량 비교는 미기재. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://dev.meta.ai/docs/pricing-rate-limits",
+          "title": "Meta 표준 요금",
+          "description": "Muse Image 1과 2가 반환 이미지별 동일 단가. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s4",
+          "url": "https://aistudio.google.com/docs/pricing.md",
+          "title": "Google Gemini 이미지 요금",
+          "description": "Nano Banana 3의 1K 표준 출력 토큰 환산. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "같은 단가로 다중 참조 편집을 적용할 수 있다. 편집의 연속성, 실제 반환 장수와 글자 정확도가 모델별 사용 경험을 바꾼다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "두 API에서 동일한 데이터로 독립 평가하지 않았다. 소비자 앱의 사용 범위와 Meta API의 국가·정책 조건은 별도 제품 문서가 적용된다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "참조와 편집",
+          "lead": "편집은 최대 열 장의 입력 이미지를 받는다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "참조와 편집",
+              "text": "요청이 끝난 뒤 다음 편집에는 변경된 이미지를 다시 넣어야 한다. 총 픽셀 한도는 각 변을 16의 배수로 올려 계산한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "전작 대비 확인 범위",
+          "lead": "Meta는 인포그래픽의 실제 정보, 글자와 인물·상품의 일관성을 개선했다고 설명했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "전작 대비 확인 범위",
+              "text": "공개 문서의 시연과 정량 평가를 구분해야 하며 실제 제품 문구와 복합 레이아웃의 성공률은 미확인이다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "장당 계산과 토큰 환산",
+          "lead": "Meta는 반환 이미지 개수로 청구한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "장당 계산과 토큰 환산",
+              "text": "Google 비교가는 1K 출력 토큰의 환산이며 입력, 생각 토큰 또는 별도 도구 요금이 추가될 수 있다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Muse Image 2",
+                "참조·반환 최대 각 10장 · 최대 4,608,000픽셀",
+                "Meta의 전작 개선 설명 · 정량 공통 지표 미기재",
+                "Meta API 반환 이미지 $0.01/장"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Muse Image 1",
+                "이전 생성·편집 모델",
+                "직전 비교판",
+                "Meta API 반환 이미지 $0.01/장"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Nano Banana 3",
+                "텍스트·이미지 입력 및 레이어 기능",
+                "동일 과제에서 직접 평가한 값 없음",
+                "Google Standard 1K 출력 환산 $0.0336/장, 입력 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-video-2",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Muse Video 2 — 720p 영상과 참조 영상의 초당 과금",
+      "description": "Meta API에서 음성이 포함된 4~30초 영상을 생성하거나 기존 영상에 이어 붙일 수 있다.",
+      "deck": "Meta API에서 음성이 포함된 4~30초 영상을 생성하거나 기존 영상에 이어 붙일 수 있다. 생성본과 참조 영상이 각각 초당 $0.08이다. 출력 해상도는 720p로 제한된다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "정해진 길이의 720p 결과를 여러 참조 재료와 함께 만들 때 선택할 수 있다. 긴 장면, 높은 해상도 또는 입력 영상이 많은 편집은 비용과 제약을 다시 봐야 한다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "Meta API에서 음성이 포함된 4~30초 영상을 생성하거나 기존 영상에 이어 붙일 수 있다. 생성본과 참조 영상이 각각 초당 $0.08이다. 출력 해상도는 720p로 제한된다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://dev.meta.ai/docs/muse-video",
+          "title": "Meta 영상 API 참조",
+          "description": "muse-video-2.0의 해상도, 24fps 입력, 영상·이미지·음성 참조와 총길이 한도. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+          "title": "Meta 영상·이미지 출시",
+          "description": "이전 소비자 프리뷰 이후 모델 공개. 공급자의 시연과 공통 평가 범위를 구분. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://dev.meta.ai/docs/pricing-rate-limits",
+          "title": "Meta API 영상 요금",
+          "description": "입력 영상과 결과 영상의 길이별 별도 청구. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s4",
+          "url": "https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0",
+          "title": "PixVerse 공식 가격",
+          "description": "경쟁 서비스는 해상도와 모델별 크레딧을 표시. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "정해진 길이의 720p 결과를 여러 참조 재료와 함께 만들 때 선택할 수 있다. 긴 장면, 높은 해상도 또는 입력 영상이 많은 편집은 비용과 제약을 다시 봐야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "이 글은 Meta API 사양과 가격을 검토했다. 동일 평가판의 사용성, 실사용 생성 품질과 공급사별 약관을 독립 검증하지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "참조 입력과 출력",
+          "lead": "참조 영상, 이미지와 오디오를 각각 받을 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "참조 입력과 출력",
+              "text": "입력 영상은 정확히 24fps, 한 요청의 전체 입력 영상은 30초 이하이다. 출력은 720p만 제공한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "길이가 다른 두 비용",
+          "lead": "입력 영상이 있는 편집 요청에서는 해당 입력 영상 길이와 결과 길이가 각각 청구된다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "길이가 다른 두 비용",
+              "text": "비교군의 단가도 해상도 등 요건을 맞춘 뒤 비교해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "출시 자료의 범위",
+          "lead": "공급자 출시 시연은 음성과 영상의 동시 생성 및 이어지는 구성이 가능한 조건을 보여준다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "출시 자료의 범위",
+              "text": "독립 아레나의 실시간 점수와 데이터 보존 정책은 서비스 상태에 따라 달라진다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Muse Video 2",
+                "720p · 4~30초 · 영상 5개, 이미지 20개, 오디오 5개까지",
+                "공급자 출시 시연",
+                "Meta API 생성 $0.08/초 · 입력 영상 $0.08/초"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Muse Video 1",
+                "이전 프리뷰",
+                "현재 같은 평가판 수치 미확인",
+                "이전 프리뷰의 표준가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "PixVerse 영상 API",
+                "해상도·오디오·모델 선택에 따라 다름",
+                "동일 영상 조건에서 직접 검증하지 않음",
+                "해상도와 모델별 크레딧"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inkling-interaction",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Inkling Interaction — 듣고 말하는 모델과 별도 추론 모델의 조합",
+      "description": "Thinking Machines의 12월 프리뷰는 실시간 음성·영상 대화를 제공한다.",
+      "deck": "Thinking Machines의 12월 프리뷰는 실시간 음성·영상 대화를 제공한다. τ-Voice 2.0은 단독 78.9%, Inkling 2 위임 구성 88.4%로 발표됐고, 미국 Playground의 일일 한도는 15회다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "말과 영상을 계속 처리하되 오래 생각할 일은 별도 모델에 넘길 수 있다. 두 구성을 비교할 때는 응답 대기, 소요 자원과 실제 접근 가능 여부를 함께 봐야 한다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "Thinking Machines의 12월 프리뷰는 실시간 음성·영상 대화를 제공한다. τ-Voice 2.0은 단독 78.9%, Inkling 2 위임 구성 88.4%로 발표됐고, 미국 Playground의 일일 한도는 15회다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "title": "Thinking Machines 모델·제공 설명",
+          "description": "410B 전체·11.6B 활성, 오디오 10Hz, 단독·후면 구성과 미국 프리뷰. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "title": "Thinking Machines 공개 시험",
+          "description": "단독/후면 비교 및 영상 QIVD 점수 열과 대조군 조건. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "title": "Thinking Machines 출시 접근 조건",
+          "description": "미국 18세 이상 무료 Playground 세션과 API 파트너 접근. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s4",
+          "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+          "title": "OpenAI GPT-Live-1.2 직접 API",
+          "description": "비교 음성·영상 API 및 세션 표준가. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "말과 영상을 계속 처리하되 오래 생각할 일은 별도 모델에 넘길 수 있다. 두 구성을 비교할 때는 응답 대기, 소요 자원과 실제 접근 가능 여부를 함께 봐야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 발표와 재인용한 시험 조건에 따른 결과다. 국내 앱 접근과 일반 API 제공은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "전면 음성과 후면 추론",
+          "lead": "상호작용 모델은 대화와 시각·음성 신호를 계속 처리한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "전면 음성과 후면 추론",
+              "text": "별도 Inkling 2를 연결하면 복잡한 추론을 위임하는 구성이 된다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "측정에서 달라지는 조건",
+          "lead": "단독에서 78.9%, 위임에서 88.4%로 오른 음성 과제가 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "측정에서 달라지는 조건",
+              "text": "영상 QIVD의 80.9는 단독 수치다. 일부 다른 모델의 영상 입력은 평가에 맞게 조정했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "지역과 이용 한도",
+          "lead": "Playground는 미국 18세 이상이 대상이며 1회 최대 6분, 하루 15회다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "지역과 이용 한도",
+              "text": "일반 사용자가 접근할 수 있는 API 단가는 아직 확인할 수 없었다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Inkling Interaction",
+                "약 410B 전체 / 11.6B 활성 · 10Hz 오디오",
+                "τ-Voice 2.0 단독 78.9% · QIVD 80.9",
+                "미국 무료 Playground · 일반 API 단가 미공개"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Inkling Interaction + Inkling 2",
+                "동일 전면 대화에 별도 추론을 위임",
+                "τ-Voice 2.0 88.4%",
+                "파트너 API, 후면 포함 표준가 확인 범위 밖"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "GPT-Live-1.2",
+                "영상 입력·동시 음성 대화",
+                "동일 조합·설정의 대조 결과 미확인",
+                "활성 음성 $0.05/분 · 영상 $0.07/분"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gpt-live-1-2",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "GPT-Live-1.2 — 동시 음성과 영상 입력, Quip의 앱 제공",
+      "description": "OpenAI의 새 Live API는 말하는 도중 영상 입력을 받을 수 있다.",
+      "deck": "OpenAI의 새 Live API는 말하는 도중 영상 입력을 받을 수 있다. ChatGPT는 영상·화면 공유를 지원하는 유료계정판과 Free·Go의 오디오 전용 Quip을 구분한다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "모바일에서 영상이나 화면을 보여주면서 자연스럽게 이어가는 이용자에게 변경 효과가 크다. 앱에서 이용 가능한 플랜과 API 세션 비용은 따로 판단할 수 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "OpenAI의 새 Live API는 말하는 도중 영상 입력을 받을 수 있다. ChatGPT는 영상·화면 공유를 지원하는 유료계정판과 Free·Go의 오디오 전용 Quip을 구분한다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+          "title": "OpenAI Live API 모델 카드",
+          "description": "영상 입력, 텍스트·음성 입출력 및 앱과 API 제공 구분. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "title": "GPT-Live-1.2 발표·제품 비교",
+          "description": "공급자 자체 안전 평가의 일부 개선과 Quip의 전작 유사 범위. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+          "title": "API 요금과 적용",
+          "description": "연결 상태별 분당 단가, 후면과 도구는 별도. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s4",
+          "url": "https://developers.openai.com/api/docs/models/gpt-live-1.1",
+          "title": "이전 Live API",
+          "description": "이전 음성 제공판과 과금 상태 구분. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "모바일에서 영상이나 화면을 보여주면서 자연스럽게 이어가는 이용자에게 변경 효과가 크다. 앱에서 이용 가능한 플랜과 API 세션 비용은 따로 판단할 수 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "서비스 제공과 공식 시험을 확인했다. 지역·플랜별 한도, 영상 품질, 지연과 실제 호출 청구를 독립 검증하지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "음성 중 영상 인식",
+          "lead": "iOS·Android의 지원 플랜에서는 카메라 영상과 화면 공유를 쓸 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "음성 중 영상 인식",
+              "text": "API에서도 모델이 말하는 동안 영상 입력을 이어 갈 수 있다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Quip 및 전작과의 차이",
+          "lead": "Quip은 오디오 전용이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "Quip 및 전작과의 차이",
+              "text": "OpenAI는 새 고급판의 음성 안전 시험 대부분 개선을 보고했지만 Quip은 이전 Quip과 대체로 비슷했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "연결 상태별 과금",
+          "lead": "활성 음성, 영상 활성과 대기가 각각 분당 다르다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "연결 상태별 과금",
+              "text": "대기 조건은 가져온 요금 문서의 상태 기준을 따르며 도구와 후면 추론 비용은 별도다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "GPT-Live-1.2",
+                "실시간 영상·음성·텍스트 입력 · 음성·텍스트 출력",
+                "공급자 안전 평가 대부분 전작 대비 개선",
+                "API 음성 $0.05/분, 영상 $0.07/분, 대기 $0.02/분"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "GPT-Live-1.1",
+                "양방향 실시간 음성",
+                "12월 시스템 비교의 이전 판",
+                "API 활성 $0.05/분, 대기 $0.02/분"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "GPT-Live-1.2 Quip",
+                "실시간 오디오 · 영상 미지원",
+                "공급자 발표에서 전작 안전 성능과 대체로 비슷",
+                "ChatGPT Free·Go의 앱 기본 음성"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fish-realtime1-mini",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Fish Audio Realtime1-Mini — 세션 요금과 공개 가중치의 차이",
+      "description": "Fish Audio는 실시간 음성 대화 모델을 호스팅하고 일부 가중치를 공개한다.",
+      "deck": "Fish Audio는 실시간 음성 대화 모델을 호스팅하고 일부 가중치를 공개한다. WebSocket은 전체 연결 시간당 $1.20이고, 별도 채팅 상품은 텍스트와 음성 토큰으로 청구한다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "동일한 연결 길이라면 공개 단가 격차가 있다. 대화가 끊기는 시점과 음성 출력층이 도입 비용을 크게 바꿀 수 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "Fish Audio는 실시간 음성 대화 모델을 호스팅하고 일부 가중치를 공개한다. WebSocket은 전체 연결 시간당 $1.20이고, 별도 채팅 상품은 텍스트와 음성 토큰으로 청구한다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+          "title": "Fish Audio 새 모델 공개",
+          "description": "공개 모델의 역할과 Fish Audio Live 3 호스팅 조합. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.fish.audio/features/fish-realtime",
+          "title": "Fish Realtime 호스팅과 요금",
+          "description": "연결 전체 과금과 토큰 기준 경로를 구별. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://platform.stepfun.ai/docs/en/guides/pricing/details",
+          "title": "StepFun 비교 서비스",
+          "description": "동일 세션 시간 척도에 맞춘 상대 요금 비교. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "동일한 연결 길이라면 공개 단가 격차가 있다. 대화가 끊기는 시점과 음성 출력층이 도입 비용을 크게 바꿀 수 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자가 표시한 표준 단가를 검토했다. 상업 배포의 상세 가중치 조건 및 다양한 언어의 실제 지연은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "공개 경로와 호스팅 구성",
+          "lead": "공개된 모델과 공급자의 완성형 대화 서비스는 서로 다른 배포 단위다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공개 경로와 호스팅 구성",
+              "text": "호스팅은 별도 음성 출력층과 대화 감지기를 포함해 시스템 전체로 동작한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "세션 전체를 과금하는 방식",
+          "lead": "연결 기준 단가에는 대화 상대가 말하지 않는 시간도 반영된다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "세션 전체를 과금하는 방식",
+              "text": "토큰형 Chat Completions와 연결 과금형은 과제당 비용을 비교할 때 분리해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "동일 단위의 비용 비교",
+          "lead": "StepAudio 3 Realtime도 세션 길이로 요금을 낸다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "동일 단위의 비용 비교",
+              "text": "두 서비스의 시간당 가격은 대조할 수 있으나 실제 대화 정책과 기능, 음질과 지원 언어는 단가에 반영되지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Fish Realtime1-Mini 호스팅",
+                "Thinker와 Fish Audio의 음성 출력 연결",
+                "공급자가 공개한 호스팅 설정",
+                "$1.20/연결 시간, 토큰 과금 경로 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "공개 Thinker",
+                "공개 가중치, 별도 음성 출력 계층과 이용 조건",
+                "호스팅 서비스의 동일 품질을 가정할 수 없음",
+                "자체 운영 비용과 라이선스 검토"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "StepAudio 3 Realtime",
+                "StepFun 실시간 대화",
+                "동일 음원과 조건의 성능 직접 비교 범위 밖",
+                "$0.125/세션 분 또는 $7.50/세션 시간"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "DeepSeek V4.1 Flash-1214 — 기존 별칭으로 제공되는 새 체크포인트",
+      "description": "DeepSeek는 API 별칭 deepseek-flash 뒤의 모델을 1214판으로 바꿨다.",
+      "deck": "DeepSeek는 API 별칭 deepseek-flash 뒤의 모델을 1214판으로 바꿨다. 이전 1017판보다 공급자 코딩 점수가 높고, 시간대별 과금 방식과 모델 별칭을 유지한다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "동일한 API ID를 계속 사용하는 통합에서 모델 성능과 출력 형식의 변화가 자동으로 들어온다. 시간대 단가와 사용량을 함께 확인할 수 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "DeepSeek는 API 별칭 deepseek-flash 뒤의 모델을 1214판으로 바꿨다. 이전 1017판보다 공급자 코딩 점수가 높고, 시간대별 과금 방식과 모델 별칭을 유지한다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "title": "1214 공식 발표",
+          "description": "12월 14일 API·웹·앱 업데이트와 이전 모델 경로. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md",
+          "title": "공급자 공개 평가",
+          "description": "Claude Code 코딩, OSWorld 오프라인 82건과 출처 혼합 조건. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "title": "DeepSeek API 요금",
+          "description": "평일 혼잡 요금과 캐시 적중, 주말 및 중국 공휴일 조건. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "동일한 API ID를 계속 사용하는 통합에서 모델 성능과 출력 형식의 변화가 자동으로 들어온다. 시간대 단가와 사용량을 함께 확인할 수 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 공개표 검토다. 상대 모델의 실행 도구와 웹 사용 조건은 모두 동일하지 않으며 한국 업무·실청구는 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "API 별칭과 체크포인트",
+          "lead": "모델 ID deepseek-flash와 호출법을 유지한 상태에서 제공판이 바뀌었다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "API 별칭과 체크포인트",
+              "text": "이전 별칭도 새 체크포인트로 연결되므로, 1017과 반복 비교하려면 공개 가중치 판을 식별해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "과제별 성능 변화",
+          "lead": "같은 공식표에서 Terminal-Bench 4.1이 39.2%에서 61.1%로 높아졌다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "과제별 성능 변화",
+              "text": "Science 0.1은 46.5%로 Sol 67.1%보다 낮았다. OSWorld 별표는 공식 오프라인 82개 과제 조건이다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "시간대와 캐시 단위",
+          "lead": "UTC 기준 평일 01~04시, 06~10시가 혼잡 구간이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "시간대와 캐시 단위",
+              "text": "중국 공휴일을 제외한다. 캐시 적중 입력은 토큰 100만당 혼잡 $0.006, 그 외 $0.003이다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Flash 1214",
+                "1M 문맥 · 최대 출력 384K · 시각 입력",
+                "Terminal 4.1 61.1% · Science 0.1 46.5% · SWE-sweep 13.1%",
+                "혼잡 $0.30/$1.20, 그 외 $0.15/$0.60 /100만 토큰"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Flash 1017",
+                "이전 공개 체크포인트 · 이전에 동일 별칭",
+                "39.2% · 11.3% · 4.9%",
+                "별도 과거 API 요금을 새 모델에 적용하지 않음"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "GPT-6.2 Sol",
+                "OpenAI API 비교 모델",
+                "61.5% · 67.1% · 11.6%",
+                "공급자 요금과 과금 조건 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Claude Opus 5.5",
+                "Anthropic API 비교 모델",
+                "66.4% · 63.3% · 10.1%",
+                "공급자 요금과 과금 조건 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-3-astra-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "GPT-6.3 Astra — 직접 음성 입력과 긴 문맥의 가격 분기",
+      "description": "OpenAI의 6.3 Astra는 Responses에서 음성을 직접 넣을 수 있고, 영상 이해 도구와 지속 추론을 제공한다.",
+      "deck": "OpenAI의 6.3 Astra는 Responses에서 음성을 직접 넣을 수 있고, 영상 이해 도구와 지속 추론을 제공한다. 1,050,000토큰 문맥을 지원하며 272,000 입력 토큰을 넘기면 요청 전체에 장문 단가가 적용된다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "멀티모달 입력과 장시간 코드 검토를 묶는 용도에서 추가 기능을 활용할 수 있다. 긴 요청은 입력 경계를 넘는 시점에 예상비용이 크게 달라진다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "OpenAI의 6.3 Astra는 Responses에서 음성을 직접 넣을 수 있고, 영상 이해 도구와 지속 추론을 제공한다. 1,050,000토큰 문맥을 지원하며 272,000 입력 토큰을 넘기면 요청 전체에 장문 단가가 적용된다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+          "title": "OpenAI Astra 모델 카드",
+          "description": "직접 음성·영상 도구 구분과 최대 입력 922,000, 출력 128,000. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "title": "OpenAI 공개 비교표",
+          "description": "일반 코드, 전문 작업 및 AA 지수판의 서로 다른 결과. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+          "title": "Astra 표준 모델 가격",
+          "description": "입력·캐시 읽기·출력·캐시 쓰기 보존 시간의 100만 토큰 요금. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s4",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra.md",
+          "title": "이전 GPT-6.2 Astra 카드",
+          "description": "전작의 입출력과 정가 비교. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "멀티모달 입력과 장시간 코드 검토를 묶는 용도에서 추가 기능을 활용할 수 있다. 긴 요청은 입력 경계를 넘는 시점에 예상비용이 크게 달라진다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공식 문서·공급자 비교표의 확인이다. 지속 추론, 동일한 실행 도구의 타사 비교와 실제 서비스 비용은 별도 실측이 필요하다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "음성 입력과 도구",
+          "lead": "Responses의 직접 음성과 영상 이해 도구를 구분한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "음성 입력과 도구",
+              "text": "모델 카드의 입력 한도는 922,000토큰이고 출력 상한은 128,000이다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "코드와 전문 업무의 차이",
+          "lead": "Terminal-Bench 4.1에서 67.3%로 Fable 65.8%를 앞섰으나 FrontierCode-AA 2.0에서는 48.4%로 Fable 48.8%보다 낮았다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "코드와 전문 업무의 차이",
+              "text": "Vals Index v2.3 71.7% 및 AA v5.0.2 64.0점은 각자의 종합 척도다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "긴 입력의 청구 변화",
+          "lead": "한도 이내 텍스트 입력·캐시·출력은 100만 토큰당 $8/$0.40/$40이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "긴 입력의 청구 변화",
+              "text": "입력 272,000토큰을 넘으면 요청 전체가 $16/$0.80/$60이다. 캐시 쓰기는 별도의 유지 시간 단가를 따른다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "6.3 Astra",
+                "1,050,000 문맥 · 직접 음성 · 영상 이해 도구",
+                "Terminal 4.1 67.3% · FrontierCode-AA 2.0 48.4%",
+                "짧은 문맥 $8/$0.40/$40, 긴 문맥 $16/$0.80/$60"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "6.2 Astra",
+                "1,050,000 문맥 · 전작 텍스트 및 이미지 경로",
+                "이번 출시 표의 동일 조건 수치 미확인",
+                "직전 카드의 $8/$0.40/$40"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Claude Fable 5.2",
+                "공급자 공개 비교판",
+                "Terminal 65.8% · FrontierCode-AA 48.8%",
+                "직접 API 표준은 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Gemini 4 Neon",
+                "공급자 공개 비교판",
+                "Terminal 61.2% · FrontierCode-AA 44.4%",
+                "직접 API 표준은 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "locai-nemotron-35-59gb",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Locai Nemotron 3.5 59GB — 가중치 절감과 검색 없는 지식의 손실",
+      "description": "Locai가 NVIDIA 120B 체크포인트를 58.7GB로 줄인 가중치를 공개했다.",
+      "deck": "Locai가 NVIDIA 120B 체크포인트를 58.7GB로 줄인 가중치를 공개했다. 같은 카드에서 코딩은 유사했으나 검색을 쓰지 않는 SimpleQA-Verified는 원본보다 크게 낮았다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "가용 저장량을 줄이는 절충안이다. 자체 지식 회상에 의존하는 업무에서 정확도 손실을 따로 평가해야 한다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "Locai가 NVIDIA 120B 체크포인트를 58.7GB로 줄인 가중치를 공개했다. 같은 카드에서 코딩은 유사했으나 검색을 쓰지 않는 SimpleQA-Verified는 원본보다 크게 낮았다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/locailabs/Locai-Nemotron-3.5-59GB",
+          "title": "Locai 압축판 공식 카드",
+          "description": "93B 전체/12B 활성 및 NVFP4, OpenMDW 공개 가중치. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/locailabs/Locai-Nemotron-3.5-59GB",
+          "title": "Locai 정확도 시험 원표",
+          "description": "압축판과 원본의 코드 avg@3 및 검색 유무를 분리. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.mistral.ai/models/mistral-5-nano",
+          "title": "Mistral Nano 비교 모델",
+          "description": "동일 크기 범주의 비교 가중치로, 평가 조건을 동일시하지 않는다. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "가용 저장량을 줄이는 절충안이다. 자체 지식 회상에 의존하는 업무에서 정확도 손실을 따로 평가해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "제공사 동일표의 결과다. RTX Pro 6000 이외 장비의 처리량과 표준 종량 API 요금은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "파일 크기와 활성량",
+          "lead": "가중치 파일은 75.0GB에서 58.7GB로 작아졌다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "파일 크기와 활성량",
+              "text": "원본과 활성 파라미터 수가 같아도 서빙 메모리에는 KV 캐시와 서빙 환경이 추가된다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "코드 점수와 내부 지식",
+          "lead": "LiveCodeBench v6 avg@3은 87.1 대 86.9였지만 SWE Verified에서는 68.9 대 70.1이었다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "코드 점수와 내부 지식",
+              "text": "검색을 붙이지 않은 SimpleQA는 4.1 대 21.6으로 하락폭이 컸다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "공개 가중치의 서비스 조건",
+          "lead": "OpenMDW 1.1을 확인했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공개 가중치의 서비스 조건",
+              "text": "추가 검색이 가능한 업무라면 모델 저장량을 줄일 수 있으나 검색 시스템과 운영 시간이 도입비에 추가된다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Locai 59GB",
+                "93B 전체/12B 활성 · NVFP4 · 파일 58.7GB",
+                "LiveCodeBench v6 87.1 · SWE Verified 68.9 · SimpleQA 4.1",
+                "OpenMDW 1.1 공개 가중치"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "NVIDIA Super VL NVFP4",
+                "120B 전체/12B 활성 · 카드 비교 75GB",
+                "86.9 · 70.1 · 21.6",
+                "원본 공개 체크포인트"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Mistral 5 Nano",
+                "95.2B 전체/6.7B 활성 · 공개 프리뷰",
+                "동일 Locai 시험 결과 미확인",
+                "Mistral API 표준 프리뷰와 가중치 계약 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weightspace-theta-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Weightspace Theta — 가중치 압축·복원과 같은 정확도까지의 단계 수",
+      "description": "Theta는 일반 대화 모델과 달리 다른 신경망의 가중치를 잠재표현으로 바꿔 복원하거나 최적화한다.",
+      "deck": "Theta는 일반 대화 모델과 달리 다른 신경망의 가중치를 잠재표현으로 바꿔 복원하거나 최적화한다. 3B판 복원은 소형판보다 높지만 원래 네트워크 평균에는 못 미친다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "복원 가능한 가중치 표현과 최적화 연구에 맞는 모델이다. 복원 직후 모델 품질과 실행 시간은 다른 기준으로 비교한다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "highlights": [
+        "Theta는 일반 대화 모델과 달리 다른 신경망의 가중치를 잠재표현으로 바꿔 복원하거나 최적화한다. 3B판 복원은 소형판보다 높지만 원래 네트워크 평균에는 못 미친다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/weightspacelabs/theta-3B/raw/main/README.md",
+          "title": "Weightspace Labs Theta 카드",
+          "description": "공개 Theta-200M·1B·3B의 가중치 표현, 복원 및 최적화. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/weightspacelabs/theta-3B/raw/main/README.md",
+          "title": "Theta 복원 및 최적화 시험",
+          "description": "6개 복원 시험과 3개 최적화 과제의 서로 다른 척도를 비교. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "복원 가능한 가중치 표현과 최적화 연구에 맞는 모델이다. 복원 직후 모델 품질과 실행 시간은 다른 기준으로 비교한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "소수 모델에서 공급자가 보고한 결과다. 대형 서비스 모델 전반의 최적화 성능과 유료 제공은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "모델 가중치가 입력인 경우",
+          "lead": "사용하는 입력은 일반 텍스트 대신 다른 네트워크의 가중치다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 가중치가 입력인 경우",
+              "text": "복원은 잠재표현을 다시 네트워크로 디코딩한 뒤 원래 과제 성능을 평가한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "복원 품질과 정제",
+          "lead": "3B판의 10회 정제 뒤 평균 65.3%는 잠재 표현에서 바로 복원한 55.0%보다 높았으나, 원래 모델의 77.7%에 못 미쳤다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "복원 품질과 정제",
+              "text": "낮은 정확도가 허용되지 않는 경우 이 차이가 중요하다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "최적화 지표의 의미",
+          "lead": "1.46배는 동일 시험 정확도까지의 단계 수 절감에 대한 3과제 기하평균이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "최적화 지표의 의미",
+              "text": "실제 벽시계 시간, GPU 비용 또는 다른 규모에서의 범용 개선을 뜻하는 측정치는 아니다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Theta 3B",
+                "가중치 인코딩·복원용 3B판",
+                "복원 55.0%, 10회 정제 65.3%, Adam 대비 단계 1.46×",
+                "공개 체크포인트 · API 요금표 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "Theta 1B",
+                "같은 작업의 1B판",
+                "47.7% · 55.1% · 1.23×",
+                "공개 체크포인트"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "Theta 200M",
+                "같은 작업의 200M판",
+                "37.9% · 44.6% · 1.33×",
+                "공개 체크포인트"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "원래 네트워크",
+                "인코딩·복원 이전 6개 네트워크",
+                "77.7% · Adam 기준",
+                "일반 최적화 기준"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gemini-live-duplex-1-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Gemini Live Duplex 1 — 대화 중 영상 입력과 시간 기준 요금",
+      "description": "Gemini Live Duplex 1은 답하는 중에도 오디오와 영상을 계속 받을 수 있다.",
+      "deck": "Gemini Live Duplex 1은 답하는 중에도 오디오와 영상을 계속 받을 수 있다. Google 비교에서 Full-Duplex-Bench v1.5 네 과제 평균은 88.4%였다. 음성·영상 연결 시간과 추론 토큰의 요금은 따로 청구된다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "화면과 카메라로 보여주면서 말을 이어가는 기능이 핵심이다. 사용자가 말하지 않는 시간과 별도 추론을 포함하면 세션별 비용이 달라진다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "Gemini Live Duplex 1은 답하는 중에도 오디오와 영상을 계속 받을 수 있다. Google 비교에서 Full-Duplex-Bench v1.5 네 과제 평균은 88.4%였다. 음성·영상 연결 시간과 추론 토큰의 요금은 따로 청구된다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "title": "Google Gemini Live Duplex 1 발표",
+          "description": "실시간 영상과 음성 입출력 동시 처리, 일반 Live와 목적 차이. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "title": "Google 양방향 대화 평가",
+          "description": "Full-Duplex-Bench v1.5 네 종류 과제 평균. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://aistudio.google.com/docs/pricing.md",
+          "title": "Gemini Live Duplex 1 요금표",
+          "description": "음성 $0.09/분, 1FPS 영상 포함 $0.105/분, 대기 $0.02/분 조건과 추론 요율. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "화면과 카메라로 보여주면서 말을 이어가는 기능이 핵심이다. 사용자가 말하지 않는 시간과 별도 추론을 포함하면 세션별 비용이 달라진다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 공개 조건의 확인이다. 지역·한국어·이동통신망에서 실제 대화 품질과 카메라 전환 지연은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "말을 이어 가면서 듣는 방식",
+          "lead": "듣기·말하기·영상 세 신호가 동시에 진행될 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "말을 이어 가면서 듣는 방식",
+              "text": "모바일 앱에서의 제공과 개발자 Live Interactions 버전은 각 제품의 조건을 따르므로 배포 경로를 구분한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "네 가지 시험 기준",
+          "lead": "청자 반응과 대화 흐름, 주변 소리와 옆 대화 등 네 과제로 구성된 지수에서 88.4%다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "네 가지 시험 기준",
+              "text": "영상 이해의 정확도와 언어별 지연은 다른 시험으로 확인해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "연결과 추론 과금",
+          "lead": "세션을 초 단위로 집계한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "연결과 추론 과금",
+              "text": "1FPS 영상 포함은 분당 $0.105다. 현재 가격표에는 조건을 충족할 때 대기 분당 $0.02가 있다. 추론의 입력·캐시·출력은 별도 단가다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Gemini Live Duplex 1",
+                "말하면서 음성·영상 처리 · Live Interactions v1beta",
+                "Full-Duplex-Bench v1.5 88.4%",
+                "음성 $0.09/분 · 1FPS 영상 $0.105/분 · 추론 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Gemini Live 1",
+                "대규모 음성 에이전트용",
+                "동일 Full-Duplex 설정의 수치 이 비교에서 미확인",
+                "음성 입출력 $3/$12/100만 토큰"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Gemini 4 Live",
+                "이전 실시간 대화 모델",
+                "발표의 이전 대화 모델",
+                "이전 토큰 가격표 기준"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gemini-live-1-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Gemini Live 1 — 모바일 대화와 캐시가 있는 개발자 API",
+      "description": "Gemini Live 1은 모바일 Gemini와 개발자 API에 실시간 음성 대화를 제공한다.",
+      "deck": "Gemini Live 1은 모바일 Gemini와 개발자 API에 실시간 음성 대화를 제공한다. Google은 같은 Tau-Bench 3.0 Voice에서 이전 79.2%와 새 모델 88.0%를 공개했다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "대규모 음성 에이전트에서 장시간 대화와 이전 상태를 이어가는 비용을 고려할 경우 유용하다. 응답 도중 입력을 계속 처리하는 요구는 Duplex의 제공 조건과 비교해야 한다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "Gemini Live 1은 모바일 Gemini와 개발자 API에 실시간 음성 대화를 제공한다. Google은 같은 Tau-Bench 3.0 Voice에서 이전 79.2%와 새 모델 88.0%를 공개했다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://deepmind.google/models/model-cards/gemini-live-1/",
+          "title": "DeepMind Gemini Live 1 카드",
+          "description": "음성·영상·이미지·텍스트 입력, 128K 문맥 및 최대 64K 출력. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "title": "Gemini Live 1 공식 업데이트",
+          "description": "공급자의 이전 모델 대비 과제 완료 및 모바일 배포 설명. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://aistudio.google.com/docs/pricing.md",
+          "title": "Gemini Live 1 토큰 요금표",
+          "description": "음성과 텍스트의 API 표준 토큰 단가, 암묵적 캐시 조건. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "대규모 음성 에이전트에서 장시간 대화와 이전 상태를 이어가는 비용을 고려할 경우 유용하다. 응답 도중 입력을 계속 처리하는 요구는 Duplex의 제공 조건과 비교해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "Google 공개 자료와 가격표 확인이다. 실제 한국어·지역 한도, 독립 성능과 앱별 단계 배포는 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "앱에 들어간 음성과 개발 경로",
+          "lead": "모바일 앱의 음성 경험과 개발자 API에 같은 모델 계열이 연결된다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "앱에 들어간 음성과 개발 경로",
+              "text": "공개 카드의 문맥 128K와 출력 64K는 앱별 자동 제공 한도와 구분한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "다국어 과제 완료와 한계",
+          "lead": "공급자 공개 결과는 음성 과제의 완료율 88.0%다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "다국어 과제 완료와 한계",
+              "text": "이 수치만으로 한국어 음색, 대화 지연이나 장시간 통화 안정성을 판단할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "토큰과 캐시",
+          "lead": "음성 캐시 적중 입력은 100만 토큰당 $0.15로 표준 입력 $3보다 낮다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "토큰과 캐시",
+              "text": "영상 입력과 텍스트도 별도 과금 단위가 있으므로 여러 번 이어지는 대화의 실제 비용은 구성에 따라 달라진다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Gemini Live 1",
+                "128K 입력 문맥, 64K 출력 · Gemini 앱과 API",
+                "Tau-Bench 3.0 Voice 88.0%",
+                "음성 $3/$12, 텍스트 $0.75/$4.50 /100만 토큰"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "이전 Gemini Live",
+                "공식 발표의 직전 비교판",
+                "79.2%",
+                "이전 앱과 API 조건 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Gemini Live Duplex 1",
+                "응답 중 영상·음성 처리 · 별도 API",
+                "대화 중 신호의 동시성에 특화",
+                "음성 $0.09/분, 영상 포함 $0.105/분"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gemini-transcribe-1-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Gemini Transcribe 1 — 최대 8시간의 파일 전사와 단어 시각",
+      "description": "Google의 Gemini Transcribe 1은 93개 언어, 녹음 최대 8시간을 지원한다.",
+      "deck": "Google의 Gemini Transcribe 1은 93개 언어, 녹음 최대 8시간을 지원한다. 공식 유료 표준은 음성 입력 100만 토큰당 $1.25, 텍스트 출력 100만 토큰당 $7.50이다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "긴 녹음과 전화 스트리밍은 목적이 다르므로 입력 길이, 지연, 발화 인식과 키워드 정확도에 맞춰 판을 비교할 수 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "Google의 Gemini Transcribe 1은 93개 언어, 녹음 최대 8시간을 지원한다. 공식 유료 표준은 음성 입력 100만 토큰당 $1.25, 텍스트 출력 100만 토큰당 $7.50이다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "title": "Google 전사 모델 공식 공개",
+          "description": "두 전사 방식, 언어 범위와 사용자 어휘 힌트. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "title": "Google 음성 평가 비교",
+          "description": "평가의 스트리밍·녹음 조건과 실사용 언어별 한계. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://aistudio.google.com/docs/pricing.md",
+          "title": "Gemini Developer API 표준 가격",
+          "description": "음성 입력·텍스트 출력 단가와 예상 분 단위 환산을 구분. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s4",
+          "url": "https://developers.openai.com/api/docs/models/gpt-transcribe.md",
+          "title": "OpenAI 전사 모델 카드",
+          "description": "대조군의 오디오 분 단가 및 서비스 제공 방식. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "긴 녹음과 전화 스트리밍은 목적이 다르므로 입력 길이, 지연, 발화 인식과 키워드 정확도에 맞춰 판을 비교할 수 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 공개 조건과 평가 설명을 확인했다. 한국어 업무 녹음, 발화 지연과 실제 청구액은 직접 검증하지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "입력 방식과 표현 처리",
+          "lead": "긴 파일은 최대 8시간을 입력할 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "입력 방식과 표현 처리",
+              "text": "화자 구분은 15분 미만 녹음에서 최대 8명을 구분한다고 소개한다. 두 판 모두 최대 1,000개 사용자 용어를 안내한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "전작과 비교한 측정",
+          "lead": "공급자 발표의 외부 평가 인용은 실시간, 녹음, 언어·발음 조건을 나눈다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "전작과 비교한 측정",
+              "text": "WER는 단어 오류율이며, 한국어 등에서는 CER가 쓰일 수 있어 단일 수치로 품질을 보장하기 어렵다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "토큰 단가와 실제 길이",
+          "lead": "Google은 입력·출력을 각각 토큰으로 청구하며 분당 단가는 평균 토큰 처리량으로 계산한 예시다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "토큰 단가와 실제 길이",
+              "text": "OpenAI의 오디오 분당 단가와 비교할 때는 같은 음원 길이와 모드를 맞춰야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Gemini Transcribe 1",
+                "93개 언어, 녹음 최대 8시간",
+                "공급자의 전작 대비 약 30% 높은 파일 처리 속도",
+                "$1.25 입력 / $7.50 출력·100만 토큰"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Gemini 3.5 Transcribe",
+                "Google의 이전 제공 모델",
+                "공급자 발표의 전작 비교군",
+                "$2.00/$12.00 /100만 토큰"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "GPT-Transcribe",
+                "OpenAI 음성 전사 API",
+                "두 회사의 동일 표본 독립 시험 미확인",
+                "$0.0045/오디오 분"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gemini-transcribe-live-1-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Gemini Transcribe Live 1 — 전화 스트리밍과 잡음 조건",
+      "description": "Google의 Gemini Transcribe Live 1은 88개 언어 실시간 스트리밍을 지원한다.",
+      "deck": "Google의 Gemini Transcribe Live 1은 88개 언어 실시간 스트리밍을 지원한다. 공식 유료 표준은 음성 입력 100만 토큰당 $2.50, 텍스트 출력 100만 토큰당 $15.00이다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "긴 녹음과 전화 스트리밍은 목적이 다르므로 입력 길이, 지연, 발화 인식과 키워드 정확도에 맞춰 판을 비교할 수 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "Google의 Gemini Transcribe Live 1은 88개 언어 실시간 스트리밍을 지원한다. 공식 유료 표준은 음성 입력 100만 토큰당 $2.50, 텍스트 출력 100만 토큰당 $15.00이다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "title": "Google 전사 모델 공식 공개",
+          "description": "두 전사 방식, 언어 범위와 사용자 어휘 힌트. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "title": "Google 음성 평가 비교",
+          "description": "평가의 스트리밍·녹음 조건과 실사용 언어별 한계. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://aistudio.google.com/docs/pricing.md",
+          "title": "Gemini Developer API 표준 가격",
+          "description": "음성 입력·텍스트 출력 단가와 예상 분 단위 환산을 구분. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s4",
+          "url": "https://developers.openai.com/api/docs/models/gpt-live-transcribe.md",
+          "title": "OpenAI 전사 모델 카드",
+          "description": "대조군의 오디오 분 단가 및 서비스 제공 방식. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "긴 녹음과 전화 스트리밍은 목적이 다르므로 입력 길이, 지연, 발화 인식과 키워드 정확도에 맞춰 판을 비교할 수 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 공개 조건과 평가 설명을 확인했다. 한국어 업무 녹음, 발화 지연과 실제 청구액은 직접 검증하지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "입력 방식과 표현 처리",
+          "lead": "실시간 음성 입력을 전사하며 잡음과 8kHz 전화 등 조건을 공급자가 언급한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "입력 방식과 표현 처리",
+              "text": "두 판 모두 최대 1,000개 사용자 용어를 안내한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "전작과 비교한 측정",
+          "lead": "공급자 발표의 외부 평가 인용은 실시간, 녹음, 언어·발음 조건을 나눈다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "전작과 비교한 측정",
+              "text": "WER는 단어 오류율이며, 한국어 등에서는 CER가 쓰일 수 있어 단일 수치로 품질을 보장하기 어렵다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "토큰 단가와 실제 길이",
+          "lead": "Google은 입력·출력을 각각 토큰으로 청구하며 분당 단가는 평균 토큰 처리량으로 계산한 예시다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "토큰 단가와 실제 길이",
+              "text": "OpenAI의 오디오 분당 단가와 비교할 때는 같은 음원 길이와 모드를 맞춰야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Gemini Transcribe Live 1",
+                "88개 언어 실시간 스트리밍",
+                "Voice Arena 스트리밍 WER와 고유 표현 정확도 1위 발표",
+                "$2.50 입력 / $15.00 출력·100만 토큰"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Gemini 3.5 Transcribe Live",
+                "Google의 이전 제공 모델",
+                "공급자 발표의 전작 비교군",
+                "$3.50/$21.00 /100만 토큰"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "GPT-Live-Transcribe",
+                "OpenAI 음성 전사 API",
+                "두 회사의 동일 표본 독립 시험 미확인",
+                "$0.017/오디오 분"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gemini-decision-2-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Gemini Decision 2 — 문서·영상 후보 판별과 고정 입력 단가",
+      "description": "Gemini Decision 2는 텍스트·이미지·음성·영상·PDF에서 후보를 판별한다.",
+      "deck": "Gemini Decision 2는 텍스트·이미지·음성·영상·PDF에서 후보를 판별한다. Google은 이전판보다 Artificial Analysis Decision Index가 13점 개선됐다고 발표했고, 입력 100만 토큰당 $0.10을 유지했다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "한 문서나 영상에서 여러 확인 항목을 좁은 선택지로 판별하는 서비스에서 형식과 비용을 예측하기 쉽다. 근거 설명까지 필요한 작업은 별도 생성 모델이 필요할 수 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "Gemini Decision 2는 텍스트·이미지·음성·영상·PDF에서 후보를 판별한다. Google은 이전판보다 Artificial Analysis Decision Index가 13점 개선됐다고 발표했고, 입력 100만 토큰당 $0.10을 유지했다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "title": "Google Gemini Decision 2 발표",
+          "description": "Decisions API와 Gemini for business 미리보기, 이전판 대비 입력 범위. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "title": "Google의 외부 평가 인용",
+          "description": "Artificial Analysis Decision Index의 이전판과 새 판 차이. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://aistudio.google.com/docs/pricing.md",
+          "title": "Gemini Decision 2 공식 가격",
+          "description": "공유 입력 및 지시 토큰 청구, 출력 토큰 생성 없음, Batch 미지원. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "한 문서나 영상에서 여러 확인 항목을 좁은 선택지로 판별하는 서비스에서 형식과 비용을 예측하기 쉽다. 근거 설명까지 필요한 작업은 별도 생성 모델이 필요할 수 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "정규 가격과 공개 미리보기 조건을 확인했다. 문서별 자체 판별 정확도와 조직별 계약은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "공유 문서와 결정 후보",
+          "lead": "한 문서를 여러 질문의 공통 입력으로 보낼 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공유 문서와 결정 후보",
+              "text": "지원하는 입력에 영상·음성과 PDF가 포함되며, 자유 답변 생성과 다른 결정형 경로를 제공한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "점수와 문서 종류",
+          "lead": "공급자는 이전판 대비 지수 13점 상승을 인용한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "점수와 문서 종류",
+              "text": "종합 점수는 각 유형의 판별과 확률 보정을 포함하므로 한국어 PDF, 페이지 길이와 영상 조건별 검증이 필요하다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "입력 중심의 청구",
+          "lead": "공유 입력은 요청에서 한 번 청구되며 개별 질문에 추가한 지시 토큰도 과금한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "입력 중심의 청구",
+              "text": "출력 생성 토큰 및 별도 추론 출력 요금이 없는 것이 이 API의 요금 구조다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Gemini Decision 2",
+                "후보 판별 · 텍스트·시각·음성·PDF",
+                "AA Decision Index 79점 공개",
+                "$0.10/100만 입력 토큰 · 출력 토큰 0"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Gemini Decision 1",
+                "이전 Decisions API",
+                "AA Decision Index 66점",
+                "공급자 공개 단가 동일"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "SubQ Snap 1.3",
+                "텍스트 후보 판별 대조군",
+                "AA Decision Index v2.1 77점 공개",
+                "조건이 동일한 비용 비교 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lyria-4-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Lyria 4 — 곡을 생성한 뒤 구간과 악기 트랙을 편집",
+      "description": "Google Lyria 4는 48kHz 스테레오 곡을 약 45초~5분으로 만들고, 생성 후 구간이나 악기 트랙을 바꿀 수 있다.",
+      "deck": "Google Lyria 4는 48kHz 스테레오 곡을 약 45초~5분으로 만들고, 생성 후 구간이나 악기 트랙을 바꿀 수 있다. 개발자 표준 요금은 생성 및 과금 대상 편집 요청에 $0.10이다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "곡 전체를 다시 생성하면서 원하는 악기를 찾는 작업보다 정해진 구간과 트랙을 남겨 두고 수정하는 작업에 더 잘 맞는다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "Google Lyria 4는 48kHz 스테레오 곡을 약 45초~5분으로 만들고, 생성 후 구간이나 악기 트랙을 바꿀 수 있다. 개발자 표준 요금은 생성 및 과금 대상 편집 요청에 $0.10이다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://aistudio.google.com/docs/models/lyria-4.md",
+          "title": "Lyria 4 모델·기능 문서",
+          "description": "부분 수정, 업로드 가능한 음원 조건과 스테레오 출력. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://aistudio.google.com/docs/models/lyria-3.5.md",
+          "title": "직전 Lyria 3.5 카드",
+          "description": "직전 곡 생성 제공판과 API 요금 비교. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://aistudio.google.com/docs/pricing.md",
+          "title": "Google Lyria 4 표준 가격",
+          "description": "생성 및 요청별 편집의 과금 조건. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s4",
+          "url": "https://elevenlabs.io/docs/eleven-api/guides/how-to/music/composition-plans",
+          "title": "Eleven Music 구성안",
+          "description": "곡의 구간과 길이·스타일을 명시하는 비교 API. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "곡 전체를 다시 생성하면서 원하는 악기를 찾는 작업보다 정해진 구간과 트랙을 남겨 두고 수정하는 작업에 더 잘 맞는다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "실제 청감·장르·한국어 가사와 동일 편집 후 결과의 일관성은 독립 평가하지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "생성과 후편집",
+          "lead": "트랙 하나를 추가, 제거, 분리 또는 바꿀 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "생성과 후편집",
+              "text": "외부 음원은 순수 기악 입력에 한해 직접 편집을 안내하며 결과 음원의 형식과 이용 조건을 함께 봐야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "이전판과 다른 제어",
+          "lead": "3.5는 이전 곡 생성판이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "이전판과 다른 제어",
+              "text": "4는 이미 만들어진 음악의 구간 또는 트랙을 수정하는 범위를 넓혔다. Eleven Music의 구조화 구성안은 처음부터 곡 구성을 지정하는 비교 방식이다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "곡과 편집 요청 가격",
+          "lead": "유효한 생성과 청구 대상 편집에 요청별 비용이 적용된다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "곡과 편집 요청 가격",
+              "text": "같은 곡을 여러 차례 고치면 생성 한 번의 비용과 실제 작업 비용이 달라진다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Lyria 4",
+                "48kHz 스테레오 · 약 45초~5분",
+                "구간·악기 트랙 편집 · 품질 공통 시험 미확인",
+                "Developer API $0.10/과금 요청"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Lyria 3.5",
+                "이전 곡 생성",
+                "새 편집 계약과 구분",
+                "$0.08/곡 공표"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Eleven Music",
+                "구성안에 길이·스타일·가사 지정",
+                "편집 제어의 비교군",
+                "요금제별. 같은 단가 단위 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "google-nano-banana-3-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Nano Banana 3 — 배경·객체·레이어를 분리하는 이미지 모델",
+      "description": "Nano Banana 3는 투명 RGBA PNG와 한 이미지의 3~6개 래스터 레이어 분해, 마스크가 지정된 영역 편집을 지원한다.",
+      "deck": "Nano Banana 3는 투명 RGBA PNG와 한 이미지의 3~6개 래스터 레이어 분해, 마스크가 지정된 영역 편집을 지원한다. 지원 해상도와 이미지 출력 토큰에 따라 계산되는 가격이 달라진다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "이미지 배경·객체·구성 요소를 따로 편집하거나 재조합할 때 새 기능의 가치가 크다. 문서·프레젠테이션에서 실제 편집 가능한 결과를 얻는지는 연결 제품과 파일 형식에 달려 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "Nano Banana 3는 투명 RGBA PNG와 한 이미지의 3~6개 래스터 레이어 분해, 마스크가 지정된 영역 편집을 지원한다. 지원 해상도와 이미지 출력 토큰에 따라 계산되는 가격이 달라진다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3.md",
+          "title": "Nano Banana 3 공식 카드",
+          "description": "같은 크기의 투명 레이어 분해, 객체 마스크와 레이어형 SVG 및 최대 입력·출력. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-2.1.md",
+          "title": "Nano Banana 2.1 공식 카드",
+          "description": "이전 모델의 크기와 멀티턴 편집을 새 레이어 기능과 구분. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://aistudio.google.com/docs/pricing.md",
+          "title": "Gemini Nano Banana 3 표준·Batch 요금",
+          "description": "1K~8K 이미지 출력 토큰 환산과 각 모드 입력·출력 단가. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s4",
+          "url": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst.md",
+          "title": "GPT Image 2.6 비교 카드",
+          "description": "경쟁 API의 상세 편집과 별도 모델·가격 조건. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "이미지 배경·객체·구성 요소를 따로 편집하거나 재조합할 때 새 기능의 가치가 크다. 문서·프레젠테이션에서 실제 편집 가능한 결과를 얻는지는 연결 제품과 파일 형식에 달려 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "카드의 API 출력과 가격을 확인했다. Gemini 앱의 단계 제공, 지역과 제3자 편집기에서의 파일 재편집은 독립 검증하지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "투명 배경과 재사용 가능한 레이어",
+          "lead": "알파 채널이 있는 PNG를 생성하고 투명 영역을 유지하며 편집할 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "투명 배경과 재사용 가능한 레이어",
+              "text": "레이어 분해 결과는 한 장의 이미지 위에 겹칠 수 있는 전체 캔버스 크기의 래스터 구성이다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "편집 범위와 전작",
+          "lead": "바이너리 마스크로 바꿀 영역을 가리킬 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "편집 범위와 전작",
+              "text": "이전 모델의 다중 회차 편집, 다른 API의 상세 편집 기능을 새 공개 레이어 출력과 같은 기능으로 볼 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "해상도와 출력 토큰 비용",
+          "lead": "Standard 1K $0.0336, 2K $0.0504, 4K $0.113, 8K $0.3402는 정사각 이미지 출력의 요금표 환산이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "해상도와 출력 토큰 비용",
+              "text": "Batch는 이미지 출력 토큰 단가가 절반이며 입력과 다른 응답 토큰이 따로 붙는다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Nano Banana 3",
+                "RGBA PNG · 3~6 래스터 레이어 · 최대 입력 131,072·출력 65,536",
+                "동일 레이어 편집의 독립 비교 범위 밖",
+                "1K 출력 Standard $0.0336, Batch $0.0168"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Nano Banana 2.1",
+                "1K~4K 이미지와 다중 턴 편집, 이전판",
+                "3의 레이어 계약과 구분",
+                "1K Standard 출력 $0.0336"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "GPT Image 2.6 Sunburst",
+                "이미지 생성과 부분 편집이 가능한 API",
+                "동일 레이어 출력과 세부 편집 조건이 다름",
+                "OpenAI 이미지 API 별도 단가"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
