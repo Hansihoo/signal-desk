@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "gemini-4-live-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Gemini 4 Live — 실시간 대화에서 첫 응답을 줄인 모델",
+      "description": "Google이 공개한 첫 응답 지연와 API 청구 단위를 비교했다.",
+      "deck": "Google이 공개한 첫 응답 지연와 API 청구 단위를 비교했다. 미디어 입력과 시작 시점의 정의에 따라 시험 수치와 실제 청구가 달라진다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "첫 발화까지의 대기가 중요한 실시간 제품에서 검토할 만하며 품질과 세션 비용을 함께 비교해야 한다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "Google이 공개한 첫 응답 지연와 API 청구 단위를 비교했다. 미디어 입력과 시작 시점의 정의에 따라 시험 수치와 실제 청구가 달라진다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "title": "Google 출시 및 이전 세대 비교",
+          "description": "공급자의 초기 지연과 전세대 결과, 앱·API 구분. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://aistudio.google.com/docs/pricing.md",
+          "title": "Google AI Studio 표준 요금 원문",
+          "description": "유료 계층의 해당 모델 음성 출력 가격과 단위. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://deepmind.google/models/evals-methodology/gemini-4-live/",
+          "title": "Google DeepMind 공식 평가 방법론",
+          "description": "공식 방법론 PDF의 원표를 읽고 모델별 수치와 서로 다른 평가 조건을 비교했다. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "첫 발화까지의 대기가 중요한 실시간 제품에서 검토할 만하며 품질과 세션 비용을 함께 비교해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자의 측정과 표준 단가를 확인했다. 한국어·특정 장치의 지연이나 계약·지역별 청구는 동일하다고 볼 수 없다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "이전 버전과 지연 차이",
+          "lead": "이전 Gemini 3.8 Live는 공급자 발표에서 1초 초과였다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "이전 버전과 지연 차이",
+              "text": "공개 숫자는 시험 환경의 초기 대기이며 세션 도중의 지연이나 사용자 네트워크를 직접 나타내지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "API 단가와 운영 조건",
+          "lead": "음성 입력 $3/100만 또는 $0.005/분, 출력 $12/100만 또는 $0.018/분.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "API 단가와 운영 조건",
+              "text": "제공자가 명시한 유료 구간의 단가이며, 무료 항목과 소비자 앱의 제공 조건은 별도다. 번역에서는 시작과 단어 단위 지연, Live에서는 추론 수준과 길이를 개별 비교해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "정확도와 지연에서 달라진 순위",
+          "lead": "방법론 PDF의 Big Bench Audio 첫 응답은 High 0.39초, Gemini 3.8 Live 1.18초였다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "정확도와 지연에서 달라진 순위",
+              "text": "Tau Voice V2에서는 High 79.6점으로 Phonic 1.1의 87.1점과 GPT-Live-1 Astra Med의 80.4점에 못 미쳤다. OmniInteract 0.620과 ProactiveVideoQA 49.8은 별도의 Google 도표다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Gemini 4 Live (High)",
+                "Big Bench Audio 최초 응답 0.39초",
+                "Tau Voice V2 79.6 · OmniInteract 0.620",
+                "Google Live API 유료 음성 100만 토큰당 입력 $3 / 출력 $12"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Gemini 3.8 Live",
+                "Big Bench Audio 최초 응답 1.18초",
+                "Extended Thinking의 Tau Voice V2 65.1은 별도 판",
+                "이전 세대"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Phonic 1.1 (High)",
+                "AA 재인용 비교판",
+                "Tau Voice V2 87.1",
+                "별도 호스팅"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-live-translate-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Gemini 4 Live Translate — 70개 이상 언어의 음성 번역 시작 지연 단축",
+      "description": "Google이 공개한 번역 시작 지연와 API 청구 단위를 비교했다.",
+      "deck": "Google이 공개한 번역 시작 지연와 API 청구 단위를 비교했다. 미디어 입력과 시작 시점의 정의에 따라 시험 수치와 실제 청구가 달라진다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "첫 발화까지의 대기가 중요한 실시간 제품에서 검토할 만하며 품질과 세션 비용을 함께 비교해야 한다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "Google이 공개한 번역 시작 지연와 API 청구 단위를 비교했다. 미디어 입력과 시작 시점의 정의에 따라 시험 수치와 실제 청구가 달라진다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "title": "Google 출시 및 이전 세대 비교",
+          "description": "공급자의 초기 지연과 전세대 결과, 앱·API 구분. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://aistudio.google.com/docs/pricing.md",
+          "title": "Google AI Studio 표준 요금 원문",
+          "description": "유료 계층의 해당 모델 음성 출력 가격과 단위. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://deepmind.google/models/evals-methodology/gemini-4-live-translate/",
+          "title": "Google DeepMind 공식 평가 방법론",
+          "description": "공식 방법론 PDF의 원표를 읽고 모델별 수치와 서로 다른 평가 조건을 비교했다. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "첫 발화까지의 대기가 중요한 실시간 제품에서 검토할 만하며 품질과 세션 비용을 함께 비교해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자의 측정과 표준 단가를 확인했다. 한국어·특정 장치의 지연이나 계약·지역별 청구는 동일하다고 볼 수 없다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "이전 버전과 지연 차이",
+          "lead": "이전판은 3초 초과였고 새 판은 2초 미만이라고 Google이 보고했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "이전 버전과 지연 차이",
+              "text": "공개 숫자는 시험 환경의 초기 대기이며 세션 도중의 지연이나 사용자 네트워크를 직접 나타내지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "API 단가와 운영 조건",
+          "lead": "음성 입력 $3.50/100만 또는 $0.0053/분, 출력 $21/100만 또는 $0.0315/분.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "API 단가와 운영 조건",
+              "text": "제공자가 명시한 유료 구간의 단가이며, 무료 항목과 소비자 앱의 제공 조건은 별도다. 번역에서는 시작과 단어 단위 지연, Live에서는 추론 수준과 길이를 개별 비교해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "정확도와 지연에서 달라진 순위",
+          "lead": "1,500개 구간·12언어 쌍의 공급자 표에서 Gemini 4는 번역 시작 1.83초, 이전판은 3.20초다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "정확도와 지연에서 달라진 순위",
+              "text": "반면 번역 중 단어 지연 YAAL은 4.81초와 4.00초로 반대다. Qwen 3.8은 AutoMQM 0.66으로 Gemini 4 0.64보다 높지만 시작은 3.41초다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Gemini 4 Live Translate",
+                "1.83초 시작 / YAAL 4.81초",
+                "AutoMQM 0.64 · UTMOSv2 3.08",
+                "음성 100만 토큰당 입력 $3.50 / 출력 $21"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Gemini 3.5 Live Translate",
+                "3.20초 시작 / YAAL 4.00초",
+                "AutoMQM 0.54 · UTMOSv2 2.93",
+                "이전 세대"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Qwen 3.8 LiveTranslate",
+                "3.41초 시작 / YAAL 6.96초",
+                "AutoMQM 0.66 · UTMOSv2 3.23",
+                "비교군의 API 요금 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

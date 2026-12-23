@@ -1,0 +1,1520 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "batch1/카메라224x224 2장/명령64토큰/denoise10;Droid15/Libero10actionchunk. ms/결정이며물리제어Hz아님. Jetson메모리약값. 원본OOM은같은구성한정.",
+        "kind": "공식 장치 지연",
+        "suite": "Ash BF16 TensorRT / JetsonOrinNanoSuper",
+        "결정 지연 ms": 230,
+        "장치 메모리 GB": 2.9
+      },
+      "id": "ash-droid-jetsonorinnanosuper",
+      "model": "Ash-Droid",
+      "provider": "Multiverse Computing",
+      "source_url": "https://huggingface.co/MultiverseComputingCAI/Ash-DROID"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "batch1/카메라224x224 2장/명령64토큰/denoise10;Droid15/Libero10actionchunk. ms/결정이며물리제어Hz아님. Jetson메모리약값. 원본OOM은같은구성한정.",
+        "kind": "공식 장치 지연",
+        "suite": "Ash BF16 TensorRT / H200",
+        "결정 지연 ms": 17.1,
+        "장치 메모리 GB": 3.6
+      },
+      "id": "ash-droid-h200",
+      "model": "Ash-Droid",
+      "provider": "Multiverse Computing",
+      "source_url": "https://huggingface.co/MultiverseComputingCAI/Ash-DROID"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "batch1/카메라224x224 2장/명령64토큰/denoise10;Droid15/Libero10actionchunk. ms/결정이며물리제어Hz아님. Jetson메모리약값. 원본OOM은같은구성한정.",
+        "kind": "공식 장치 지연",
+        "suite": "Ash BF16 TensorRT / H200",
+        "결정 지연 ms": 15.6,
+        "장치 메모리 GB": 3.7
+      },
+      "id": "ash-libero-h200",
+      "model": "Ash-Libero",
+      "provider": "Multiverse Computing",
+      "source_url": "https://huggingface.co/MultiverseComputingCAI/Ash-DROID"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "batch1/카메라224x224 2장/명령64토큰/denoise10;Droid15/Libero10actionchunk. ms/결정이며물리제어Hz아님. Jetson메모리약값. 원본OOM은같은구성한정.",
+        "kind": "공식 장치 지연",
+        "suite": "Ash BF16 TensorRT / JetsonOrinNanoSuper",
+        "결정 지연 ms": 221,
+        "장치 메모리 GB": 2.9
+      },
+      "id": "ash-libero-jetsonorinnanosuper",
+      "model": "Ash-Libero",
+      "provider": "Multiverse Computing",
+      "source_url": "https://huggingface.co/MultiverseComputingCAI/Ash-DROID"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache2.0 공개가중치;고정일반API요금미확인",
+        "condition": "문맥32768은시계열단계이며LLM토큰이아니다.103분위수와텍스트조향을지원하나추가학습은예정이다.별도텍스트인코더0.6B/약1.2GB와실행메모리는추가된다.",
+        "kind": "공식 사양",
+        "local": true,
+        "parameters": 0.473,
+        "release": "2026-12-04",
+        "suite": "Chronos3 Dec4 currentcard",
+        "원문 사양": "32,768 time steps;context토큰열에환산입력하지않음"
+      },
+      "id": "chronos3-spec-base",
+      "model": "Chronos-3 Base",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12월4일Amazon발표원본그림을직접읽은값이다.현재카드의일부차이는별도판이며경쟁모델의하드웨어/예산완전통제나실행재현을확인한것은아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "fev-bench Dec4 launch figure",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs quantileloss baseline",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 53.5
+      },
+      "id": "chronos3-figure-0-0",
+      "model": "Chronos-3 Large",
+      "provider": "Amazon",
+      "source_url": "https://cdn.amazon.science/dims4/default/93ae1ae/2147483647/strip/true/crop/3000x6766+0+0/resize/1200x2706!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F01%2Ff6%2F5a2c243f4d799d96432e96093793%2Fchronos-3-benchmarks.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12월4일Amazon발표원본그림을직접읽은값이다.현재카드의일부차이는별도판이며경쟁모델의하드웨어/예산완전통제나실행재현을확인한것은아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "GIFT-Eval Dec4 launch figure",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs quantileloss baseline",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 57.0
+      },
+      "id": "chronos3-figure-0-1",
+      "model": "Chronos-3 Large",
+      "provider": "Amazon",
+      "source_url": "https://cdn.amazon.science/dims4/default/93ae1ae/2147483647/strip/true/crop/3000x6766+0+0/resize/1200x2706!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F01%2Ff6%2F5a2c243f4d799d96432e96093793%2Fchronos-3-benchmarks.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache2.0 공개가중치;고정일반API요금미확인",
+        "condition": "문맥32768은시계열단계이며LLM토큰이아니다.103분위수와텍스트조향을지원하나추가학습은예정이다.별도텍스트인코더0.6B/약1.2GB와실행메모리는추가된다.",
+        "kind": "공식 사양",
+        "local": true,
+        "parameters": 1.5,
+        "release": "2026-12-04",
+        "suite": "Chronos3 Dec4 currentcard",
+        "원문 사양": "32,768 time steps;context토큰열에환산입력하지않음"
+      },
+      "id": "chronos3-spec-large",
+      "model": "Chronos-3 Large",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12월4일Amazon발표원본그림을직접읽은값이다.현재카드의일부차이는별도판이며경쟁모델의하드웨어/예산완전통제나실행재현을확인한것은아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "TIME Dec4 launch figure",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs quantileloss baseline",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 48.3
+      },
+      "id": "chronos3-figure-0-2",
+      "model": "Chronos-3 Large",
+      "provider": "Amazon",
+      "source_url": "https://cdn.amazon.science/dims4/default/93ae1ae/2147483647/strip/true/crop/3000x6766+0+0/resize/1200x2706!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F01%2Ff6%2F5a2c243f4d799d96432e96093793%2Fchronos-3-benchmarks.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache2.0 공개가중치;고정일반API요금미확인",
+        "condition": "문맥32768은시계열단계이며LLM토큰이아니다.103분위수와텍스트조향을지원하나추가학습은예정이다.별도텍스트인코더0.6B/약1.2GB와실행메모리는추가된다.",
+        "kind": "공식 사양",
+        "local": true,
+        "parameters": 0.046,
+        "release": "2026-12-04",
+        "suite": "Chronos3 Dec4 currentcard",
+        "원문 사양": "32,768 time steps;context토큰열에환산입력하지않음"
+      },
+      "id": "chronos3-spec-mini",
+      "model": "Chronos-3 Mini",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache2.0 공개가중치;고정일반API요금미확인",
+        "condition": "문맥32768은시계열단계이며LLM토큰이아니다.103분위수와텍스트조향을지원하나추가학습은예정이다.별도텍스트인코더0.6B/약1.2GB와실행메모리는추가된다.",
+        "kind": "공식 사양",
+        "local": true,
+        "parameters": 0.156,
+        "release": "2026-12-04",
+        "suite": "Chronos3 Dec4 currentcard",
+        "원문 사양": "32,768 time steps;context토큰열에환산입력하지않음"
+      },
+      "id": "chronos3-spec-small",
+      "model": "Chronos-3 Small",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12월4일Amazon발표원본그림을직접읽은값이다.현재카드의일부차이는별도판이며경쟁모델의하드웨어/예산완전통제나실행재현을확인한것은아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "fev-bench Dec4 launch figure",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs quantileloss baseline",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 49.9
+      },
+      "id": "chronos3-figure-1-0",
+      "model": "Chronos-3 Tiny",
+      "provider": "Amazon",
+      "source_url": "https://cdn.amazon.science/dims4/default/93ae1ae/2147483647/strip/true/crop/3000x6766+0+0/resize/1200x2706!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F01%2Ff6%2F5a2c243f4d799d96432e96093793%2Fchronos-3-benchmarks.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache2.0 공개가중치;고정일반API요금미확인",
+        "condition": "문맥32768은시계열단계이며LLM토큰이아니다.103분위수와텍스트조향을지원하나추가학습은예정이다.별도텍스트인코더0.6B/약1.2GB와실행메모리는추가된다.",
+        "kind": "공식 사양",
+        "local": true,
+        "parameters": 0.025,
+        "release": "2026-12-04",
+        "suite": "Chronos3 Dec4 currentcard",
+        "원문 사양": "32,768 time steps;context토큰열에환산입력하지않음"
+      },
+      "id": "chronos3-spec-tiny",
+      "model": "Chronos-3 Tiny",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12월4일Amazon발표원본그림을직접읽은값이다.현재카드의일부차이는별도판이며경쟁모델의하드웨어/예산완전통제나실행재현을확인한것은아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "TIME Dec4 launch figure",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs quantileloss baseline",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 45.9
+      },
+      "id": "chronos3-figure-1-2",
+      "model": "Chronos-3 Tiny",
+      "provider": "Amazon",
+      "source_url": "https://cdn.amazon.science/dims4/default/93ae1ae/2147483647/strip/true/crop/3000x6766+0+0/resize/1200x2706!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F01%2Ff6%2F5a2c243f4d799d96432e96093793%2Fchronos-3-benchmarks.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12월4일Amazon발표원본그림을직접읽은값이다.현재카드의일부차이는별도판이며경쟁모델의하드웨어/예산완전통제나실행재현을확인한것은아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "GIFT-Eval Dec4 launch figure",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs quantileloss baseline",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 53.9
+      },
+      "id": "chronos3-figure-1-1",
+      "model": "Chronos-3 Tiny",
+      "provider": "Amazon",
+      "source_url": "https://cdn.amazon.science/dims4/default/93ae1ae/2147483647/strip/true/crop/3000x6766+0+0/resize/1200x2706!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F01%2Ff6%2F5a2c243f4d799d96432e96093793%2Fchronos-3-benchmarks.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "64단계·ES4·temperature0.3/top-p0.9·3seed 평균. MT-Bench GPT4.1 judge. 전체 Harness판/측정일 미명시. 자체 측정이며 독립 재현 아님.",
+        "effort": "64 steps + ES4",
+        "kind": "공식 평가",
+        "suite": "FLUNG Table2 / IFEval / zero-shot",
+        "원문 단위": "%",
+        "평가 점수": 76.0
+      },
+      "id": "flung-8b-64es-ifeval",
+      "model": "FLUNG 8B",
+      "provider": "Black Forest Labs",
+      "source_url": "https://arxiv.org/pdf/2612.06003"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "64단계·ES4·temperature0.3/top-p0.9·3seed 평균. MT-Bench GPT4.1 judge. 전체 Harness판/측정일 미명시. 자체 측정이며 독립 재현 아님.",
+        "effort": "64 steps + ES4",
+        "kind": "공식 평가",
+        "suite": "FLUNG Table2 / GSM8K / zero-shot",
+        "원문 단위": "%",
+        "평가 점수": 87.9
+      },
+      "id": "flung-8b-64es-gsm8k",
+      "model": "FLUNG 8B",
+      "provider": "Black Forest Labs",
+      "source_url": "https://arxiv.org/pdf/2612.06003"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "64단계·ES4·temperature0.3/top-p0.9·3seed 평균. MT-Bench GPT4.1 judge. 전체 Harness판/측정일 미명시. 자체 측정이며 독립 재현 아님.",
+        "effort": "64 steps + ES4",
+        "kind": "공식 평가",
+        "suite": "FLUNG Table2 / HumanEval / zero-shot",
+        "원문 단위": "%",
+        "평가 점수": 70.7
+      },
+      "id": "flung-8b-64es-humaneval",
+      "model": "FLUNG 8B",
+      "provider": "Black Forest Labs",
+      "source_url": "https://arxiv.org/pdf/2612.06003"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "64단계·ES4·temperature0.3/top-p0.9·3seed 평균. MT-Bench GPT4.1 judge. 전체 Harness판/측정일 미명시. 자체 측정이며 독립 재현 아님.",
+        "effort": "64 steps + ES4",
+        "kind": "공식 평가",
+        "suite": "FLUNG Table2 / MATH / zero-shot",
+        "원문 단위": "%",
+        "평가 점수": 50.5
+      },
+      "id": "flung-8b-64es-math",
+      "model": "FLUNG 8B",
+      "provider": "Black Forest Labs",
+      "source_url": "https://arxiv.org/pdf/2612.06003"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "64단계·ES4·temperature0.3/top-p0.9·3seed 평균. MT-Bench GPT4.1 judge. 전체 Harness판/측정일 미명시. 자체 측정이며 독립 재현 아님.",
+        "effort": "64 steps + ES4",
+        "kind": "공식 평가",
+        "suite": "FLUNG Table2 / MT-Bench / zero-shot",
+        "원문 단위": "1~10점",
+        "평가 점수": 5.68
+      },
+      "id": "flung-8b-64es-mt-bench",
+      "model": "FLUNG 8B",
+      "provider": "Black Forest Labs",
+      "source_url": "https://arxiv.org/pdf/2612.06003"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "128토큰 블록·temperature0.3/top-p0.9; 평균 토큰/순전파. 초당 토큰·벽시계 지연 배수가 아니다.",
+        "kind": "공식 생성 효율",
+        "suite": "FLUNG 32steps ES4",
+        "토큰 / 순전파": 6.5
+      },
+      "id": "flung-8b-32es-efficiency",
+      "model": "FLUNG 8B",
+      "provider": "Black Forest Labs",
+      "source_url": "https://huggingface.co/black-forest-labs/flung-8b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "원본 해상도별 그림. 편집은 출력같은해상도 입력1장. 표본/장비/실측일·네트워크전체지연 미확인. 낮을수록 좋음.",
+        "kind": "공식 지연 보고",
+        "suite": "BFL FLUX3.1 1MP 편집",
+        "생성 시간 초": 4.0,
+        "해상도": "1MP"
+      },
+      "id": "flux31-fast-1mp-editing",
+      "model": "FLUX 3.1 Image fast",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/blog/flux-3-1/chart-modes-speed.webp"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "원본 해상도별 그림. 편집은 출력같은해상도 입력1장. 표본/장비/실측일·네트워크전체지연 미확인. 낮을수록 좋음.",
+        "kind": "공식 지연 보고",
+        "suite": "BFL FLUX3.1 1MP 생성",
+        "생성 시간 초": 2.7,
+        "해상도": "1MP"
+      },
+      "id": "flux31-fast-1mp-generation",
+      "model": "FLUX 3.1 Image fast",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/blog/flux-3-1/chart-modes-speed.webp"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "원본 해상도별 그림. 편집은 출력같은해상도 입력1장. 표본/장비/실측일·네트워크전체지연 미확인. 낮을수록 좋음.",
+        "kind": "공식 지연 보고",
+        "suite": "BFL FLUX3.1 1MP 편집",
+        "생성 시간 초": 4.5,
+        "해상도": "1MP"
+      },
+      "id": "flux31-quality-1mp-editing",
+      "model": "FLUX 3.1 Image quality",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/blog/flux-3-1/chart-modes-speed.webp"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "원본 해상도별 그림. 편집은 출력같은해상도 입력1장. 표본/장비/실측일·네트워크전체지연 미확인. 낮을수록 좋음.",
+        "kind": "공식 지연 보고",
+        "suite": "BFL FLUX3.1 1MP 생성",
+        "생성 시간 초": 3.2,
+        "해상도": "1MP"
+      },
+      "id": "flux31-quality-1mp-generation",
+      "model": "FLUX 3.1 Image quality",
+      "provider": "Black Forest Labs",
+      "source_url": "https://bfl.ai/blog/flux-3-1/chart-modes-speed.webp"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Google2026-12 PDF.물리3–6쪽시각확인;G4Live High. AA재인용과Googleproduction측정구분.비교모델원논문/블로그;동일harness전수재측정아님.",
+        "effort": "source chart setting",
+        "kind": "공식 평가",
+        "suite": "AA Tau Voice V2",
+        "unit": "Accuracy; 원문 그림의0–100 수치, %기호 미표시",
+        "원문 값": "80.4",
+        "측정 주체": "Google; AA plots re-report AA",
+        "평가 점수": 80.4
+      },
+      "id": "gptlive1astra-tau",
+      "model": "GPT-Live-1-Astra",
+      "provider": "OpenAI",
+      "source_url": "https://deepmind.google/models/evals-methodology/gemini-4-live/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "S2S AutoMQM": 0.54,
+        "S2S YAAL seconds": 4.0,
+        "Start Offset seconds": 3.2,
+        "UTMOSv2 MOS": 2.93,
+        "WavLM Consistency": 0.7,
+        "WavLM Similarity": 0.2,
+        "condition": "Googleinternalopenbenchmark;productionAPI.이전/경쟁snapshot·sampling·harness버전미표시.GPTLive1≠1.1.12쌍중영→한포함,전체70언어검증아님.",
+        "kind": "공식 평가",
+        "suite": "Google Dec2026 translation 1500 segments 12pairs",
+        "원문 단위": "MQM0–1;MOS1–5;WavLM−1–1;seconds"
+      },
+      "id": "g4translate-comparison-1",
+      "model": "Gemini 3.5 Live Translate",
+      "provider": "Google DeepMind",
+      "source_url": "https://deepmind.google/models/evals-methodology/gemini-4-live-translate/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Google2026-12 PDF.물리3–6쪽시각확인;G4Live High. AA재인용과Googleproduction측정구분.비교모델원논문/블로그;동일harness전수재측정아님.",
+        "effort": "source chart setting",
+        "kind": "공식 평가",
+        "suite": "AA Big Bench Audio TTFA",
+        "unit": "seconds",
+        "원문 값": "1.18",
+        "측정 주체": "Google; AA plots re-report AA",
+        "평가 점수": 1.18
+      },
+      "id": "g38live-ttfa",
+      "model": "Gemini 3.8 Live",
+      "provider": "Google DeepMind",
+      "source_url": "https://deepmind.google/models/evals-methodology/gemini-4-live/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Google2026-12 PDF.물리3–6쪽시각확인;G4Live High. AA재인용과Googleproduction측정구분.비교모델원논문/블로그;동일harness전수재측정아님.",
+        "effort": "source chart setting",
+        "kind": "공식 평가",
+        "suite": "AA Tau Voice V2",
+        "unit": "Accuracy; 원문 그림의0–100 수치, %기호 미표시",
+        "원문 값": "65.1",
+        "측정 주체": "Google; AA plots re-report AA",
+        "평가 점수": 65.1
+      },
+      "id": "g38ext-tau",
+      "model": "Gemini 3.8 Live Extended Thinking",
+      "provider": "Google DeepMind",
+      "source_url": "https://deepmind.google/models/evals-methodology/gemini-4-live/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/1M text tokens;출력thinking포함.검색별도.",
+        "kind": "공식 요금",
+        "suite": "Gemini Live API text Standard",
+        "영상 이미지 입력 USD / 100만 토큰": 1,
+        "입력 USD / 100만 토큰": 0.75,
+        "출력 USD / 100만 토큰": 4.5
+      },
+      "id": "gemini4-live-text-price",
+      "model": "Gemini 4 Live",
+      "provider": "Google DeepMind",
+      "source_url": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Google2026-12 PDF.물리3–6쪽시각확인;G4Live High. AA재인용과Googleproduction측정구분.비교모델원논문/블로그;동일harness전수재측정아님.",
+        "effort": "High",
+        "kind": "공식 평가",
+        "suite": "AA Tau Voice V2",
+        "unit": "Accuracy; 원문 그림의0–100 수치, %기호 미표시",
+        "원문 값": "79.6",
+        "측정 주체": "Google; AA plots re-report AA",
+        "평가 점수": 79.6
+      },
+      "id": "g4live-tau",
+      "model": "Gemini 4 Live",
+      "provider": "Google DeepMind",
+      "source_url": "https://deepmind.google/models/evals-methodology/gemini-4-live/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Google2026-12 PDF.물리3–6쪽시각확인;G4Live High. AA재인용과Googleproduction측정구분.비교모델원논문/블로그;동일harness전수재측정아님.",
+        "effort": "High",
+        "kind": "공식 평가",
+        "suite": "AA Big Bench Audio TTFA",
+        "unit": "seconds",
+        "원문 값": "0.39",
+        "측정 주체": "Google; AA plots re-report AA",
+        "평가 점수": 0.39
+      },
+      "id": "g4live-ttfa",
+      "model": "Gemini 4 Live",
+      "provider": "Google DeepMind",
+      "source_url": "https://deepmind.google/models/evals-methodology/gemini-4-live/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/1M audio tokens;원문분당환산값 별도.무료/유료데이터조건다름.",
+        "kind": "공식 요금",
+        "suite": "Gemini Live API audio Standard",
+        "입력 USD / 100만 토큰": 3,
+        "입력 USD / 분 원문환산": 0.005,
+        "출력 USD / 100만 토큰": 12,
+        "출력 USD / 분 원문환산": 0.018
+      },
+      "id": "gemini4-live-audio-price",
+      "model": "Gemini 4 Live",
+      "provider": "Google DeepMind",
+      "source_url": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Google2026-12 PDF.물리3–6쪽시각확인;G4Live High. AA재인용과Googleproduction측정구분.비교모델원논문/블로그;동일harness전수재측정아님.",
+        "effort": "High",
+        "kind": "공식 평가",
+        "suite": "ProactiveVideoQA WEB EGO",
+        "unit": "PAUC@0.5",
+        "원문 값": "49.8",
+        "측정 주체": "Google; AA plots re-report AA",
+        "평가 점수": 49.8
+      },
+      "id": "g4live-proactive",
+      "model": "Gemini 4 Live",
+      "provider": "Google DeepMind",
+      "source_url": "https://deepmind.google/models/evals-methodology/gemini-4-live/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Google2026-12 PDF.물리3–6쪽시각확인;G4Live High. AA재인용과Googleproduction측정구분.비교모델원논문/블로그;동일harness전수재측정아님.",
+        "effort": "High",
+        "kind": "공식 평가",
+        "suite": "OmniInteract Global IA-QTF1",
+        "unit": "0–1",
+        "원문 값": "0.62",
+        "측정 주체": "Google; AA plots re-report AA",
+        "평가 점수": 0.62
+      },
+      "id": "g4live-omni",
+      "model": "Gemini 4 Live",
+      "provider": "Google DeepMind",
+      "source_url": "https://deepmind.google/models/evals-methodology/gemini-4-live/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "S2S AutoMQM": 0.64,
+        "S2S YAAL seconds": 4.81,
+        "Start Offset seconds": 1.83,
+        "UTMOSv2 MOS": 3.08,
+        "WavLM Consistency": 0.7,
+        "WavLM Similarity": 0.24,
+        "condition": "Googleinternalopenbenchmark;productionAPI.이전/경쟁snapshot·sampling·harness버전미표시.GPTLive1≠1.1.12쌍중영→한포함,전체70언어검증아님.",
+        "kind": "공식 평가",
+        "suite": "Google Dec2026 translation 1500 segments 12pairs",
+        "원문 단위": "MQM0–1;MOS1–5;WavLM−1–1;seconds"
+      },
+      "id": "g4translate-comparison-0",
+      "model": "Gemini 4 Live Translate",
+      "provider": "Google DeepMind",
+      "source_url": "https://deepmind.google/models/evals-methodology/gemini-4-live-translate/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Instant",
+        "harness": "37B공식카드;전체runner/timeout미확인",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "55.0",
+        "평가": "GPQA Diamond",
+        "평가 점수": 55.0
+      },
+      "id": "giga4-small-instant-0",
+      "model": "GigaChat4-37B-A4B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Reasoning",
+        "harness": "37B공식카드;전체runner/timeout미확인",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "54.0",
+        "평가": "AA-LCR",
+        "평가 점수": 54.0
+      },
+      "id": "giga4-small-reasoning-3",
+      "model": "GigaChat4-37B-A4B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Instant",
+        "harness": "37B공식카드;전체runner/timeout미확인",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "39.0",
+        "평가": "AIME2025 mean@8",
+        "평가 점수": 39.0
+      },
+      "id": "giga4-small-instant-1",
+      "model": "GigaChat4-37B-A4B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "개인비상업용;상업출력·비영리/교육/공공/정부기관사용금지본문.법률적합성판정아님",
+        "kind": "제공 조건",
+        "suite": "신규모델원문2026-11-26",
+        "라이선스": "Noncommercial License for individuals 1.0"
+      },
+      "id": "giga4-small-license-txt",
+      "model": "GigaChat4-37B-A4B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/main/LICENSE.txt"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Reasoning",
+        "harness": "37B공식카드;전체runner/timeout미확인",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "23.8",
+        "평가": "SkillsBench with skills",
+        "평가 점수": 23.8
+      },
+      "id": "giga4-small-reasoning-5",
+      "model": "GigaChat4-37B-A4B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Reasoning",
+        "harness": "supplier evaluator",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "82.83",
+        "평가": "GPQA Diamond",
+        "평가 점수": 82.83
+      },
+      "id": "giga4-large-reasoning-5",
+      "model": "GigaChat4-708B-A41B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Instant",
+        "harness": "supplier evaluator",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "66.75",
+        "평가": "tau2-Bench mean@3",
+        "평가 점수": 66.75
+      },
+      "id": "giga4-large-instant-1",
+      "model": "GigaChat4-708B-A41B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "MIT본문확인",
+        "kind": "제공 조건",
+        "suite": "신규모델원문2026-11-26",
+        "라이선스": "MIT"
+      },
+      "id": "giga4-large-license-txt",
+      "model": "GigaChat4-708B-A41B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/main/LICENSE.txt"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Instant",
+        "harness": "supplier evaluator",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "52.17",
+        "평가": "Natural Plan",
+        "평가 점수": 52.17
+      },
+      "id": "giga4-large-instant-0",
+      "model": "GigaChat4-708B-A41B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Reasoning",
+        "harness": "supplier evaluator",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "70.33",
+        "평가": "AA-LCR",
+        "평가 점수": 70.33
+      },
+      "id": "giga4-large-reasoning-4",
+      "model": "GigaChat4-708B-A41B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Reasoning",
+        "harness": "Harbor-based",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "83.0",
+        "평가": "CoworkBench",
+        "평가 점수": 83.0
+      },
+      "id": "giga4-large-reasoning-6",
+      "model": "GigaChat4-708B-A41B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Reasoning",
+        "harness": "Pier",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "35.4",
+        "평가": "DeepSWE",
+        "평가 점수": 35.4
+      },
+      "id": "giga4-large-reasoning-3",
+      "model": "GigaChat4-708B-A41B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공식 카드와 지정 가중치 링크 기준. 설치·추론은 실행하지 않았으며 서비스 과금과 자체 운영비는 구분한다.",
+        "kind": "제공 조건",
+        "license": "MIT",
+        "suite": "공식 현재 카드",
+        "제공": "공개 가중치; 태스크/생성 파이프라인별 추가 구성 필요",
+        "표준API정가": "공식 모델별 호스팅 단가 미확인"
+      },
+      "id": "kvae3-image-availability",
+      "model": "KVAE-2D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-2D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "별도0.61B 생성기100K EMA;12개 순위 구성 중3개 발췌, FLUX2+REG 제외; 2B 실험과 분리; 높을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "DiffusionBench 0.61B generator 100K EMA",
+        "unit": "score",
+        "원문 값": "0.726",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "GenAI-Bench",
+        "평가 점수": 0.726
+      },
+      "id": "kvae3-image-db-genai",
+      "model": "KVAE-2D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-2D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "별도0.61B 생성기100K EMA;12개 순위 구성 중3개 발췌, FLUX2+REG 제외; 2B 실험과 분리; 높을수록 좋음; E2E-Qwen-Image-VAE0.747보다 낮음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "DiffusionBench 0.61B generator 100K EMA",
+        "unit": "score",
+        "원문 값": "0.745",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "원문 세 지표 평균",
+        "평가 점수": 0.745
+      },
+      "id": "kvae3-image-db-mean",
+      "model": "KVAE-2D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-2D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "별도0.61B 생성기100K EMA;12개 순위 구성 중3개 발췌, FLUX2+REG 제외; 2B 실험과 분리; 높을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "DiffusionBench 0.61B generator 100K EMA",
+        "unit": "score",
+        "원문 값": "0.837",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "DPG-Bench",
+        "평가 점수": 0.837
+      },
+      "id": "kvae3-image-db-dpg",
+      "model": "KVAE-2D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-2D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "별도0.61B 생성기100K EMA;12개 순위 구성 중3개 발췌, FLUX2+REG 제외; 2B 실험과 분리; 높을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "DiffusionBench 0.61B generator 100K EMA",
+        "unit": "score",
+        "원문 값": "0.673",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "GenEval",
+        "평가 점수": 0.673
+      },
+      "id": "kvae3-image-db-geneval",
+      "model": "KVAE-2D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-2D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공식 카드와 지정 가중치 링크 기준. 설치·추론은 실행하지 않았으며 서비스 과금과 자체 운영비는 구분한다.",
+        "kind": "제공 조건",
+        "license": "MIT",
+        "suite": "공식 현재 카드",
+        "제공": "공개 가중치; 태스크/생성 파이프라인별 추가 구성 필요",
+        "표준API정가": "공식 모델별 호스팅 단가 미확인"
+      },
+      "id": "kvae3-video-availability",
+      "model": "KVAE-3D-3.0",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-3D-3.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "각 VAE 잠재공간에서 같은0.6B DiT를60K steps 학습; 내부 학습데이터, VAE 단독 지표 아님; 높을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "AudioCaps fixed-generator evaluation",
+        "unit": "score",
+        "원문 값": "0,29",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "LAION CLAP",
+        "평가 점수": 0.29
+      },
+      "id": "kvae-stereo-audiocaps-clap",
+      "model": "KVAE-Audio-Stereo",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-Audio-Stereo/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "같은0.6B DiT60K 학습; 별도 ASR/한국어 실제 발화 재현 아님; 낮을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "Seed-TTS Eval fixed-generator",
+        "unit": "%",
+        "원문 값": "25,93",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "WER",
+        "평가 점수": 25.93
+      },
+      "id": "kvae-stereo-seed-wer",
+      "model": "KVAE-Audio-Stereo",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-Audio-Stereo/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "각 VAE 잠재공간에서 같은0.6B DiT를60K steps 학습; 내부 학습데이터, VAE 단독 지표 아님; 낮을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "AudioCaps fixed-generator evaluation",
+        "unit": "distance",
+        "원문 값": "4,27",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "FAD VGG",
+        "평가 점수": 4.27
+      },
+      "id": "kvae-stereo-audiocaps-fad",
+      "model": "KVAE-Audio-Stereo",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-Audio-Stereo/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "같은0.6B DiT60K 학습 조건; 원문 소수쉼표 보존; 높을수록 좋음; SAME-L0.30보다 낮음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "Song Describer fixed-generator evaluation",
+        "unit": "score",
+        "원문 값": "0,26",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "LAION CLAP",
+        "평가 점수": 0.26
+      },
+      "id": "kvae-stereo-song-clap",
+      "model": "KVAE-Audio-Stereo",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-Audio-Stereo/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "같은0.6B DiT60K 학습 조건; 원문 소수쉼표 보존; 낮을수록 좋음; LTX2.04보다 나쁨",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "Song Describer fixed-generator evaluation",
+        "unit": "distance",
+        "원문 값": "2,20",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "FAD VGG",
+        "평가 점수": 2.2
+      },
+      "id": "kvae-stereo-song-fad",
+      "model": "KVAE-Audio-Stereo",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-Audio-Stereo/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "모델 카드에서 가중치의 라이선스 표기와 지원을 확인했다. 설치·추론 및 실청구 미실행.",
+        "kind": "제공 조건",
+        "license": "MIT",
+        "suite": "공식 현재 카드",
+        "제공": "공개 가중치; 태스크/생성 파이프라인별 추가 구성 필요",
+        "표준API정가": "공식 모델별 호스팅 단가 미확인"
+      },
+      "id": "kvae-stereo-availability",
+      "model": "KVAE-Audio-Stereo",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-Audio-Stereo/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "각 VAE 잠재공간에서 같은0.6B DiT를60K steps 학습; 내부 학습데이터, VAE 단독 지표 아님; 낮을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "AudioCaps fixed-generator evaluation",
+        "unit": "distance",
+        "원문 값": "218,34",
+        "측정 주체": "Kandinsky Lab",
+        "평가": "FD OPEN-L3",
+        "평가 점수": 218.34
+      },
+      "id": "kvae-stereo-audiocaps-fd",
+      "model": "KVAE-Audio-Stereo",
+      "provider": "Kandinsky Lab",
+      "source_url": "https://huggingface.co/kandinskylab/KVAE-Audio-Stereo/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공식 API의 1,000,000 문맥, 총 2.74T와 활성 66B. 요청당 미디어·장비 제약과 실제 청구 미확인.",
+        "context_tokens": 1000000,
+        "kind": "사양",
+        "suite": "2026-12-03 API",
+        "가중치": "후공개 예정; LICENSE/다운로드미확인",
+        "기본 추론": "max, 항상 켜짐",
+        "모델 ID": "MiniMax-M4",
+        "전체 매개변수 B": 2740,
+        "활성 매개변수 B": 66
+      },
+      "id": "minimax-m4-spec",
+      "model": "MiniMax M4",
+      "provider": "MiniMax",
+      "source_url": "https://platform.minimax.io/docs/guides/text-generation"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2 카드의 4B·8B 체크포인트와 Apache 2.0 표시, 언어 English 및 공간 접지를 확인했다. 정확한 tensor 총량과 계정 가격은 범위 밖이다.",
+        "kind": "사양",
+        "suite": "Molmo3 2026-12-03",
+        "제공": "공개 가중치·코드·자료; API가격 관련절미확인"
+      },
+      "id": "molmo3-4b-spec",
+      "model": "Molmo3-4B",
+      "provider": "Ai2",
+      "source_url": "https://huggingface.co/allenai/Molmo3-4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2 카드의 4B·8B 체크포인트와 Apache 2.0 표시, 언어 English 및 공간 접지를 확인했다. 정확한 tensor 총량과 계정 가격은 범위 밖이다.",
+        "kind": "사양",
+        "suite": "Molmo3 2026-12-03",
+        "제공": "공개 가중치·코드·자료; API가격 관련절미확인"
+      },
+      "id": "molmo3-8b-spec",
+      "model": "Molmo3-8B",
+      "provider": "Ai2",
+      "source_url": "https://huggingface.co/allenai/Molmo3-8B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "S2S AutoMQM": 0.63,
+        "S2S YAAL seconds": 7.24,
+        "Start Offset seconds": 6.23,
+        "UTMOSv2 MOS": 2.88,
+        "WavLM Consistency": 0.58,
+        "WavLM Similarity": 0.06,
+        "condition": "Googleinternalopenbenchmark;productionAPI.이전/경쟁snapshot·sampling·harness버전미표시.GPTLive1≠1.1.12쌍중영→한포함,전체70언어검증아님.",
+        "kind": "공식 평가",
+        "suite": "Google Dec2026 translation 1500 segments 12pairs",
+        "원문 단위": "MQM0–1;MOS1–5;WavLM−1–1;seconds"
+      },
+      "id": "g4translate-comparison-3",
+      "model": "OpenAI GPT-Live-1",
+      "provider": "OpenAI",
+      "source_url": "https://deepmind.google/models/evals-methodology/gemini-4-live-translate/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "S2S AutoMQM": 0.53,
+        "S2S YAAL seconds": 4.43,
+        "Start Offset seconds": 2.72,
+        "UTMOSv2 MOS": 2.72,
+        "WavLM Consistency": 0.49,
+        "WavLM Similarity": 0.12,
+        "condition": "Googleinternalopenbenchmark;productionAPI.이전/경쟁snapshot·sampling·harness버전미표시.GPTLive1≠1.1.12쌍중영→한포함,전체70언어검증아님.",
+        "kind": "공식 평가",
+        "suite": "Google Dec2026 translation 1500 segments 12pairs",
+        "원문 단위": "MQM0–1;MOS1–5;WavLM−1–1;seconds"
+      },
+      "id": "g4translate-comparison-4",
+      "model": "OpenAI GPT-Realtime-Translate",
+      "provider": "OpenAI",
+      "source_url": "https://deepmind.google/models/evals-methodology/gemini-4-live-translate/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Google2026-12 PDF.물리3–6쪽시각확인;G4Live High. AA재인용과Googleproduction측정구분.비교모델원논문/블로그;동일harness전수재측정아님.",
+        "effort": "source chart setting",
+        "kind": "공식 평가",
+        "suite": "AA Tau Voice V2",
+        "unit": "Accuracy; 원문 그림의0–100 수치, %기호 미표시",
+        "원문 값": "87.1",
+        "측정 주체": "Google; AA plots re-report AA",
+        "평가 점수": 87.1
+      },
+      "id": "phonic11-tau",
+      "model": "Phonic 1.1",
+      "provider": "Phonic",
+      "source_url": "https://deepmind.google/models/evals-methodology/gemini-4-live/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "S2S AutoMQM": 0.66,
+        "S2S YAAL seconds": 6.96,
+        "Start Offset seconds": 3.41,
+        "UTMOSv2 MOS": 3.23,
+        "WavLM Consistency": 0.7,
+        "WavLM Similarity": 0.03,
+        "condition": "Googleinternalopenbenchmark;productionAPI.이전/경쟁snapshot·sampling·harness버전미표시.GPTLive1≠1.1.12쌍중영→한포함,전체70언어검증아님.",
+        "kind": "공식 평가",
+        "suite": "Google Dec2026 translation 1500 segments 12pairs",
+        "원문 단위": "MQM0–1;MOS1–5;WavLM−1–1;seconds"
+      },
+      "id": "g4translate-comparison-2",
+      "model": "Qwen 3.8 LiveTranslate",
+      "provider": "Alibaba Qwen",
+      "source_url": "https://deepmind.google/models/evals-methodology/gemini-4-live-translate/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/각100만tokens;extrausage와쿼터소모는다름;2026-12-31 PT이후정가",
+        "kind": "공식 요금",
+        "suite": "Devin token rates / swe2-list-recheck",
+        "입력 USD / 100만 토큰": 3,
+        "출력 USD / 100만 토큰": 15,
+        "캐시 읽기 USD / 100만 토큰": 0.3
+      },
+      "id": "swe2-list-recheck",
+      "model": "SWE-2",
+      "provider": "Cognition",
+      "source_url": "https://docs.devin.ai/desktop/models.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/각100만tokens;extrausage와쿼터소모는다름;할인종료2027-01-30 PT이후정가",
+        "kind": "공식 요금",
+        "suite": "Devin token rates / swe21-list",
+        "입력 USD / 100만 토큰": 2,
+        "출력 USD / 100만 토큰": 10,
+        "캐시 읽기 USD / 100만 토큰": 0.2
+      },
+      "id": "swe21-list",
+      "model": "SWE-2.1",
+      "provider": "Cognition",
+      "source_url": "https://docs.devin.ai/desktop/models.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Desktop/CLI 시험 계정 2026-12-09~2027-01-30 PT, 기업 토큰 요금제 2027-01-30 PT까지. Ultrafast 제외. 표준 요율과 기간 할인 분리.",
+        "kind": "공식 요금",
+        "suite": "Devin token rates / swe21-promo",
+        "입력 USD / 100만 토큰": 0.5,
+        "출력 USD / 100만 토큰": 2.5,
+        "캐시 읽기 USD / 100만 토큰": 0.05
+      },
+      "id": "swe21-promo",
+      "model": "SWE-2.1",
+      "provider": "Cognition",
+      "source_url": "https://docs.devin.ai/desktop/models.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Devin Desktop·CLI 시험 요금제의 12월 8일 PT까지의 과거 조건. 클라우드 세션·Ultrafast는 별도다.",
+        "kind": "공식 제공 조건",
+        "status": "한시 무료; 구독/모든플랜무제한이라고확정하지않음",
+        "suite": "Devin self-serve free period"
+      },
+      "id": "swe21-free-period",
+      "model": "SWE-2.1",
+      "provider": "Cognition",
+      "source_url": "https://docs.devin.ai/desktop/models.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/각100만tokens;extrausage와쿼터소모는다름;같은모델의고속제공;무료/할인행사제외",
+        "kind": "공식 요금",
+        "suite": "Devin token rates / swe21-ultrafast",
+        "입력 USD / 100만 토큰": 5,
+        "출력 USD / 100만 토큰": 25,
+        "캐시 읽기 USD / 100만 토큰": 0.5
+      },
+      "id": "swe21-ultrafast",
+      "model": "SWE-2.1 Ultrafast",
+      "provider": "Cognition",
+      "source_url": "https://docs.devin.ai/desktop/models.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "기존별칭의설정변경을새모델로중복생성하지않음. 기존고정판12월30일KST이후오류예정.",
+        "kind": "제공 상태",
+        "suite": "2026-12-03 alias migration",
+        "별칭 전환": "solar-mini-4 / solar-mini4 → solar-mini-4-5",
+        "이전 고정판": "solar-mini-4-260922",
+        "폐기 예정 원문": "2026-12-30 KST"
+      },
+      "id": "solar-mini-4-lifecycle-20261203",
+      "model": "Solar Mini 4",
+      "provider": "Upstage",
+      "source_url": "https://console.upstage.ai/docs/models/solar-mini-4"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Upstage그림1;정확전체설정/표본/반복/실행일미공개. Inkling일부값모델카드재인용. 독립실사용아님.",
+        "kind": "공식 평가",
+        "suite": "Terminal-Bench 2.1",
+        "원문 단위": "그림1 표시 점수, 축0–100",
+        "측정 주체": "Upstage; 일부경쟁값모델카드재인용",
+        "평가 점수": 82.4
+      },
+      "id": "solar-mini-4-5-terminal21",
+      "model": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "source_url": "https://cdn.prod.website-files.com/6743d5190bb2b52f38e99ecd/6b10eacf5c6415a8f556cb34_sm4-5-figure1.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Upstage본문정밀값. 그림3은반올림값. Ko-GDPval/K-OfficeBench timeout/무출력0점. 표본/Harness/측정일미공개.",
+        "kind": "공식 평가",
+        "suite": "K-OfficeBench",
+        "원문 단위": "공급자본문 보고점수",
+        "측정 주체": "Upstage 내부 평가",
+        "평가 점수": 65.73
+      },
+      "id": "solar-mini-4-5-koffice",
+      "model": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "source_url": "https://www.upstage.ai/blog/en/solar-mini-4-5"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Upstage본문정밀값. 그림3은반올림값. Ko-GDPval/K-OfficeBench timeout/무출력0점. 표본/Harness/측정일미공개.",
+        "kind": "공식 평가",
+        "suite": "Ko-GDPval",
+        "원문 단위": "공급자본문 보고점수",
+        "측정 주체": "Upstage 내부 평가",
+        "평가 점수": 93.97
+      },
+      "id": "solar-mini-4-5-kogdpval",
+      "model": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "source_url": "https://www.upstage.ai/blog/en/solar-mini-4-5"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Upstage그림1;정확전체설정/표본/반복/실행일미공개. Inkling일부값모델카드재인용. 독립실사용아님.",
+        "kind": "공식 평가",
+        "suite": "OfficeQA Pro",
+        "원문 단위": "그림1 표시 점수, 축0–100",
+        "측정 주체": "Upstage; 일부경쟁값모델카드재인용",
+        "평가 점수": 69.9
+      },
+      "id": "solar-mini-4-5-officeqa",
+      "model": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "source_url": "https://cdn.prod.website-files.com/6743d5190bb2b52f38e99ecd/6b10eacf5c6415a8f556cb34_sm4-5-figure1.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Upstage그림1;정확전체설정/표본/반복/실행일미공개. Inkling일부값모델카드재인용. 독립실사용아님.",
+        "kind": "공식 평가",
+        "suite": "SWE-bench Pro v2 Hard",
+        "원문 단위": "그림1 표시 점수, 축0–100",
+        "측정 주체": "Upstage; 일부경쟁값모델카드재인용",
+        "평가 점수": 80.4
+      },
+      "id": "solar-mini-4-5-swepro2hard",
+      "model": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "source_url": "https://cdn.prod.website-files.com/6743d5190bb2b52f38e99ecd/6b10eacf5c6415a8f556cb34_sm4-5-figure1.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Upstage그림1;정확전체설정/표본/반복/실행일미공개. Inkling일부값모델카드재인용. 독립실사용아님.",
+        "kind": "공식 평가",
+        "suite": "SpreadsheetBench v2",
+        "원문 단위": "그림1 표시 점수, 축0–100",
+        "측정 주체": "Upstage; 일부경쟁값모델카드재인용",
+        "평가 점수": 22.1
+      },
+      "id": "solar-mini-4-5-spreadsheet2",
+      "model": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "source_url": "https://cdn.prod.website-files.com/6743d5190bb2b52f38e99ecd/6b10eacf5c6415a8f556cb34_sm4-5-figure1.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Upstage본문정밀값. 그림3은반올림값. Ko-GDPval/K-OfficeBench timeout/무출력0점. 표본/Harness/측정일미공개.",
+        "kind": "공식 평가",
+        "suite": "KBL",
+        "원문 단위": "공급자본문 보고점수",
+        "측정 주체": "Upstage 내부 평가",
+        "평가 점수": 78.54
+      },
+      "id": "solar-mini-4-5-kbl",
+      "model": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "source_url": "https://www.upstage.ai/blog/en/solar-mini-4-5"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 단가": "미확인",
+        "condition": "현재 공식 발표는 다섯 가중치와 러시아어·영어를 확인한다. 크기 표시는 모델 이름이며 장문 실제 품질의 보장이 아니다.",
+        "kind": "사양",
+        "suite": "TDecision1 released family",
+        "가중치": "Apache2.0발표",
+        "지원언어": "RU/EN",
+        "크기 표시": "0.8B"
+      },
+      "id": "tdecision-spec-0-8b",
+      "model": "T-Decision-1-0.8B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 단가": "미확인",
+        "condition": "현재 공식 발표는 다섯 가중치와 러시아어·영어를 확인한다. 크기 표시는 모델 이름이며 장문 실제 품질의 보장이 아니다.",
+        "kind": "사양",
+        "suite": "TDecision1 released family",
+        "가중치": "Apache2.0발표",
+        "지원언어": "RU/EN",
+        "크기 표시": "27B"
+      },
+      "id": "tdecision-spec-27b",
+      "model": "T-Decision-1-27B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 단가": "미확인",
+        "condition": "현재 공식 발표는 다섯 가중치와 러시아어·영어를 확인한다. 크기 표시는 모델 이름이며 장문 실제 품질의 보장이 아니다.",
+        "kind": "사양",
+        "suite": "TDecision1 released family",
+        "가중치": "Apache2.0발표",
+        "지원언어": "RU/EN",
+        "크기 표시": "2B"
+      },
+      "id": "tdecision-spec-2b",
+      "model": "T-Decision-1-2B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 단가": "미확인",
+        "condition": "현재 공식 발표는 다섯 가중치와 러시아어·영어를 확인한다. 크기 표시는 모델 이름이며 장문 실제 품질의 보장이 아니다.",
+        "kind": "사양",
+        "suite": "TDecision1 released family",
+        "가중치": "Apache2.0발표",
+        "지원언어": "RU/EN",
+        "크기 표시": "4B"
+      },
+      "id": "tdecision-spec-4b",
+      "model": "T-Decision-1-4B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 단가": "미확인",
+        "condition": "현재 공식 발표는 다섯 가중치와 러시아어·영어를 확인한다. 크기 표시는 모델 이름이며 장문 실제 품질의 보장이 아니다.",
+        "kind": "사양",
+        "suite": "TDecision1 released family",
+        "가중치": "Apache2.0발표",
+        "지원언어": "RU/EN",
+        "크기 표시": "9B"
+      },
+      "id": "tdecision-spec-9b",
+      "model": "T-Decision-1-9B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12월4일Amazon발표원본그림을직접읽은값이다.현재카드의일부차이는별도판이며경쟁모델의하드웨어/예산완전통제나실행재현을확인한것은아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "fev-bench Dec4 launch figure",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs quantileloss baseline",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 49.0
+      },
+      "id": "chronos3-figure-3-0",
+      "model": "TimesFM-3",
+      "provider": "Google",
+      "source_url": "https://cdn.amazon.science/dims4/default/93ae1ae/2147483647/strip/true/crop/3000x6766+0+0/resize/1200x2706!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F01%2Ff6%2F5a2c243f4d799d96432e96093793%2Fchronos-3-benchmarks.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12월4일Amazon발표원본그림을직접읽은값이다.현재카드의일부차이는별도판이며경쟁모델의하드웨어/예산완전통제나실행재현을확인한것은아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "TIME Dec4 launch figure",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs quantileloss baseline",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 46.4
+      },
+      "id": "chronos3-figure-3-2",
+      "model": "TimesFM-3",
+      "provider": "Google",
+      "source_url": "https://cdn.amazon.science/dims4/default/93ae1ae/2147483647/strip/true/crop/3000x6766+0+0/resize/1200x2706!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F01%2Ff6%2F5a2c243f4d799d96432e96093793%2Fchronos-3-benchmarks.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12월4일Amazon발표원본그림을직접읽은값이다.현재카드의일부차이는별도판이며경쟁모델의하드웨어/예산완전통제나실행재현을확인한것은아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "GIFT-Eval Dec4 launch figure",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs quantileloss baseline",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 54.4
+      },
+      "id": "chronos3-figure-3-1",
+      "model": "TimesFM-3",
+      "provider": "Google",
+      "source_url": "https://cdn.amazon.science/dims4/default/93ae1ae/2147483647/strip/true/crop/3000x6766+0+0/resize/1200x2706!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F01%2Ff6%2F5a2c243f4d799d96432e96093793%2Fchronos-3-benchmarks.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12월4일Amazon발표원본그림을직접읽은값이다.현재카드의일부차이는별도판이며경쟁모델의하드웨어/예산완전통제나실행재현을확인한것은아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "TIME Dec4 launch figure",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs quantileloss baseline",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 47.8
+      },
+      "id": "chronos3-figure-2-2",
+      "model": "Timestral-209M",
+      "provider": "경쟁 모델; 개발사 이번 원문 범위에서 미확인",
+      "source_url": "https://cdn.amazon.science/dims4/default/93ae1ae/2147483647/strip/true/crop/3000x6766+0+0/resize/1200x2706!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F01%2Ff6%2F5a2c243f4d799d96432e96093793%2Fchronos-3-benchmarks.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12월4일Amazon발표원본그림을직접읽은값이다.현재카드의일부차이는별도판이며경쟁모델의하드웨어/예산완전통제나실행재현을확인한것은아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "GIFT-Eval Dec4 launch figure",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs quantileloss baseline",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 55.4
+      },
+      "id": "chronos3-figure-2-1",
+      "model": "Timestral-209M",
+      "provider": "경쟁 모델; 개발사 이번 원문 범위에서 미확인",
+      "source_url": "https://cdn.amazon.science/dims4/default/93ae1ae/2147483647/strip/true/crop/3000x6766+0+0/resize/1200x2706!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F01%2Ff6%2F5a2c243f4d799d96432e96093793%2Fchronos-3-benchmarks.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12월4일Amazon발표원본그림을직접읽은값이다.현재카드의일부차이는별도판이며경쟁모델의하드웨어/예산완전통제나실행재현을확인한것은아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "fev-bench Dec4 launch figure",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs quantileloss baseline",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 50.4
+      },
+      "id": "chronos3-figure-2-0",
+      "model": "Timestral-209M",
+      "provider": "경쟁 모델; 개발사 이번 원문 범위에서 미확인",
+      "source_url": "https://cdn.amazon.science/dims4/default/93ae1ae/2147483647/strip/true/crop/3000x6766+0+0/resize/1200x2706!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F01%2Ff6%2F5a2c243f4d799d96432e96093793%2Fchronos-3-benchmarks.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공개 카드의 가중치 규모와 Apache 2.0 표시만 확인. 한국어 품질, 런타임 문맥, API 요금은 별도.",
+        "kind": "사양",
+        "suite": "VisionPsy2 2026-12-03",
+        "전체 매개변수 B": 0.49,
+        "제공": "safetensors/GGUF 공개; 서비스가격미확인"
+      },
+      "id": "visionpsy2-490m-spec",
+      "model": "VisionPsy2-490M",
+      "provider": "Tether AI Research",
+      "source_url": "https://huggingface.co/qvac/VisionPsy2-490M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공개 카드의 가중치 규모와 Apache 2.0 표시만 확인. 한국어 품질, 런타임 문맥, API 요금은 별도.",
+        "kind": "사양",
+        "suite": "VisionPsy2 2026-12-03",
+        "전체 매개변수 B": 0.85,
+        "제공": "safetensors/GGUF 공개; 서비스가격미확인"
+      },
+      "id": "visionpsy2-850m-spec",
+      "model": "VisionPsy2-850M",
+      "provider": "Tether AI Research",
+      "source_url": "https://huggingface.co/qvac/VisionPsy2-850M/raw/main/README.md"
+    }
+  ]
+}

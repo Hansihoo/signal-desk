@@ -733,6 +733,11 @@
       "id": "model-backfill-guides-4-2026-12-23",
       "input": "research_reports.2026-12-23.model-backfill-4.json",
       "quality": "research_quality.2026-12-23.model-backfill-4.json"
+    },
+    {
+      "id": "model-backfill-guides-5-2026-12-23",
+      "input": "research_reports.2026-12-23.model-backfill-5.json",
+      "quality": "research_quality.2026-12-23.model-backfill-5.json"
     }
   ]
 }
