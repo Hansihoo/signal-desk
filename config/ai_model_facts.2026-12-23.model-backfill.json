@@ -1,0 +1,2945 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "MS MARCO-0G 120M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.66
+      },
+      "id": "0gm2-eval-1-0",
+      "model": "0GM-2.0",
+      "provider": "0G Labs",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "TriviaQA 10M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.8
+      },
+      "id": "0gm2-eval-2-0",
+      "model": "0GM-2.0",
+      "provider": "0G Labs",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "PopQA1.29M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.09
+      },
+      "id": "0gm2-eval-4-0",
+      "model": "0GM-2.0",
+      "provider": "0G Labs",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "MuSiQue 1.57M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.48
+      },
+      "id": "0gm2-eval-0-0",
+      "model": "0GM-2.0",
+      "provider": "0G Labs",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "NarrativeQA0.59M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.11
+      },
+      "id": "0gm2-eval-3-0",
+      "model": "0GM-2.0",
+      "provider": "0G Labs",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다.",
+        "kind": "공식 비교 평가",
+        "suite": "GIFT-Eval WQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 51.5
+      },
+      "id": "chronos3-card-5-1",
+      "model": "Chronos-2",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다.",
+        "kind": "공식 비교 평가",
+        "suite": "TIME WQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 44.4
+      },
+      "id": "chronos3-card-5-2",
+      "model": "Chronos-2",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다.",
+        "kind": "공식 비교 평가",
+        "suite": "fev-bench SQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 47.3
+      },
+      "id": "chronos3-card-5-0",
+      "model": "Chronos-2",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다.",
+        "kind": "공식 비교 평가",
+        "suite": "fev-bench SQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 53.1
+      },
+      "id": "chronos3-card-1-0",
+      "model": "Chronos-3 Base",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다. 기존 미발행 값 56.4; 2026-12-23 카드의 해당 셀 56.5 확인.",
+        "kind": "공식 비교 평가",
+        "suite": "GIFT-Eval WQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 56.5
+      },
+      "id": "chronos3-card-1-1",
+      "model": "Chronos-3 Base",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다. 기존 미발행 값 48.4; 2026-12-23 카드의 해당 셀 48.1 확인.",
+        "kind": "공식 비교 평가",
+        "suite": "TIME WQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 48.1
+      },
+      "id": "chronos3-card-1-2",
+      "model": "Chronos-3 Base",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다. 기존 미발행 값 48.5; 2026-12-23 카드의 해당 셀 48.3 확인.",
+        "kind": "공식 비교 평가",
+        "suite": "TIME WQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 48.3
+      },
+      "id": "chronos3-card-0-2",
+      "model": "Chronos-3 Large",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다. 기존 미발행 값 56.9; 2026-12-23 카드의 해당 셀 57.0 확인.",
+        "kind": "공식 비교 평가",
+        "suite": "GIFT-Eval WQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 57.0
+      },
+      "id": "chronos3-card-0-1",
+      "model": "Chronos-3 Large",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다.",
+        "kind": "공식 비교 평가",
+        "suite": "fev-bench SQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 53.5
+      },
+      "id": "chronos3-card-0-0",
+      "model": "Chronos-3 Large",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다. 기존 미발행 값 54.9; 2026-12-23 카드의 해당 셀 55.0 확인.",
+        "kind": "공식 비교 평가",
+        "suite": "GIFT-Eval WQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 55.0
+      },
+      "id": "chronos3-card-3-1",
+      "model": "Chronos-3 Mini",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다. 기존 미발행 값 47.2; 2026-12-23 카드의 해당 셀 46.9 확인.",
+        "kind": "공식 비교 평가",
+        "suite": "TIME WQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 46.9
+      },
+      "id": "chronos3-card-3-2",
+      "model": "Chronos-3 Mini",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다.",
+        "kind": "공식 비교 평가",
+        "suite": "fev-bench SQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 51.2
+      },
+      "id": "chronos3-card-3-0",
+      "model": "Chronos-3 Mini",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다. 기존 미발행 값 48.1; 2026-12-23 카드의 해당 셀 47.8 확인.",
+        "kind": "공식 비교 평가",
+        "suite": "TIME WQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 47.8
+      },
+      "id": "chronos3-card-2-2",
+      "model": "Chronos-3 Small",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다.",
+        "kind": "공식 비교 평가",
+        "suite": "fev-bench SQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 52.6
+      },
+      "id": "chronos3-card-2-0",
+      "model": "Chronos-3 Small",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다.",
+        "kind": "공식 비교 평가",
+        "suite": "GIFT-Eval WQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 55.9
+      },
+      "id": "chronos3-card-2-1",
+      "model": "Chronos-3 Small",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다. 기존 미발행 값 53.8; 2026-12-23 카드의 해당 셀 53.9 확인.",
+        "kind": "공식 비교 평가",
+        "suite": "GIFT-Eval WQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 53.9
+      },
+      "id": "chronos3-card-4-1",
+      "model": "Chronos-3 Tiny",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다. 기존 미발행 값 46.3; 2026-12-23 카드의 해당 셀 45.9 확인.",
+        "kind": "공식 비교 평가",
+        "suite": "TIME WQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 45.9
+      },
+      "id": "chronos3-card-4-2",
+      "model": "Chronos-3 Tiny",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재공식카드의SeasonalNaive대비skill이다.GIFT는일부train부분을포함한pretrained분류이며fev/TIME는평가series를제외했다.출시그림과일부숫자차이는별도판으로보존한다.",
+        "kind": "공식 비교 평가",
+        "suite": "fev-bench SQL currentcard Dec8",
+        "측정 주체": "Amazon 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% skill vs Seasonal Naive",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 49.9
+      },
+      "id": "chronos3-card-4-0",
+      "model": "Chronos-3 Tiny",
+      "provider": "Amazon",
+      "source_url": "https://huggingface.co/amazon/chronos-3-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "PopQA1.29M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.48
+      },
+      "id": "0gm2-eval-4-1",
+      "model": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "MS MARCO-0G 120M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.26
+      },
+      "id": "0gm2-eval-1-1",
+      "model": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "TriviaQA 10M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.97
+      },
+      "id": "0gm2-eval-2-1",
+      "model": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "MuSiQue 1.57M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.0
+      },
+      "id": "0gm2-eval-0-1",
+      "model": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "NarrativeQA0.59M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.52
+      },
+      "id": "0gm2-eval-3-1",
+      "model": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "FrontierCode 2.0": 47.3,
+        "ProgramBench": 65.0,
+        "SWE Marathon v1.2": 73.1,
+        "SWE-Atlas QA": 77.4,
+        "Terminal-Bench 4.1": 65.8,
+        "condition": "Cognition보고: upstream/selfreported 우선; closed는선호harness,open/SWE는DevinCLI. 추론effort미기재. ProgramBench95%tests, SWE250k+3compactions(total1M) vs경쟁mini-swe-agent/native~1M. 모의시계1sTTFT+fixedTPS+tool시간. 독립실측아님.",
+        "effort": "미공개(Cognition 발표표)",
+        "harness": "Devin CLI / provider preferred / ProgramBench mini-swe-agent; row-specific",
+        "kind": "공식 평가",
+        "suite": "Cognition SWE-2.1 launch coding table 2026-11-24",
+        "unit": "%"
+      },
+      "id": "swe21-launch-coding-7",
+      "model": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "source_url": "https://cognition.ai/blog/swe-2-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "TriviaQA 10M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.93
+      },
+      "id": "0gm2-eval-2-2",
+      "model": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "NarrativeQA0.59M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.21
+      },
+      "id": "0gm2-eval-3-2",
+      "model": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "PopQA1.29M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.44
+      },
+      "id": "0gm2-eval-4-2",
+      "model": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "MS MARCO-0G 120M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.28
+      },
+      "id": "0gm2-eval-1-2",
+      "model": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "MuSiQue 1.57M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 3.81
+      },
+      "id": "0gm2-eval-0-2",
+      "model": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자 현재 카드의 FLEURS 14언어 평균이다. 중국어, 일본어와 한국어 CER 및 다른 언어 WER을 함께 집계한다. 12월1일 문서의 이전판 값 차이는 별도로 보존한다.",
+        "kind": "공식 비교 평가",
+        "suite": "FLEURS14 current card",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% mixed WER/CER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 5.33
+      },
+      "id": "cohere2-eval-2-2",
+      "model": "Cohere Transcribe 03-2026",
+      "provider": "Cohere",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Open ASR v1.18.0/12월4일 표. 9세트는 공개7개와 비공개2개, 7세트는 공개 부분이다. 외부 리더보드 값과 공급자 자체 실행의 표시를 원문대로 구분한다.",
+        "kind": "공식 비교 평가",
+        "suite": "OpenASR v1.18.0 Dec4 English Avg9",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% WER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 6.72
+      },
+      "id": "cohere2-eval-0-2",
+      "model": "Cohere Transcribe 03-2026",
+      "provider": "Cohere",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Open ASR v1.18.0/12월4일 표. 9세트는 공개7개와 비공개2개, 7세트는 공개 부분이다. 외부 리더보드 값과 공급자 자체 실행의 표시를 원문대로 구분한다.",
+        "kind": "공식 비교 평가",
+        "suite": "OpenASR v1.18.0 Dec4 English Avg7 public",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% WER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 6.26
+      },
+      "id": "cohere2-eval-1-2",
+      "model": "Cohere Transcribe 03-2026",
+      "provider": "Cohere",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재 공식 카드의 한국어 CER이다. 단어 시각의 정확도 평가는 영어, 프랑스어와 네덜란드어에 한정되므로 한국어 시간 정확도를 보장하지 않는다.",
+        "kind": "공식 비교 평가",
+        "suite": "FLEURS14 Korean",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% CER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 2.28
+      },
+      "id": "cohere2-ko-cer",
+      "model": "Cohere Transcribe 2",
+      "provider": "Cohere",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Open ASR v1.18.0/12월4일 표. 9세트는 공개7개와 비공개2개, 7세트는 공개 부분이다. 외부 리더보드 값과 공급자 자체 실행의 표시를 원문대로 구분한다.",
+        "kind": "공식 비교 평가",
+        "suite": "OpenASR v1.18.0 Dec4 English Avg7 public",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% WER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 4.39
+      },
+      "id": "cohere2-eval-1-0",
+      "model": "Cohere Transcribe 2",
+      "provider": "Cohere",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "H200 한 대에서7개공개세트처리량을합산한리더보드 RTFx다.H100 장음성128동시요청서빙값과구분한다.",
+        "kind": "공식 비교 평가",
+        "suite": "OpenASR v1.18.0 H200 pooled7",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "RTFx",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 8718
+      },
+      "id": "cohere2-h200-0",
+      "model": "Cohere Transcribe 2",
+      "provider": "Cohere",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자 현재 카드의 FLEURS 14언어 평균이다. 중국어, 일본어와 한국어 CER 및 다른 언어 WER을 함께 집계한다. 12월1일 문서의 이전판 값 차이는 별도로 보존한다.",
+        "kind": "공식 비교 평가",
+        "suite": "FLEURS14 current card",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% mixed WER/CER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 2.99
+      },
+      "id": "cohere2-eval-2-0",
+      "model": "Cohere Transcribe 2",
+      "provider": "Cohere",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Open ASR v1.18.0/12월4일 표. 9세트는 공개7개와 비공개2개, 7세트는 공개 부분이다. 외부 리더보드 값과 공급자 자체 실행의 표시를 원문대로 구분한다.",
+        "kind": "공식 비교 평가",
+        "suite": "OpenASR v1.18.0 Dec4 English Avg9",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% WER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 4.97
+      },
+      "id": "cohere2-eval-0-0",
+      "model": "Cohere Transcribe 2",
+      "provider": "Cohere",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자 현재 카드의 FLEURS 14언어 평균이다. 중국어, 일본어와 한국어 CER 및 다른 언어 WER을 함께 집계한다. 12월1일 문서의 이전판 값 차이는 별도로 보존한다.",
+        "kind": "공식 비교 평가",
+        "suite": "FLEURS14 current card",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% mixed WER/CER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 4.51
+      },
+      "id": "cohere2-eval-2-1",
+      "model": "Cohere Transcribe 2 Nano",
+      "provider": "Cohere",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Open ASR v1.18.0/12월4일 표. 9세트는 공개7개와 비공개2개, 7세트는 공개 부분이다. 외부 리더보드 값과 공급자 자체 실행의 표시를 원문대로 구분한다.",
+        "kind": "공식 비교 평가",
+        "suite": "OpenASR v1.18.0 Dec4 English Avg9",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% WER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 5.77
+      },
+      "id": "cohere2-eval-0-1",
+      "model": "Cohere Transcribe 2 Nano",
+      "provider": "Cohere",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Open ASR v1.18.0/12월4일 표. 9세트는 공개7개와 비공개2개, 7세트는 공개 부분이다. 외부 리더보드 값과 공급자 자체 실행의 표시를 원문대로 구분한다.",
+        "kind": "공식 비교 평가",
+        "suite": "OpenASR v1.18.0 Dec4 English Avg7 public",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% WER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 5.22
+      },
+      "id": "cohere2-eval-1-1",
+      "model": "Cohere Transcribe 2 Nano",
+      "provider": "Cohere",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "H200 한 대에서7개공개세트처리량을합산한리더보드 RTFx다.H100 장음성128동시요청서빙값과구분한다.",
+        "kind": "공식 비교 평가",
+        "suite": "OpenASR v1.18.0 H200 pooled7",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "RTFx",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 20472
+      },
+      "id": "cohere2-h200-1",
+      "model": "Cohere Transcribe 2 Nano",
+      "provider": "Cohere",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "9live+1fixed;HF검색/읽기제외.정확도/루브릭평균;외부요약모델조건을보존.",
+        "harness": "DR-Tulu2공식카드/검색환경조건",
+        "kind": "공식 평가",
+        "suite": "DR10benchmarks",
+        "unit": "0–100",
+        "원문 값": "49.3",
+        "측정 주체": "Ai2",
+        "평가": "10평가평균",
+        "평가 점수": 49.3
+      },
+      "id": "drtulu2-comparison-0",
+      "model": "DR-Tulu2-4B",
+      "provider": "Ai2 비교평가",
+      "source_url": "https://huggingface.co/allenai/DR-Tulu2-4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "DeepShop / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 69.1
+      },
+      "id": "molmoweb2-bench-37",
+      "model": "GLM-5.3 Flash",
+      "provider": "Z.ai",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "WebTailBench2 outcome / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 47.3
+      },
+      "id": "molmoweb2-bench-38",
+      "model": "GLM-5.3 Flash",
+      "provider": "Z.ai",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "Odysseys perfect / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 39.2
+      },
+      "id": "molmoweb2-bench-39",
+      "model": "GLM-5.3 Flash",
+      "provider": "Z.ai",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "Online-Mind2Web GPT6 Luna / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 70.7
+      },
+      "id": "molmoweb2-bench-36",
+      "model": "GLM-5.3 Flash",
+      "provider": "Z.ai",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "WebVoyager / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 95.4
+      },
+      "id": "molmoweb2-bench-35",
+      "model": "GLM-5.3 Flash",
+      "provider": "Z.ai",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "MuSiQue 1.57M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 3.69
+      },
+      "id": "0gm2-eval-0-3",
+      "model": "GPT-6 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "TriviaQA 10M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.95
+      },
+      "id": "0gm2-eval-2-3",
+      "model": "GPT-6 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "MS MARCO-0G 120M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.2
+      },
+      "id": "0gm2-eval-1-3",
+      "model": "GPT-6 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "NarrativeQA0.59M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.11
+      },
+      "id": "0gm2-eval-3-3",
+      "model": "GPT-6 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "0G내부의0~5점이며여러실행을결합했다.경쟁모델은같은검색설정,0GM은CMSA를사용한다.판별/일반모델정확도나독립성능검증이아니며judge/Harness상세는미확인이다.",
+        "kind": "공식 비교 평가",
+        "suite": "PopQA1.29M / internal0G Nov2026",
+        "측정 주체": "0G Labs 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "points 0-5",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4.21
+      },
+      "id": "0gm2-eval-4-3",
+      "model": "GPT-6 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://0g.ai/blog/0gm-2-0-120m-token-memory"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "9live+1fixed;HF검색/읽기제외.정확도/루브릭평균;외부요약모델조건을보존.",
+        "harness": "DR-Tulu2공식카드/검색환경조건",
+        "kind": "공식 평가",
+        "suite": "DR10benchmarks",
+        "unit": "0–100",
+        "원문 값": "67.9",
+        "측정 주체": "Ai2",
+        "평가": "10평가평균",
+        "평가 점수": 67.9
+      },
+      "id": "drtulu2-comparison-4",
+      "model": "GPT-6.1 Sol",
+      "provider": "Ai2 비교평가",
+      "source_url": "https://huggingface.co/allenai/DR-Tulu2-4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "FrontierCode 2.0": 43.8,
+        "ProgramBench": 66.0,
+        "SWE Marathon v1.2": 68.8,
+        "SWE-Atlas QA": 61.3,
+        "Terminal-Bench 4.1": 61.5,
+        "condition": "Cognition보고: upstream/selfreported 우선; closed는선호harness,open/SWE는DevinCLI. 추론effort미기재. ProgramBench95%tests, SWE250k+3compactions(total1M) vs경쟁mini-swe-agent/native~1M. 모의시계1sTTFT+fixedTPS+tool시간. 독립실측아님.",
+        "effort": "미공개(Cognition 발표표)",
+        "harness": "Devin CLI / provider preferred / ProgramBench mini-swe-agent; row-specific",
+        "kind": "공식 평가",
+        "suite": "Cognition SWE-2.1 launch coding table 2026-11-24",
+        "unit": "%"
+      },
+      "id": "swe21-launch-coding-6",
+      "model": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "source_url": "https://cognition.ai/blog/swe-2-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Microsoft카드; 언어지정·세르비아어제외·평균per-exampleWER. 전체API판/Harness커밋미명시.",
+        "kind": "공식 비교 평가",
+        "suite": "FLEURS64 test split / MAI card Dec1",
+        "측정 주체": "Microsoft AI 카드; 외부비교값 포함",
+        "평가 단위": "% WER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 12.4
+      },
+      "id": "mai25-fleurs-4",
+      "model": "GPT-Transcribe",
+      "provider": "OpenAI",
+      "source_url": "https://microsoft.ai/pdf/MAI-Transcribe-2.5-Model-Card-Memo.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Microsoft카드; 언어지정·세르비아어제외·평균per-exampleWER. 전체API판/Harness커밋미명시.",
+        "kind": "공식 비교 평가",
+        "suite": "FLEURS64 test split / MAI card Dec1",
+        "측정 주체": "Microsoft AI 카드; 외부비교값 포함",
+        "평가 단위": "% WER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 6.5
+      },
+      "id": "mai25-fleurs-3",
+      "model": "Gemini 3.5 Transcribe",
+      "provider": "Google",
+      "source_url": "https://microsoft.ai/pdf/MAI-Transcribe-2.5-Model-Card-Memo.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "FrontierCode 2.0": 46.2,
+        "ProgramBench": 45.0,
+        "SWE Marathon v1.2": 58.1,
+        "SWE-Atlas QA": 71.8,
+        "Terminal-Bench 4.1": 65.2,
+        "condition": "Cognition보고: upstream/selfreported 우선; closed는선호harness,open/SWE는DevinCLI. 추론effort미기재. ProgramBench95%tests, SWE250k+3compactions(total1M) vs경쟁mini-swe-agent/native~1M. 모의시계1sTTFT+fixedTPS+tool시간. 독립실측아님.",
+        "effort": "미공개(Cognition 발표표)",
+        "harness": "Devin CLI / provider preferred / ProgramBench mini-swe-agent; row-specific",
+        "kind": "공식 평가",
+        "suite": "Cognition SWE-2.1 launch coding table 2026-11-24",
+        "unit": "%"
+      },
+      "id": "swe21-launch-coding-5",
+      "model": "Gemini 4 Neon",
+      "provider": "Google",
+      "source_url": "https://cognition.ai/blog/swe-2-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang MDPBench",
+        "unit": "%",
+        "원문 값": "92.5",
+        "측정 주체": "IBM Docling",
+        "평가": "MDPBench",
+        "평가 점수": 92.5
+      },
+      "id": "docling2-granite-docling-v2-2b-mdpbench",
+      "model": "Granite Docling V2 2B",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang 전체Content1-NED",
+        "unit": "%",
+        "원문 값": "95.8",
+        "측정 주체": "IBM Docling",
+        "평가": "전체Content1-NED",
+        "평가 점수": 95.8
+      },
+      "id": "docling2-granite-docling-v2-2b-전체content1-ned",
+      "model": "Granite Docling V2 2B",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang OmniDocBench1.6",
+        "unit": "%",
+        "원문 값": "95.6",
+        "측정 주체": "IBM Docling",
+        "평가": "OmniDocBench1.6",
+        "평가 점수": 95.6
+      },
+      "id": "docling2-granite-docling-v2-2b-omnidocbench1-6",
+      "model": "Granite Docling V2 2B",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang 전체Content1-NED",
+        "unit": "%",
+        "원문 값": "94",
+        "측정 주체": "IBM Docling",
+        "평가": "전체Content1-NED",
+        "평가 점수": 94
+      },
+      "id": "docling2-granite-docling-v2-500m-전체content1-ned",
+      "model": "Granite Docling V2 500M",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang MDPBench",
+        "unit": "%",
+        "원문 값": "83.3",
+        "측정 주체": "IBM Docling",
+        "평가": "MDPBench",
+        "평가 점수": 83.3
+      },
+      "id": "docling2-granite-docling-v2-500m-mdpbench",
+      "model": "Granite Docling V2 500M",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang OmniDocBench1.6",
+        "unit": "%",
+        "원문 값": "93.6",
+        "측정 주체": "IBM Docling",
+        "평가": "OmniDocBench1.6",
+        "평가 점수": 93.6
+      },
+      "id": "docling2-granite-docling-v2-500m-omnidocbench1-6",
+      "model": "Granite Docling V2 500M",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang 전체Content1-NED",
+        "unit": "%",
+        "원문 값": "76.7",
+        "측정 주체": "IBM Docling",
+        "평가": "전체Content1-NED",
+        "평가 점수": 76.7
+      },
+      "id": "docling2-granite-docling258m-전체content1-ned",
+      "model": "Granite Docling258M",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang OmniDocBench1.6",
+        "unit": "%",
+        "원문 값": "67.6",
+        "측정 주체": "IBM Docling",
+        "평가": "OmniDocBench1.6",
+        "평가 점수": 67.6
+      },
+      "id": "docling2-granite-docling258m-omnidocbench1-6",
+      "model": "Granite Docling258M",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang MDPBench",
+        "unit": "%",
+        "원문 값": "51.3",
+        "측정 주체": "IBM Docling",
+        "평가": "MDPBench",
+        "평가 점수": 51.3
+      },
+      "id": "docling2-granite-docling258m-mdpbench",
+      "model": "Granite Docling258M",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "FrontierCode 2.0": 28.9,
+        "ProgramBench": 21.5,
+        "SWE Marathon v1.2": 7.9,
+        "SWE-Atlas QA": 73.4,
+        "Terminal-Bench 4.1": 38.8,
+        "condition": "Cognition보고: upstream/selfreported 우선; closed는선호harness,open/SWE는DevinCLI. 추론effort미기재. ProgramBench95%tests, SWE250k+3compactions(total1M) vs경쟁mini-swe-agent/native~1M. 모의시계1sTTFT+fixedTPS+tool시간. 독립실측아님.",
+        "effort": "미공개(Cognition 발표표)",
+        "harness": "Devin CLI / provider preferred / ProgramBench mini-swe-agent; row-specific",
+        "kind": "공식 평가",
+        "suite": "Cognition SWE-2.1 launch coding table 2026-11-24",
+        "unit": "%"
+      },
+      "id": "swe21-launch-coding-3",
+      "model": "Grok 4.7",
+      "provider": "SpaceXAI",
+      "source_url": "https://cognition.ai/blog/swe-2-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "MIT 가중치 · Prime Inference · OpenRouter",
+        "condition": "Prime Intellect 자체 평가. 같은 기반의 DS-V4-Flash-0731 55.3%.",
+        "effort": "보고서 모델별 설정",
+        "harness": "Prime Agent",
+        "kind": "공식 평가",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "APEX-Agents 1.1",
+        "평가 단위": "pass@1 (%)",
+        "평가 점수": 64.3
+      },
+      "id": "intellect-4-score-apex",
+      "model": "INTELLECT-4",
+      "provider": "Prime Intellect",
+      "source_url": "https://www.primeintellect.ai/papers/intellect-4.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "MIT 가중치 · Prime Inference · OpenRouter",
+        "condition": "DS-V4-Flash-0731 82.7%, GLM-5.3 Flash 84.3%. 모델마다 다른 선택 환경의 결과.",
+        "effort": "보고서 모델별 설정",
+        "harness": "Prime Agent",
+        "kind": "공식 평가",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "Terminal-Bench 2.1",
+        "평가 단위": "%",
+        "평가 점수": 81
+      },
+      "id": "intellect-4-score-terminal",
+      "model": "INTELLECT-4",
+      "provider": "Prime Intellect",
+      "source_url": "https://www.primeintellect.ai/papers/intellect-4.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "MIT 가중치 · Prime Inference · OpenRouter",
+        "condition": "Prime Intellect 자체 평가. DS-V4-Flash-0731 65.3%.",
+        "effort": "보고서 모델별 설정",
+        "harness": "Prime Agent",
+        "kind": "공식 평가",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "AutomationBench v1.0.6",
+        "평가 단위": "%",
+        "평가 점수": 74.5
+      },
+      "id": "intellect-4-score-automation",
+      "model": "INTELLECT-4",
+      "provider": "Prime Intellect",
+      "source_url": "https://www.primeintellect.ai/papers/intellect-4.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "FrontierCode 2.0": 19.9,
+        "ProgramBench": 31.5,
+        "SWE Marathon v1.2": 38.8,
+        "SWE-Atlas QA": 70.2,
+        "Terminal-Bench 4.1": 59.7,
+        "condition": "Cognition보고: upstream/selfreported 우선; closed는선호harness,open/SWE는DevinCLI. 추론effort미기재. ProgramBench95%tests, SWE250k+3compactions(total1M) vs경쟁mini-swe-agent/native~1M. 모의시계1sTTFT+fixedTPS+tool시간. 독립실측아님.",
+        "effort": "미공개(Cognition 발표표)",
+        "harness": "Devin CLI / provider preferred / ProgramBench mini-swe-agent; row-specific",
+        "kind": "공식 평가",
+        "suite": "Cognition SWE-2.1 launch coding table 2026-11-24",
+        "unit": "%"
+      },
+      "id": "swe21-launch-coding-2",
+      "model": "Kimi K3.1",
+      "provider": "Moonshot AI",
+      "source_url": "https://cognition.ai/blog/swe-2-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "landmark-1",
+        "access": "Landbase 선불 API · Playground",
+        "condition": "필드 정의, state, 형식 포함. 공개 가중치·자체 OCR은 확인되지 않았다.",
+        "context": 131072,
+        "kind": "사양",
+        "release": "2026-12-17",
+        "status": "제공 중",
+        "suite": "Landmark API 제공 모델",
+        "요청 본문 상한": "5 MiB",
+        "출력": "구조화 필드와 원문 근거"
+      },
+      "id": "landmark-1-spec",
+      "model": "Landmark-1",
+      "provider": "Landbase",
+      "source_url": "https://landmark.landbase.com/docs/reference/api/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Landbase 선불 API · Playground",
+        "condition": "다섯 길이 구간 평균. GPT-6.1 Terra 85.3%, Claude Fable 5.2 84.2%.",
+        "effort": "비교 LLM high",
+        "harness": "Landbase 자체 추출 Harness",
+        "kind": "공식 평가",
+        "release": "2026-12-17",
+        "status": "제공 중",
+        "suite": "Landmark 비교 · 평면 추출",
+        "평가 단위": "문자 F1 (%)",
+        "평가 점수": 93.9
+      },
+      "id": "landmark-1-score-flat",
+      "model": "Landmark-1",
+      "provider": "Landbase",
+      "source_url": "https://landmark.landbase.com/benchmarks"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Landbase 선불 API · Playground",
+        "condition": "다섯 길이 구간 평균. GPT-6.1 Terra 56.1%, Claude Fable 5.2 48.1%.",
+        "effort": "비교 LLM high",
+        "harness": "Landbase 자체 추출 Harness",
+        "kind": "공식 평가",
+        "release": "2026-12-17",
+        "status": "제공 중",
+        "suite": "Landmark 비교 · 배열형 구조",
+        "평가 단위": "문자 F1 (%)",
+        "평가 점수": 96.3
+      },
+      "id": "landmark-1-score-list-of-struct",
+      "model": "Landmark-1",
+      "provider": "Landbase",
+      "source_url": "https://landmark.landbase.com/benchmarks"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Landbase 선불 API · Playground",
+        "condition": "GPT-6.3 Astra 88.4%. 문자 F1과 exact-span F1을 구별한다.",
+        "effort": "비교 LLM high",
+        "harness": "Landbase 자체 추출 Harness",
+        "kind": "공식 평가",
+        "release": "2026-12-17",
+        "status": "제공 중",
+        "suite": "Landmark 비교 · 단일 구조",
+        "평가 단위": "문자 F1 (%)",
+        "평가 점수": 88.6
+      },
+      "id": "landmark-1-score-single-struct",
+      "model": "Landmark-1",
+      "provider": "Landbase",
+      "source_url": "https://landmark.landbase.com/benchmarks"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Landbase 선불 API · Playground",
+        "condition": "캐시된 입력은 과금 입력에서 제외. 출력 무료. 선불 12개월.",
+        "currency": "USD",
+        "kind": "요금",
+        "provider_price_unit": "USD / 100만 토큰",
+        "release": "2026-12-17",
+        "status": "제공 중",
+        "suite": "Landbase 선불 표준",
+        "unit": "USD / 100만 토큰",
+        "입력 USD / 100만 토큰": 0.042,
+        "출력 USD / 100만 토큰": 0,
+        "캐시 읽기 USD / 100만 토큰": 0
+      },
+      "id": "landmark-1-cost-prepaid",
+      "model": "Landmark-1",
+      "provider": "Landbase",
+      "source_url": "https://landmark.landbase.com/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "모든겹침수준·낮을수록좋음. WDER66%상대개선/cpWER와별도.",
+        "kind": "공식 비교 평가",
+        "suite": "David.ai overall DER / MAI card Dec1",
+        "측정 주체": "Microsoft 카드의 David.ai 인용",
+        "평가 단위": "% DER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 22.85
+      },
+      "id": "mai25-der-6",
+      "model": "MAI Transcribe 2",
+      "provider": "Microsoft",
+      "source_url": "https://microsoft.ai/pdf/MAI-Transcribe-2.5-Model-Card-Memo.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Microsoft카드; 언어지정·세르비아어제외·평균per-exampleWER. 전체API판/Harness커밋미명시.",
+        "kind": "공식 비교 평가",
+        "suite": "FLEURS64 test split / MAI card Dec1",
+        "측정 주체": "Microsoft AI 카드; 외부비교값 포함",
+        "평가 단위": "% WER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 4.5
+      },
+      "id": "mai25-fleurs-1",
+      "model": "MAI Transcribe 2.5",
+      "provider": "Microsoft",
+      "source_url": "https://microsoft.ai/pdf/MAI-Transcribe-2.5-Model-Card-Memo.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "모든겹침수준·낮을수록좋음. WDER66%상대개선/cpWER와별도.",
+        "kind": "공식 비교 평가",
+        "suite": "David.ai overall DER / MAI card Dec1",
+        "측정 주체": "Microsoft 카드의 David.ai 인용",
+        "평가 단위": "% DER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 21.23
+      },
+      "id": "mai25-der-5",
+      "model": "MAI Transcribe 2.5",
+      "provider": "Microsoft",
+      "source_url": "https://microsoft.ai/pdf/MAI-Transcribe-2.5-Model-Card-Memo.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang MDPBench",
+        "unit": "%",
+        "원문 값": "89.6",
+        "측정 주체": "IBM Docling",
+        "평가": "MDPBench",
+        "평가 점수": 89.6
+      },
+      "id": "docling2-mineru2-5pro-mdpbench",
+      "model": "MinerU2.5Pro",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang OmniDocBench1.6",
+        "unit": "%",
+        "원문 값": "97.2",
+        "측정 주체": "IBM Docling",
+        "평가": "OmniDocBench1.6",
+        "평가 점수": 97.2
+      },
+      "id": "docling2-mineru2-5pro-omnidocbench1-6",
+      "model": "MinerU2.5Pro",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang 전체Content1-NED",
+        "unit": "%",
+        "원문 값": "93",
+        "측정 주체": "IBM Docling",
+        "평가": "전체Content1-NED",
+        "평가 점수": 93
+      },
+      "id": "docling2-mineru2-5pro-전체content1-ned",
+      "model": "MinerU2.5Pro",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "mistral-5-flash",
+        "condition": "공급자 문서의 1M 문맥 및 256K 출력 표기. API와 공개 가중치 서비스 조건은 다르다.",
+        "context": 1000000,
+        "kind": "사양",
+        "suite": "Flash API",
+        "발표일": "2026-12-17",
+        "전체 파라미터(십억)": 422.1,
+        "제공": "공개 프리뷰",
+        "최대 출력 표기": "256K 토큰",
+        "활성 파라미터(십억)": 24.1
+      },
+      "id": "mistral-5-flash-spec",
+      "model": "Mistral 5 Flash",
+      "provider": "Mistral AI",
+      "source_url": "https://docs.mistral.ai/models/mistral-5-flash"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "cached_input": 0.025,
+        "condition": "글로벌 Standard, Mistral 직접 제공. 지역·배치 요금은 별도.",
+        "currency": "USD",
+        "input": 0.21,
+        "kind": "요금",
+        "output": 0.6,
+        "provider_price_unit": "USD / 1M tokens",
+        "suite": "Mistral Cloud Global Standard",
+        "unit": "USD / 1M tokens"
+      },
+      "id": "mistral-5-flash-price",
+      "model": "Mistral 5 Flash",
+      "provider": "Mistral AI",
+      "source_url": "https://docs.mistral.ai/inference/pricing?currency=usd"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "mistral-5-nano",
+        "condition": "텍스트·이미지 입력과 텍스트 출력. 공개 가중치의 장비 기준은 별도 모델 카드.",
+        "context": 1000000,
+        "kind": "사양",
+        "suite": "Nano API",
+        "발표일": "2026-12-17",
+        "전체 파라미터(십억)": 95.2,
+        "제공": "공개 프리뷰",
+        "활성 파라미터(십억)": 6.7
+      },
+      "id": "mistral-5-nano-spec",
+      "model": "Mistral 5 Nano",
+      "provider": "Mistral AI",
+      "source_url": "https://docs.mistral.ai/models/mistral-5-nano"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "cached_input": 0.0125,
+        "condition": "글로벌 Standard, Mistral 직접 제공. 100만 토큰당 USD. 지역 추론 추가 요금은 별도.",
+        "currency": "USD",
+        "input": 0.105,
+        "kind": "요금",
+        "output": 0.3,
+        "provider_price_unit": "USD / 1M tokens",
+        "suite": "Mistral Cloud Global Standard",
+        "unit": "USD / 1M tokens"
+      },
+      "id": "mistral-5-nano-price",
+      "model": "Mistral 5 Nano",
+      "provider": "Mistral AI",
+      "source_url": "https://docs.mistral.ai/inference/pricing?currency=usd"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "57.0",
+        "측정 주체": "Mistral 저자",
+        "평가": "영상 분류 Top1",
+        "평가 점수": 57.0
+      },
+      "id": "clipstral-20261130-clipstral-video-classification",
+      "model": "Mistral Multimodal Embed / Clipstral",
+      "provider": "Mistral AI",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "64.0",
+        "측정 주체": "Mistral 저자",
+        "평가": "영상 검색 R@1",
+        "평가 점수": 64.0
+      },
+      "id": "clipstral-20261130-clipstral-video-retrieval",
+      "model": "Mistral Multimodal Embed / Clipstral",
+      "provider": "Mistral AI",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자측정,각최고해상도/변환.긴설명은DOCCI/ActivityNet/PVD/DiDeMo.36언어평균을한국어개별성능으로바꾸지않음.",
+        "harness": "저자논문표6/관련다국어평가;양방향평균",
+        "kind": "공식 평가",
+        "suite": "XM3600 36언어 R@1",
+        "unit": "%",
+        "원문 값": "59.7",
+        "측정 주체": "Mistral 저자",
+        "평가": "XM3600 36언어 R@1",
+        "평가 점수": 59.7
+      },
+      "id": "clipstral-xm3600",
+      "model": "Mistral Multimodal Embed / Clipstral",
+      "provider": "Mistral AI",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님. 이미지분류18개중PA-100K는mAP,나머지는Top1;저자PDF표3.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "79.2",
+        "측정 주체": "Mistral 저자",
+        "평가": "이미지 분류 평균(Top1;PA-100K mAP)",
+        "평가 점수": 79.2
+      },
+      "id": "clipstral-20261130-clipstral-image-classification",
+      "model": "Mistral Multimodal Embed / Clipstral",
+      "provider": "Mistral AI",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자측정,각최고해상도/변환.긴설명은DOCCI/ActivityNet/PVD/DiDeMo.36언어평균을한국어개별성능으로바꾸지않음.",
+        "harness": "저자논문표6/관련다국어평가;양방향평균",
+        "kind": "공식 평가",
+        "suite": "긴설명4데이터셋 R@1",
+        "unit": "%",
+        "원문 값": "71.2",
+        "측정 주체": "Mistral 저자",
+        "평가": "긴설명4데이터셋 R@1",
+        "평가 점수": 71.2
+      },
+      "id": "clipstral-long-caption",
+      "model": "Mistral Multimodal Embed / Clipstral",
+      "provider": "Mistral AI",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "80.2",
+        "측정 주체": "Mistral 저자",
+        "평가": "이미지 검색 R@1",
+        "평가 점수": 80.2
+      },
+      "id": "clipstral-20261130-clipstral-image-retrieval",
+      "model": "Mistral Multimodal Embed / Clipstral",
+      "provider": "Mistral AI",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "Online-Mind2Web GPT6 Luna / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 75.3
+      },
+      "id": "molmoweb2-bench-31",
+      "model": "MolmoWeb2-27B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "DeepShop / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 68.4
+      },
+      "id": "molmoweb2-bench-32",
+      "model": "MolmoWeb2-27B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "WebTailBench2 outcome / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 41.6
+      },
+      "id": "molmoweb2-bench-33",
+      "model": "MolmoWeb2-27B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "WebVoyager / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 94.2
+      },
+      "id": "molmoweb2-bench-30",
+      "model": "MolmoWeb2-27B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "Odysseys perfect / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 46.0
+      },
+      "id": "molmoweb2-bench-34",
+      "model": "MolmoWeb2-27B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "Odysseys perfect / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 30.5
+      },
+      "id": "molmoweb2-bench-24",
+      "model": "MolmoWeb2-4B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "WebTailBench2 outcome / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 34.2
+      },
+      "id": "molmoweb2-bench-23",
+      "model": "MolmoWeb2-4B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "Online-Mind2Web GPT6 Luna / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 60.3
+      },
+      "id": "molmoweb2-bench-21",
+      "model": "MolmoWeb2-4B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "WebVoyager / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 89.1
+      },
+      "id": "molmoweb2-bench-20",
+      "model": "MolmoWeb2-4B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "DeepShop / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 62.4
+      },
+      "id": "molmoweb2-bench-22",
+      "model": "MolmoWeb2-4B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "DeepShop / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 65.8
+      },
+      "id": "molmoweb2-bench-27",
+      "model": "MolmoWeb2-9B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "WebVoyager / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 88.5
+      },
+      "id": "molmoweb2-bench-25",
+      "model": "MolmoWeb2-9B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "Online-Mind2Web GPT6 Luna / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 66.8
+      },
+      "id": "molmoweb2-bench-26",
+      "model": "MolmoWeb2-9B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "WebTailBench2 outcome / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 34.5
+      },
+      "id": "molmoweb2-bench-28",
+      "model": "MolmoWeb2-9B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2카드자체측정†/외부인용혼합. Molmo/Qwen temp0.7 top-p0.8 1280x720 100steps. 라이브웹/날짜/judge변동;모든행동일Harness아님.",
+        "kind": "공식 비교 평가",
+        "suite": "Odysseys perfect / MolmoWeb2 Dec2",
+        "측정 주체": "Ai2 공식 카드",
+        "평가 단위": "% task success",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 38.5
+      },
+      "id": "molmoweb2-bench-29",
+      "model": "MolmoWeb2-9B",
+      "provider": "Ai2 비교표 인용",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "공개 가중치 · DeepInfra API",
+        "condition": "DeepInfra의 Muse-Glimmer-1.5-30B 공개 요율. 호스트별 영상 지원·계정 제한은 별도.",
+        "currency": "USD",
+        "kind": "요금",
+        "provider_price_unit": "USD / 100만 토큰",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "DeepInfra 원격 토큰 표준",
+        "unit": "USD / 100만 토큰",
+        "입력 USD / 100만 토큰": 0.3,
+        "출력 USD / 100만 토큰": 1.2,
+        "캐시 읽기 USD / 100만 토큰": 0.04
+      },
+      "id": "muse-glimmer-1-5-cost-deepinfra",
+      "model": "Muse Glimmer 1.5",
+      "provider": "Meta",
+      "source_url": "https://deepinfra.com/meta-models/Muse-Glimmer-1.5-30B"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "공개 가중치 · DeepInfra API",
+        "condition": "사실성 지수. 1.0 high −32.0점, Qwen4 xhigh 2.0점.",
+        "effort": "xhigh",
+        "harness": "Meta 모델 카드의 AA 결과",
+        "kind": "공식 평가",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "AA-Omniscience v1.1",
+        "평가 단위": "점",
+        "평가 점수": -5.9
+      },
+      "id": "muse-glimmer-1-5-score-omniscience",
+      "model": "Muse Glimmer 1.5",
+      "provider": "Meta",
+      "source_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "공개 가중치 · DeepInfra API",
+        "condition": "BF16과 양자화판은 별도 체크포인트. 전 문맥의 지연·메모리 미측정. Meta 카드 표기는 1M+. 1,048,576은 DeepInfra 호스팅 한도다.",
+        "context": 1048576,
+        "kind": "사양",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "Meta 공식 모델 사양",
+        "라이선스": "Apache 2.0",
+        "입력": "텍스트·이미지·영상",
+        "출력": "텍스트",
+        "파라미터": "29.6B dense (시각 인코더 포함)",
+        "references": [
+          "https://deepinfra.com/meta-models/Muse-Glimmer-1.5-30B",
+          "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        ]
+      },
+      "id": "muse-glimmer-1-5-spec",
+      "model": "Muse Glimmer 1.5",
+      "provider": "Meta",
+      "source_url": "https://dev.meta.ai/docs/muse-glimmer"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "공개 가중치 · DeepInfra API",
+        "condition": "Meta 모델 카드. 이전 1.0 high 4.4%, Qwen4 xhigh 63.0%. 모든 모델의 동일 추론 예산은 아님.",
+        "effort": "xhigh",
+        "harness": "mini_swe_agent_v2",
+        "kind": "공식 평가",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "DeepSWE v1.1",
+        "평가 단위": "%",
+        "평가 점수": 74.1
+      },
+      "id": "muse-glimmer-1-5-score-deepswe",
+      "model": "Muse Glimmer 1.5",
+      "provider": "Meta",
+      "source_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "FrontierCode 2.0": 25.3,
+        "ProgramBench": 50.0,
+        "SWE Marathon v1.2": 30.0,
+        "SWE-Atlas QA": 73.4,
+        "Terminal-Bench 4.1": 47.0,
+        "condition": "Cognition보고: upstream/selfreported 우선; closed는선호harness,open/SWE는DevinCLI. 추론effort미기재. ProgramBench95%tests, SWE250k+3compactions(total1M) vs경쟁mini-swe-agent/native~1M. 모의시계1sTTFT+fixedTPS+tool시간. 독립실측아님.",
+        "effort": "미공개(Cognition 발표표)",
+        "harness": "Devin CLI / provider preferred / ProgramBench mini-swe-agent; row-specific",
+        "kind": "공식 평가",
+        "suite": "Cognition SWE-2.1 launch coding table 2026-11-24",
+        "unit": "%"
+      },
+      "id": "swe21-launch-coding-4",
+      "model": "Muse Wonder",
+      "provider": "Meta",
+      "source_url": "https://cognition.ai/blog/swe-2-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "NVIDIA 공개 가중치 · OpenMDW 1.1",
+        "condition": "NVIDIA 모델 카드 비교에서 Qwen4 35B 61.8%. 동일 Harness 재현 미실시.",
+        "effort": "temperature 1.0, top-p 0.95",
+        "harness": "NVIDIA 모델 카드 SWE 설정",
+        "kind": "공식 평가",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "DeepSWE v1.1",
+        "평가 단위": "%",
+        "평가 점수": 55.4
+      },
+      "id": "nemotron-labs-cascade-3-score-deepswe",
+      "model": "Nemotron-Labs Cascade-3-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "NVIDIA 공개 가중치 · OpenMDW 1.1",
+        "condition": "NVIDIA 자체 카드. 같은 표 Qwen3.6 35B 73.4%, Inkling 2 Mini loop 79.2%.",
+        "effort": "temperature 1.0, top-p 0.95",
+        "harness": "mini-swe-agent 2.1.0",
+        "kind": "공식 평가",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "SWE Verified",
+        "평가 단위": "%",
+        "평가 점수": 75.7
+      },
+      "id": "nemotron-labs-cascade-3-score-swe-verified",
+      "model": "Nemotron-Labs Cascade-3-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "NVIDIA 공개 가중치 · OpenMDW 1.1",
+        "condition": "공개 카드·가중치 파일 목록과 비게이트 메타데이터 확인. 운영 비용·실제 추론 미측정.",
+        "context": 1048576,
+        "kind": "사양",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "NVIDIA 공식 체크포인트 사양",
+        "라이선스": "OpenMDW 1.1",
+        "유료 API": "해당 판 표준 단가 미확인",
+        "입력": "텍스트",
+        "파라미터": "31,577,937,344 / 활성 약 3B"
+      },
+      "id": "nemotron-labs-cascade-3-spec",
+      "model": "Nemotron-Labs Cascade-3-30B-A3B",
+      "provider": "NVIDIA",
+      "source_url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang 전체Content1-NED",
+        "unit": "%",
+        "원문 값": "91.6",
+        "측정 주체": "IBM Docling",
+        "평가": "전체Content1-NED",
+        "평가 점수": 91.6
+      },
+      "id": "docling2-nemotron3-5parse-전체content1-ned",
+      "model": "Nemotron3.5Parse",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang OmniDocBench1.6",
+        "unit": "%",
+        "원문 값": "92.1",
+        "측정 주체": "IBM Docling",
+        "평가": "OmniDocBench1.6",
+        "평가 점수": 92.1
+      },
+      "id": "docling2-nemotron3-5parse-omnidocbench1-6",
+      "model": "Nemotron3.5Parse",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang MDPBench",
+        "unit": "%",
+        "원문 값": "82.1",
+        "측정 주체": "IBM Docling",
+        "평가": "MDPBench",
+        "평가 점수": 82.1
+      },
+      "id": "docling2-nemotron3-5parse-mdpbench",
+      "model": "Nemotron3.5Parse",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "55.1",
+        "측정 주체": "Mistral 저자",
+        "평가": "영상 분류 Top1",
+        "평가 점수": 55.1
+      },
+      "id": "clipstral-20261130-pe-core-g-video-classification",
+      "model": "PE-Core-G",
+      "provider": "Meta",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "60.9",
+        "측정 주체": "Mistral 저자",
+        "평가": "영상 검색 R@1",
+        "평가 점수": 60.9
+      },
+      "id": "clipstral-20261130-pe-core-g-video-retrieval",
+      "model": "PE-Core-G",
+      "provider": "Meta",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님. 이미지분류18개중PA-100K는mAP,나머지는Top1;저자PDF표3.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "81.6",
+        "측정 주체": "Mistral 저자",
+        "평가": "이미지 분류 평균(Top1;PA-100K mAP)",
+        "평가 점수": 81.6
+      },
+      "id": "clipstral-20261130-pe-core-g-image-classification",
+      "model": "PE-Core-G",
+      "provider": "Meta",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "71.0",
+        "측정 주체": "Mistral 저자",
+        "평가": "이미지 검색 R@1",
+        "평가 점수": 71.0
+      },
+      "id": "clipstral-20261130-pe-core-g-image-retrieval",
+      "model": "PE-Core-G",
+      "provider": "Meta",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님. 이미지분류18개중PA-100K는mAP,나머지는Top1;저자PDF표3.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "69.5",
+        "측정 주체": "Mistral 저자",
+        "평가": "이미지 분류 평균(Top1;PA-100K mAP)",
+        "평가 점수": 69.5
+      },
+      "id": "clipstral-20261130-qwen3vl2b-image-classification",
+      "model": "Qwen3-VL-Embedding-2B",
+      "provider": "Alibaba",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "57.8",
+        "측정 주체": "Mistral 저자",
+        "평가": "영상 분류 Top1",
+        "평가 점수": 57.8
+      },
+      "id": "clipstral-20261130-qwen3vl2b-video-classification",
+      "model": "Qwen3-VL-Embedding-2B",
+      "provider": "Alibaba",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "77.5",
+        "측정 주체": "Mistral 저자",
+        "평가": "이미지 검색 R@1",
+        "평가 점수": 77.5
+      },
+      "id": "clipstral-20261130-qwen3vl2b-image-retrieval",
+      "model": "Qwen3-VL-Embedding-2B",
+      "provider": "Alibaba",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "61.9",
+        "측정 주체": "Mistral 저자",
+        "평가": "영상 검색 R@1",
+        "평가 점수": 61.9
+      },
+      "id": "clipstral-20261130-qwen3vl2b-video-retrieval",
+      "model": "Qwen3-VL-Embedding-2B",
+      "provider": "Alibaba",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "61.7",
+        "측정 주체": "Mistral 저자",
+        "평가": "영상 분류 Top1",
+        "평가 점수": 61.7
+      },
+      "id": "clipstral-20261130-qwen3vl8b-video-classification",
+      "model": "Qwen3-VL-Embedding-8B",
+      "provider": "Alibaba",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님. 이미지분류18개중PA-100K는mAP,나머지는Top1;저자PDF표3.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "72.9",
+        "측정 주체": "Mistral 저자",
+        "평가": "이미지 분류 평균(Top1;PA-100K mAP)",
+        "평가 점수": 72.9
+      },
+      "id": "clipstral-20261130-qwen3vl8b-image-classification",
+      "model": "Qwen3-VL-Embedding-8B",
+      "provider": "Alibaba",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "82.7",
+        "측정 주체": "Mistral 저자",
+        "평가": "이미지 검색 R@1",
+        "평가 점수": 82.7
+      },
+      "id": "clipstral-20261130-qwen3vl8b-image-retrieval",
+      "model": "Qwen3-VL-Embedding-8B",
+      "provider": "Alibaba",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Mistral이Clipstral과비교군을재측정.6/18/5/8벤치마크;224/336/672/1036px·3변환의데이터셋/방향별최고값.검색양방향평균·영상16프레임.높을수록좋음.독립재현아님.",
+        "harness": "저자논문4.1및카드;Qwen task-tuned instruction;고정448px실행아님",
+        "kind": "공식 평가",
+        "suite": "Mistral37벤치마크 zero-shot",
+        "unit": "%",
+        "원문 값": "66.2",
+        "측정 주체": "Mistral 저자",
+        "평가": "영상 검색 R@1",
+        "평가 점수": 66.2
+      },
+      "id": "clipstral-20261130-qwen3vl8b-video-retrieval",
+      "model": "Qwen3-VL-Embedding-8B",
+      "provider": "Alibaba",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "9live+1fixed;HF검색/읽기제외.정확도/루브릭평균;외부요약모델조건을보존.",
+        "harness": "DR-Tulu2공식카드/검색환경조건",
+        "kind": "공식 평가",
+        "suite": "DR10benchmarks",
+        "unit": "0–100",
+        "원문 값": "50.2",
+        "측정 주체": "Ai2",
+        "평가": "10평가평균",
+        "평가 점수": 50.2
+      },
+      "id": "drtulu2-comparison-3",
+      "model": "Qwen3.5-397B",
+      "provider": "Ai2 비교평가",
+      "source_url": "https://huggingface.co/allenai/DR-Tulu2-4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "9live+1fixed;HF검색/읽기제외.정확도/루브릭평균;외부요약모델조건을보존.",
+        "harness": "DR-Tulu2공식카드/검색환경조건",
+        "kind": "공식 평가",
+        "suite": "DR10benchmarks",
+        "unit": "0–100",
+        "원문 값": "30.8",
+        "측정 주체": "Ai2",
+        "평가": "10평가평균",
+        "평가 점수": 30.8
+      },
+      "id": "drtulu2-comparison-1",
+      "model": "Qwen3.5-4B",
+      "provider": "Ai2 비교평가",
+      "source_url": "https://huggingface.co/allenai/DR-Tulu2-4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache 2.0 채팅 가중치 · General Reasoning API",
+        "condition": "공식 발표의 Chat판, 캐시 요율 미공개.",
+        "currency": "USD",
+        "kind": "요금",
+        "provider_price_unit": "USD / 100만 토큰",
+        "release": "2026-12-17",
+        "status": "제공 중",
+        "suite": "General Reasoning API 출시 표준",
+        "unit": "USD / 100만 토큰",
+        "입력 USD / 100만 토큰": 0.1,
+        "출력 USD / 100만 토큰": 0.3
+      },
+      "id": "relic-y2k-20b-chat-cost-gr-api",
+      "model": "Relic-Y2K-20B-Chat",
+      "provider": "General Reasoning",
+      "source_url": "https://www.gr.inc/releases/relic"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache 2.0 채팅 가중치 · General Reasoning API",
+        "condition": "공급자의 학습 데이터 시간 경계. 모든 응답의 시간적 무오염을 확인한 수치가 아니다.",
+        "context": 131072,
+        "kind": "사양",
+        "release": "2026-12-17",
+        "status": "제공 중",
+        "suite": "General Reasoning 공식 모델 카드",
+        "라이선스": "Apache 2.0",
+        "정밀도": "BF16",
+        "지식 기준": "1999-12-31",
+        "파라미터": "20B dense"
+      },
+      "id": "relic-y2k-20b-chat-spec",
+      "model": "Relic-Y2K-20B-Chat",
+      "provider": "General Reasoning",
+      "source_url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache 2.0 채팅 가중치 · General Reasoning API",
+        "condition": "시대 조건을 둔 코드 평가. Qwen3.5 9B 66.9%.",
+        "effort": "채팅판 공식 비교 설정",
+        "harness": "General Reasoning 자체 평가",
+        "kind": "공식 평가",
+        "release": "2026-12-17",
+        "status": "제공 중",
+        "suite": "HumanEvalY2K",
+        "평가 단위": "%",
+        "평가 점수": 20.6
+      },
+      "id": "relic-y2k-20b-chat-score-humaneval",
+      "model": "Relic-Y2K-20B-Chat",
+      "provider": "General Reasoning",
+      "source_url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache 2.0 채팅 가중치 · General Reasoning API",
+        "condition": "1999년 말 관점의 대화 적합성. Qwen3.5 9B 0.294.",
+        "effort": "채팅판 공식 비교 설정",
+        "harness": "General Reasoning 자체 평가",
+        "kind": "공식 평가",
+        "release": "2026-12-17",
+        "status": "제공 중",
+        "suite": "Y2KChatRubrics",
+        "평가 단위": "루브릭 점수",
+        "평가 점수": 0.549
+      },
+      "id": "relic-y2k-20b-chat-score-y2kchat",
+      "model": "Relic-Y2K-20B-Chat",
+      "provider": "General Reasoning",
+      "source_url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "FrontierCode 2.0": 24.1,
+        "ProgramBench": 17.0,
+        "SWE Marathon v1.2": 32.5,
+        "SWE-Atlas QA": 63.7,
+        "Terminal-Bench 4.1": 24.2,
+        "condition": "Cognition보고: upstream/selfreported 우선; closed는선호harness,open/SWE는DevinCLI. 추론effort미기재. ProgramBench95%tests, SWE250k+3compactions(total1M) vs경쟁mini-swe-agent/native~1M. 모의시계1sTTFT+fixedTPS+tool시간. 독립실측아님.",
+        "effort": "미공개(Cognition 발표표)",
+        "harness": "Devin CLI / provider preferred / ProgramBench mini-swe-agent; row-specific",
+        "kind": "공식 평가",
+        "suite": "Cognition SWE-2.1 launch coding table 2026-11-24",
+        "unit": "%"
+      },
+      "id": "swe21-launch-coding-1",
+      "model": "SWE-2",
+      "provider": "Cognition",
+      "source_url": "https://cognition.ai/blog/swe-2-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "FrontierCode 2.0": 41.3,
+        "ProgramBench": 44.0,
+        "SWE Marathon v1.2": 54.9,
+        "SWE-Atlas QA": 71.0,
+        "Terminal-Bench 4.1": 50.0,
+        "condition": "Cognition보고: upstream/selfreported 우선; closed는선호harness,open/SWE는DevinCLI. 추론effort미기재. ProgramBench95%tests, SWE250k+3compactions(total1M) vs경쟁mini-swe-agent/native~1M. 모의시계1sTTFT+fixedTPS+tool시간. 독립실측아님.",
+        "effort": "미공개(Cognition 발표표)",
+        "harness": "Devin CLI / provider preferred / ProgramBench mini-swe-agent; row-specific",
+        "kind": "공식 평가",
+        "suite": "Cognition SWE-2.1 launch coding table 2026-11-24",
+        "unit": "%"
+      },
+      "id": "swe21-launch-coding-0",
+      "model": "SWE-2.1",
+      "provider": "Cognition",
+      "source_url": "https://cognition.ai/blog/swe-2-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Microsoft카드; 언어지정·세르비아어제외·평균per-exampleWER. 전체API판/Harness커밋미명시.",
+        "kind": "공식 비교 평가",
+        "suite": "FLEURS64 test split / MAI card Dec1",
+        "측정 주체": "Microsoft AI 카드; 외부비교값 포함",
+        "평가 단위": "% WER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 5.2
+      },
+      "id": "mai25-fleurs-2",
+      "model": "Scribe v3",
+      "provider": "ElevenLabs",
+      "source_url": "https://microsoft.ai/pdf/MAI-Transcribe-2.5-Model-Card-Memo.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "stepaudio-3-chat",
+        "access": "StepFun 국제 API",
+        "condition": "9월 공개 계열. 네 프리뷰 ID에 대한 정식 제공 상태 변경. 동일 모델 ID의 TTS 신규 음성은 분리.",
+        "kind": "사양",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "StepFun 12월 18일 정식 전환",
+        "프리뷰 종료": "2026-12-31 (UTC+8, 시각 미공개)"
+      },
+      "id": "stepaudio-3-chat-ga",
+      "model": "StepAudio 3 Chat",
+      "provider": "StepFun",
+      "source_url": "https://platform.stepfun.ai/docs/en/announcements/stepaudio-3-release"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "StepFun 국제 API",
+        "condition": "정식 Chat Completions. 입력 음성 또는 텍스트, 텍스트를 반환.",
+        "currency": "USD",
+        "kind": "요금",
+        "provider_price_unit": "USD / 1M tokens",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "StepFun 국제 API 표준",
+        "unit": "USD / 1M tokens",
+        "입력 USD / 100만 토큰": 0.5,
+        "출력 USD / 100만 토큰": 3.5,
+        "캐시 입력 USD / 100만 토큰": 0.1,
+        "프리뷰 종료": "2026-12-31 (UTC+8, 시각 미공개)"
+      },
+      "id": "stepaudio-3-chat-standard",
+      "model": "StepAudio 3 Chat",
+      "provider": "StepFun",
+      "source_url": "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "StepFun 국제 API",
+        "condition": "과금 입력 문자. 영어 1, 일본어 2.5, 중국어 3, 기타 1.",
+        "currency": "USD",
+        "kind": "요금",
+        "provider_price_unit": "USD / 과금 문자 100만",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "StepFun 국제 API 표준",
+        "unit": "USD / 과금 문자 100만",
+        "표준 USD / 과금 문자 100만": 14,
+        "프리뷰 종료": "2026-12-31 (UTC+8, 시각 미공개)"
+      },
+      "id": "stepaudio-3-gen-standard",
+      "model": "StepAudio 3 Gen",
+      "provider": "StepFun",
+      "source_url": "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "stepaudio-3-gen",
+        "access": "StepFun 국제 API",
+        "condition": "9월 공개 계열. 네 프리뷰 ID에 대한 정식 제공 상태 변경. 동일 모델 ID의 TTS 신규 음성은 분리.",
+        "kind": "사양",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "StepFun 12월 18일 정식 전환",
+        "프리뷰 종료": "2026-12-31 (UTC+8, 시각 미공개)"
+      },
+      "id": "stepaudio-3-gen-ga",
+      "model": "StepAudio 3 Gen",
+      "provider": "StepFun",
+      "source_url": "https://platform.stepfun.ai/docs/en/announcements/stepaudio-3-release"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "stepaudio-3-music",
+        "access": "StepFun 국제 API",
+        "condition": "9월 공개 계열. 네 프리뷰 ID에 대한 정식 제공 상태 변경. 동일 모델 ID의 TTS 신규 음성은 분리.",
+        "kind": "사양",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "StepFun 12월 18일 정식 전환",
+        "프리뷰 종료": "2026-12-31 (UTC+8, 시각 미공개)"
+      },
+      "id": "stepaudio-3-music-ga",
+      "model": "StepAudio 3 Music",
+      "provider": "StepFun",
+      "source_url": "https://platform.stepfun.ai/docs/en/announcements/stepaudio-3-release"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "StepFun 국제 API",
+        "condition": "입력 오디오 유무에 따라 다름. 출력된 음원 시간으로 부과.",
+        "currency": "USD",
+        "kind": "요금",
+        "provider_price_unit": "USD / 생성 음원 시간",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "StepFun 국제 API 표준",
+        "unit": "USD / 생성 음원 시간",
+        "오디오 입력 없음 USD / 생성 음원 시간": 2.4,
+        "오디오 입력 포함 USD / 생성 음원 시간": 4.8,
+        "프리뷰 종료": "2026-12-31 (UTC+8, 시각 미공개)"
+      },
+      "id": "stepaudio-3-music-standard",
+      "model": "StepAudio 3 Music",
+      "provider": "StepFun",
+      "source_url": "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "stepaudio-3-realtime",
+        "access": "StepFun 국제 API",
+        "condition": "9월 공개 계열. 네 프리뷰 ID에 대한 정식 제공 상태 변경. 동일 모델 ID의 TTS 신규 음성은 분리.",
+        "kind": "사양",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "StepFun 12월 18일 정식 전환",
+        "프리뷰 종료": "2026-12-31 (UTC+8, 시각 미공개)"
+      },
+      "id": "stepaudio-3-realtime-ga",
+      "model": "StepAudio 3 Realtime",
+      "provider": "StepFun",
+      "source_url": "https://platform.stepfun.ai/docs/en/announcements/stepaudio-3-release"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "StepFun 국제 API",
+        "condition": "사용자와 에이전트 발화 시간 포함. 초 미만은 올림.",
+        "currency": "USD",
+        "kind": "요금",
+        "provider_price_unit": "USD / 세션 분",
+        "release": "2026-12-18",
+        "status": "제공 중",
+        "suite": "StepFun 국제 API 표준",
+        "unit": "USD / 세션 분",
+        "표준 USD / 세션 분": 0.125,
+        "표준 USD / 세션 시간": 7.5,
+        "프리뷰 종료": "2026-12-31 (UTC+8, 시각 미공개)"
+      },
+      "id": "stepaudio-3-realtime-standard",
+      "model": "StepAudio 3 Realtime",
+      "provider": "StepFun",
+      "source_url": "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "52RU/54EN을8그룹동일가중.T-Tech자체평가;SGLangdecision.한국어미평가.",
+        "harness": "SGLang decision label scoring",
+        "kind": "공식 평가",
+        "suite": "T Decision Index EN",
+        "unit": "0–100",
+        "원문 값": "66.81",
+        "측정 주체": "T-Tech",
+        "평가": "EN index",
+        "평가 점수": 66.81
+      },
+      "id": "tdecision-0-8b-en",
+      "model": "T-Decision-1-0.8B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "52RU/54EN을8그룹동일가중.T-Tech자체평가;SGLangdecision.한국어미평가.",
+        "harness": "SGLang decision label scoring",
+        "kind": "공식 평가",
+        "suite": "T Decision Index RU",
+        "unit": "0–100",
+        "원문 값": "56.47",
+        "측정 주체": "T-Tech",
+        "평가": "RU index",
+        "평가 점수": 56.47
+      },
+      "id": "tdecision-0-8b-ru",
+      "model": "T-Decision-1-0.8B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "52RU/54EN을8그룹동일가중.T-Tech자체평가;SGLangdecision.한국어미평가.",
+        "harness": "SGLang decision label scoring",
+        "kind": "공식 평가",
+        "suite": "T Decision Index EN",
+        "unit": "0–100",
+        "원문 값": "80.06",
+        "측정 주체": "T-Tech",
+        "평가": "EN index",
+        "평가 점수": 80.06
+      },
+      "id": "tdecision-27b-en",
+      "model": "T-Decision-1-27B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "52RU/54EN을8그룹동일가중.T-Tech자체평가;SGLangdecision.한국어미평가.",
+        "harness": "SGLang decision label scoring",
+        "kind": "공식 평가",
+        "suite": "T Decision Index RU",
+        "unit": "0–100",
+        "원문 값": "74.3",
+        "측정 주체": "T-Tech",
+        "평가": "RU index",
+        "평가 점수": 74.3
+      },
+      "id": "tdecision-27b-ru",
+      "model": "T-Decision-1-27B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "52RU/54EN을8그룹동일가중.T-Tech자체평가;SGLangdecision.한국어미평가.",
+        "harness": "SGLang decision label scoring",
+        "kind": "공식 평가",
+        "suite": "T Decision Index EN",
+        "unit": "0–100",
+        "원문 값": "72.25",
+        "측정 주체": "T-Tech",
+        "평가": "EN index",
+        "평가 점수": 72.25
+      },
+      "id": "tdecision-2b-en",
+      "model": "T-Decision-1-2B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "52RU/54EN을8그룹동일가중.T-Tech자체평가;SGLangdecision.한국어미평가.",
+        "harness": "SGLang decision label scoring",
+        "kind": "공식 평가",
+        "suite": "T Decision Index RU",
+        "unit": "0–100",
+        "원문 값": "61.24",
+        "측정 주체": "T-Tech",
+        "평가": "RU index",
+        "평가 점수": 61.24
+      },
+      "id": "tdecision-2b-ru",
+      "model": "T-Decision-1-2B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "52RU/54EN을8그룹동일가중.T-Tech자체평가;SGLangdecision.한국어미평가.",
+        "harness": "SGLang decision label scoring",
+        "kind": "공식 평가",
+        "suite": "T Decision Index EN",
+        "unit": "0–100",
+        "원문 값": "76.52",
+        "측정 주체": "T-Tech",
+        "평가": "EN index",
+        "평가 점수": 76.52
+      },
+      "id": "tdecision-4b-en",
+      "model": "T-Decision-1-4B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "52RU/54EN을8그룹동일가중.T-Tech자체평가;SGLangdecision.한국어미평가.",
+        "harness": "SGLang decision label scoring",
+        "kind": "공식 평가",
+        "suite": "T Decision Index RU",
+        "unit": "0–100",
+        "원문 값": "67.74",
+        "측정 주체": "T-Tech",
+        "평가": "RU index",
+        "평가 점수": 67.74
+      },
+      "id": "tdecision-4b-ru",
+      "model": "T-Decision-1-4B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "52RU/54EN을8그룹동일가중.T-Tech자체평가;SGLangdecision.한국어미평가.",
+        "harness": "SGLang decision label scoring",
+        "kind": "공식 평가",
+        "suite": "T Decision Index RU",
+        "unit": "0–100",
+        "원문 값": "71.6",
+        "측정 주체": "T-Tech",
+        "평가": "RU index",
+        "평가 점수": 71.6
+      },
+      "id": "tdecision-9b-ru",
+      "model": "T-Decision-1-9B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "52RU/54EN을8그룹동일가중.T-Tech자체평가;SGLangdecision.한국어미평가.",
+        "harness": "SGLang decision label scoring",
+        "kind": "공식 평가",
+        "suite": "T Decision Index EN",
+        "unit": "0–100",
+        "원문 값": "78.1",
+        "측정 주체": "T-Tech",
+        "평가": "EN index",
+        "평가 점수": 78.1
+      },
+      "id": "tdecision-9b-en",
+      "model": "T-Decision-1-9B",
+      "provider": "T-Tech",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "9live+1fixed;HF검색/읽기제외.정확도/루브릭평균;외부요약모델조건을보존.",
+        "harness": "DR-Tulu2공식카드/검색환경조건",
+        "kind": "공식 평가",
+        "suite": "DR10benchmarks",
+        "unit": "0–100",
+        "원문 값": "39.6",
+        "측정 주체": "Ai2",
+        "평가": "10평가평균",
+        "평가 점수": 39.6
+      },
+      "id": "drtulu2-comparison-2",
+      "model": "Tongyi-DR+summarizer",
+      "provider": "Ai2 비교평가",
+      "source_url": "https://huggingface.co/allenai/DR-Tulu2-4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Open ASR v1.18.0/12월4일 표. 9세트는 공개7개와 비공개2개, 7세트는 공개 부분이다. 외부 리더보드 값과 공급자 자체 실행의 표시를 원문대로 구분한다.",
+        "kind": "공식 비교 평가",
+        "suite": "OpenASR v1.18.0 Dec4 English Avg9",
+        "측정 주체": "Cohere 비교 원문 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% WER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 4.87
+      },
+      "id": "cohere2-competitor-1",
+      "model": "Zoom Scribe v2.1 Pro",
+      "provider": "Zoom",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang MDPBench",
+        "unit": "%",
+        "원문 값": "92.4",
+        "측정 주체": "IBM Docling",
+        "평가": "MDPBench",
+        "평가 점수": 92.4
+      },
+      "id": "docling2-dots-mocr-mdpbench",
+      "model": "dots.mocr",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang OmniDocBench1.6",
+        "unit": "%",
+        "원문 값": "96",
+        "측정 주체": "IBM Docling",
+        "평가": "OmniDocBench1.6",
+        "평가 점수": 96
+      },
+      "id": "docling2-dots-mocr-omnidocbench1-6",
+      "model": "dots.mocr",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM 재작성 DocLang ground truth;greedy <doclang>;Content 1-NED 문자수 가중 %. 원래벤치마크리더보드와직접비교불가. 20,502페이지10평가;독립재현아님.",
+        "harness": "DocLang ground truth/scorer;greedy",
+        "kind": "공식 평가",
+        "suite": "DocLang 전체Content1-NED",
+        "unit": "%",
+        "원문 값": "93.5",
+        "측정 주체": "IBM Docling",
+        "평가": "전체Content1-NED",
+        "평가 점수": 93.5
+      },
+      "id": "docling2-dots-mocr-전체content1-ned",
+      "model": "dots.mocr",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Open ASR v1.18.0/12월4일 표. 9세트는 공개7개와 비공개2개, 7세트는 공개 부분이다. 외부 리더보드 값과 공급자 자체 실행의 표시를 원문대로 구분한다.",
+        "kind": "공식 비교 평가",
+        "suite": "OpenASR v1.18.0 Dec4 English Avg9",
+        "측정 주체": "Cohere 비교 원문 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% WER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 5.65
+      },
+      "id": "cohere2-competitor-2",
+      "model": "thewhisper-large-v3-turbo",
+      "provider": "TheStage AI",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Open ASR v1.18.0/12월4일 표. 9세트는 공개7개와 비공개2개, 7세트는 공개 부분이다. 외부 리더보드 값과 공급자 자체 실행의 표시를 원문대로 구분한다.",
+        "kind": "공식 비교 평가",
+        "suite": "OpenASR v1.18.0 Dec4 English Avg9",
+        "측정 주체": "Cohere 비교 원문 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% WER",
+        "평가 방향": "낮을수록 좋음",
+        "평가 점수": 4.47
+      },
+      "id": "cohere2-competitor-0",
+      "model": "yoob ASR Pro v1",
+      "provider": "yoob",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    }
+  ]
+}

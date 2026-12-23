@@ -152,7 +152,25 @@
     "voxtral-mini-transcribe-3-1-model-guide",
     "voxtral-small-transcribe-3-1-model-guide",
     "voxtral-mini-transcribe-realtime-3-1-model-guide",
-    "voxtral-mini-tts-3-1-model-guide"
+    "voxtral-mini-tts-3-1-model-guide",
+    "landmark-1-model-guide",
+    "relic-y2k-20b-chat-model-guide",
+    "nemotron-labs-cascade-3-model-guide",
+    "muse-glimmer-1-5-model-guide",
+    "stepaudio-3",
+    "intellect-4-model-guide",
+    "amazon-chronos-3-model-guide",
+    "0g-0gm-2-model-guide",
+    "cohere-transcribe-2-model-guide",
+    "molmoweb-2-27b-model-guide",
+    "granite-docling-v2-model-guide",
+    "mistral-clipstral-model-guide",
+    "t-decision-1-model-guide",
+    "cognition-swe-2-1-model-guide",
+    "mistral-5-nano",
+    "mistral-5-flash",
+    "dr-tulu-2-model-guide",
+    "microsoft-mai-transcribe-2-5-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -577,6 +595,60 @@
     ],
     "voxtral-mini-tts-3-1-model-guide": [
       "fd90c55abfc3ac265b7fbd3075cb5aae2e8cebd9cf8c0782bf7d5bf692b0f664"
+    ],
+    "landmark-1-model-guide": [
+      "d10e9a4e3b40be999d138aea6d7e2665799369c26aa6a198d08de32c58b1893e"
+    ],
+    "relic-y2k-20b-chat-model-guide": [
+      "104322386aca5c887ded3cd52003fc8c57025101673e6169f278fa94d8a07d06"
+    ],
+    "nemotron-labs-cascade-3-model-guide": [
+      "e2e33640574d2344e35dbb486fb8790f95f2ae13d826f8f7fb2b3dd06c0d5560"
+    ],
+    "muse-glimmer-1-5-model-guide": [
+      "98649b77cd9179ecf31f438ea4d8a7da03d545be56ec0b7d35eb4a1c35c74107"
+    ],
+    "stepaudio-3": [
+      "c6f25b27c342d4c414c9690e258772fd0fec27a59afeb93e1260ae60fb6506f2"
+    ],
+    "intellect-4-model-guide": [
+      "c547425a17abfa0d0597a9b4762edd27065299597e542cec500801c7be33be64"
+    ],
+    "amazon-chronos-3-model-guide": [
+      "cb2c3b2dd8e6069f81eb5055f3387c8d1dec75c26a60d326b6c3bf11bd9cbc80"
+    ],
+    "0g-0gm-2-model-guide": [
+      "599fb100f78f9a4b2e1b48e6d7bdaf85ef471e4b58d2dcb3dca6b139f8978c99"
+    ],
+    "cohere-transcribe-2-model-guide": [
+      "330f6dec379cf9a76c142d5fd7c479bdec1a8e2e5b91f6ee312303c7f459caef"
+    ],
+    "molmoweb-2-27b-model-guide": [
+      "3b7b048cab524efe72d2c84b0ea8e2f9ff14d0e0ee5426ac130de047faaa7cd3"
+    ],
+    "granite-docling-v2-model-guide": [
+      "99b1bb3a8cde86b181addde40b4f73f08e576567e49ebc01b2e369893c8df76c"
+    ],
+    "mistral-clipstral-model-guide": [
+      "4589bde130dcc1c14913b2363ae2a8f1ad014f26fb62600219d18d4972598e8a"
+    ],
+    "t-decision-1-model-guide": [
+      "1c3c8189449bf1448f86b5d4c8f89773ef2396b3a099f9ff0c035de405a7fcc8"
+    ],
+    "cognition-swe-2-1-model-guide": [
+      "56d79017c586545d23a9d88a87cbe4e03a00a8cdb3810f259fb670b0e41374c4"
+    ],
+    "mistral-5-nano": [
+      "e29193f406dc3a188da19894c223dbd62d5e0df22f371fba5bdf2a1c15cc6f7c"
+    ],
+    "mistral-5-flash": [
+      "80e845ea4e18873c35f2fa5087d0602422c6bb9ef0bc52465e3362cd1f1cebbf"
+    ],
+    "dr-tulu-2-model-guide": [
+      "ccce794c379ed7833824cc263eb36a5df505575580609a904f1850d74ac4bb6e"
+    ],
+    "microsoft-mai-transcribe-2-5-model-guide": [
+      "cfc3f3b6920d3016cffd2d54bcb96720e5ef7d67bb2acc52fd990db5fd260711"
     ]
   },
   "model_introduction_editions": {
@@ -940,6 +1012,60 @@
     ],
     "voxtral-mini-tts-3-1-model-guide": [
       "fd90c55abfc3ac265b7fbd3075cb5aae2e8cebd9cf8c0782bf7d5bf692b0f664"
+    ],
+    "landmark-1-model-guide": [
+      "d10e9a4e3b40be999d138aea6d7e2665799369c26aa6a198d08de32c58b1893e"
+    ],
+    "relic-y2k-20b-chat-model-guide": [
+      "104322386aca5c887ded3cd52003fc8c57025101673e6169f278fa94d8a07d06"
+    ],
+    "nemotron-labs-cascade-3-model-guide": [
+      "e2e33640574d2344e35dbb486fb8790f95f2ae13d826f8f7fb2b3dd06c0d5560"
+    ],
+    "muse-glimmer-1-5-model-guide": [
+      "98649b77cd9179ecf31f438ea4d8a7da03d545be56ec0b7d35eb4a1c35c74107"
+    ],
+    "stepaudio-3": [
+      "c6f25b27c342d4c414c9690e258772fd0fec27a59afeb93e1260ae60fb6506f2"
+    ],
+    "intellect-4-model-guide": [
+      "c547425a17abfa0d0597a9b4762edd27065299597e542cec500801c7be33be64"
+    ],
+    "amazon-chronos-3-model-guide": [
+      "cb2c3b2dd8e6069f81eb5055f3387c8d1dec75c26a60d326b6c3bf11bd9cbc80"
+    ],
+    "0g-0gm-2-model-guide": [
+      "599fb100f78f9a4b2e1b48e6d7bdaf85ef471e4b58d2dcb3dca6b139f8978c99"
+    ],
+    "cohere-transcribe-2-model-guide": [
+      "330f6dec379cf9a76c142d5fd7c479bdec1a8e2e5b91f6ee312303c7f459caef"
+    ],
+    "molmoweb-2-27b-model-guide": [
+      "3b7b048cab524efe72d2c84b0ea8e2f9ff14d0e0ee5426ac130de047faaa7cd3"
+    ],
+    "granite-docling-v2-model-guide": [
+      "99b1bb3a8cde86b181addde40b4f73f08e576567e49ebc01b2e369893c8df76c"
+    ],
+    "mistral-clipstral-model-guide": [
+      "4589bde130dcc1c14913b2363ae2a8f1ad014f26fb62600219d18d4972598e8a"
+    ],
+    "t-decision-1-model-guide": [
+      "1c3c8189449bf1448f86b5d4c8f89773ef2396b3a099f9ff0c035de405a7fcc8"
+    ],
+    "cognition-swe-2-1-model-guide": [
+      "56d79017c586545d23a9d88a87cbe4e03a00a8cdb3810f259fb670b0e41374c4"
+    ],
+    "mistral-5-nano": [
+      "e29193f406dc3a188da19894c223dbd62d5e0df22f371fba5bdf2a1c15cc6f7c"
+    ],
+    "mistral-5-flash": [
+      "80e845ea4e18873c35f2fa5087d0602422c6bb9ef0bc52465e3362cd1f1cebbf"
+    ],
+    "dr-tulu-2-model-guide": [
+      "ccce794c379ed7833824cc263eb36a5df505575580609a904f1850d74ac4bb6e"
+    ],
+    "microsoft-mai-transcribe-2-5-model-guide": [
+      "cfc3f3b6920d3016cffd2d54bcb96720e5ef7d67bb2acc52fd990db5fd260711"
     ]
   },
   "model_introduction_purpose_editions": {
@@ -1292,6 +1418,60 @@
     ],
     "voxtral-mini-tts-3-1-model-guide": [
       "fd90c55abfc3ac265b7fbd3075cb5aae2e8cebd9cf8c0782bf7d5bf692b0f664"
+    ],
+    "landmark-1-model-guide": [
+      "d10e9a4e3b40be999d138aea6d7e2665799369c26aa6a198d08de32c58b1893e"
+    ],
+    "relic-y2k-20b-chat-model-guide": [
+      "104322386aca5c887ded3cd52003fc8c57025101673e6169f278fa94d8a07d06"
+    ],
+    "nemotron-labs-cascade-3-model-guide": [
+      "e2e33640574d2344e35dbb486fb8790f95f2ae13d826f8f7fb2b3dd06c0d5560"
+    ],
+    "muse-glimmer-1-5-model-guide": [
+      "98649b77cd9179ecf31f438ea4d8a7da03d545be56ec0b7d35eb4a1c35c74107"
+    ],
+    "stepaudio-3": [
+      "c6f25b27c342d4c414c9690e258772fd0fec27a59afeb93e1260ae60fb6506f2"
+    ],
+    "intellect-4-model-guide": [
+      "c547425a17abfa0d0597a9b4762edd27065299597e542cec500801c7be33be64"
+    ],
+    "amazon-chronos-3-model-guide": [
+      "cb2c3b2dd8e6069f81eb5055f3387c8d1dec75c26a60d326b6c3bf11bd9cbc80"
+    ],
+    "0g-0gm-2-model-guide": [
+      "599fb100f78f9a4b2e1b48e6d7bdaf85ef471e4b58d2dcb3dca6b139f8978c99"
+    ],
+    "cohere-transcribe-2-model-guide": [
+      "330f6dec379cf9a76c142d5fd7c479bdec1a8e2e5b91f6ee312303c7f459caef"
+    ],
+    "molmoweb-2-27b-model-guide": [
+      "3b7b048cab524efe72d2c84b0ea8e2f9ff14d0e0ee5426ac130de047faaa7cd3"
+    ],
+    "granite-docling-v2-model-guide": [
+      "99b1bb3a8cde86b181addde40b4f73f08e576567e49ebc01b2e369893c8df76c"
+    ],
+    "mistral-clipstral-model-guide": [
+      "4589bde130dcc1c14913b2363ae2a8f1ad014f26fb62600219d18d4972598e8a"
+    ],
+    "t-decision-1-model-guide": [
+      "1c3c8189449bf1448f86b5d4c8f89773ef2396b3a099f9ff0c035de405a7fcc8"
+    ],
+    "cognition-swe-2-1-model-guide": [
+      "56d79017c586545d23a9d88a87cbe4e03a00a8cdb3810f259fb670b0e41374c4"
+    ],
+    "mistral-5-nano": [
+      "e29193f406dc3a188da19894c223dbd62d5e0df22f371fba5bdf2a1c15cc6f7c"
+    ],
+    "mistral-5-flash": [
+      "80e845ea4e18873c35f2fa5087d0602422c6bb9ef0bc52465e3362cd1f1cebbf"
+    ],
+    "dr-tulu-2-model-guide": [
+      "ccce794c379ed7833824cc263eb36a5df505575580609a904f1850d74ac4bb6e"
+    ],
+    "microsoft-mai-transcribe-2-5-model-guide": [
+      "cfc3f3b6920d3016cffd2d54bcb96720e5ef7d67bb2acc52fd990db5fd260711"
     ]
   },
   "model_introduction_reader_editions": {
@@ -1576,6 +1756,60 @@
     "inkling-2-mini-model-guide": [
       "dc8aabc246626c9c9aece1b845e1cb6f87d60dc454594ba8300b84e9fd586fba",
       "976e3de571251063a574d16fe2ecbaa432831456da3e460ff4a18d7c62bdbf76"
+    ],
+    "landmark-1-model-guide": [
+      "d10e9a4e3b40be999d138aea6d7e2665799369c26aa6a198d08de32c58b1893e"
+    ],
+    "relic-y2k-20b-chat-model-guide": [
+      "104322386aca5c887ded3cd52003fc8c57025101673e6169f278fa94d8a07d06"
+    ],
+    "nemotron-labs-cascade-3-model-guide": [
+      "e2e33640574d2344e35dbb486fb8790f95f2ae13d826f8f7fb2b3dd06c0d5560"
+    ],
+    "muse-glimmer-1-5-model-guide": [
+      "98649b77cd9179ecf31f438ea4d8a7da03d545be56ec0b7d35eb4a1c35c74107"
+    ],
+    "stepaudio-3": [
+      "c6f25b27c342d4c414c9690e258772fd0fec27a59afeb93e1260ae60fb6506f2"
+    ],
+    "intellect-4-model-guide": [
+      "c547425a17abfa0d0597a9b4762edd27065299597e542cec500801c7be33be64"
+    ],
+    "amazon-chronos-3-model-guide": [
+      "cb2c3b2dd8e6069f81eb5055f3387c8d1dec75c26a60d326b6c3bf11bd9cbc80"
+    ],
+    "0g-0gm-2-model-guide": [
+      "599fb100f78f9a4b2e1b48e6d7bdaf85ef471e4b58d2dcb3dca6b139f8978c99"
+    ],
+    "cohere-transcribe-2-model-guide": [
+      "330f6dec379cf9a76c142d5fd7c479bdec1a8e2e5b91f6ee312303c7f459caef"
+    ],
+    "molmoweb-2-27b-model-guide": [
+      "3b7b048cab524efe72d2c84b0ea8e2f9ff14d0e0ee5426ac130de047faaa7cd3"
+    ],
+    "granite-docling-v2-model-guide": [
+      "99b1bb3a8cde86b181addde40b4f73f08e576567e49ebc01b2e369893c8df76c"
+    ],
+    "mistral-clipstral-model-guide": [
+      "4589bde130dcc1c14913b2363ae2a8f1ad014f26fb62600219d18d4972598e8a"
+    ],
+    "t-decision-1-model-guide": [
+      "1c3c8189449bf1448f86b5d4c8f89773ef2396b3a099f9ff0c035de405a7fcc8"
+    ],
+    "cognition-swe-2-1-model-guide": [
+      "56d79017c586545d23a9d88a87cbe4e03a00a8cdb3810f259fb670b0e41374c4"
+    ],
+    "mistral-5-nano": [
+      "e29193f406dc3a188da19894c223dbd62d5e0df22f371fba5bdf2a1c15cc6f7c"
+    ],
+    "mistral-5-flash": [
+      "80e845ea4e18873c35f2fa5087d0602422c6bb9ef0bc52465e3362cd1f1cebbf"
+    ],
+    "dr-tulu-2-model-guide": [
+      "ccce794c379ed7833824cc263eb36a5df505575580609a904f1850d74ac4bb6e"
+    ],
+    "microsoft-mai-transcribe-2-5-model-guide": [
+      "cfc3f3b6920d3016cffd2d54bcb96720e5ef7d67bb2acc52fd990db5fd260711"
     ]
   }
 }

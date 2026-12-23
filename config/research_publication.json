@@ -124,7 +124,25 @@
     "voxtral-mini-transcribe-3-1-model-guide",
     "voxtral-small-transcribe-3-1-model-guide",
     "voxtral-mini-transcribe-realtime-3-1-model-guide",
-    "voxtral-mini-tts-3-1-model-guide"
+    "voxtral-mini-tts-3-1-model-guide",
+    "landmark-1-model-guide",
+    "relic-y2k-20b-chat-model-guide",
+    "nemotron-labs-cascade-3-model-guide",
+    "muse-glimmer-1-5-model-guide",
+    "stepaudio-3",
+    "intellect-4-model-guide",
+    "amazon-chronos-3-model-guide",
+    "0g-0gm-2-model-guide",
+    "cohere-transcribe-2-model-guide",
+    "molmoweb-2-27b-model-guide",
+    "granite-docling-v2-model-guide",
+    "mistral-clipstral-model-guide",
+    "t-decision-1-model-guide",
+    "cognition-swe-2-1-model-guide",
+    "mistral-5-nano",
+    "mistral-5-flash",
+    "dr-tulu-2-model-guide",
+    "microsoft-mai-transcribe-2-5-model-guide"
   ],
   "batches": [
     {
@@ -646,6 +664,11 @@
       "id": "kimi-voxtral-models-2026-12-23",
       "input": "research_reports.2026-12-23.kimi-voxtral.json",
       "quality": "research_quality.2026-12-23.kimi-voxtral.json"
+    },
+    {
+      "id": "model-backfill-guides-2026-12-23",
+      "input": "research_reports.2026-12-23.model-backfill.json",
+      "quality": "research_quality.2026-12-23.model-backfill.json"
     }
   ]
 }
