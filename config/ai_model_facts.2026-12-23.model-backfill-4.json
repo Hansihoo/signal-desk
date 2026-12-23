@@ -1,0 +1,1541 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "약관 동의형 HF 가중치",
+        "condition": "π0.5압축·복원·추가학습판;12월4일카드출시. HF약관동의형/정식LICENSE직접401.상용허용요약은매출기준/Gemma조건있음;API정가미확인.",
+        "kind": "공식 사양",
+        "local": true,
+        "parameters": 1.51,
+        "release": "2026-12-04",
+        "suite": "Ash1.0 public-card 2026-12"
+      },
+      "id": "ash-droid-spec",
+      "model": "Ash-Droid",
+      "provider": "Multiverse Computing",
+      "source_url": "https://huggingface.co/MultiverseComputingCAI/Ash-DROID"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자공식코드자체실행;물리로봇성공률아님;120과제×10episode/1200;원본자체30.6/공개28.0;checkpoint선택미사용;95%CI39.0~44.7",
+        "kind": "공식 시뮬레이션 평가",
+        "suite": "Ash / RoboLab120",
+        "원문 단위": "성공률 %",
+        "평가 점수": 41.8
+      },
+      "id": "ash-droid-robolab120",
+      "model": "Ash-Droid",
+      "provider": "Multiverse Computing",
+      "source_url": "https://huggingface.co/MultiverseComputingCAI/Ash-DROID"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자공식코드자체실행;물리로봇성공률아님;원본20.5/추가학습teacher29.9;checkpoint선택사용;차이95%CI+9.1~11.4pp",
+        "kind": "공식 시뮬레이션 평가",
+        "suite": "Ash / MolmoSpaces9",
+        "원문 단위": "성공률 %",
+        "평가 점수": 30.8
+      },
+      "id": "ash-droid-molmospaces9",
+      "model": "Ash-Droid",
+      "provider": "Multiverse Computing",
+      "source_url": "https://huggingface.co/MultiverseComputingCAI/Ash-DROID"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자공식코드자체실행;물리로봇성공률아님;20suite/10000episode각;원본53.7;차이95%CI+3.4~5.4pp;checkpoint선택사용",
+        "kind": "공식 시뮬레이션 평가",
+        "suite": "Ash / LIBERO-PRO20",
+        "원문 단위": "성공률 %",
+        "평가 점수": 58.1
+      },
+      "id": "ash-libero-libero-pro20",
+      "model": "Ash-Libero",
+      "provider": "Multiverse Computing",
+      "source_url": "https://huggingface.co/MultiverseComputingCAI/Ash-DROID"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "단일seed, hyperparameter sweep 중 best run; 원문 복합평균을 전체 정확도로 바꾸지 않음; 높을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "GLUE dev Ettin protocol",
+        "unit": "원문 점수",
+        "원문 값": "86.0",
+        "측정 주체": "Knowledgator",
+        "평가": "원문 GLUE 평균",
+        "평가 점수": 86.0
+      },
+      "id": "edgecoder31-glue-mean",
+      "model": "EdgeCoder-31M",
+      "provider": "Knowledgator",
+      "source_url": "https://huggingface.co/knowledgator/EdgeCoder-31M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "100만 영어 MS MARCO triplets/1epoch/mean pooling/contrastive loss 미세조정 후; 배포 backbone 그대로 아님; 높을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "MTEB English v2 41 tasks",
+        "unit": "원문 점수",
+        "원문 값": "38.6",
+        "측정 주체": "Knowledgator",
+        "평가": "Retrieval",
+        "평가 점수": 38.6
+      },
+      "id": "edgecoder31-mteb-en-retrieval",
+      "model": "EdgeCoder-31M",
+      "provider": "Knowledgator",
+      "source_url": "https://huggingface.co/knowledgator/EdgeCoder-31M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "100만 영어 MS MARCO triplets/1epoch/mean pooling/contrastive loss 미세조정 후; 배포 backbone 그대로 아님; 높을수록 좋음; MiniLM51.3보다 낮음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "MTEB English v2 41 tasks",
+        "unit": "원문 점수",
+        "원문 값": "51.1",
+        "측정 주체": "Knowledgator",
+        "평가": "Mean(Type)",
+        "평가 점수": 51.1
+      },
+      "id": "edgecoder31-mteb-en-mean",
+      "model": "EdgeCoder-31M",
+      "provider": "Knowledgator",
+      "source_url": "https://huggingface.co/knowledgator/EdgeCoder-31M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "영어 MS MARCO만으로 미세조정한 뒤 평가; 언어 간 정렬/지원 밖 언어의 한계; backbone 그대로 아님; 높을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "MTEB Multilingual 131 tasks",
+        "unit": "원문 점수",
+        "원문 값": "25.0",
+        "측정 주체": "Knowledgator",
+        "평가": "Bitext mining",
+        "평가 점수": 25.0
+      },
+      "id": "edgecoder61-mteb-multi-bitext",
+      "model": "EdgeCoder-Multilingual-61M",
+      "provider": "Knowledgator",
+      "source_url": "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "2026-11-29 확인. 발표/설명은 KVAE11/27, ModernELECTRA11/26, NandiBERT11/24. 저장소 생성/업로드와 실제 공개 전환 시각은 구별.",
+        "context": 8192,
+        "kind": "사양",
+        "parameters_b": 0.061,
+        "suite": "공식 현재 카드",
+        "언어": "한국어 포함46개; 한국어 개별 실제문서 미검증",
+        "유형": "DeBERTa-v2 판별 encoder; MLM head 없음",
+        "추가 학습": "분류/임베딩 태스크별 학습 필요",
+        "층": 16
+      },
+      "id": "edgecoder61-spec",
+      "model": "EdgeCoder-Multilingual-61M",
+      "provider": "Knowledgator",
+      "source_url": "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "영어 MS MARCO만으로 미세조정한 뒤 평가; 언어 간 정렬/지원 밖 언어의 한계; backbone 그대로 아님; 높을수록 좋음; mmBERT41.9보다 낮음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "MTEB Multilingual 131 tasks",
+        "unit": "원문 점수",
+        "원문 값": "41.3",
+        "측정 주체": "Knowledgator",
+        "평가": "Retrieval",
+        "평가 점수": 41.3
+      },
+      "id": "edgecoder61-mteb-multi-retrieval",
+      "model": "EdgeCoder-Multilingual-61M",
+      "provider": "Knowledgator",
+      "source_url": "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "영어 MS MARCO만으로 미세조정한 뒤 평가; 언어 간 정렬/지원 밖 언어의 한계; backbone 그대로 아님; 높을수록 좋음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "MTEB Multilingual 131 tasks",
+        "unit": "원문 점수",
+        "원문 값": "54.5",
+        "측정 주체": "Knowledgator",
+        "평가": "Reranking",
+        "평가 점수": 54.5
+      },
+      "id": "edgecoder61-mteb-multi-rerank",
+      "model": "EdgeCoder-Multilingual-61M",
+      "provider": "Knowledgator",
+      "source_url": "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "영어 MS MARCO만으로 미세조정한 뒤 평가; 언어 간 정렬/지원 밖 언어의 한계; backbone 그대로 아님; 높을수록 좋음; 표의 비교 대상 평균보다 낮음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "MTEB Multilingual 131 tasks",
+        "unit": "원문 점수",
+        "원문 값": "43.8",
+        "측정 주체": "Knowledgator",
+        "평가": "원문 평균",
+        "평가 점수": 43.8
+      },
+      "id": "edgecoder61-mteb-multi-mean",
+      "model": "EdgeCoder-Multilingual-61M",
+      "provider": "Knowledgator",
+      "source_url": "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "영어에서만 학습률과 체크포인트 선택, 단일seed; 한국어 단독 점수 아님; 높을수록 좋음; 사전학습에 없는16언어 포함",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "XTREME English fine-tuning zero-shot",
+        "unit": "원문 점수",
+        "원문 값": "62.7",
+        "측정 주체": "Knowledgator",
+        "평가": "전체 언어 평균",
+        "평가 점수": 62.7
+      },
+      "id": "edgecoder61-xtreme-all",
+      "model": "EdgeCoder-Multilingual-61M",
+      "provider": "Knowledgator",
+      "source_url": "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "100만 영어 MS MARCO triplets/1epoch/mean pooling/contrastive loss 미세조정 후; 높을수록 좋음; mmBERT52.1보다 낮음",
+        "harness": "공식 카드에 설명된 측정 경로; 전체 재현 미수행",
+        "kind": "공식 평가",
+        "suite": "MTEB English v2 41 tasks",
+        "unit": "원문 점수",
+        "원문 값": "50.4",
+        "측정 주체": "Knowledgator",
+        "평가": "Mean(Type)",
+        "평가 점수": 50.4
+      },
+      "id": "edgecoder61-mteb-en-mean",
+      "model": "EdgeCoder-Multilingual-61M",
+      "provider": "Knowledgator",
+      "source_url": "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "공개 가중치; 공식 API 정가 미확인",
+        "condition": "7.9B 본체/9.0B 포함 규모; HF total9.032087168B. 2048은 기본 새 생성값이고 문맥 한도 미확인. CC BY-NC4.0 비상업 연구용.",
+        "kind": "공식 사양",
+        "local": true,
+        "parameters": 9.032087168,
+        "release": "2026-12-03 연구 발표; 12-04 HF 생성",
+        "suite": "FLUNG 공개 가중치 2026-12"
+      },
+      "id": "flung-8b-spec",
+      "model": "FLUNG 8B",
+      "provider": "Black Forest Labs",
+      "source_url": "https://huggingface.co/black-forest-labs/flung-8b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Fujitsu측정56.5%vsGemma4 37.6%;21/26높음. 같은평가strict/flexible등포함;상세5평가/설정/실행일미공개. 10배변환수치와별개.",
+        "kind": "공식 평가",
+        "suite": "26 benchmarks geometric mean",
+        "평가 단위": "26평가 기하평균 %",
+        "평가 점수": 56.5
+      },
+      "id": "photon35b-26gm",
+      "model": "Fujitsu Kozuchi PHOTON 35B A3B",
+      "provider": "Fujitsu",
+      "source_url": "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "직접HTTP429/공식web본문·각주확인. 공개API정가/가중치/문맥/활성수치미확인. A3B이름만으로활성확정않음.",
+        "kind": "제공 상태",
+        "suite": "2026-12-04 customer PoC",
+        "전체 매개변수 B": 35,
+        "제공": "개발 발표·고객PoC 시작; 일반제공 미확인"
+      },
+      "id": "photon35b-announcement",
+      "model": "Fujitsu Kozuchi PHOTON 35B A3B",
+      "provider": "Fujitsu",
+      "source_url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Z.ai공급자이미지.과제·표본·judge·harness·effort·예산·분산미확인.승/동률/패별도이며정답률/AA지수아님.원문반올림보존.",
+        "kind": "공식 평가",
+        "suite": "GLM-5.4 Win Rate / versus Kimi K3.1 Pro",
+        "동률 %": 26.9,
+        "상대 모델": "Kimi K3.1 Pro",
+        "측정 주체": "Z.ai",
+        "패율 %": 31.3,
+        "평가 단위": "승률 %",
+        "평가 점수": 41.8
+      },
+      "id": "glm54-winrate-kimi-k3-1-pro",
+      "model": "GLM-5.4",
+      "provider": "Z.ai",
+      "source_url": "https://cdn.bigmodel.cn/markdown/feishu-77ddd119d9-1.jpg"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Z.ai공급자이미지.과제·표본·judge·harness·effort·예산·분산미확인.승/동률/패별도이며정답률/AA지수아님.원문반올림보존.",
+        "kind": "공식 평가",
+        "suite": "GLM-5.4 Win Rate / versus DeepSeek-V4.1-Flash-1017",
+        "동률 %": 30.2,
+        "상대 모델": "DeepSeek-V4.1-Flash-1017",
+        "측정 주체": "Z.ai",
+        "패율 %": 33.2,
+        "평가 단위": "승률 %",
+        "평가 점수": 36.6
+      },
+      "id": "glm54-winrate-deepseek-v4-1-flash-1017",
+      "model": "GLM-5.4",
+      "provider": "Z.ai",
+      "source_url": "https://cdn.bigmodel.cn/markdown/feishu-77ddd119d9-1.jpg"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/1Mtokens;서로다른호스팅·캐시조건.실제계정/과금미시험.",
+        "kind": "공식 요금",
+        "suite": "GLM5.4 Mistral EU Standard",
+        "입력 USD / 100만 토큰": 1.4,
+        "출력 USD / 100만 토큰": 4.4,
+        "캐시 읽기 USD / 100만 토큰": 0.14
+      },
+      "id": "glm54-price-mistral-eu",
+      "model": "GLM-5.4",
+      "provider": "Mistral EU",
+      "source_url": "https://mistral.ai/news/glm-5-4/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12월3일현재문서.11월23일원출시;정확한API전환시각미표시.약칭1M/128K정수환산않음.",
+        "kind": "사양",
+        "suite": "GLM5.4 native API",
+        "모델 ID": "glm-5.4",
+        "문맥 원문": "1M",
+        "제공": "Model API; Coding Plan",
+        "최대 출력 원문": "128K",
+        "활성 규모": "Mistral750Bactive표기와Z.ai750Bscale범위불일치"
+      },
+      "id": "glm54-current-api",
+      "model": "GLM-5.4",
+      "provider": "Z.ai",
+      "source_url": "https://docs.z.ai/guides/llm/glm-5.4"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Z.ai공급자이미지.과제·표본·judge·harness·effort·예산·분산미확인.승/동률/패별도이며정답률/AA지수아님.원문반올림보존.",
+        "kind": "공식 평가",
+        "suite": "GLM-5.4 Win Rate / versus GLM-5.3",
+        "동률 %": 25.7,
+        "상대 모델": "GLM-5.3",
+        "측정 주체": "Z.ai",
+        "패율 %": 23.1,
+        "평가 단위": "승률 %",
+        "평가 점수": 51.1
+      },
+      "id": "glm54-winrate-glm-5-3",
+      "model": "GLM-5.4",
+      "provider": "Z.ai",
+      "source_url": "https://cdn.bigmodel.cn/markdown/feishu-77ddd119d9-1.jpg"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/1Mtokens;서로다른호스팅·캐시조건.실제계정/과금미시험.",
+        "kind": "공식 요금",
+        "suite": "GLM5.4 Z.ai Standard",
+        "입력 USD / 100만 토큰": 1.4,
+        "출력 USD / 100만 토큰": 4.4,
+        "캐시 읽기 USD / 100만 토큰": 0.26
+      },
+      "id": "glm54-price-zai",
+      "model": "GLM-5.4",
+      "provider": "Z.ai",
+      "source_url": "https://docs.z.ai/guides/overview/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "87steerability문항×10응답;최저배포effort;외부도구없음;오차prompt별clusteredSE;기본규칙조정능력퇴보;OpenAI공급자평가.이전비교값은후속판일수있음.실추론재현미수행;API와별도.",
+        "kind": "공식 평가",
+        "suite": "Targeted Cases steerability / Chat November23 card",
+        "측정 주체": "OpenAI",
+        "평가 단위": "%",
+        "평가 점수": 60.6
+      },
+      "id": "sol-chat23-steerability-prior",
+      "model": "GPT-6 Sol (Chat, October 7)",
+      "provider": "OpenAI",
+      "source_url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "선정596대화문맥;최저배포effort;외부도구없음;오차source conversation별clusteredSE;정답률아님;OpenAI공급자평가.이전비교값은후속판일수있음.실추론재현미수행;API와별도.",
+        "kind": "공식 평가",
+        "suite": "Conversation Replay / Chat November23 card",
+        "측정 주체": "OpenAI",
+        "평가 단위": "0–100 rubric평균",
+        "평가 점수": 73.5
+      },
+      "id": "sol-chat23-replay-prior",
+      "model": "GPT-6 Sol (Chat, October 7)",
+      "provider": "OpenAI",
+      "source_url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "738compliance문항×2응답;최저배포effort;외부도구없음;오차prompt별clusteredSE;2026-10-29Model Spec기준;OpenAI공급자평가.이전비교값은후속판일수있음.실추론재현미수행;API와별도.",
+        "kind": "공식 평가",
+        "suite": "Targeted Cases compliance / Chat November23 card",
+        "측정 주체": "OpenAI",
+        "평가 단위": "%",
+        "평가 점수": 76.6
+      },
+      "id": "sol-chat23-compliance-prior",
+      "model": "GPT-6 Sol (Chat, October 7)",
+      "provider": "OpenAI",
+      "source_url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM원본그림.11평가여러지표평균;GPT/Opus/Gemini는PubTables500/7680;다른평가는full.독립재현아님.",
+        "harness": "카드공통code/prompts;요약/코드는GPT-4o judge",
+        "kind": "공식 평가",
+        "suite": "Vision5 Chart2CSV TEDS",
+        "unit": "0–100",
+        "원문 값": "78.8",
+        "측정 주체": "IBM",
+        "평가": "Chart2CSV TEDS",
+        "평가 점수": 78.8
+      },
+      "id": "vision5-gpt-6-1-sol-csv",
+      "model": "GPT-6.1 Sol",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b/resolve/3f336654d2c97e104c69039dbaa86aad50754069/figures/results/bench_c2csv.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM원본그림.11평가여러지표평균;GPT/Opus/Gemini는PubTables500/7680;다른평가는full.독립재현아님.",
+        "harness": "카드공통code/prompts;요약/코드는GPT-4o judge",
+        "kind": "공식 평가",
+        "suite": "Vision5 11평가평균",
+        "unit": "0–100",
+        "원문 값": "85.8",
+        "측정 주체": "IBM",
+        "평가": "11평가평균",
+        "평가 점수": 85.8
+      },
+      "id": "vision5-gpt-6-1-sol-avg",
+      "model": "GPT-6.1 Sol",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b/resolve/3f336654d2c97e104c69039dbaa86aad50754069/figures/results/bench_average.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "OpenAI API",
+        "condition": "현재 모델 문서 표준 텍스트 토큰 가격. 대형 입력, 캐시 보존, 처리 등급 및 계약별 적용 조건은 별도. 실제 청구 미시험.",
+        "kind": "공식 요금",
+        "suite": "OpenAI Standard / input <=272K",
+        "입력 USD / 100만 토큰": 8,
+        "출력 USD / 100만 토큰": 40,
+        "캐시 입력 USD / 100만 토큰": 0.4,
+        "공개 표준 캐시 쓰기 USD / 100만 토큰": 10.0
+      },
+      "id": "gpt62astra-api-standard-20261124",
+      "model": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "11월25일KST공식모델문서. 문맥·최대입력·최대출력구분. text/image입력→text; audio/video미지원. reasoning none거부. 독립API실행미수행.",
+        "context": 1050000,
+        "kind": "공식 사양",
+        "suite": "GPT-6.2 astra / current API",
+        "모델 ID": "gpt-6.2-astra",
+        "입력": "텍스트·이미지",
+        "최대 입력 tokens": 922000,
+        "최대 출력 tokens": 128000,
+        "출력": "텍스트"
+      },
+      "id": "gpt62astra-spec-20261124",
+      "model": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "11월25일KST공식모델문서. 문맥·최대입력·최대출력구분. text/image입력→text; audio/video미지원. reasoning none거부. 독립API실행미수행.",
+        "context": 1050000,
+        "kind": "공식 사양",
+        "suite": "GPT-6.2 sol / current API",
+        "모델 ID": "gpt-6.2-sol",
+        "입력": "텍스트·이미지",
+        "최대 입력 tokens": 922000,
+        "최대 출력 tokens": 128000,
+        "출력": "텍스트"
+      },
+      "id": "gpt62sol-spec-20261124",
+      "model": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "OpenAI API",
+        "condition": "현재 모델 문서 표준 텍스트 토큰 가격. 대형 입력, 캐시 보존, 처리 등급 및 계약별 적용 조건은 별도. 실제 청구 미시험.",
+        "kind": "공식 요금",
+        "suite": "OpenAI Standard / input <=272K",
+        "입력 USD / 100만 토큰": 2,
+        "출력 USD / 100만 토큰": 10,
+        "캐시 입력 USD / 100만 토큰": 0.1,
+        "공개 표준 캐시 쓰기 USD / 100만 토큰": 2.5
+      },
+      "id": "gpt62sol-api-standard-20261124",
+      "model": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "738compliance문항×2응답;최저배포effort;외부도구없음;오차prompt별clusteredSE;2026-10-29Model Spec기준;OpenAI공급자평가.이전비교값은후속판일수있음.실추론재현미수행;API와별도.",
+        "kind": "공식 평가",
+        "suite": "Targeted Cases compliance / Chat November23 card",
+        "측정 주체": "OpenAI",
+        "평가 단위": "%",
+        "평가 점수": 78.1
+      },
+      "id": "sol-chat23-compliance-current",
+      "model": "GPT-6.2 Sol (Chat, November 23)",
+      "provider": "OpenAI",
+      "source_url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "87steerability문항×10응답;최저배포effort;외부도구없음;오차prompt별clusteredSE;기본규칙조정능력퇴보;OpenAI공급자평가.이전비교값은후속판일수있음.실추론재현미수행;API와별도.",
+        "kind": "공식 평가",
+        "suite": "Targeted Cases steerability / Chat November23 card",
+        "측정 주체": "OpenAI",
+        "평가 단위": "%",
+        "평가 점수": 48.6
+      },
+      "id": "sol-chat23-steerability-current",
+      "model": "GPT-6.2 Sol (Chat, November 23)",
+      "provider": "OpenAI",
+      "source_url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "선정596대화문맥;최저배포effort;외부도구없음;오차source conversation별clusteredSE;정답률아님;OpenAI공급자평가.이전비교값은후속판일수있음.실추론재현미수행;API와별도.",
+        "kind": "공식 평가",
+        "suite": "Conversation Replay / Chat November23 card",
+        "측정 주체": "OpenAI",
+        "평가 단위": "0–100 rubric평균",
+        "평가 점수": 75.5
+      },
+      "id": "sol-chat23-replay-current",
+      "model": "GPT-6.2 Sol (Chat, November 23)",
+      "provider": "OpenAI",
+      "source_url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "USD/1M audio tokens;초당25audio tokens;입출력분량별도.원문합계환산약0.0368/분은고정세션청구아님.",
+        "kind": "공식 요금",
+        "suite": "Gemini Live Translate audio Standard",
+        "입력 USD / 100만 토큰": 3.5,
+        "입력 USD / 분 원문환산": 0.0053,
+        "출력 USD / 100만 토큰": 21,
+        "출력 USD / 분 원문환산": 0.0315
+      },
+      "id": "gemini4-translate-audio-price",
+      "model": "Gemini 4 Live Translate",
+      "provider": "Google DeepMind",
+      "source_url": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM원본그림.11평가여러지표평균;GPT/Opus/Gemini는PubTables500/7680;다른평가는full.독립재현아님.",
+        "harness": "카드공통code/prompts;요약/코드는GPT-4o judge",
+        "kind": "공식 평가",
+        "suite": "Vision5 11평가평균",
+        "unit": "0–100",
+        "원문 값": "83.8",
+        "측정 주체": "IBM",
+        "평가": "11평가평균",
+        "평가 점수": 83.8
+      },
+      "id": "vision5-gemini3-6-flash-avg",
+      "model": "Gemini3.6 Flash",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b/resolve/3f336654d2c97e104c69039dbaa86aad50754069/figures/results/bench_average.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM원본그림.11평가여러지표평균;GPT/Opus/Gemini는PubTables500/7680;다른평가는full.독립재현아님.",
+        "harness": "카드공통code/prompts;요약/코드는GPT-4o judge",
+        "kind": "공식 평가",
+        "suite": "Vision5 Chart2CSV TEDS",
+        "unit": "0–100",
+        "원문 값": "76.8",
+        "측정 주체": "IBM",
+        "평가": "Chart2CSV TEDS",
+        "평가 점수": 76.8
+      },
+      "id": "vision5-gemini3-6-flash-csv",
+      "model": "Gemini3.6 Flash",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b/resolve/3f336654d2c97e104c69039dbaa86aad50754069/figures/results/bench_c2csv.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Reasoning",
+        "harness": "37B공식카드;전체runner/timeout미확인",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "85.0",
+        "평가": "LiveCodeBench v6",
+        "평가 점수": 85.0
+      },
+      "id": "giga4-small-reasoning-0",
+      "model": "GigaChat4-37B-A4B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Reasoning",
+        "harness": "37B공식카드;전체runner/timeout미확인",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "70.8",
+        "평가": "SWE-bench Verified",
+        "평가 점수": 70.8
+      },
+      "id": "giga4-small-reasoning-1",
+      "model": "GigaChat4-37B-A4B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "FP8공식카드;Instant/Reasoning단일checkpoint.총/활성과HF자동총계표기범위분리.",
+        "context": 1048576,
+        "effort": "Instant / Reasoning",
+        "kind": "사양",
+        "parameters_b": 37,
+        "suite": "신규모델원문2026-11-26",
+        "공식API정가": "미확인",
+        "최대출력": "미확인",
+        "형식": "FP8/BF16/GGUF별도repo",
+        "활성 파라미터(B)": 4
+      },
+      "id": "giga4-small-spec",
+      "model": "GigaChat4-37B-A4B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Reasoning",
+        "harness": "37B공식카드;전체runner/timeout미확인",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "39.33",
+        "평가": "Terminal-Bench2.1",
+        "평가 점수": 39.33
+      },
+      "id": "giga4-small-reasoning-2",
+      "model": "GigaChat4-37B-A4B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Reasoning",
+        "harness": "37B공식카드;전체runner/timeout미확인",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "70.0",
+        "평가": "GPQA Diamond",
+        "평가 점수": 70.0
+      },
+      "id": "giga4-small-reasoning-4",
+      "model": "GigaChat4-37B-A4B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Reasoning",
+        "harness": "Harbor-based",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "71.26",
+        "평가": "Terminal-Bench2.0",
+        "평가 점수": 71.26
+      },
+      "id": "giga4-large-reasoning-0",
+      "model": "GigaChat4-708B-A41B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Reasoning",
+        "harness": "Harbor-based",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "80.89",
+        "평가": "SWE-bench Verified",
+        "평가 점수": 80.89
+      },
+      "id": "giga4-large-reasoning-2",
+      "model": "GigaChat4-708B-A41B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "GigaChat자체평가;단위%.대형SWE/Terminal/DeepSWE는7시간표시,다른행/37B조건추정금지.온도/독립실행미확인.",
+        "effort": "Reasoning",
+        "harness": "Harbor-based",
+        "kind": "공식 평가",
+        "suite": "신규모델원문2026-11-26",
+        "unit": "%",
+        "원문 값": "69.66",
+        "평가": "Terminal-Bench2.1",
+        "평가 점수": 69.66
+      },
+      "id": "giga4-large-reasoning-1",
+      "model": "GigaChat4-708B-A41B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "FP8공식카드;Instant/Reasoning단일checkpoint.총/활성과HF자동총계표기범위분리.",
+        "context": 1048576,
+        "effort": "Instant / Reasoning",
+        "kind": "사양",
+        "parameters_b": 708,
+        "suite": "신규모델원문2026-11-26",
+        "공식API정가": "미확인",
+        "최대출력": "미확인",
+        "형식": "FP8/BF16/GGUF별도repo",
+        "활성 파라미터(B)": 41
+      },
+      "id": "giga4-large-spec",
+      "model": "GigaChat4-708B-A41B",
+      "provider": "Sber/GigaChat",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "v3 nDCG@10,그외@5;8평가평균.풀링표v1/v2와상이.",
+        "harness": "공식카드 8suite",
+        "kind": "공식 평가",
+        "suite": "8 visual retrieval suites",
+        "unit": "0–1",
+        "원문 값": "0.721",
+        "측정 주체": "IBM",
+        "평가": "시각검색평균",
+        "평가 점수": 0.721
+      },
+      "id": "granite-vision-r2-multi",
+      "model": "Granite Embedding748M Vision R2 multi",
+      "provider": "IBM",
+      "source_url": "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "v3 nDCG@10,그외@5;8평가평균.풀링표v1/v2와상이.",
+        "harness": "공식카드 8suite",
+        "kind": "공식 평가",
+        "suite": "8 visual retrieval suites",
+        "unit": "0–1",
+        "원문 값": "0.601",
+        "측정 주체": "IBM",
+        "평가": "시각검색평균",
+        "평가 점수": 0.601
+      },
+      "id": "granite-vision-r2-single",
+      "model": "Granite Embedding748M Vision R2 single",
+      "provider": "IBM",
+      "source_url": "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "v3 nDCG@10,그외@5;8평가평균.풀링표v1/v2와상이.",
+        "harness": "공식카드 8suite",
+        "kind": "공식 평가",
+        "suite": "8 visual retrieval suites",
+        "unit": "0–1",
+        "원문 값": "0.597",
+        "측정 주체": "IBM",
+        "평가": "시각검색평균",
+        "평가 점수": 0.597
+      },
+      "id": "granite-vision-r2-single384",
+      "model": "Granite Embedding748M Vision R2 single384",
+      "provider": "IBM",
+      "source_url": "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM원본그림.11평가여러지표평균;GPT/Opus/Gemini는PubTables500/7680;다른평가는full.독립재현아님.",
+        "harness": "카드공통code/prompts;요약/코드는GPT-4o judge",
+        "kind": "공식 평가",
+        "suite": "Vision5 Chart2CSV TEDS",
+        "unit": "0–100",
+        "원문 값": "85.6",
+        "측정 주체": "IBM",
+        "평가": "Chart2CSV TEDS",
+        "평가 점수": 85.6
+      },
+      "id": "vision5-granite-vision4-1-4b-csv",
+      "model": "Granite Vision4.1 4B",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b/resolve/3f336654d2c97e104c69039dbaa86aad50754069/figures/results/bench_c2csv.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM원본그림.11평가여러지표평균;GPT/Opus/Gemini는PubTables500/7680;다른평가는full.독립재현아님.",
+        "harness": "카드공통code/prompts;요약/코드는GPT-4o judge",
+        "kind": "공식 평가",
+        "suite": "Vision5 11평가평균",
+        "unit": "0–100",
+        "원문 값": "77.1",
+        "측정 주체": "IBM",
+        "평가": "11평가평균",
+        "평가 점수": 77.1
+      },
+      "id": "vision5-granite-vision4-1-4b-avg",
+      "model": "Granite Vision4.1 4B",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b/resolve/3f336654d2c97e104c69039dbaa86aad50754069/figures/results/bench_average.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM원본그림.11평가여러지표평균;GPT/Opus/Gemini는PubTables500/7680;다른평가는full.독립재현아님.",
+        "harness": "카드공통code/prompts;요약/코드는GPT-4o judge",
+        "kind": "공식 평가",
+        "suite": "Vision5 Chart2CSV TEDS",
+        "unit": "0–100",
+        "원문 값": "87.3",
+        "측정 주체": "IBM",
+        "평가": "Chart2CSV TEDS",
+        "평가 점수": 87.3
+      },
+      "id": "vision5-granite-vision5-0-4b-csv",
+      "model": "Granite Vision5.0 4B",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b/resolve/3f336654d2c97e104c69039dbaa86aad50754069/figures/results/bench_c2csv.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM원본그림.11평가여러지표평균;GPT/Opus/Gemini는PubTables500/7680;다른평가는full.독립재현아님.",
+        "harness": "카드공통code/prompts;요약/코드는GPT-4o judge",
+        "kind": "공식 평가",
+        "suite": "Vision5 11평가평균",
+        "unit": "0–100",
+        "원문 값": "87.4",
+        "측정 주체": "IBM",
+        "평가": "11평가평균",
+        "평가 점수": 87.4
+      },
+      "id": "vision5-granite-vision5-0-4b-avg",
+      "model": "Granite Vision5.0 4B",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b/resolve/3f336654d2c97e104c69039dbaa86aad50754069/figures/results/bench_average.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "perplexity/guardian-1-decider",
+        "access": "Perplexity Decisions API",
+        "condition": "보안 로그와 사건 요약을 판단 질문에 따라 점수화하는 방어적 보안 탐지 모델.",
+        "kind": "사양",
+        "release": "2026-12-16",
+        "status": "제공 중",
+        "suite": "Perplexity 공식 출시"
+      },
+      "id": "perplexity-guardian-1-decider-spec",
+      "model": "Guardian 1 Decider",
+      "provider": "Perplexity",
+      "source_url": "https://docs.perplexity.ai/docs/decisions/guardian"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Perplexity Decisions API",
+        "condition": "입력 토큰 기준. 본문 1,000회 비용은 시작 표본에서 평균 입력 3,164토큰을 사용한 추정치.",
+        "currency": "USD",
+        "kind": "요금",
+        "provider_price_unit": "USD / 1M tokens",
+        "release": "2026-12-16",
+        "status": "제공 중",
+        "suite": "Perplexity Decisions API 표준",
+        "unit": "USD / 1M tokens",
+        "입력 USD / 100만 토큰": 0.02
+      },
+      "id": "perplexity-guardian-1-decider-standard",
+      "model": "Guardian 1 Decider",
+      "provider": "Perplexity",
+      "source_url": "https://docs.perplexity.ai/docs/getting-started/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "Decider v1.3 종합 AUPRC": 0.8736,
+        "access": "Perplexity Decisions API",
+        "condition": "공급사 자체 측정. 첫 시도 5,463건, 양성 2,342, 거절 오답 처리. 공개 포럼 날짜의 상세.",
+        "kind": "공식 평가",
+        "release": "2026-12-16",
+        "status": "제공 중",
+        "suite": "Perplexity SecDetect · 공개 출시판",
+        "클라우드·ID AUPRC": 0.9199,
+        "평가 단위": "AUPRC (0~1)",
+        "평가 점수": 0.9229
+      },
+      "id": "perplexity-guardian-1-decider-secdetect",
+      "model": "Guardian 1 Decider",
+      "provider": "Perplexity",
+      "source_url": "https://www.perplexity.ai/sr-Latn/hub/blog/perplexity-guardian-1-decider-for-cybersecurity"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "현재 공식 프로젝트가 가중치 경로와 레이어 분해를 명시한다. 최초 실제 제공 시각과 API 요금 미확인. 11월 예정 초안은 원본에 보존했다.",
+        "kind": "제공 조건",
+        "suite": "신규모델원문2026-11-26",
+        "가중치": "공식 HF·ModelScope 경로 제공",
+        "상태": "공식 프로젝트 가중치 안내"
+      },
+      "id": "ming02-layer-planned",
+      "model": "Ming-Image-0.2-Design-Layer",
+      "provider": "Ant Ling/inclusionAI",
+      "source_url": "https://raw.githubusercontent.com/inclusionAI/Ming-Image/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2 PDF Table3/5/52와카드. 일부새평가, 이전값논문인용/PerceptionTest val조건. 모든평가동일설정아님.",
+        "kind": "공식 평가",
+        "suite": "crosspoint",
+        "평가 단위": "CPt 원문 보고값",
+        "평가 점수": 89.4
+      },
+      "id": "molmo3-4b-crosspoint",
+      "model": "Molmo3-4B",
+      "provider": "Ai2",
+      "source_url": "https://huggingface.co/allenai/Molmo3-8B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2 PDF Table3/5/52와카드. 일부새평가, 이전값논문인용/PerceptionTest val조건. 모든평가동일설정아님.",
+        "kind": "공식 평가",
+        "suite": "depth-eval",
+        "평가 단위": "δ1.25 비율, 원문0~100",
+        "평가 점수": 83.6
+      },
+      "id": "molmo3-4b-depth-eval",
+      "model": "Molmo3-4B",
+      "provider": "Ai2",
+      "source_url": "https://huggingface.co/allenai/Molmo3-8B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2 PDF Table3/5/52와카드. 일부새평가, 이전값논문인용/PerceptionTest val조건. 모든평가동일설정아님.",
+        "kind": "공식 평가",
+        "suite": "long-video-avg",
+        "평가 단위": "Table52 장영상 평균",
+        "평가 점수": 62.0
+      },
+      "id": "molmo3-4b-long-video-avg",
+      "model": "Molmo3-4B",
+      "provider": "Ai2",
+      "source_url": "https://allenai.org/papers/molmo3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2 PDF Table3/5/52와카드. 일부새평가, 이전값논문인용/PerceptionTest val조건. 모든평가동일설정아님.",
+        "kind": "공식 평가",
+        "suite": "depth-eval",
+        "평가 단위": "δ1.25 비율, 원문0~100",
+        "평가 점수": 83.0
+      },
+      "id": "molmo3-8b-depth-eval",
+      "model": "Molmo3-8B",
+      "provider": "Ai2",
+      "source_url": "https://huggingface.co/allenai/Molmo3-8B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2 PDF Table3/5/52와카드. 일부새평가, 이전값논문인용/PerceptionTest val조건. 모든평가동일설정아님.",
+        "kind": "공식 평가",
+        "suite": "long-video-avg",
+        "평가 단위": "Table52 장영상 평균",
+        "평가 점수": 62.5
+      },
+      "id": "molmo3-8b-long-video-avg",
+      "model": "Molmo3-8B",
+      "provider": "Ai2",
+      "source_url": "https://allenai.org/papers/molmo3"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "Ai2 PDF Table3/5/52와카드. 일부새평가, 이전값논문인용/PerceptionTest val조건. 모든평가동일설정아님.",
+        "kind": "공식 평가",
+        "suite": "crosspoint",
+        "평가 단위": "CPt 원문 보고값",
+        "평가 점수": 87.9
+      },
+      "id": "molmo3-8b-crosspoint",
+      "model": "Molmo3-8B",
+      "provider": "Ai2",
+      "source_url": "https://huggingface.co/allenai/Molmo3-8B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "최종long-context base.명령/안전추가학습없음.정확파라미터카드값.관리형API정가미확인.",
+        "context_tokens": 65536,
+        "kind": "사양",
+        "parameters_b": 1.42,
+        "suite": "Olmicro base family",
+        "구조": "80%GatedDeltaNet/20%fullattention",
+        "라이선스": "Apache2.0카드;별도LICENSE404"
+      },
+      "id": "olmicro-spec-1-4b",
+      "model": "Olmicro 1.4B Base",
+      "provider": "Ai2",
+      "source_url": "https://huggingface.co/allenai/olmicro-2.7b-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "최종long-context base.명령/안전추가학습없음.정확파라미터카드값.관리형API정가미확인.",
+        "context_tokens": 65536,
+        "kind": "사양",
+        "parameters_b": 2.69,
+        "suite": "Olmicro base family",
+        "구조": "80%GatedDeltaNet/20%fullattention",
+        "라이선스": "Apache2.0카드;별도LICENSE404"
+      },
+      "id": "olmicro-spec-2-7b",
+      "model": "Olmicro 2.7B Base",
+      "provider": "Ai2",
+      "source_url": "https://huggingface.co/allenai/olmicro-2.7b-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "최종long-context base.명령/안전추가학습없음.정확파라미터카드값.관리형API정가미확인.",
+        "context_tokens": 65536,
+        "kind": "사양",
+        "parameters_b": 0.2755,
+        "suite": "Olmicro base family",
+        "구조": "80%GatedDeltaNet/20%fullattention",
+        "라이선스": "Apache2.0카드;별도LICENSE404"
+      },
+      "id": "olmicro-spec-275m",
+      "model": "Olmicro 275M Base",
+      "provider": "Ai2",
+      "source_url": "https://huggingface.co/allenai/olmicro-2.7b-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "최종long-context base.명령/안전추가학습없음.정확파라미터카드값.관리형API정가미확인.",
+        "context_tokens": 65536,
+        "kind": "사양",
+        "parameters_b": 0.4542,
+        "suite": "Olmicro base family",
+        "구조": "80%GatedDeltaNet/20%fullattention",
+        "라이선스": "Apache2.0카드;별도LICENSE404"
+      },
+      "id": "olmicro-spec-450m",
+      "model": "Olmicro 450M Base",
+      "provider": "Ai2",
+      "source_url": "https://huggingface.co/allenai/olmicro-2.7b-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "최종long-context base.명령/안전추가학습없음.정확파라미터카드값.관리형API정가미확인.",
+        "context_tokens": 65536,
+        "kind": "사양",
+        "parameters_b": 0.8104,
+        "suite": "Olmicro base family",
+        "구조": "80%GatedDeltaNet/20%fullattention",
+        "라이선스": "Apache2.0카드;별도LICENSE404"
+      },
+      "id": "olmicro-spec-810m",
+      "model": "Olmicro 810M Base",
+      "provider": "Ai2",
+      "source_url": "https://huggingface.co/allenai/olmicro-2.7b-base/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "37개오픈base비교,5군평균과생성형QA하위군분리.후학습RL최고run과base를혼동하지않음.",
+        "harness": "OlmoBaseEval/olmo-eval;카드와평가지침",
+        "kind": "공식 평가",
+        "suite": "OlmoBaseEval 생성형QA군",
+        "unit": "0–100",
+        "원문 값": "68.6",
+        "측정 주체": "Ai2",
+        "평가": "생성형QA군",
+        "평가 점수": 68.6
+      },
+      "id": "olmicro-eval-olmicro2-7b-qa",
+      "model": "Olmicro2.7B",
+      "provider": "Ai2 비교평가",
+      "source_url": "https://huggingface.co/blog/allenai/olmicro"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "37개오픈base비교,5군평균과생성형QA하위군분리.후학습RL최고run과base를혼동하지않음.",
+        "harness": "OlmoBaseEval/olmo-eval;카드와평가지침",
+        "kind": "공식 평가",
+        "suite": "OlmoBaseEval OlmoBaseEval5군평균",
+        "unit": "0–100",
+        "원문 값": "56.5",
+        "측정 주체": "Ai2",
+        "평가": "OlmoBaseEval5군평균",
+        "평가 점수": 56.5
+      },
+      "id": "olmicro-eval-olmicro2-7b-avg",
+      "model": "Olmicro2.7B",
+      "provider": "Ai2 비교평가",
+      "source_url": "https://huggingface.co/blog/allenai/olmicro"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM원본그림.11평가여러지표평균;GPT/Opus/Gemini는PubTables500/7680;다른평가는full.독립재현아님.",
+        "harness": "카드공통code/prompts;요약/코드는GPT-4o judge",
+        "kind": "공식 평가",
+        "suite": "Vision5 11평가평균",
+        "unit": "0–100",
+        "원문 값": "85.7",
+        "측정 주체": "IBM",
+        "평가": "11평가평균",
+        "평가 점수": 85.7
+      },
+      "id": "vision5-opus5-5-avg",
+      "model": "Opus5.5",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b/resolve/3f336654d2c97e104c69039dbaa86aad50754069/figures/results/bench_average.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM원본그림.11평가여러지표평균;GPT/Opus/Gemini는PubTables500/7680;다른평가는full.독립재현아님.",
+        "harness": "카드공통code/prompts;요약/코드는GPT-4o judge",
+        "kind": "공식 평가",
+        "suite": "Vision5 Chart2CSV TEDS",
+        "unit": "0–100",
+        "원문 값": "77.4",
+        "측정 주체": "IBM",
+        "평가": "Chart2CSV TEDS",
+        "평가 점수": 77.4
+      },
+      "id": "vision5-opus5-5-csv",
+      "model": "Opus5.5",
+      "provider": "IBM 비교평가",
+      "source_url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b/resolve/3f336654d2c97e104c69039dbaa86aad50754069/figures/results/bench_c2csv.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "37개오픈base비교,5군평균과생성형QA하위군분리.후학습RL최고run과base를혼동하지않음.",
+        "harness": "OlmoBaseEval/olmo-eval;카드와평가지침",
+        "kind": "공식 평가",
+        "suite": "OlmoBaseEval 생성형QA군",
+        "unit": "0–100",
+        "원문 값": "64.5",
+        "측정 주체": "Ai2",
+        "평가": "생성형QA군",
+        "평가 점수": 64.5
+      },
+      "id": "olmicro-eval-qwen2-5-3b-qa",
+      "model": "Qwen2.5 3B",
+      "provider": "Ai2 비교평가",
+      "source_url": "https://huggingface.co/blog/allenai/olmicro"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공식그림·주석 확인. 공급자 자체/AA인용 구분, 정확effort/반복수/Harness판/측정일 미확인. 독립 재현 아님.",
+        "kind": "공식 평가",
+        "suite": "frontiercode-aa-2-0",
+        "평가 단위": "원본 보고값; AA인용",
+        "평가 점수": 16.1
+      },
+      "id": "qwen4-frontiercode-aa-2-0",
+      "model": "Qwen4-35B-A3B",
+      "provider": "Qwen",
+      "source_url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공식그림·주석 확인. 공급자 자체/AA인용 구분, 정확effort/반복수/Harness판/측정일 미확인. 독립 재현 아님.",
+        "kind": "공식 평가",
+        "suite": "deepswe-v1-1",
+        "평가 단위": "원본 보고값",
+        "평가 점수": 61.8
+      },
+      "id": "qwen4-deepswe-v1-1",
+      "model": "Qwen4-35B-A3B",
+      "provider": "Qwen",
+      "source_url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공식그림·주석 확인. 공급자 자체/AA인용 구분, 정확effort/반복수/Harness판/측정일 미확인. 독립 재현 아님.",
+        "kind": "공식 평가",
+        "suite": "terminal-bench-4-1",
+        "평가 단위": "원본 보고값; AA인용",
+        "평가 점수": 21.2
+      },
+      "id": "qwen4-terminal-bench-4-1",
+      "model": "Qwen4-35B-A3B",
+      "provider": "Qwen",
+      "source_url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "카드35B/3B+20B ngram+2B MTP와 HF전체56.823B를 포함범위별로 구분. API한도1000000과 다름.",
+        "context_tokens": 1048576,
+        "kind": "사양",
+        "suite": "post-trained weights 2026-12",
+        "전체 HF 매개변수 B": 56.823261843,
+        "제공": "Apache2.0 가중치 / QwenCloud API",
+        "주요 디코더 B": 35,
+        "활성 원문": "3B; HF 협업 글약3.8B"
+      },
+      "id": "qwen4-35b-a3b-spec",
+      "model": "Qwen4-35B-A3B",
+      "provider": "Qwen",
+      "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공식그림·주석 확인. 공급자 자체/AA인용 구분, 정확effort/반복수/Harness판/측정일 미확인. 독립 재현 아님.",
+        "kind": "공식 평가",
+        "suite": "aa-briefcase-v1-1",
+        "평가 단위": "Elo",
+        "평가 점수": 1486
+      },
+      "id": "qwen4-aa-briefcase-v1-1",
+      "model": "Qwen4-35B-A3B",
+      "provider": "Qwen",
+      "source_url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "AA측정; 출시글의전체11위/공개2위, 카드US공개1위는모집단차이;전체Harness버전/지연미확인",
+        "kind": "공식 평가 인용",
+        "suite": "Big Bench Audio / Dec3~7 snapshot",
+        "평가 단위": "%",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 97.0
+      },
+      "id": "sov-mini-eval-13",
+      "model": "SOV-Omni-1-Mini",
+      "provider": "Salesforce",
+      "source_url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache2.0 공개가중치; 공식API단가미확인",
+        "condition": "31.4B영어·음성→텍스트/도구호출. 카드32k문맥; 기본구성262144와다름. BF16가중치62.8GB·80GB H100/H200안내. 외부TTS/Harness별도.",
+        "context": 32768,
+        "kind": "공식 사양",
+        "local": true,
+        "parameters": 31.4,
+        "release": "2026-12-03",
+        "suite": "SOV Mini card Dec7"
+      },
+      "id": "sov-mini-spec",
+      "model": "SOV-Omni-1-Mini",
+      "provider": "Salesforce",
+      "source_url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공식리더보드overall; %정답률로변환하지않음;전체Harness버전/지연미확인",
+        "kind": "공식 평가 인용",
+        "suite": "VoiceBench / Dec3~7 snapshot",
+        "평가 단위": "overall score",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 90.6
+      },
+      "id": "sov-mini-eval-16",
+      "model": "SOV-Omni-1-Mini",
+      "provider": "Salesforce",
+      "source_url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "95%CI ±4.13, 공식Scale one-pass 제출;전체Harness버전/지연미확인",
+        "kind": "공식 평가 인용",
+        "suite": "Audio MultiChallenge / Dec3~7 snapshot",
+        "평가 단위": "%",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 59.69
+      },
+      "id": "sov-mini-eval-12",
+      "model": "SOV-Omni-1-Mini",
+      "provider": "Salesforce",
+      "source_url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "37개오픈base비교,5군평균과생성형QA하위군분리.후학습RL최고run과base를혼동하지않음.",
+        "harness": "OlmoBaseEval/olmo-eval;카드와평가지침",
+        "kind": "공식 평가",
+        "suite": "OlmoBaseEval OlmoBaseEval5군평균",
+        "unit": "0–100",
+        "원문 값": "56.7",
+        "측정 주체": "Ai2",
+        "평가": "OlmoBaseEval5군평균",
+        "평가 점수": 56.7
+      },
+      "id": "olmicro-eval-smollm3-3b-avg",
+      "model": "SmolLM3 3B",
+      "provider": "Ai2 비교평가",
+      "source_url": "https://huggingface.co/blog/allenai/olmicro"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "37개오픈base비교,5군평균과생성형QA하위군분리.후학습RL최고run과base를혼동하지않음.",
+        "harness": "OlmoBaseEval/olmo-eval;카드와평가지침",
+        "kind": "공식 평가",
+        "suite": "OlmoBaseEval 생성형QA군",
+        "unit": "0–100",
+        "원문 값": "67.8",
+        "측정 주체": "Ai2",
+        "평가": "생성형QA군",
+        "평가 점수": 67.8
+      },
+      "id": "olmicro-eval-smollm3-3b-qa",
+      "model": "SmolLM3 3B",
+      "provider": "Ai2 비교평가",
+      "source_url": "https://huggingface.co/blog/allenai/olmicro"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 모델 ID": "step-5",
+        "condition": "원문발표일미표기;12/1 KST현재제공확인.AA는11/30출시표시. 제공자현재문서파라미터미표기.",
+        "effort": "low,medium,high,xhigh,max",
+        "input": "text,image,video",
+        "kind": "사양",
+        "output": "text",
+        "suite": "step-5 공식 현재 문서",
+        "문맥 토큰": "1M (원문 표기;정수 환산 미확인)",
+        "최대 출력 토큰": "64K (원문 표기;정수 환산 미확인)",
+        "파라미터": "제공자확정값미확인;AA600B/27B메타데이터와구분"
+      },
+      "id": "step5-spec",
+      "model": "Step 5",
+      "provider": "StepFun",
+      "source_url": "https://platform.stepfun.ai/docs/en/guides/models/step-5"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12/1 KST확인.입력cache-miss에새cache쓰기포함.출력에는추론과최종답변이모두포함.구독/파트너요금아님.",
+        "kind": "공식 요금",
+        "suite": "StepFun USD standard 1M tokens",
+        "입력 USD / 100만 토큰": 1.0,
+        "출력 USD / 100만 토큰": 2.7,
+        "캐시 읽기 USD / 100만 토큰": 0.1
+      },
+      "id": "step5-price-standard",
+      "model": "Step 5",
+      "provider": "StepFun",
+      "source_url": "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "새모델의개선과기존Preview조건을구분.사양상한은같음.",
+        "effort": "low,medium,high",
+        "input": "text,image,video",
+        "kind": "사양",
+        "output": "text",
+        "suite": "step-5-preview 현재 비교 문서",
+        "문맥 토큰": "1M (원문 표기;정수 환산 미확인)",
+        "최대 출력 토큰": "64K (원문 표기;정수 환산 미확인)"
+      },
+      "id": "step5-preview-spec-current",
+      "model": "Step 5 Preview",
+      "provider": "StepFun",
+      "source_url": "https://platform.stepfun.ai/docs/en/guides/models/step-5-preview"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "12/1 KST확인.입력cache-miss에새cache쓰기포함.출력에는추론과최종답변이모두포함.구독/파트너요금아님.",
+        "kind": "공식 요금",
+        "suite": "StepFun USD standard 1M tokens",
+        "입력 USD / 100만 토큰": 1.0,
+        "출력 USD / 100만 토큰": 2.7,
+        "캐시 읽기 USD / 100만 토큰": 0.1
+      },
+      "id": "step5-preview-price-standard",
+      "model": "Step 5 Preview",
+      "provider": "StepFun",
+      "source_url": "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "VLMEvalKit 비추론, Qwen3.6-27B judge, MME두지표반가중. 전체평균과영역별평균분리. 정확harnesscommit/실행일미확인.",
+        "kind": "공식 평가",
+        "suite": "26 benchmark normalized average",
+        "평가 단위": "26개 정규화 평균 0~100",
+        "평가 점수": 60.98
+      },
+      "id": "visionpsy2-490m-26avg",
+      "model": "VisionPsy2-490M",
+      "provider": "Tether AI Research",
+      "source_url": "https://huggingface.co/qvac/VisionPsy2-490M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자 비추론. 이전Nano78.64보다0.04낮음; 새로운설정에일반화않음.",
+        "kind": "공식 평가",
+        "suite": "ChartQA",
+        "평가 단위": "정확도 원문0~100",
+        "평가 점수": 78.6
+      },
+      "id": "visionpsy2-490m-chartqa",
+      "model": "VisionPsy2-490M",
+      "provider": "Tether AI Research",
+      "source_url": "https://huggingface.co/qvac/VisionPsy2-490M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공급자 영역평균63.6<Qwen3.5-2B64.3. 전체26평가점수와분리.",
+        "kind": "공식 평가",
+        "suite": "Reasoning Knowledge category",
+        "평가 단위": "영역 평균 0~100",
+        "평가 점수": 63.6
+      },
+      "id": "visionpsy2-850m-reasoning",
+      "model": "VisionPsy2-850M",
+      "provider": "Tether AI Research",
+      "source_url": "https://huggingface.co/qvac/VisionPsy2-850M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "VLMEvalKit 비추론, Qwen3.6-27B judge, MME두지표반가중. 전체평균과영역별평균분리. 정확harnesscommit/실행일미확인.",
+        "kind": "공식 평가",
+        "suite": "26 benchmark normalized average",
+        "평가 단위": "26개 정규화 평균 0~100",
+        "평가 점수": 69.3
+      },
+      "id": "visionpsy2-850m-26avg",
+      "model": "VisionPsy2-850M",
+      "provider": "Tether AI Research",
+      "source_url": "https://huggingface.co/qvac/VisionPsy2-850M/raw/main/README.md"
+    }
+  ]
+}

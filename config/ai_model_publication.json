@@ -264,6 +264,10 @@
     {
       "id": "model-backfill-observations-3-2026-12-23",
       "path": "ai_model_facts.2026-12-23.model-backfill-3.json"
+    },
+    {
+      "id": "model-backfill-observations-4-2026-12-23",
+      "path": "ai_model_facts.2026-12-23.model-backfill-4.json"
     }
   ]
 }

@@ -201,7 +201,25 @@
     "salesforce-koa-decisions",
     "skill-venus-embedding-model-guide",
     "nandibert-model-guide",
-    "embeddingnandi-model-guide"
+    "embeddingnandi-model-guide",
+    "perplexity-guardian-1-decider",
+    "salesforce-sov-omni-1-mini-model-guide",
+    "flung-8b-model-guide",
+    "ash-vla-model-guide",
+    "visionpsy2-model-guide",
+    "qwen4-35b-a3b-model-guide",
+    "molmo3-family-model-guide",
+    "kozuchi-photon-35b-a3b-model-guide",
+    "gemini-4-live-model-guide",
+    "gemini-4-live-translate-model-guide",
+    "olmicro-model-guide",
+    "granite-vision-5-model-guide",
+    "granite-embedding-vision-r2-model-guide",
+    "stepfun-step-5-model-guide",
+    "edgecoder-modernelectra-model-guide",
+    "sber-gigachat-4-model-guide",
+    "inclusionai-ming-image-0-2-design-model-guide",
+    "glm-5-4-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -556,7 +574,8 @@
       "ebf6bb38501dbf373aaa6565e1e08bec7597df3d9328b7ff2f76f1a23a1ba377"
     ],
     "gpt-6-2-sol-model-guide": [
-      "66441e38b96557d0fa19662ca18e60304875c9e1e5eb55b8d40dbc8fc33188c0"
+      "66441e38b96557d0fa19662ca18e60304875c9e1e5eb55b8d40dbc8fc33188c0",
+      "bd62259f2265ca9be4980d6385fdbfa95ff2666183ba0fc272394d12b21643f9"
     ],
     "microsoft-mai-code-2-model-guide": [
       "3ea949f0125f026b28c64ad7e7ece51bc67ed849d53b07196d4803d663c13516"
@@ -773,6 +792,60 @@
     ],
     "embeddingnandi-model-guide": [
       "b4711975af7dda0ff52f04e88e02a4072e219fcef132cad6007a9bdae15cfc54"
+    ],
+    "perplexity-guardian-1-decider": [
+      "2ea5fd6f45d7bed2ae9dc1436122b646f146a54f0bd98a199e102c3d05304d4b"
+    ],
+    "salesforce-sov-omni-1-mini-model-guide": [
+      "eedcec2fa78910712f89cf412b372294bfd72c30135145160a71fcca08fece06"
+    ],
+    "flung-8b-model-guide": [
+      "4af305a429737bbca5c6a5a024f32a8f0f0ec8c05a15e6fa427fb613fd17040d"
+    ],
+    "ash-vla-model-guide": [
+      "105ac31709c5270b8eed015f090ac251e895a4b7a0bad66c0ff2c95dc25ea20a"
+    ],
+    "visionpsy2-model-guide": [
+      "153ec2a629bee43d8f45ace06e7b7920cdb1106519e8fb9572080bc5191d954e"
+    ],
+    "qwen4-35b-a3b-model-guide": [
+      "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82"
+    ],
+    "molmo3-family-model-guide": [
+      "68a2ed79eeb6166d69aefbd93c96eb84bcccef5194c6aa440577501aee8ef026"
+    ],
+    "kozuchi-photon-35b-a3b-model-guide": [
+      "1e9c97f0bf302afd93bfd1f9c7106bcdba7790a7a53b4405af79bd13d59f2133"
+    ],
+    "gemini-4-live-model-guide": [
+      "64f72199185de28089b189c5e7d0b8aebe1baad003a366f67940b240b47c3783"
+    ],
+    "gemini-4-live-translate-model-guide": [
+      "4ca2837fd8c79bd57b49aab82c4064a33ca350e65d8f240072512983fa96b59b"
+    ],
+    "olmicro-model-guide": [
+      "09b64a08039526f79f0b2dd4bf8abd69a1f6bf55bdfd3677471a975998a283a4"
+    ],
+    "granite-vision-5-model-guide": [
+      "e1bf39dcbed788ae9f6bb10e5eed6a0178b75df4e5ed5080a48e690f5b8fcf9b"
+    ],
+    "granite-embedding-vision-r2-model-guide": [
+      "d0ab10f6934f0c90de0f4e7bedc0036c82ae5f82af222fe27e52ab31064e6457"
+    ],
+    "stepfun-step-5-model-guide": [
+      "07fe320b71f5a62c7ea76413b1de7c39151e395955c97dd3f6cf89792ded756a"
+    ],
+    "edgecoder-modernelectra-model-guide": [
+      "a2f86af257fe28c8918a65a2d03ccdd47e7dff6227553677f901f0980dd5da9e"
+    ],
+    "sber-gigachat-4-model-guide": [
+      "9de0d394f6e34b4cfecb31f994045f825d22bf74ea1c5fbbebdac5c459ed5031"
+    ],
+    "inclusionai-ming-image-0-2-design-model-guide": [
+      "34f5531d36893dcf265ce535850d85310944d76d839687aa5c5fe5b2b859a67d"
+    ],
+    "glm-5-4-model-guide": [
+      "4dda652836c7135ac8fb0d2c3b86fd044337af84f04f218135eeae507e78b545"
     ]
   },
   "model_introduction_editions": {
@@ -1066,7 +1139,8 @@
       "ebf6bb38501dbf373aaa6565e1e08bec7597df3d9328b7ff2f76f1a23a1ba377"
     ],
     "gpt-6-2-sol-model-guide": [
-      "66441e38b96557d0fa19662ca18e60304875c9e1e5eb55b8d40dbc8fc33188c0"
+      "66441e38b96557d0fa19662ca18e60304875c9e1e5eb55b8d40dbc8fc33188c0",
+      "bd62259f2265ca9be4980d6385fdbfa95ff2666183ba0fc272394d12b21643f9"
     ],
     "microsoft-mai-code-2-model-guide": [
       "3ea949f0125f026b28c64ad7e7ece51bc67ed849d53b07196d4803d663c13516"
@@ -1283,6 +1357,60 @@
     ],
     "embeddingnandi-model-guide": [
       "b4711975af7dda0ff52f04e88e02a4072e219fcef132cad6007a9bdae15cfc54"
+    ],
+    "perplexity-guardian-1-decider": [
+      "2ea5fd6f45d7bed2ae9dc1436122b646f146a54f0bd98a199e102c3d05304d4b"
+    ],
+    "salesforce-sov-omni-1-mini-model-guide": [
+      "eedcec2fa78910712f89cf412b372294bfd72c30135145160a71fcca08fece06"
+    ],
+    "flung-8b-model-guide": [
+      "4af305a429737bbca5c6a5a024f32a8f0f0ec8c05a15e6fa427fb613fd17040d"
+    ],
+    "ash-vla-model-guide": [
+      "105ac31709c5270b8eed015f090ac251e895a4b7a0bad66c0ff2c95dc25ea20a"
+    ],
+    "visionpsy2-model-guide": [
+      "153ec2a629bee43d8f45ace06e7b7920cdb1106519e8fb9572080bc5191d954e"
+    ],
+    "qwen4-35b-a3b-model-guide": [
+      "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82"
+    ],
+    "molmo3-family-model-guide": [
+      "68a2ed79eeb6166d69aefbd93c96eb84bcccef5194c6aa440577501aee8ef026"
+    ],
+    "kozuchi-photon-35b-a3b-model-guide": [
+      "1e9c97f0bf302afd93bfd1f9c7106bcdba7790a7a53b4405af79bd13d59f2133"
+    ],
+    "gemini-4-live-model-guide": [
+      "64f72199185de28089b189c5e7d0b8aebe1baad003a366f67940b240b47c3783"
+    ],
+    "gemini-4-live-translate-model-guide": [
+      "4ca2837fd8c79bd57b49aab82c4064a33ca350e65d8f240072512983fa96b59b"
+    ],
+    "olmicro-model-guide": [
+      "09b64a08039526f79f0b2dd4bf8abd69a1f6bf55bdfd3677471a975998a283a4"
+    ],
+    "granite-vision-5-model-guide": [
+      "e1bf39dcbed788ae9f6bb10e5eed6a0178b75df4e5ed5080a48e690f5b8fcf9b"
+    ],
+    "granite-embedding-vision-r2-model-guide": [
+      "d0ab10f6934f0c90de0f4e7bedc0036c82ae5f82af222fe27e52ab31064e6457"
+    ],
+    "stepfun-step-5-model-guide": [
+      "07fe320b71f5a62c7ea76413b1de7c39151e395955c97dd3f6cf89792ded756a"
+    ],
+    "edgecoder-modernelectra-model-guide": [
+      "a2f86af257fe28c8918a65a2d03ccdd47e7dff6227553677f901f0980dd5da9e"
+    ],
+    "sber-gigachat-4-model-guide": [
+      "9de0d394f6e34b4cfecb31f994045f825d22bf74ea1c5fbbebdac5c459ed5031"
+    ],
+    "inclusionai-ming-image-0-2-design-model-guide": [
+      "34f5531d36893dcf265ce535850d85310944d76d839687aa5c5fe5b2b859a67d"
+    ],
+    "glm-5-4-model-guide": [
+      "4dda652836c7135ac8fb0d2c3b86fd044337af84f04f218135eeae507e78b545"
     ]
   },
   "model_introduction_purpose_editions": {
@@ -1565,7 +1693,8 @@
       "ebf6bb38501dbf373aaa6565e1e08bec7597df3d9328b7ff2f76f1a23a1ba377"
     ],
     "gpt-6-2-sol-model-guide": [
-      "66441e38b96557d0fa19662ca18e60304875c9e1e5eb55b8d40dbc8fc33188c0"
+      "66441e38b96557d0fa19662ca18e60304875c9e1e5eb55b8d40dbc8fc33188c0",
+      "bd62259f2265ca9be4980d6385fdbfa95ff2666183ba0fc272394d12b21643f9"
     ],
     "microsoft-mai-code-2-model-guide": [
       "3ea949f0125f026b28c64ad7e7ece51bc67ed849d53b07196d4803d663c13516"
@@ -1782,6 +1911,60 @@
     ],
     "embeddingnandi-model-guide": [
       "b4711975af7dda0ff52f04e88e02a4072e219fcef132cad6007a9bdae15cfc54"
+    ],
+    "perplexity-guardian-1-decider": [
+      "2ea5fd6f45d7bed2ae9dc1436122b646f146a54f0bd98a199e102c3d05304d4b"
+    ],
+    "salesforce-sov-omni-1-mini-model-guide": [
+      "eedcec2fa78910712f89cf412b372294bfd72c30135145160a71fcca08fece06"
+    ],
+    "flung-8b-model-guide": [
+      "4af305a429737bbca5c6a5a024f32a8f0f0ec8c05a15e6fa427fb613fd17040d"
+    ],
+    "ash-vla-model-guide": [
+      "105ac31709c5270b8eed015f090ac251e895a4b7a0bad66c0ff2c95dc25ea20a"
+    ],
+    "visionpsy2-model-guide": [
+      "153ec2a629bee43d8f45ace06e7b7920cdb1106519e8fb9572080bc5191d954e"
+    ],
+    "qwen4-35b-a3b-model-guide": [
+      "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82"
+    ],
+    "molmo3-family-model-guide": [
+      "68a2ed79eeb6166d69aefbd93c96eb84bcccef5194c6aa440577501aee8ef026"
+    ],
+    "kozuchi-photon-35b-a3b-model-guide": [
+      "1e9c97f0bf302afd93bfd1f9c7106bcdba7790a7a53b4405af79bd13d59f2133"
+    ],
+    "gemini-4-live-model-guide": [
+      "64f72199185de28089b189c5e7d0b8aebe1baad003a366f67940b240b47c3783"
+    ],
+    "gemini-4-live-translate-model-guide": [
+      "4ca2837fd8c79bd57b49aab82c4064a33ca350e65d8f240072512983fa96b59b"
+    ],
+    "olmicro-model-guide": [
+      "09b64a08039526f79f0b2dd4bf8abd69a1f6bf55bdfd3677471a975998a283a4"
+    ],
+    "granite-vision-5-model-guide": [
+      "e1bf39dcbed788ae9f6bb10e5eed6a0178b75df4e5ed5080a48e690f5b8fcf9b"
+    ],
+    "granite-embedding-vision-r2-model-guide": [
+      "d0ab10f6934f0c90de0f4e7bedc0036c82ae5f82af222fe27e52ab31064e6457"
+    ],
+    "stepfun-step-5-model-guide": [
+      "07fe320b71f5a62c7ea76413b1de7c39151e395955c97dd3f6cf89792ded756a"
+    ],
+    "edgecoder-modernelectra-model-guide": [
+      "a2f86af257fe28c8918a65a2d03ccdd47e7dff6227553677f901f0980dd5da9e"
+    ],
+    "sber-gigachat-4-model-guide": [
+      "9de0d394f6e34b4cfecb31f994045f825d22bf74ea1c5fbbebdac5c459ed5031"
+    ],
+    "inclusionai-ming-image-0-2-design-model-guide": [
+      "34f5531d36893dcf265ce535850d85310944d76d839687aa5c5fe5b2b859a67d"
+    ],
+    "glm-5-4-model-guide": [
+      "4dda652836c7135ac8fb0d2c3b86fd044337af84f04f218135eeae507e78b545"
     ]
   },
   "model_introduction_reader_editions": {
@@ -2017,7 +2200,8 @@
       "ebf6bb38501dbf373aaa6565e1e08bec7597df3d9328b7ff2f76f1a23a1ba377"
     ],
     "gpt-6-2-sol-model-guide": [
-      "66441e38b96557d0fa19662ca18e60304875c9e1e5eb55b8d40dbc8fc33188c0"
+      "66441e38b96557d0fa19662ca18e60304875c9e1e5eb55b8d40dbc8fc33188c0",
+      "bd62259f2265ca9be4980d6385fdbfa95ff2666183ba0fc272394d12b21643f9"
     ],
     "microsoft-mai-code-2-model-guide": [
       "3ea949f0125f026b28c64ad7e7ece51bc67ed849d53b07196d4803d663c13516"
@@ -2213,6 +2397,60 @@
     ],
     "embeddingnandi-model-guide": [
       "b4711975af7dda0ff52f04e88e02a4072e219fcef132cad6007a9bdae15cfc54"
+    ],
+    "perplexity-guardian-1-decider": [
+      "2ea5fd6f45d7bed2ae9dc1436122b646f146a54f0bd98a199e102c3d05304d4b"
+    ],
+    "salesforce-sov-omni-1-mini-model-guide": [
+      "eedcec2fa78910712f89cf412b372294bfd72c30135145160a71fcca08fece06"
+    ],
+    "flung-8b-model-guide": [
+      "4af305a429737bbca5c6a5a024f32a8f0f0ec8c05a15e6fa427fb613fd17040d"
+    ],
+    "ash-vla-model-guide": [
+      "105ac31709c5270b8eed015f090ac251e895a4b7a0bad66c0ff2c95dc25ea20a"
+    ],
+    "visionpsy2-model-guide": [
+      "153ec2a629bee43d8f45ace06e7b7920cdb1106519e8fb9572080bc5191d954e"
+    ],
+    "qwen4-35b-a3b-model-guide": [
+      "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82"
+    ],
+    "molmo3-family-model-guide": [
+      "68a2ed79eeb6166d69aefbd93c96eb84bcccef5194c6aa440577501aee8ef026"
+    ],
+    "kozuchi-photon-35b-a3b-model-guide": [
+      "1e9c97f0bf302afd93bfd1f9c7106bcdba7790a7a53b4405af79bd13d59f2133"
+    ],
+    "gemini-4-live-model-guide": [
+      "64f72199185de28089b189c5e7d0b8aebe1baad003a366f67940b240b47c3783"
+    ],
+    "gemini-4-live-translate-model-guide": [
+      "4ca2837fd8c79bd57b49aab82c4064a33ca350e65d8f240072512983fa96b59b"
+    ],
+    "olmicro-model-guide": [
+      "09b64a08039526f79f0b2dd4bf8abd69a1f6bf55bdfd3677471a975998a283a4"
+    ],
+    "granite-vision-5-model-guide": [
+      "e1bf39dcbed788ae9f6bb10e5eed6a0178b75df4e5ed5080a48e690f5b8fcf9b"
+    ],
+    "granite-embedding-vision-r2-model-guide": [
+      "d0ab10f6934f0c90de0f4e7bedc0036c82ae5f82af222fe27e52ab31064e6457"
+    ],
+    "stepfun-step-5-model-guide": [
+      "07fe320b71f5a62c7ea76413b1de7c39151e395955c97dd3f6cf89792ded756a"
+    ],
+    "edgecoder-modernelectra-model-guide": [
+      "a2f86af257fe28c8918a65a2d03ccdd47e7dff6227553677f901f0980dd5da9e"
+    ],
+    "sber-gigachat-4-model-guide": [
+      "9de0d394f6e34b4cfecb31f994045f825d22bf74ea1c5fbbebdac5c459ed5031"
+    ],
+    "inclusionai-ming-image-0-2-design-model-guide": [
+      "34f5531d36893dcf265ce535850d85310944d76d839687aa5c5fe5b2b859a67d"
+    ],
+    "glm-5-4-model-guide": [
+      "4dda652836c7135ac8fb0d2c3b86fd044337af84f04f218135eeae507e78b545"
     ]
   }
 }

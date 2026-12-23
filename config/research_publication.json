@@ -173,7 +173,25 @@
     "salesforce-koa-decisions",
     "skill-venus-embedding-model-guide",
     "nandibert-model-guide",
-    "embeddingnandi-model-guide"
+    "embeddingnandi-model-guide",
+    "perplexity-guardian-1-decider",
+    "salesforce-sov-omni-1-mini-model-guide",
+    "flung-8b-model-guide",
+    "ash-vla-model-guide",
+    "visionpsy2-model-guide",
+    "qwen4-35b-a3b-model-guide",
+    "molmo3-family-model-guide",
+    "kozuchi-photon-35b-a3b-model-guide",
+    "gemini-4-live-model-guide",
+    "gemini-4-live-translate-model-guide",
+    "olmicro-model-guide",
+    "granite-vision-5-model-guide",
+    "granite-embedding-vision-r2-model-guide",
+    "stepfun-step-5-model-guide",
+    "edgecoder-modernelectra-model-guide",
+    "sber-gigachat-4-model-guide",
+    "inclusionai-ming-image-0-2-design-model-guide",
+    "glm-5-4-model-guide"
   ],
   "batches": [
     {
@@ -710,6 +728,11 @@
       "id": "model-backfill-guides-3-2026-12-23",
       "input": "research_reports.2026-12-23.model-backfill-3.json",
       "quality": "research_quality.2026-12-23.model-backfill-3.json"
+    },
+    {
+      "id": "model-backfill-guides-4-2026-12-23",
+      "input": "research_reports.2026-12-23.model-backfill-4.json",
+      "quality": "research_quality.2026-12-23.model-backfill-4.json"
     }
   ]
 }
