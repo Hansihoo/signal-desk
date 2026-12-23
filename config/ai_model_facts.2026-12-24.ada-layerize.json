@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "ideogram-4-6-layerize-spec",
+      "model": "Ideogram 4.6 Layerize",
+      "provider": "Ideogram",
+      "source_url": "https://developer.ideogram.ai/v2/api-reference/images/layerize/ideogram-4-6",
+      "checked_on": "2026-12-24",
+      "fields": {
+        "kind": "사양",
+        "suite": "Ideogram Layerize 4.6 v2 API",
+        "condition": "1K 또는 2K 캔버스. 글자는 기본 이미지에 남고 편집 옵션으로 복원 가능한 부분만 문자 레이어가 된다. 가중치와 종료 일정 미확인.",
+        "모델 ID": "ideogram-4-6 (design/layerize)",
+        "입력": "평면 이미지, 선택 프롬프트",
+        "출력": "배경, 개체, 위치와 앞뒤 순서, 선택적 편집 글자",
+        "release": "2026-12-22",
+        "status": "공개 제공",
+        "access": "Ideogram 앱과 v2 API, 파트너"
+      }
+    },
+    {
+      "id": "ideogram-4-6-layerize-api-rates",
+      "model": "Ideogram 4.6 Layerize",
+      "provider": "Ideogram",
+      "source_url": "https://ideogram.ai/models/ideogram-4.6-layerize/",
+      "checked_on": "2026-12-24",
+      "fields": {
+        "kind": "요금",
+        "suite": "Ideogram 공식 Layerize API 1K 및 2K",
+        "unit": "USD / 입력 이미지 및 전경 레이어",
+        "provider_price_unit": "USD per image and per foreground layer",
+        "currency": "USD",
+        "condition": "1K와 2K 같은 요율. 입력 이미지의 기본 가격에 배경 포함. 반환된 전경 30개까지만 추가 청구. 앱 크레디트 별도.",
+        "기본 USD / 입력 이미지": 0.04,
+        "추가 USD / 전경 레이어": 0.03,
+        "최대 USD / 입력 이미지": 0.94,
+        "status": "공개 제공"
+      }
+    },
+    {
+      "id": "ideogram-4-6-layerize-fal-rates",
+      "model": "Ideogram 4.6 Layerize",
+      "provider": "Ideogram",
+      "source_url": "https://fal.ai/models/ideogram/v4.6/layerize",
+      "checked_on": "2026-12-24",
+      "fields": {
+        "kind": "요금",
+        "suite": "fal 호스팅 Layerize 4.6 1K 및 2K",
+        "unit": "USD / 입력 이미지 및 전경 레이어",
+        "provider_price_unit": "USD per input image and per foreground layer returned",
+        "currency": "USD",
+        "condition": "호스팅 파트너의 공개 단가. 반환된 전경 30개까지 청구. 배경 포함.",
+        "기본 USD / 입력 이미지": 0.04,
+        "추가 USD / 전경 레이어": 0.03,
+        "최대 USD / 입력 이미지": 0.94,
+        "status": "공개 제공",
+        "access": "fal"
+      }
+    },
+    {
+      "id": "ideogram-4-6-layerize-rapidata-2026-12-21",
+      "model": "Ideogram 4.6 Layerize",
+      "provider": "Ideogram",
+      "source_url": "https://ideogram.ai/models/ideogram-4.6-layerize/",
+      "checked_on": "2026-12-24",
+      "fields": {
+        "kind": "평가",
+        "suite": "Rapidata Image Layerization 종합 2026-12-21",
+        "unit": "Elo",
+        "condition": "Ideogram이 인용한 Rapidata 사람 비교. 7개 모델의 약 125,000응답. 분리와 재조합 및 배경 복원 평균. 발표가 표시한 범위는 ±16. 개별 실행 하네스와 추가 시도는 확인되지 않음.",
+        "평가 점수": 1117,
+        "오차 범위": 16
+      }
+    },
+    {
+      "id": "ideogram-4-6-layerize-layer-return-2k",
+      "model": "Ideogram 4.6 Layerize",
+      "provider": "Ideogram",
+      "source_url": "https://ideogram.ai/models/ideogram-4.6-layerize/",
+      "checked_on": "2026-12-24",
+      "fields": {
+        "kind": "평가",
+        "suite": "Ideogram 2K API 레이어 반환 75개",
+        "unit": "%",
+        "condition": "개발사 자체 시험. 75개 가운데 75개가 레이어 반환. Nano Banana 3는 72/75, Seedream 5.5는 70/75. 모든 레이어의 분리 정확도를 뜻하지 않음.",
+        "평가 점수": 100,
+        "요청 수": 75
+      }
+    },
+    {
+      "id": "ideogram-4-6-layerize-post-optimization-2k",
+      "model": "Ideogram 4.6 Layerize",
+      "provider": "Ideogram",
+      "source_url": "https://ideogram.ai/models/ideogram-4.6-layerize/",
+      "checked_on": "2026-12-24",
+      "fields": {
+        "kind": "평가",
+        "suite": "Ideogram 최적화 후 2K 레이어화 시간",
+        "unit": "초 (근사)",
+        "condition": "개발사 표시 약 37초. 최적화 후 따로 측정. 경쟁군의 공통 67개 중앙값과 동일 시점이 아니므로 속도 배수 산정은 제외.",
+        "평가 점수": 37
+      }
+    },
+    {
+      "id": "openai-gpt-ada-voyager-spec",
+      "model": "GPT-Ada",
+      "provider": "OpenAI",
+      "source_url": "https://openai.com/index/voyager/",
+      "checked_on": "2026-12-24",
+      "fields": {
+        "kind": "사양",
+        "suite": "OpenAI Voyager 초대제 제공",
+        "condition": "파트너와 승인된 과제 단위. 제한 제공 모델의 Codex, OpenAI API 및 파트너 경로 안내. 공개 모델 ID, 문맥, 가격과 수명 미공개.",
+        "release": "2026-12-21",
+        "status": "초대제 제한 제공",
+        "access": "OpenAI Voyager"
+      }
+    },
+    {
+      "id": "openai-gpt-ada-gdpx-chip-design",
+      "model": "GPT-Ada",
+      "provider": "OpenAI",
+      "source_url": "https://openai.com/index/voyager/",
+      "checked_on": "2026-12-24",
+      "fields": {
+        "kind": "평가",
+        "suite": "GDPx 칩 설계 서브셋 OpenAI 2026-12-21",
+        "unit": "GDPx 원문 점수",
+        "condition": "OpenAI 공개 결과. GPT-Ada와 GPT-6.3 Astra는 Persistent. Claude Fable 5.2와 GPT-6.2 Astra는 Max. 전체 GDPx 점수, 동일 추론 예산의 평가와 구별.",
+        "평가 점수": 37.1,
+        "effort": "Persistent"
+      }
+    },
+    {
+      "id": "openai-gpt-ada-riscv-evaluation-passing",
+      "model": "GPT-Ada",
+      "provider": "OpenAI",
+      "source_url": "https://openai.com/index/voyager/",
+      "checked_on": "2026-12-24",
+      "fields": {
+        "kind": "평가",
+        "suite": "OpenAI RISC-V EDA 시뮬레이션 통과 설계 비율",
+        "unit": "%",
+        "condition": "최대 추론 설정에서 공개한 세 기준을 모두 만족한 설계의 비율. RISC-V 참조 시뮬레이터로 동작 확인. 실물 칩 측정 아님.",
+        "평가 점수": 90,
+        "effort": "Max",
+        "harness": "EDA and Spike reference simulation"
+      }
+    },
+    {
+      "id": "openai-gpt-ada-riscv-throughput-passing",
+      "model": "GPT-Ada",
+      "provider": "OpenAI",
+      "source_url": "https://openai.com/index/voyager/",
+      "checked_on": "2026-12-24",
+      "fields": {
+        "kind": "평가",
+        "suite": "OpenAI RISC-V EDA 시뮬레이션 통과 설계 처리량 평균",
+        "unit": "배 (참조 코어 대비)",
+        "condition": "통과 설계만 평균. 시뮬레이션의 명령 처리량 곱셈 추정치. GPT-6.3 Astra 2.1배 및 GPT-6.2 Astra 1.6배 비교. 실제 제작 칩 성능으로 일반화하지 않음.",
+        "평가 점수": 5,
+        "harness": "EDA and Spike reference simulation"
+      }
+    },
+    {
+      "id": "openai-gpt-ada-standard-price-status",
+      "model": "GPT-Ada",
+      "provider": "OpenAI",
+      "source_url": "https://openai.com/index/voyager/",
+      "checked_on": "2026-12-24",
+      "fields": {
+        "kind": "요금",
+        "suite": "OpenAI Voyager GPT-Ada 표준 가격 공개 여부",
+        "condition": "OpenAI 발표는 파트너 제한 제공을 안내한다. 단위, 약정 가격과 표준 단가의 공개 근거를 확인하지 못했다.",
+        "status": "정가 미공개"
+      }
+    },
+    {
+      "id": "openai-gpt-ada-gdpx-v1-all-domains",
+      "model": "GPT-Ada",
+      "provider": "OpenAI",
+      "source_url": "https://gdpx.semianalysis.com/",
+      "checked_on": "2026-12-24",
+      "fields": {
+        "kind": "평가",
+        "suite": "SemiAnalysis GDPx v1.0 전체 분야 현재 공개판",
+        "unit": "%",
+        "condition": "평가 운영사 공식 전체 표. GPT-Ada 33.6%, Claude Opus 5.6 33.7%, GPT-6.3 Astra 29.3%. GPT-Ada 가격 미공개. OpenAI 발표의 칩 설계 서브셋 수치와 구별. 공개 표의 GPT-Ada 개별 추론 설정은 미확인.",
+        "평가 점수": 33.6
+      }
+    }
+  ]
+}

@@ -219,7 +219,9 @@
     "edgecoder-modernelectra-model-guide",
     "sber-gigachat-4-model-guide",
     "inclusionai-ming-image-0-2-design-model-guide",
-    "glm-5-4-model-guide"
+    "glm-5-4-model-guide",
+    "ideogram-4-6-layerize-model-guide",
+    "openai-gpt-ada-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -849,6 +851,12 @@
     ],
     "glm-5-4-model-guide": [
       "4dda652836c7135ac8fb0d2c3b86fd044337af84f04f218135eeae507e78b545"
+    ],
+    "ideogram-4-6-layerize-model-guide": [
+      "fb571e5f5d0242489f13f01b490a42cff871bc4ecdc2f44c3d1a304296d9b9a9"
+    ],
+    "openai-gpt-ada-model-guide": [
+      "4d7e74705330cc77d31b6367ebf6cf51c917778bfb54dc4278fd6c740bafb7f5"
     ]
   },
   "model_introduction_editions": {
@@ -1417,6 +1425,12 @@
     ],
     "glm-5-4-model-guide": [
       "4dda652836c7135ac8fb0d2c3b86fd044337af84f04f218135eeae507e78b545"
+    ],
+    "ideogram-4-6-layerize-model-guide": [
+      "fb571e5f5d0242489f13f01b490a42cff871bc4ecdc2f44c3d1a304296d9b9a9"
+    ],
+    "openai-gpt-ada-model-guide": [
+      "4d7e74705330cc77d31b6367ebf6cf51c917778bfb54dc4278fd6c740bafb7f5"
     ]
   },
   "model_introduction_purpose_editions": {
@@ -1974,6 +1988,12 @@
     ],
     "glm-5-4-model-guide": [
       "4dda652836c7135ac8fb0d2c3b86fd044337af84f04f218135eeae507e78b545"
+    ],
+    "ideogram-4-6-layerize-model-guide": [
+      "fb571e5f5d0242489f13f01b490a42cff871bc4ecdc2f44c3d1a304296d9b9a9"
+    ],
+    "openai-gpt-ada-model-guide": [
+      "4d7e74705330cc77d31b6367ebf6cf51c917778bfb54dc4278fd6c740bafb7f5"
     ]
   },
   "model_introduction_reader_editions": {
@@ -2463,6 +2483,12 @@
     ],
     "glm-5-4-model-guide": [
       "4dda652836c7135ac8fb0d2c3b86fd044337af84f04f218135eeae507e78b545"
+    ],
+    "ideogram-4-6-layerize-model-guide": [
+      "fb571e5f5d0242489f13f01b490a42cff871bc4ecdc2f44c3d1a304296d9b9a9"
+    ],
+    "openai-gpt-ada-model-guide": [
+      "4d7e74705330cc77d31b6367ebf6cf51c917778bfb54dc4278fd6c740bafb7f5"
     ]
   }
 }

@@ -1,0 +1,512 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "ideogram-4-6-layerize-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-24",
+      "title": "Ideogram 4.6 Layerize, 완성 이미지를 다시 편집할 수 있는 레이어로",
+      "description": "Ideogram 4.6 Layerize는 평면 이미지를 배경, 개체, 편집 가능한 글자로 분해한다.",
+      "deck": "Ideogram 4.6 Layerize는 평면 이미지를 배경, 개체, 편집 가능한 글자로 분해한다. 12월 22일 파트너 API에 출시됐다. 공식 요금은 이미지당 0.04달러에 전경 레이어당 0.03달러이며 이미지당 최대 0.94달러다.",
+      "scope": "모델 사양, 공식 평가와 과금 단위, 제공 범위",
+      "source_note": "공식 원문 관련 절 및 공개 사양의 확인일은 2026년 12월 24일 KST다.",
+      "summary": [
+        {
+          "label": "판단",
+          "text": "원본 작업 파일이 없어도 개체 선택과 문구 수정 범위가 넓어진다. 결과의 글자 편집 가능 여부와 가려진 픽셀의 복원 충실도는 별도 검수가 필요하며 과금도 실제 반환된 전경 레이어 수에 따라 달라진다.",
+          "source_ids": [
+            "lv",
+            "layer",
+            "fal",
+            "runware",
+            "oldlayer",
+            "oldprice",
+            "qwenlayer"
+          ],
+          "kind": "judgment"
+        }
+      ],
+      "highlights": [
+        "원본 작업 파일이 없어도 개체 선택과 문구 수정 범위가 넓어진다. 결과의 글자 편집 가능 여부와 가려진 픽셀의 복원 충실도는 별도 검수가 필요하며 과금도 실제 반환된 전경 레이어 수에 따라 달라진다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "lv",
+          "title": "Ideogram의 Layerize 모델 사양, 요금과 평가",
+          "url": "https://ideogram.ai/models/ideogram-4.6-layerize/",
+          "description": "분리, 재조합, 배경 복원 평가와 2K 시험, 전경 레이어 수에 따른 차등 요금을 확인했다. 확인일 2026-12-24 KST."
+        },
+        {
+          "id": "layer",
+          "title": "Ideogram Layerize v2 API",
+          "url": "https://developer.ideogram.ai/v2/api-reference/images/layerize/ideogram-4-6",
+          "description": "입력 이미지, 텍스트 옵션, 출력 구조와 글자 복원의 예외 조건을 확인했다. 확인일 2026-12-24 KST."
+        },
+        {
+          "id": "fal",
+          "title": "fal의 Layerize 요금과 제공 조건",
+          "url": "https://fal.ai/models/ideogram/v4.6/layerize",
+          "description": "1K 및 2K에서의 원본 이미지와 전경 레이어 청구 조건을 대조했다. 확인일 2026-12-24 KST."
+        },
+        {
+          "id": "runware",
+          "title": "Runware의 Layerize 모델 ID, 출시일과 요금",
+          "url": "https://runware.ai/docs/models/ideogram-4-6-layerize",
+          "description": "파트너 모델 식별자와 출시일, 장당 기본 요금 및 전경 레이어 비용을 대조했다. 확인일 2026-12-24 KST."
+        },
+        {
+          "id": "oldlayer",
+          "title": "Ideogram의 기존 Layerize Text 기능 안내",
+          "url": "https://ideogram.ai/blog/fix-misspelled-words-ai-image/",
+          "description": "기존 문구 레이어 복원과 마스크로 이미지를 수정하는 경로를 구별했다. 확인일 2026-12-24 KST."
+        },
+        {
+          "id": "oldprice",
+          "title": "Ideogram 공식 API의 이전 Layerize Text 요금",
+          "url": "https://ideogram.ai/pricing/api/",
+          "description": "Ideogram 3.0의 텍스트 분리 API 요청 1회 정가를 확인했다. 확인일 2026-12-24 KST."
+        },
+        {
+          "id": "qwenlayer",
+          "title": "Qwen-Image-Layered 공식 모델 카드",
+          "url": "https://huggingface.co/Qwen/Qwen-Image-Layered",
+          "description": "RGBA 레이어 분해와 공개 가중치 및 Apache 2.0 라이선스를 확인했다. 확인일 2026-12-24 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "선택 기준",
+            "text": "원본 작업 파일이 없어도 개체 선택과 문구 수정 범위가 넓어진다. 결과의 글자 편집 가능 여부와 가려진 픽셀의 복원 충실도는 별도 검수가 필요하며 과금도 실제 반환된 전경 레이어 수에 따라 달라진다.",
+            "source_ids": [
+              "lv",
+              "layer",
+              "fal",
+              "runware",
+              "oldlayer",
+              "oldprice",
+              "qwenlayer"
+            ],
+            "kind": "judgment"
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "확인일은 2026년 12월 24일 KST다. 공급자 시험, Rapidata의 상대 점수와 외부 호스팅 가격을 구별했다. 실제 유료 호출, 청구, 한국어 문자 정확도와 파일 왕복은 시험 전이다.",
+          "source_ids": [
+            "lv",
+            "layer",
+            "fal",
+            "runware",
+            "oldlayer",
+            "oldprice",
+            "qwenlayer"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "이전 모델과 경쟁 모델 비교",
+          "columns": [
+            "모델",
+            "사양",
+            "평가",
+            "표준 요금",
+            "제공 범위"
+          ],
+          "rows": [
+            {
+              "values": [
+                "Ideogram 4.6 Layerize",
+                "평면 이미지에서 배경과 개체 분리. 옵션으로 글자, 위치, 글꼴, 크기, 색상 제공. 1K 또는 2K.",
+                "Rapidata 1,117 ±16 Elo, 7모델 종합. Ideogram의 별도 2K 시험에서 75/75가 레이어를 반환.",
+                "미화 0.04달러/이미지와 0.03달러/전경 레이어. 최대 0.94달러/이미지.",
+                "Ideogram 앱과 v2 API, fal 및 Runware로 제공."
+              ],
+              "source_ids": [
+                "lv",
+                "layer",
+                "fal",
+                "runware"
+              ]
+            },
+            {
+              "values": [
+                "Ideogram 3.0 Layerize Text",
+                "이미지의 글자를 편집 가능한 레이어로 분리.",
+                "신규 모델의 Rapidata 표에서 동일한 조건의 값 미확인.",
+                "요청당 미화 0.09달러. 3.0 텍스트 분리 API 기준.",
+                "Ideogram v2 기존 모델 경로."
+              ],
+              "source_ids": [
+                "oldlayer",
+                "oldprice",
+                "lv"
+              ]
+            },
+            {
+              "values": [
+                "Qwen-Image-Layered",
+                "이미지를 RGBA 레이어로 나누고 각 레이어를 이동하거나 색을 바꿀 수 있다.",
+                "같은 Rapidata 모델 표에 포함. 글자 편집 품질의 동등 비교는 미확인.",
+                "공식 카드에는 자체 호스팅 토큰 정가가 없다. 장비 및 제공자 비용은 별도.",
+                "Apache 2.0 공개 가중치 및 로컬 실행 경로."
+              ],
+              "source_ids": [
+                "lv",
+                "qwenlayer"
+              ]
+            }
+          ],
+          "note": "2026년 12월 24일 KST 확인. 비교 모델별 평가판, 추론 조건과 원문 요금 단위를 보존했다."
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "분해 결과와 이전 텍스트 편집의 차이",
+          "lead": "기존 Layerize Text는 이미지의 글자를 편집 대상으로 분리했다. 4.6 Layerize는 배경, 개체와 쌓이는 순서를 함께 반환한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "배경과 개체",
+              "text": "각 레이어의 위치와 앞뒤 순서가 함께 온다. 한 개체 뒤에 숨어 있던 배경은 모델이 추정해 채운다. 재조합했을 때 보이지 않던 영역의 실제 원본을 복원했다는 보장은 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "lv",
+                "layer"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "글자 형태와 편집 가능 여부",
+              "text": "텍스트 편집 옵션을 켜면 복원 가능한 글자는 위치와 글꼴 속성을 가진 편집용 레이어로 분리된다. 글자를 복원하지 못하면 이미지에 남아서 문자 단위 변경이 어렵다. SVG 텍스트로 받아도 편집기에서 같은 글꼴을 사용할 수 있는지는 별도 조건이다.",
+              "kind": "fact",
+              "source_ids": [
+                "lv",
+                "layer",
+                "oldlayer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "분리 정확도와 속도를 읽는 법",
+          "lead": "Rapidata의 12월 21일 수치는 분리, 재조합과 배경 복원을 함께 평가한 결과다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "사람 선호 평가와 공급자 이미지 시험",
+              "text": "약 12만 5천 응답을 합친 Rapidata 평가에서 4.6 Layerize는 1,117 ±16 Elo, Seedream 5.0 Pro는 1,085 ±16이었다. 같은 평가의 상대 점수 범위다. Ideogram의 2K 시험은 별도로 75개 입력 중 레이어를 반환한 비율을 셌다. Layerize는 75개, Nano Banana 3는 72개, Seedream 5.5는 70개였다. 반환 여부는 레이어마다 정확히 분리됐다는 성공 판정과 다르다.",
+              "kind": "fact",
+              "source_ids": [
+                "lv"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "요청 시각과 표본의 차이",
+              "text": "Ideogram은 최적화 후 37초 안팎의 Layerize 시간을 제시했다. 비교 모델은 세 모델이 모두 성공한 67개 이미지의 중앙값이어서 같은 실행 판의 속도 비율을 확정할 수 없다. 공개 가중치 모델은 더 빠른 외부 호스팅 추정치가 있지만 장치와 대기열 조건이 달라 이 표에 섞지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "lv",
+                "qwenlayer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "1K와 2K 요금 및 제공 범위",
+          "lead": "같은 해상도에서도 전경 레이어가 많으면 이미지 한 장의 비용이 커진다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "요금 상한",
+              "text": "이미지당 미화 0.04달러에는 배경이 포함된다. 반환된 전경 레이어당 0.03달러를 더하고 30개 이후 추가 청구가 멈춘다. 그러므로 전경 8개는 0.28달러, 최대 청구액은 0.94달러다. 반환 가능한 레이어 수와 청구하는 레이어 수는 구별한다.",
+              "kind": "fact",
+              "source_ids": [
+                "lv",
+                "fal",
+                "runware"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "배포 및 남은 조건",
+              "text": "v2 API와 파트너 경로에서 제공을 확인했다. 같은 계열의 4.6 Dev 공개 가중치를 Layerize API의 자체 호스팅 판으로 취급할 근거는 확보하지 못했다. 앱 크레디트, 한국어와 장식 글꼴의 복원율, 게시용 파일 호환성은 공급 문서에서 정량 근거를 찾지 못했다.",
+              "kind": "fact",
+              "source_ids": [
+                "lv",
+                "layer",
+                "runware"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt-ada-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-24",
+      "title": "OpenAI GPT-Ada, Voyager 초대제와 칩 설계 평가의 범위",
+      "description": "OpenAI는 12월 21일 GPT-Ada를 Voyager의 첫 모델로 발표했다.",
+      "deck": "OpenAI는 12월 21일 GPT-Ada를 Voyager의 첫 모델로 발표했다. 선별된 파트너의 과제에서 제공하며 공개 API ID와 정가는 확인되지 않았다. OpenAI가 보고한 GDPx 칩 설계 점수는 Persistent 모드에서 37.1이다.",
+      "scope": "모델 사양, 공식 평가와 과금 단위, 제공 범위",
+      "source_note": "공식 원문 관련 절 및 공개 사양의 확인일은 2026년 12월 24일 KST다.",
+      "summary": [
+        {
+          "label": "판단",
+          "text": "GPT-Ada는 장시간의 기술 과제에서 일반 제공 모델과 다른 작업 범위를 보여 준다. 비교 표의 우위는 모델별 추론 조건이 다른 평가에서 나왔으며, 일반 API 구매 가능성이나 실제 칩 성능으로 확대할 근거는 아직 부족하다.",
+          "source_ids": [
+            "ada",
+            "a63",
+            "a62",
+            "fable",
+            "adabench"
+          ],
+          "kind": "judgment"
+        }
+      ],
+      "highlights": [
+        "GPT-Ada는 장시간의 기술 과제에서 일반 제공 모델과 다른 작업 범위를 보여 준다. 비교 표의 우위는 모델별 추론 조건이 다른 평가에서 나왔으며, 일반 API 구매 가능성이나 실제 칩 성능으로 확대할 근거는 아직 부족하다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "ada",
+          "title": "OpenAI Voyager 발표와 GPT-Ada 기술 평가",
+          "url": "https://openai.com/index/voyager/",
+          "description": "선별 제공 조건과 GDPx 비교, RISC-V 시뮬레이션의 통과 설계 처리량을 확인했다. 확인일 2026-12-24 KST."
+        },
+        {
+          "id": "a63",
+          "title": "OpenAI GPT-6.3 Astra 공식 모델 카드",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+          "description": "GPT-6.3 Astra 공식 문맥, 입력 및 출력 제한과 표준 짧은 문맥 요금을 확인했다. 확인일 2026-12-24 KST."
+        },
+        {
+          "id": "a62",
+          "title": "OpenAI GPT-6.2 Astra 공식 모델 카드",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+          "description": "이전 GPT-6.2 Astra의 최대 출력과 표준 API 요금을 확인했다. 확인일 2026-12-24 KST."
+        },
+        {
+          "id": "fable",
+          "title": "Anthropic Claude Fable 5.2 공식 모델 안내",
+          "url": "https://www.anthropic.com/claude/fable",
+          "description": "대조 모델의 표준 토큰 요금과 API 제공 경로를 확인했다. 확인일 2026-12-24 KST."
+        },
+        {
+          "id": "adabench",
+          "title": "SemiAnalysis GDPx 공식 평가 개요",
+          "url": "https://gdpx.semianalysis.com/",
+          "description": "공개 GDPx 1.0 전체 표의 GPT-Ada 33.6%, Opus 5.6 33.7%, GPT-6.3 Astra 29.3%와 비공개 단가 표시를 확인했다. 확인일 2026-12-24 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "선택 기준",
+            "text": "GPT-Ada는 장시간의 기술 과제에서 일반 제공 모델과 다른 작업 범위를 보여 준다. 비교 표의 우위는 모델별 추론 조건이 다른 평가에서 나왔으며, 일반 API 구매 가능성이나 실제 칩 성능으로 확대할 근거는 아직 부족하다.",
+            "source_ids": [
+              "ada",
+              "a63",
+              "a62",
+              "fable",
+              "adabench"
+            ],
+            "kind": "judgment"
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "확인일은 2026년 12월 24일 KST다. 공급자가 공개한 칩 설계 평가와 제공 방식 위주로 검토했다. 가격 협의, 직접 호출, 같은 추론 예산으로 독립 재실행하거나 실제 칩을 제작해 검증하는 작업은 수행하지 않았다.",
+          "source_ids": [
+            "ada",
+            "a63",
+            "a62",
+            "fable",
+            "adabench"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "이전 모델과 경쟁 모델 비교",
+          "columns": [
+            "모델",
+            "사양",
+            "평가",
+            "표준 요금",
+            "제공 범위"
+          ],
+          "rows": [
+            {
+              "values": [
+                "GPT-Ada",
+                "초대제 기술 모델. 입력 및 출력 한도와 공개 API ID 미공개.",
+                "OpenAI의 GDPx 칩 설계 37.1, Persistent. 별도 RISC-V 모의실험에서 통과 설계 처리량 평균 5.0배.",
+                "표준 API 요금 미공개.",
+                "Voyager의 선별된 조직과 승인된 사용 사례."
+              ],
+              "source_ids": [
+                "ada"
+              ]
+            },
+            {
+              "values": [
+                "GPT-6.3 Astra",
+                "공식 문맥 1,050,000토큰, 최대 입력 922,000토큰과 최대 출력 128,000토큰.",
+                "RISC-V 통과 설계 평균 2.1배. GDPx 발표 표의 GPT-6.3 Astra는 Persistent.",
+                "표준 짧은 문맥에서 100만 토큰당 입력 미화 8달러, 출력 40달러.",
+                "OpenAI 공개 API `gpt-6.3-astra`."
+              ],
+              "source_ids": [
+                "ada",
+                "a63"
+              ]
+            },
+            {
+              "values": [
+                "GPT-6.2 Astra",
+                "공개 API 모델. 최대 출력 128,000토큰.",
+                "RISC-V 통과 설계 평균 1.6배. GDPx 발표 표는 Max 추론.",
+                "표준 짧은 문맥에서 100만 토큰당 입력 미화 8달러, 출력 40달러.",
+                "OpenAI 공개 API `gpt-6.2-astra`."
+              ],
+              "source_ids": [
+                "ada",
+                "a62"
+              ]
+            },
+            {
+              "values": [
+                "Claude Fable 5.2",
+                "장시간 프로젝트를 지원하는 공개 Claude API 모델.",
+                "같은 OpenAI 발표의 GDPx 칩 설계에서 Max 15.6.",
+                "표준 100만 토큰당 입력 미화 8달러, 출력 40달러, 캐시 읽기 0.20달러.",
+                "Anthropic Claude API에 `claude-fable-5-2`로 제공."
+              ],
+              "source_ids": [
+                "ada",
+                "fable"
+              ]
+            }
+          ],
+          "note": "2026년 12월 24일 KST 확인. 비교 모델별 평가판, 추론 조건과 원문 요금 단위를 보존했다."
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "Voyager에서 부여하는 이용 범위",
+          "lead": "OpenAI는 Voyager를 기업과 연구기관을 선별해 특정 과제에 모델이나 공동연구를 제공하는 프로그램으로 설명한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공개 모델과 다른 계약 범위",
+              "text": "GPT-Ada는 이 프로그램에서 처음 제공하는 모델이다. OpenAI 발표는 사용 사례에 따라 파트너가 직접 모델을 쓰거나 연구진이 대신 실험할 수 있다고 구분한다. Voyager 참가 조직에 모든 사용 사례와 모든 기능이 제공된다고 해석할 수 없다. 발표는 제한된 고객의 Codex, OpenAI API와 파트너 플랫폼 경로를 안내했다. 각 경로의 실제 개통·계정 범위는 프로그램에서 확인할 조건이다.",
+              "kind": "fact",
+              "source_ids": [
+                "ada"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "현재 확인된 사양",
+              "text": "확인한 발표에는 GPT-Ada의 파라미터 수, 입력 및 출력 문맥 한도, 공개 API 식별자와 제공 종료일이 없다. GPT-6.3 Astra의 공개 모델 카드에 있는 1,050,000토큰 사양과 Persistent 모드 조건은 Astra에만 해당한다.",
+              "kind": "fact",
+              "source_ids": [
+                "ada",
+                "a63"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "GDPx 칩 설계와 RISC-V 모의실험",
+          "lead": "공급자 발표의 GDPx 결과와 RISC-V 실험은 서로 다른 평가다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "GDPx의 강점과 비교 환경",
+              "text": "OpenAI가 인용한 GDPx 칩 설계 결과에서 GPT-Ada는 37.1을 얻었고 Claude Fable 5.2는 15.6이었다. GPT-Ada와 GPT-6.3 Astra는 Persistent, Claude Fable 5.2와 GPT-6.2 Astra는 Max를 썼다. 이 수치에는 모델뿐 아니라 실행 시간과 추론 방식의 차이도 들어갈 수 있다. 공개 표에서 요청별 비용과 시도 수를 확정할 수 없어 같은 비용의 우위로 해석하기 어렵다.",
+              "kind": "fact",
+              "source_ids": [
+                "ada",
+                "adabench"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "실험에서 탈락한 설계의 의미",
+              "text": "OpenAI의 RISC-V 실험에서 GPT-Ada의 최대 추론 설계 중 90%가 세 조건을 만족했다. 참조 설계 대비 평균 추정 처리량 5.0배는 통과 설계만 집계했으며, 같은 통계에서 GPT-6.3 Astra는 2.1배, GPT-6.2 Astra는 1.6배였다. 성공 설계 평균은 전체 시도 성공률을 대신할 수 없고 모의실험 결과는 제작한 칩의 측정값과 구별된다.",
+              "kind": "fact",
+              "source_ids": [
+                "ada"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "전체 GDPx에선 나타나는 반대 결과",
+              "text": "독립 평가 운영사 SemiAnalysis의 GDPx v1.0 전체 표에서 GPT-Ada는 33.6%, Claude Opus 5.6은 33.7%, GPT-6.3 Astra는 29.3%다. 칩 설계 단일 분야의 37.1과 다른 척도다. Ada의 이용료는 표에 없어 점수 대비 비용 순위를 계산할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "adabench",
+                "ada"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "가격과 제공을 함께 비교할 때",
+          "lead": "Astra와 Fable의 공개 표준 요금은 비교 기준이며 GPT-Ada의 계약 가격을 추정하는 근거로 쓰기 어렵다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공개 대안의 기준 단가",
+              "text": "GPT-6.3 Astra와 GPT-6.2 Astra의 짧은 문맥 표준 API 요금은 각각 100만 토큰당 입력 미화 8달러, 출력 40달러다. Claude Fable 5.2의 공개 표준 요금도 같은 두 액수지만 캐시와 Fast 모드 조건이 별도다. 실제 청구는 토큰 수, 처리 등급과 문맥 구간에 따라 달라진다.",
+              "kind": "fact",
+              "source_ids": [
+                "a63",
+                "a62",
+                "fable"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "title": "선정과 실측의 한계",
+              "text": "GPT-Ada는 해당 파트너 경로가 열렸는지, 과제와 실행 범위를 어디까지 승인했는지를 먼저 확인해야 한다. 정가, 시간 또는 비용 한도, 한국에서의 계약 조건과 모델 수명은 공개 원문에서 확인하지 못했다.",
+              "kind": "fact",
+              "source_ids": [
+                "ada"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

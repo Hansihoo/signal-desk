@@ -276,6 +276,10 @@
     {
       "id": "model-backfill-observations-6-2026-12-23",
       "path": "ai_model_facts.2026-12-23.model-backfill-6.json"
+    },
+    {
+      "id": "model-observations-ada-layerize-2026-12-24",
+      "path": "ai_model_facts.2026-12-24.ada-layerize.json"
     }
   ]
 }

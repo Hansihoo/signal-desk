@@ -191,7 +191,9 @@
     "edgecoder-modernelectra-model-guide",
     "sber-gigachat-4-model-guide",
     "inclusionai-ming-image-0-2-design-model-guide",
-    "glm-5-4-model-guide"
+    "glm-5-4-model-guide",
+    "ideogram-4-6-layerize-model-guide",
+    "openai-gpt-ada-model-guide"
   ],
   "batches": [
     {
@@ -743,6 +745,11 @@
       "id": "model-backfill-guides-6-2026-12-23",
       "input": "research_reports.2026-12-23.model-backfill-6.json",
       "quality": "research_quality.2026-12-23.model-backfill-6.json"
+    },
+    {
+      "id": "model-guides-ada-layerize-2026-12-24",
+      "input": "research_reports.2026-12-24.ada-layerize.json",
+      "quality": "research_quality.2026-12-24.ada-layerize.json"
     }
   ]
 }
