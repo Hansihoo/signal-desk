@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "cohere-transcribe-2-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-23",
+      "title": "Cohere Transcribe 2 — 단어 시각이 있는 전사와 Nano의 처리량",
+      "description": "Cohere의 2B와 450M 전사 모델은 14개 언어와 단어별 시각을 지원한다.",
+      "deck": "Cohere의 2B와 450M 전사 모델은 14개 언어와 단어별 시각을 지원한다. 2B가 영어 전사 오류율에서 Nano보다 낮았고, Nano는 같은 H200 측정에서 처리량이 높았다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 23일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "전사 정확도에 무게를 두면 2B, 같은 장비에서 많은 녹음을 처리하려면 Nano가 후보가 된다. 한국어 운영 판단에는 현재 입력 환경을 반영한 별도 검증이 필요하다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "Cohere의 2B와 450M 전사 모델은 14개 언어와 단어별 시각을 지원한다. 2B가 영어 전사 오류율에서 Nano보다 낮았고, Nano는 같은 H200 측정에서 처리량이 높았다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://docs.cohere.com/changelog/transcribe-2",
+          "title": "Cohere 전사 모델 2 공식 출시",
+          "description": "2B와 450M, 한국어를 포함한 14개 언어와 Apache 2.0. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md",
+          "title": "Cohere 평가 카드",
+          "description": "영어 WER와 FLEURS WER/CER, H200 RTFx의 단위와 비교군을 구분. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://raw.githubusercontent.com/Cohere-Labs/cohere-transcribe-2.0-tech-report/main/cohere_transcribe_2_0_report.pdf",
+          "title": "Cohere Transcribe 2 기술보고서 표 10·13",
+          "description": "H100의 RTFx와 영어 사람 선호를 별도 표에서 확인했다. 확인일 2026-12-23 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "전사 정확도에 무게를 두면 2B, 같은 장비에서 많은 녹음을 처리하려면 Nano가 후보가 된다. 한국어 운영 판단에는 현재 입력 환경을 반영한 별도 검증이 필요하다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자가 공개한 장비 및 데이터셋 조건의 측정이다. 실제 음원 재처리, 서비스 계약 및 과금은 확인 범위 밖이다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "단어 시각과 언어",
+          "lead": "단어 위치의 시간 정보가 추가됐다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "단어 시각과 언어",
+              "text": "한국어를 포함한 14개 언어 지원과 별도로 화자 분리나 스트리밍의 필요 조건은 시험 과제와 제품 문서에서 따로 확인해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "정확도와 처리량의 교환",
+          "lead": "영어 9세트 평균에서는 2B가 Nano보다 낮은 WER를 보였다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "정확도와 처리량의 교환",
+              "text": "H200 표에서 Nano의 RTFx는 20,472, 2B는 8,718이다. RTFx는 정해진 환경의 처리량이며 첫 응답 지연이 아니다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "한국어 오류 단위와 가격",
+          "lead": "FLEURS의 한국어 점수는 CER로 보고되므로 영어 WER와 그대로 비교하기 어렵다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "한국어 오류 단위와 가격",
+              "text": "공개 가중치의 라이선스와 운영 API 요금도 별개다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "H100의 처리량과 사람 선호",
+          "lead": "Cohere 보고서 표 10의 H100 128동시 요청에서 2B와 Nano의 전사 처리량은 4,310 및 8,120 RTFx였다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "H100의 처리량과 사람 선호",
+              "text": "단어 시각을 포함하면 3,969 및 6,115다. 표 13의 영어 블라인드 선호에서 2B는 Scribe v3 46.6%, MAI Transcribe 2 47.6%, 전 세대 Cohere 70.8%였다. 동률은 절반으로 집계했고 MAI 2.5와 직접 비교한 표는 아니다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Transcribe 2",
+                "2B · 14개 언어 · 단어 시각",
+                "영어 9세트 WER 4.97% · H200 RTFx 8,718",
+                "Apache 2.0 가중치 · 운영 API 정가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Transcribe 2 Nano",
+                "450M · 14개 언어",
+                "WER 5.77% · RTFx 20,472",
+                "Apache 2.0 가중치 · 운영 API 정가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Transcribe (03-2026)",
+                "직전 Cohere 모델",
+                "WER 6.72% · RTFx 924",
+                "공급자의 전작 비교"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "yoob ASR Pro v1",
+                "경쟁 전사 API",
+                "WER 4.47% · 카드 처리량 공란",
+                "Cohere 표의 외부 비교값"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

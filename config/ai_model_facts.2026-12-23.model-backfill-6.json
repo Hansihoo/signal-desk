@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "기술보고서14/26/27쪽. H10080GB/16vCPU/128동시요청,약20분녹음과패스당41.2시간분량이다.준비실행뒤최대8패스와모델별최적설정;단일요청지연아님.",
+        "kind": "공식 비교 평가",
+        "suite": "H100 vLLM long audio ASR",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "RTFx",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 2735
+      },
+      "id": "cohere2-vllm-2",
+      "model": "Cohere Transcribe 03-2026",
+      "provider": "Cohere",
+      "source_url": "https://raw.githubusercontent.com/Cohere-Labs/cohere-transcribe-2.0-tech-report/main/cohere_transcribe_2_0_report.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "보고서30쪽Table13의영어사람선호.동률은절반,알려진언어를전달한다.Scribe/MAI2 비교의95%신뢰구간은50%를포함하며MAI2.5가아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "English blind preference vs Scribe v3",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% pairwise win rate",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 46.6
+      },
+      "id": "cohere2-human-0",
+      "model": "Cohere Transcribe 2",
+      "provider": "Cohere",
+      "source_url": "https://raw.githubusercontent.com/Cohere-Labs/cohere-transcribe-2.0-tech-report/main/cohere_transcribe_2_0_report.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "보고서30쪽Table13의영어사람선호.동률은절반,알려진언어를전달한다.Scribe/MAI2 비교의95%신뢰구간은50%를포함하며MAI2.5가아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "English blind preference vs Cohere03-2026",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% pairwise win rate",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 70.8
+      },
+      "id": "cohere2-human-2",
+      "model": "Cohere Transcribe 2",
+      "provider": "Cohere",
+      "source_url": "https://raw.githubusercontent.com/Cohere-Labs/cohere-transcribe-2.0-tech-report/main/cohere_transcribe_2_0_report.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "보고서30쪽Table13의영어사람선호.동률은절반,알려진언어를전달한다.Scribe/MAI2 비교의95%신뢰구간은50%를포함하며MAI2.5가아니다.",
+        "kind": "공식 비교 평가",
+        "suite": "English blind preference vs MAI Transcribe 2",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "% pairwise win rate",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 47.6
+      },
+      "id": "cohere2-human-1",
+      "model": "Cohere Transcribe 2",
+      "provider": "Cohere",
+      "source_url": "https://raw.githubusercontent.com/Cohere-Labs/cohere-transcribe-2.0-tech-report/main/cohere_transcribe_2_0_report.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache2.0 공개가중치/API실험 무료·속도제한;생산ModelVault개별조건",
+        "condition": "공식 카드의 2B/450M 표기. 한국어 포함 14언어와 단어 시각, 자동 언어 처리, clean/verbatim을 지원한다. native streaming, 화자 분리와 어휘 힌트는 없다.",
+        "kind": "공식 사양",
+        "local": true,
+        "parameters": 2,
+        "release": "2026-12-07",
+        "suite": "Cohere Transcribe2 Dec7"
+      },
+      "id": "cohere2-spec-0",
+      "model": "Cohere Transcribe 2",
+      "provider": "Cohere",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "API무료는실험용속도제한접근이다.OpenRouter분당요금은예정이며생산ModelVault는H10080GB/replica와개별계약조건이다.표준분당정가는미확인이다.",
+        "kind": "공식 제공·요금",
+        "suite": "Cohere Dec7 launch",
+        "과금 조건": "가중치라이선스와CPU/GPU/배포비용은별도",
+        "원문 요금": "실험용 무료/속도 제한;생산 정가 미확인"
+      },
+      "id": "cohere2-access-price",
+      "model": "Cohere Transcribe 2",
+      "provider": "Cohere",
+      "source_url": "https://docs.cohere.com/changelog/transcribe-2"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "기술보고서14/26/27쪽. H100 80GB 한 대와16vCPU,128동시요청의 장음성 시험이다.80ms CTC 단어 시각을 포함하며10ms boundary 또는 H200 배치와 다르다.",
+        "kind": "공식 비교 평가",
+        "suite": "H100 vLLM long audio ASR+TS",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "RTFx",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 3969
+      },
+      "id": "cohere2-vllm-ts-0",
+      "model": "Cohere Transcribe 2",
+      "provider": "Cohere",
+      "source_url": "https://raw.githubusercontent.com/Cohere-Labs/cohere-transcribe-2.0-tech-report/main/cohere_transcribe_2_0_report.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "기술보고서14/26/27쪽. H10080GB/16vCPU/128동시요청,약20분녹음과패스당41.2시간분량이다.준비실행뒤최대8패스와모델별최적설정;단일요청지연아님.",
+        "kind": "공식 비교 평가",
+        "suite": "H100 vLLM long audio ASR",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "RTFx",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 4310
+      },
+      "id": "cohere2-vllm-0",
+      "model": "Cohere Transcribe 2",
+      "provider": "Cohere",
+      "source_url": "https://raw.githubusercontent.com/Cohere-Labs/cohere-transcribe-2.0-tech-report/main/cohere_transcribe_2_0_report.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "기술보고서14/26/27쪽. H10080GB/16vCPU/128동시요청,약20분녹음과패스당41.2시간분량이다.준비실행뒤최대8패스와모델별최적설정;단일요청지연아님.",
+        "kind": "공식 비교 평가",
+        "suite": "H100 vLLM long audio ASR",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "RTFx",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 8120
+      },
+      "id": "cohere2-vllm-1",
+      "model": "Cohere Transcribe 2 Nano",
+      "provider": "Cohere",
+      "source_url": "https://raw.githubusercontent.com/Cohere-Labs/cohere-transcribe-2.0-tech-report/main/cohere_transcribe_2_0_report.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "기술보고서14/26/27쪽. H100 80GB 한 대와16vCPU,128동시요청의 장음성 시험이다.80ms CTC 단어 시각을 포함하며10ms boundary 또는 H200 배치와 다르다.",
+        "kind": "공식 비교 평가",
+        "suite": "H100 vLLM long audio ASR+TS",
+        "측정 주체": "Cohere 공식 카드/발표; 외부 비교값은 원문 재인용",
+        "평가 단위": "RTFx",
+        "평가 방향": "높을수록 좋음",
+        "평가 점수": 6115
+      },
+      "id": "cohere2-vllm-ts-1",
+      "model": "Cohere Transcribe 2 Nano",
+      "provider": "Cohere",
+      "source_url": "https://raw.githubusercontent.com/Cohere-Labs/cohere-transcribe-2.0-tech-report/main/cohere_transcribe_2_0_report.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache2.0 공개가중치/API실험 무료·속도제한;생산ModelVault개별조건",
+        "condition": "공식 카드의 2B/450M 표기. 한국어 포함 14언어와 단어 시각, 자동 언어 처리, clean/verbatim을 지원한다. native streaming, 화자 분리와 어휘 힌트는 없다.",
+        "kind": "공식 사양",
+        "local": true,
+        "parameters": 0.45,
+        "release": "2026-12-07",
+        "suite": "Cohere Transcribe2 Dec7"
+      },
+      "id": "cohere2-spec-1",
+      "model": "Cohere Transcribe 2 Nano",
+      "provider": "Cohere",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공개 파일 목록의 가중치 존재 확인; 설치/추론 미실행. 가중치 라이선스와 자체연산/서비스 비용은 별개.",
+        "kind": "제공 조건",
+        "license": "Apache-2.0",
+        "suite": "공식 현재 카드",
+        "제공": "공개 가중치; 태스크/생성 파이프라인별 추가 구성 필요",
+        "표준API정가": "공식 모델별 호스팅 단가 미확인"
+      },
+      "id": "edgecoder31-availability",
+      "model": "EdgeCoder-31M",
+      "provider": "Knowledgator",
+      "source_url": "https://huggingface.co/knowledgator/EdgeCoder-31M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "2026-11-29 확인. 발표/설명은 KVAE11/27, ModernELECTRA11/26, NandiBERT11/24. 저장소 생성/업로드와 실제 공개 전환 시각은 구별.",
+        "context": 8192,
+        "kind": "사양",
+        "parameters_b": 0.031,
+        "suite": "공식 현재 카드",
+        "언어": "영어",
+        "유형": "DeBERTa-v2 판별 encoder; MLM head 없음",
+        "추가 학습": "분류/임베딩 태스크별 학습 필요",
+        "층": 8
+      },
+      "id": "edgecoder31-spec",
+      "model": "EdgeCoder-31M",
+      "provider": "Knowledgator",
+      "source_url": "https://huggingface.co/knowledgator/EdgeCoder-31M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공개 파일 목록의 가중치 존재 확인; 설치/추론 미실행. 가중치 라이선스와 자체연산/서비스 비용은 별개.",
+        "kind": "제공 조건",
+        "license": "Apache-2.0",
+        "suite": "공식 현재 카드",
+        "제공": "공개 가중치; 태스크/생성 파이프라인별 추가 구성 필요",
+        "표준API정가": "공식 모델별 호스팅 단가 미확인"
+      },
+      "id": "edgecoder61-availability",
+      "model": "EdgeCoder-Multilingual-61M",
+      "provider": "Knowledgator",
+      "source_url": "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "11/30공식발표;HF생성11/19·수정11/29는별도.기반NandiBERT와다른검색학습체크포인트.",
+        "context_tokens": 16384,
+        "kind": "사양",
+        "parameters_b": 0.146,
+        "pooling": "task prompt포함mean;L2/cosine",
+        "suite": "현재카드 검색용 추가학습판",
+        "명시 언어": "en+13Indic+ar/id/ms;한국어없음",
+        "지원 축소 차원": "768,512,256,128",
+        "출력 차원": 768
+      },
+      "id": "embeddingnandi150-spec",
+      "model": "EmbeddingNandi-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공식카드·API license표시는Apache2.0.별도LICENSE파일은없고직접요청404.권리검토완료아님.커스텀코드/가중치실행미수행.",
+        "kind": "제공 조건",
+        "license": "Apache-2.0 (card declaration)",
+        "suite": "Apache2.0 권리표시와 공개파일",
+        "비용": "자체추론·저장·검색인프라별도",
+        "표준API정가": "모델별호스팅표준정가미확인"
+      },
+      "id": "embeddingnandi150-availability",
+      "model": "EmbeddingNandi-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "11/30공식발표;HF생성11/19·수정11/29는별도.기반NandiBERT와다른검색학습체크포인트.",
+        "context_tokens": 32768,
+        "kind": "사양",
+        "parameters_b": 0.445,
+        "pooling": "task prompt포함mean;L2/cosine",
+        "suite": "현재카드 검색용 추가학습판",
+        "명시 언어": "en+13Indic+ar/id/ms;한국어없음",
+        "지원 축소 차원": "1024,768,512,256,128",
+        "출력 차원": 1024
+      },
+      "id": "embeddingnandi450-spec",
+      "model": "EmbeddingNandi-450M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-450M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공식카드·API license표시는Apache2.0.별도LICENSE파일은없고직접요청404.권리검토완료아님.커스텀코드/가중치실행미수행.",
+        "kind": "제공 조건",
+        "license": "Apache-2.0 (card declaration)",
+        "suite": "Apache2.0 권리표시와 공개파일",
+        "비용": "자체추론·저장·검색인프라별도",
+        "표준API정가": "모델별호스팅표준정가미확인"
+      },
+      "id": "embeddingnandi450-availability",
+      "model": "EmbeddingNandi-450M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-450M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "Lite 5시간/주간 크레딧": "2000/10000",
+        "Max 5시간/주간 크레딧": "28000/140000",
+        "Pro 5시간/주간 크레딧": "12000/60000",
+        "access": "GLM Coding Plan",
+        "condition": "크레딧=(입력×입력배수+캐시입력×캐시배수+출력×출력배수)/10000. 비혼잡시간50%; 혼잡월~금14–18시UTC+8. 모든플랜5.4지원; 실제청구미검증.",
+        "kind": "공식 요금",
+        "suite": "GLM Coding Plan / credits, not USD",
+        "월 구독 시작 USD": 18,
+        "입력 크레딧 배수": 6.9,
+        "출력 크레딧 배수": 24,
+        "캐시 입력 크레딧 배수": 1.7
+      },
+      "id": "glm53-plan-credits",
+      "model": "GLM-5.3",
+      "provider": "Z.ai",
+      "source_url": "https://docs.z.ai/devpack/overview"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "API",
+        "condition": "11월24일KST표준API표. 캐시적중단가와보관료별개. limited-time free보관은영구무료아님. FlashX별도. 실청구미수행.",
+        "kind": "공식 요금",
+        "suite": "Z.ai Standard API / USD per 1M tokens",
+        "입력 USD / 100만 토큰": 1.4,
+        "출력 USD / 100만 토큰": 4.4,
+        "캐시 입력 USD / 100만 토큰": 0.26
+      },
+      "id": "glm53-api-standard-20261124",
+      "model": "GLM-5.3",
+      "provider": "Z.ai",
+      "source_url": "https://docs.z.ai/guides/overview/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "API",
+        "condition": "11월24일KST표준API표. 캐시적중단가와보관료별개. limited-time free보관은영구무료아님. FlashX별도. 실청구미수행.",
+        "kind": "공식 요금",
+        "suite": "Z.ai Standard API / USD per 1M tokens",
+        "입력 USD / 100만 토큰": 0.15,
+        "출력 USD / 100만 토큰": 0.5,
+        "캐시 입력 USD / 100만 토큰": 0.03
+      },
+      "id": "glm53flash-api-standard-20261124",
+      "model": "GLM-5.3-Flash",
+      "provider": "Z.ai",
+      "source_url": "https://docs.z.ai/guides/overview/pricing"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "Lite 5시간/주간 크레딧": "2000/10000",
+        "Max 5시간/주간 크레딧": "28000/140000",
+        "Pro 5시간/주간 크레딧": "12000/60000",
+        "access": "GLM Coding Plan",
+        "condition": "크레딧=(입력×입력배수+캐시입력×캐시배수+출력×출력배수)/10000. 비혼잡시간50%; 혼잡월~금14–18시UTC+8. 모든플랜5.4지원; 실제청구미검증.",
+        "kind": "공식 요금",
+        "suite": "GLM Coding Plan / credits, not USD",
+        "월 구독 시작 USD": 18,
+        "입력 크레딧 배수": 2.3,
+        "출력 크레딧 배수": 8,
+        "캐시 입력 크레딧 배수": 0.56
+      },
+      "id": "glm53flash-plan-credits",
+      "model": "GLM-5.3-Flash",
+      "provider": "Z.ai",
+      "source_url": "https://docs.z.ai/devpack/overview"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "Lite 5시간/주간 크레딧": "2000/10000",
+        "Max 5시간/주간 크레딧": "28000/140000",
+        "Pro 5시간/주간 크레딧": "12000/60000",
+        "access": "GLM Coding Plan",
+        "condition": "크레딧=(입력×입력배수+캐시입력×캐시배수+출력×출력배수)/10000. 비혼잡시간50%; 혼잡월~금14–18시UTC+8. 모든플랜5.4지원; 실제청구미검증.",
+        "kind": "공식 요금",
+        "suite": "GLM Coding Plan / credits, not USD",
+        "월 구독 시작 USD": 18,
+        "입력 크레딧 배수": 4.6,
+        "출력 크레딧 배수": 16,
+        "캐시 입력 크레딧 배수": 1.1
+      },
+      "id": "glm54-plan-credits",
+      "model": "GLM-5.4",
+      "provider": "Z.ai",
+      "source_url": "https://docs.z.ai/devpack/overview"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "USD / 1M 음성 입력 토큰": 8,
+        "USD / 1M 캐시 음성 입력 토큰": 0.4,
+        "condition": "짧은 문맥의 Standard, 과금 음성 토큰은 20개/초.",
+        "kind": "요금",
+        "suite": "GPT‑6.3 Astra 직접 음성 표준가"
+      },
+      "id": "gpt-6-3-astra-audio",
+      "model": "GPT‑6.3 Astra",
+      "provider": "OpenAI",
+      "source_url": "https://developers.openai.com/api/docs/pricing.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "GraphWalks (%)": 86.8,
+        "Hydrogen (%)": 58.5,
+        "condition": "Google 공개 평가. Helium xhigh 및 동일 발표의 Hydrogen 비교 행.",
+        "effort": "xhigh",
+        "kind": "공식 평가",
+        "suite": "GraphWalks (256K–1M)"
+      },
+      "id": "gemini-helium-graphwalks",
+      "model": "Gemini Helium",
+      "provider": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 요금": "미확인",
+        "condition": "문서이미지→DocLang;API정가미표기.2B체크포인트전체2.68B와본체2.2B를구분.",
+        "kind": "사양",
+        "parameters_b": 2.2,
+        "suite": "V2 공개 카드",
+        "가중치": "Apache2.0카드표시;LICENSE경로404"
+      },
+      "id": "docling2-spec-2-2",
+      "model": "Granite Docling V2 2B",
+      "provider": "IBM",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "API 요금": "미확인",
+        "condition": "문서이미지→DocLang;API정가미표기.2B체크포인트전체2.68B와본체2.2B를구분.",
+        "kind": "사양",
+        "parameters_b": 0.54,
+        "suite": "V2 공개 카드",
+        "가중치": "Apache2.0카드표시;LICENSE경로404"
+      },
+      "id": "docling2-spec-0-54",
+      "model": "Granite Docling V2 500M",
+      "provider": "IBM",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "IBM공통harness;8평가nDCG@5/@10범위혼합.인코딩속도는ViDoRev1/v2 bf16;Granitebatch32/FA2.GPUpreproc.독립재현아님.",
+        "harness": "공식블로그speed against quality",
+        "kind": "공식 평가",
+        "suite": "IBM8 visual suites / H200 throughput",
+        "unit": "0–1",
+        "원문 값": "0.721",
+        "측정 주체": "IBM",
+        "페이지/초": 35.3,
+        "평가": "8평가 nDCG 평균",
+        "평가 점수": 0.721
+      },
+      "id": "granite-vision-r2-competitor-0",
+      "model": "Granite Embedding748M Vision R2",
+      "provider": "IBM 비교표",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "GPU참고예시": "4×141GB급/8×80GB;최소메모리아님",
+        "condition": "가중치MIT와API가격·하드웨어비용구분",
+        "kind": "제공 조건",
+        "license": "MIT",
+        "suite": "공식카드2026-11-23",
+        "공식API단가": "미확인"
+      },
+      "id": "ling32-license",
+      "model": "Ling-3.2-air",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-air/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "카드의총/활성값;동일계열Ling3.2Flash와다른ID.맥락은공식config와추론레시피.",
+        "context": 262144,
+        "kind": "사양",
+        "parameters_b": 124,
+        "suite": "공식카드2026-11-23",
+        "입력": "텍스트·이미지·영상",
+        "출력": "텍스트",
+        "표준API정가": "미확인",
+        "활성 파라미터(B)": 5.5
+      },
+      "id": "ling32-spec",
+      "model": "Ling-3.2-air",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-air/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "2.5 제품 상세에 표시된 오디오 처리 시간당 가격. 계정·Azure 계약·별도 할인 종료 조건은 확인하지 않았다.",
+        "kind": "공식 요금 공시",
+        "suite": "MAI2.5 product Dec7",
+        "과금 조건": "제품 페이지 표시가; 실제 계약·청구 미시험",
+        "원문 요금": "$0.10 / audio hour"
+      },
+      "id": "mai25-promo-price",
+      "model": "MAI Transcribe 2.5",
+      "provider": "Microsoft",
+      "source_url": "https://microsoft.ai/models/mai-transcribe-2-5/"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "PDFTable2;M4 Max,temperature1/top_p0.95. SemiAnalysis 제공점수; 세부프로토콜/표본이번원문에서미확인.",
+        "kind": "공식 평가",
+        "suite": "GDPx v1.0",
+        "원문 단위": "Table2 보고값; 원문표에%미표시",
+        "측정 주체": "MiniMax공식취합; 원평가자는condition참조",
+        "평가 점수": 5.3
+      },
+      "id": "minimax-m4-gdpx1",
+      "model": "MiniMax M4",
+      "provider": "MiniMax",
+      "source_url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/docs/MiniMax_M4_Technical_Report.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "PDFTable2;M4 Max,temperature1/top_p0.95. AppendixB: Artificial Analysis/Stirrup. 공급자보고서재인용; 전체공식원시로그미확인.",
+        "kind": "공식 평가",
+        "suite": "FrontierCode-AA 2.0",
+        "원문 단위": "Table2 보고값; 원문표에%미표시",
+        "측정 주체": "MiniMax공식취합; 원평가자는condition참조",
+        "평가 점수": 33.0
+      },
+      "id": "minimax-m4-frontiercode2",
+      "model": "MiniMax M4",
+      "provider": "MiniMax",
+      "source_url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/docs/MiniMax_M4_Technical_Report.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "PDFTable2;M4 Max,temperature1/top_p0.95. 경쟁값AA/mini-swe-agent,Neon은AA/Antigravity. 측정주체/Harness차이보존.",
+        "kind": "공식 평가",
+        "suite": "Terminal Bench 4.1",
+        "원문 단위": "Table2 보고값; 원문표에%미표시",
+        "측정 주체": "MiniMax공식취합; 원평가자는condition참조",
+        "평가 점수": 56.6
+      },
+      "id": "minimax-m4-terminal41",
+      "model": "MiniMax M4",
+      "provider": "MiniMax",
+      "source_url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/docs/MiniMax_M4_Technical_Report.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "PDFTable2;M4 Max,temperature1/top_p0.95. 내부50문항×8회 평균통과율; 모델별실행기다름. Opus/다른모델Claude Code,GPT Codex,Neon Antigravity.",
+        "kind": "공식 평가",
+        "suite": "Code++ (Internal)",
+        "원문 단위": "Table2 보고값; 원문표에%미표시",
+        "측정 주체": "MiniMax공식취합; 원평가자는condition참조",
+        "평가 점수": 50.3
+      },
+      "id": "minimax-m4-codeplusplus",
+      "model": "MiniMax M4",
+      "provider": "MiniMax",
+      "source_url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/docs/MiniMax_M4_Technical_Report.pdf"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache2.0 공개가중치; 호스팅API정가미확인",
+        "condition": "Ai2 모델 카드의 공개 최종 체크포인트와 훈련 시퀀스 16,384. 추론 맥락·VRAM은 실행 조건에 따라 다르다.",
+        "kind": "공식 사양",
+        "local": true,
+        "parameters": 27.0,
+        "release": "2026-12-02",
+        "suite": "MolmoWeb2 final RL Dec2"
+      },
+      "id": "molmoweb2-27b-spec",
+      "model": "MolmoWeb2-27B",
+      "provider": "Ai2",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache2.0 공개가중치; 호스팅API정가미확인",
+        "condition": "Ai2 모델 카드의 공개 최종 체크포인트와 훈련 시퀀스 16,384. 추론 맥락·VRAM은 실행 조건에 따라 다르다.",
+        "kind": "공식 사양",
+        "local": true,
+        "parameters": 4.0,
+        "release": "2026-12-02",
+        "suite": "MolmoWeb2 final RL Dec2"
+      },
+      "id": "molmoweb2-4b-spec",
+      "model": "MolmoWeb2-4B",
+      "provider": "Ai2",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "access": "Apache2.0 공개가중치; 호스팅API정가미확인",
+        "condition": "Ai2 모델 카드의 공개 최종 체크포인트와 훈련 시퀀스 16,384. 추론 맥락·VRAM은 실행 조건에 따라 다르다.",
+        "kind": "공식 사양",
+        "local": true,
+        "parameters": 9.0,
+        "release": "2026-12-02",
+        "suite": "MolmoWeb2 final RL Dec2"
+      },
+      "id": "molmoweb2-9b-spec",
+      "model": "MolmoWeb2-9B",
+      "provider": "Ai2",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공개 파일 목록의 가중치 존재 확인; 설치/추론 미실행. 가중치 라이선스와 자체연산/서비스 비용은 별개.",
+        "kind": "제공 조건",
+        "license": "Apache-2.0",
+        "suite": "공식 현재 카드",
+        "제공": "공개 가중치; 태스크/생성 파이프라인별 추가 구성 필요",
+        "표준API정가": "공식 모델별 호스팅 단가 미확인"
+      },
+      "id": "nandibert150-availability",
+      "model": "NandiBERT-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/NandiBERT-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공식 모델 카드의 encoder 규모와 문맥이다. MLM 전체 파일 규모와 분리한다.",
+        "context": 16384,
+        "kind": "사양",
+        "parameters_b": 0.146,
+        "suite": "공식 현재 카드",
+        "유형": "양방향 encoder/MLM",
+        "집계 기준": "146M encoder, 파일에는 MLM 출력층 포함; 카드 반올림값"
+      },
+      "id": "nandibert150-spec",
+      "model": "NandiBERT-150M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/NandiBERT-150M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공개 파일 목록의 가중치 존재 확인; 설치/추론 미실행. 가중치 라이선스와 자체연산/서비스 비용은 별개.",
+        "kind": "제공 조건",
+        "license": "Apache-2.0",
+        "suite": "공식 현재 카드",
+        "제공": "공개 가중치; 태스크/생성 파이프라인별 추가 구성 필요",
+        "표준API정가": "공식 모델별 호스팅 단가 미확인"
+      },
+      "id": "nandibert450-availability",
+      "model": "NandiBERT-450M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/NandiBERT-450M/raw/main/README.md"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "fields": {
+        "condition": "공식 모델 카드의 encoder 규모와 문맥이다. MLM 전체 파일 규모와 분리한다.",
+        "context": 32768,
+        "kind": "사양",
+        "parameters_b": 0.445,
+        "suite": "공식 현재 카드",
+        "유형": "양방향 encoder/MLM",
+        "집계 기준": "445M encoder, 파일에는 MLM 출력층 포함; 카드 반올림값"
+      },
+      "id": "nandibert450-spec",
+      "model": "NandiBERT-450M",
+      "provider": "FrontiersMind",
+      "source_url": "https://huggingface.co/FrontiersMind/NandiBERT-450M/raw/main/README.md"
+    }
+  ]
+}
