@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "hy4-1-flash-spec",
+      "model": "Hy4.1 flash",
+      "provider": "Tencent",
+      "source_url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "사양",
+        "suite": "Tencent Hy4.1 flash 공식 카드",
+        "condition": "전체는 Engram 포함, 활성은 텍스트와 시각 인코더를 따로 표시. BF16 및 INT4 제공.",
+        "모델 ID": "Hy4.1-flash",
+        "문맥 토큰": 1048576,
+        "총 파라미터 B": 220,
+        "Engram 파라미터 B": 63.5,
+        "텍스트 활성 파라미터 B": 11.3,
+        "시각 인코더 파라미터 B": 0.43,
+        "입력": "텍스트 및 이미지",
+        "출력": "텍스트",
+        "status": "공개 제공",
+        "access": "WorkBuddy, API 및 가중치"
+      }
+    },
+    {
+      "id": "hy4-1-flash-osworld-2-1",
+      "model": "Hy4.1 flash",
+      "provider": "Tencent",
+      "source_url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "평가",
+        "suite": "OSWorld 2.1",
+        "condition": "Tencent 자체 보고. WorkBuddy 하네스를 강화학습에 포함. 실행 반복 수와 전체 재현 설정 미확인.",
+        "unit": "% task success rate",
+        "평가 점수": 74.9,
+        "이전 Hy4 flash 대비 변화 %p": 6.8
+      }
+    },
+    {
+      "id": "hy4-1-flash-base-kor-bench",
+      "model": "Hy4.1 flash",
+      "provider": "Tencent",
+      "source_url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "평가",
+        "suite": "KOR-Bench 기본 모델 3-shot",
+        "condition": "Tencent 카드의 Base 비교. WorkBuddy 실행 평가와 다른 체크포인트. 표는 점수 단위와 세부 하네스를 별도 명시하지 않음.",
+        "unit": "모델 카드 표기 점수",
+        "평가 점수": 54.7,
+        "샷 수": 3,
+        "Hy4 Base": 57.6,
+        "DeepSeek-V4-flash-Base": 53.4
+      }
+    },
+    {
+      "id": "hy4-1-flash-base-cvbench",
+      "model": "Hy4.1 flash",
+      "provider": "Tencent",
+      "source_url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "평가",
+        "suite": "CVBench 기본 모델 4-shot",
+        "condition": "Tencent 카드의 Base 비교. WorkBuddy 실행 평가와 다른 체크포인트. 표는 점수 단위와 세부 하네스를 별도 명시하지 않음.",
+        "unit": "모델 카드 표기 점수",
+        "평가 점수": 83.4,
+        "샷 수": 4,
+        "Hy4 Base": 86.7
+      }
+    },
+    {
+      "id": "hy4-1-flash-tencent-standard",
+      "model": "Hy4.1 flash",
+      "provider": "Tencent",
+      "source_url": "https://openrouter.ai/tencent/hy4.1-flash",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "요금",
+        "suite": "OpenRouter Tencent Cloud 표준",
+        "condition": "공개 표준 단가. 실제 빌링에서 프로모션과 라우팅을 확인할 필요가 있다.",
+        "unit": "USD / 100만 토큰",
+        "provider_price_unit": "USD per 1M tokens (Input /M, Output /M, Cache read /M)",
+        "currency": "USD",
+        "입력 USD / 100만 토큰": 0.07,
+        "출력 USD / 100만 토큰": 0.281,
+        "캐시 읽기 USD / 100만 토큰": 0.003,
+        "release": "2026-12-24"
+      }
+    },
+    {
+      "id": "hy4-1-flash-tencent-discount",
+      "model": "Hy4.1 flash",
+      "provider": "Tencent",
+      "source_url": "https://openrouter.ai/tencent/hy4.1-flash",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "요금",
+        "suite": "OpenRouter Tencent Cloud 할인",
+        "condition": "확인 시 50% 할인. 할인 종료일 미확인.",
+        "unit": "USD / 100만 토큰",
+        "provider_price_unit": "USD per 1M tokens (Input /M, Output /M, Cache read /M)",
+        "currency": "USD",
+        "입력 USD / 100만 토큰": 0.035,
+        "출력 USD / 100만 토큰": 0.1405,
+        "캐시 읽기 USD / 100만 토큰": 0.0015,
+        "release": "2026-12-24"
+      }
+    },
+    {
+      "id": "hy4-1-flash-deepinfra-discount",
+      "model": "Hy4.1 flash",
+      "provider": "Tencent",
+      "source_url": "https://openrouter.ai/tencent/hy4.1-flash",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "요금",
+        "suite": "OpenRouter DeepInfra 할인",
+        "condition": "확인 시 20% 할인. 표준 단가는 입력 0.070, 출력 0.281, 캐시 읽기 0.003 USD/100만 토큰. 할인 종료일 미확인.",
+        "unit": "USD / 100만 토큰",
+        "provider_price_unit": "USD per 1M tokens (Input /M, Output /M, Cache read /M)",
+        "currency": "USD",
+        "입력 USD / 100만 토큰": 0.056,
+        "출력 USD / 100만 토큰": 0.2248,
+        "캐시 읽기 USD / 100만 토큰": 0.0024,
+        "release": "2026-12-24"
+      }
+    },
+    {
+      "id": "neutts-mini-1-product-spec",
+      "model": "NeuTTS Mini 1",
+      "provider": "Neuphonic",
+      "source_url": "https://www.neuphonic.com/models/neutts-mini-1",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "사양",
+        "suite": "Neuphonic 제품 페이지 Q8_0 GGUF",
+        "condition": "백본과 디코더만 집계. 선택 음성 인코더 제외. 배포 모델 카드와 수치의 집계 기준 차이 미확인.",
+        "파라미터 M": 53.8,
+        "디코더 파라미터 M": 16.8,
+        "합성 파일 MB": 81.0,
+        "출력 Hz": 24000,
+        "언어 수": 9,
+        "입력": "텍스트",
+        "출력": "모노 스트리밍 음성",
+        "release": "2026-12-22",
+        "access": "온디바이스 가중치"
+      }
+    },
+    {
+      "id": "neutts-mini-1-distribution-spec",
+      "model": "NeuTTS Mini 1",
+      "provider": "Neuphonic",
+      "source_url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "사양",
+        "suite": "Hugging Face 배포 카드 Q8_0 GGUF",
+        "condition": "계정과 배포 약관 동의 필요. 두 파일의 카드 표시값을 합산. 제품 페이지와 집계 기준 차이 미확인.",
+        "디코더 파라미터 약 M": 10.7,
+        "백본 MB": 54.1,
+        "디코더 MB": 24.5,
+        "합성 파일 표시 합계 MB": 78.6,
+        "모델 ID": "neuphonic/neutts-mini-1",
+        "status": "약관 동의 후 다운로드"
+      }
+    },
+    {
+      "id": "neutts-mini-1-mobile-ios-audible",
+      "model": "NeuTTS Mini 1",
+      "provider": "Neuphonic",
+      "source_url": "https://www.neuphonic.com/blog/introducing-neutts-mini-1",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "평가",
+        "suite": "iPhone 첫 가청 발화 중앙값",
+        "condition": "Neuphonic 공개 자체 비교. 공급자 기본 실행 구성과 영어 문장. 첫 가청 발화는 선행 무음을 포함하며 첫 오디오와 다른 지표.",
+        "unit": "ms",
+        "평가 점수": 19,
+        "기기 수": 20,
+        "Phonon 40M multilingual": 147
+      }
+    },
+    {
+      "id": "neutts-mini-1-mobile-android-audible",
+      "model": "NeuTTS Mini 1",
+      "provider": "Neuphonic",
+      "source_url": "https://www.neuphonic.com/blog/introducing-neutts-mini-1",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "평가",
+        "suite": "Android 첫 가청 발화 중앙값",
+        "condition": "Neuphonic 공개 자체 비교. 공급자 기본 실행 구성과 영어 문장. 첫 가청 발화는 선행 무음을 포함하며 첫 오디오와 다른 지표.",
+        "unit": "ms",
+        "평가 점수": 48,
+        "기기 수": 43,
+        "Phonon 40M multilingual": 209
+      }
+    },
+    {
+      "id": "neutts-mini-1-mobile-ios-first-audio",
+      "model": "NeuTTS Mini 1",
+      "provider": "Neuphonic",
+      "source_url": "https://www.neuphonic.com/blog/introducing-neutts-mini-1",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "평가",
+        "suite": "iPhone 첫 오디오 청크 중앙값",
+        "condition": "Neuphonic 공개 자체 비교. 공급자 기본 실행 구성과 영어 문장. 첫 가청 발화는 선행 무음을 포함하며 첫 오디오와 다른 지표.",
+        "unit": "ms",
+        "평가 점수": 13,
+        "기기 수": 20,
+        "Phonon 40M multilingual": 11
+      }
+    },
+    {
+      "id": "neutts-mini-1-mobile-ios-rtf",
+      "model": "NeuTTS Mini 1",
+      "provider": "Neuphonic",
+      "source_url": "https://www.neuphonic.com/blog/introducing-neutts-mini-1",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "평가",
+        "suite": "iPhone 합성 실시간 계수 중앙값",
+        "condition": "Neuphonic 공개 자체 비교. 공급자 기본 실행 구성과 영어 문장. 첫 가청 발화는 선행 무음을 포함하며 첫 오디오와 다른 지표.",
+        "unit": "RTF (합성 시간 ÷ 음성 길이)",
+        "평가 점수": 0.045,
+        "기기 수": 20,
+        "Phonon 40M multilingual": 0.038
+      }
+    },
+    {
+      "id": "neutts-mini-1-android-two-threads",
+      "model": "NeuTTS Mini 1",
+      "provider": "Neuphonic",
+      "source_url": "https://www.neuphonic.com/blog/introducing-neutts-mini-1",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "평가",
+        "suite": "Android 두 CPU 스레드 첫 가청 발화 중앙값",
+        "condition": "Neuphonic 자체 비교. 모든 엔진을 두 CPU 스레드로 고정. Mini 1은 42대, 경쟁 모델은 43대. Kokoro의 첫 오디오 2,690 ms와 별도.",
+        "unit": "ms",
+        "평가 점수": 61,
+        "기기 수": 42,
+        "Phonon 40M multilingual": 209,
+        "Kokoro-82M": 2752
+      }
+    },
+    {
+      "id": "neutts-mini-1-local-rate",
+      "model": "NeuTTS Mini 1",
+      "provider": "Neuphonic",
+      "source_url": "https://www.neuphonic.com/pricing",
+      "checked_on": "2026-12-25",
+      "fields": {
+        "kind": "요금",
+        "suite": "Neuphonic 자체 기기 다운로드와 실행",
+        "condition": "허용 범위 내 직접 실행의 공급자 사용료. 모델 라이선스의 산업 배포 조건, 기기, 운영, 별도 기업 지원 및 클라우드 API는 포함되지 않음.",
+        "unit": "USD / 자체 실행",
+        "provider_price_unit": "free to download and run",
+        "currency": "USD",
+        "공급자 자체 실행 사용료 USD": 0
+      }
+    }
+  ]
+}

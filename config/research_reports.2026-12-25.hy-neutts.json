@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "tencent-hy4-1-flash-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-25",
+      "title": "Hy4.1 flash, 화면 조작 성공률과 100만 토큰을 낮은 요금에",
+      "description": "Tencent의 Hy4.1 flash는 100만 토큰 문맥과 기존 단가를 유지하며 WorkBuddy 화면 조작을 강화했다.",
+      "deck": "Tencent의 Hy4.1 flash는 100만 토큰 문맥과 기존 단가를 유지하며 WorkBuddy 화면 조작을 강화했다. 공급자 시험에서 OSWorld 2.1 성공률이 74.9%였지만, 같은 카드의 기본 모델 평가에서는 Hy4 Base가 앞선 항목도 있다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 25일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "화면 조작을 쓰는 WorkBuddy와 저비용 이미지 입력의 후보다. 모델 교체 판단에는 실제 대상 화면의 성공률과, 표준 단가로 환산한 작업당 토큰을 함께 비교할 근거가 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "highlights": [
+        "Tencent의 Hy4.1 flash는 100만 토큰 문맥과 기존 단가를 유지하며 WorkBuddy 화면 조작을 강화했다. 공급자 시험에서 OSWorld 2.1 성공률이 74.9%였지만, 같은 카드의 기본 모델 평가에서는 Hy4 Base가 앞선 항목도 있다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md",
+          "title": "Tencent Hy4.1 flash 공식 모델 카드",
+          "description": "모델 사양, WorkBuddy 훈련과 OSWorld 2.1, 기본 모델의 별도 비교 확인일 2026-12-25 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/",
+          "title": "Tencent Hy4 flash 발표",
+          "description": "이전 모델의 총 가중치와 활성 규모, 100만 토큰 문맥 및 Tencent 발표 요금 확인일 2026-12-25 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://openrouter.ai/tencent/hy4.1-flash",
+          "title": "OpenRouter Hy4.1 flash 제공 및 요금",
+          "description": "Tencent Cloud 및 DeepInfra 표준과 할인 단가, 2026년 12월 24일 제공 표기 확인일 2026-12-25 KST."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE",
+          "title": "Tencent Hy License 원문",
+          "description": "자체 배포 시 대규모 서비스에 적용되는 별도 라이선스 조항 확인일 2026-12-25 KST."
+        },
+        {
+          "id": "s5",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+          "title": "Tencent 공식 INT4 배포판",
+          "description": "동일 모델의 공식 INT4 양자화 배포 경로 확인일 2026-12-25 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "화면 조작을 쓰는 WorkBuddy와 저비용 이미지 입력의 후보다. 모델 교체 판단에는 실제 대상 화면의 성공률과, 표준 단가로 환산한 작업당 토큰을 함께 비교할 근거가 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "수치는 Tencent 공개 평가와 호스팅 표기다. 실제 서비스 지연, 여러 앱을 잇는 작업의 성공률, 독립 재현, 할인 종료일은 확인되지 않았다. 기본 체크포인트 점수와 WorkBuddy 성공률은 평가판과 하네스가 다르다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "모델 규모와 화면 입력",
+          "lead": "Hy4.1 flash는 이미지와 텍스트를 받아 텍스트를 출력하는 Tencent 모델이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 규모와 화면 입력",
+              "text": "모델 카드의 언어 백본은 155.5B, Engram 조회 테이블은 63.5B다. 시각 인코더 0.43B와 보조 초안 모델 0.85B가 따로 표시된다. 활성 파라미터 11.3B는 텍스트 추론에 관여하는 규모이므로 전체 가중치나 자체 호스팅 시 필요한 메모리와 구분해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "WorkBuddy와 OSWorld 2.1",
+          "lead": "가장 큰 공개 변화는 그래픽 화면을 조작하는 작업의 성공률이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "WorkBuddy와 OSWorld 2.1",
+              "text": "Tencent는 WorkBuddy 하네스를 강화학습에 반영했고 OSWorld 2.1에서 74.9%로 Hy4 flash보다 6.8%p 올랐다고 보고했다. 평가 전체의 재실행 설정과 비용은 공개 표에서 같은 수준으로 확인되지 않았다. 여러 앱의 조율이나 전문 작업은 공급자 카드에도 추가 개선 영역으로 남아 있다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "기본 모델의 반대 결과",
+          "lead": "그래픽 작업의 개선이 모든 기본 능력에 이어지지는 않았다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "기본 모델의 반대 결과",
+              "text": "카드의 KOR-Bench 3-shot은 신형 기본 모델이 Hy4 Base보다 2.9점 낮고 비교에 포함된 DeepSeek-V4-flash-Base보다 1.3점 높다. CVBench 4-shot은 83.4 대 86.7로 이전 계열이 높다. 두 비교는 모델 카드의 기본 모델 결과이며, OSWorld의 WorkBuddy 설정을 적용한 점수로 읽을 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "가중치와 API의 비용 조건",
+          "lead": "OpenRouter는 Hy4.1 flash의 출시일을 2026년 12월 24일로 표시했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "가중치와 API의 비용 조건",
+              "text": "확인 시 Tencent Cloud는 50% 할인 단가 $0.035/$0.1405/$0.0015, DeepInfra는 20% 할인 단가 $0.056/$0.2248/$0.0024를 표시했다. 입력, 출력, 캐시 읽기 순이며 원 단위는 100만 토큰이다. 카드에는 BF16과 INT4 가중치가 있고 각각 별도 모델로 계산하지 않는다. 자체 배포의 하드웨어 비용과 Tencent Hy License 적용은 API 단가와 별개이며 일정 규모의 제3자용 모델 서비스에는 별도 계약 조건을 읽어야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3",
+                "s4",
+                "s5"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델 및 평가판",
+            "공개 사양",
+            "공식 비교 결과",
+            "제공 및 표준 단가"
+          ],
+          "note": "2026-12-25 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "Hy4.1 flash / WorkBuddy",
+                "전체 약 220B, 텍스트 활성 11.3B와 시각 인코더 0.43B, 1,048,576 토큰",
+                "OSWorld 2.1 성공률 74.9%, Tencent 자체 보고",
+                "WorkBuddy, API, 가중치. OpenRouter Tencent Cloud 표준 입력 $0.070, 출력 $0.281, 캐시 읽기 $0.003/100만 토큰"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "Hy4 flash / 이전 체크포인트",
+                "전체 224B, 약 12B 활성, 최대 100만 토큰",
+                "같은 Tencent 발표 기준 신형이 6.8%p 앞섬. 역산하면 이전 68.1%",
+                "Tencent가 발표한 API 요금 약 $0.070/$0.281/$0.003, 동일 단위"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "Hy4.1 flash Base / Hy4 Base",
+                "모델 카드 기본 체크포인트, WorkBuddy 결과와 별개",
+                "KOR-Bench 3-shot 54.7 대 57.6, CVBench 4-shot 83.4 대 86.7",
+                "두 기본 체크포인트의 별도 표준 API 단가는 확인되지 않음"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "DeepSeek-V4-flash-Base",
+                "Tencent 표의 경쟁사 기본 체크포인트",
+                "같은 KOR-Bench 3-shot 표에서 53.4, Hy4.1 flash Base는 54.7",
+                "해당 기본 체크포인트의 상용 API 제공 및 단가 확인되지 않음"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4",
+                "s5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neutts-mini-1-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-25",
+      "title": "NeuTTS Mini 1, 한국어를 포함한 9개 언어의 기기 내 음성 합성",
+      "description": "Neuphonic이 2026년 12월 22일 공개한 NeuTTS Mini 1은 한국어를 포함한 9개 언어를 24 kHz 음성으로 기기에서 합성한다.",
+      "deck": "Neuphonic이 2026년 12월 22일 공개한 NeuTTS Mini 1은 한국어를 포함한 9개 언어를 24 kHz 음성으로 기기에서 합성한다. 공급자 휴대폰 비교에서는 첫 발화가 빨랐지만, iPhone에서는 경쟁 모델이 첫 오디오 신호와 합성 처리 속도에서 앞섰다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "공식 원문 및 공개 비교의 확인일은 2026년 12월 25일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "네트워크 호출을 피하면서 한국어 첫 응답을 빠르게 내는 기기 내 합성 후보다. 실제 전환 판단에서는 대상 기기의 첫 발화와 긴 음성의 처리 속도를 따로 보고 상용 임베딩 라이선스를 확인할 필요가 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ]
+        }
+      ],
+      "highlights": [
+        "Neuphonic이 2026년 12월 22일 공개한 NeuTTS Mini 1은 한국어를 포함한 9개 언어를 24 kHz 음성으로 기기에서 합성한다. 공급자 휴대폰 비교에서는 첫 발화가 빨랐지만, iPhone에서는 경쟁 모델이 첫 오디오 신호와 합성 처리 속도에서 앞섰다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://www.neuphonic.com/blog/introducing-neutts-mini-1",
+          "title": "Neuphonic 공개 발표와 모바일 평가",
+          "description": "발표일과 기기 내 제공, 모바일 최초 가청 발화와 첫 오디오 및 RTF 비교 확인일 2026-12-25 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://www.neuphonic.com/models/neutts-mini-1",
+          "title": "Neuphonic 제품 사양",
+          "description": "공급자 합성 모델 크기과 9개 언어, 24 kHz 사양 확인일 2026-12-25 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+          "title": "NeuTTS Mini 1 배포 모델 카드",
+          "description": "허가형 다운로드와 별도 파일 크기, 언어 및 모노 24 kHz 확인일 2026-12-25 KST."
+        },
+        {
+          "id": "s4",
+          "url": "https://www.neuphonic.com/pricing",
+          "title": "Neuphonic 온디바이스와 API 요금",
+          "description": "기기 실행과 별도 클라우드 API 및 유료 기업 지원의 비용 조건 확인일 2026-12-25 KST."
+        },
+        {
+          "id": "s5",
+          "url": "https://github.com/neuphonic/neutts",
+          "title": "NeuTTS 런타임 및 모델 안내",
+          "description": "이전 Air와 Mini 1 등 가중치 라이선스 구분 확인일 2026-12-25 KST."
+        },
+        {
+          "id": "s6",
+          "url": "https://gradium.ai/blog/release-phonon-open-weight",
+          "title": "Gradium Phonon 공식 발표",
+          "description": "40M 다국어 제공 언어와 상용 문의 조건 확인일 2026-12-25 KST."
+        },
+        {
+          "id": "s7",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+          "title": "Kokoro-82M 공식 모델 카드",
+          "description": "Kokoro 파라미터와 배포 카드의 Apache-2.0 표시 확인일 2026-12-25 KST."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "네트워크 호출을 피하면서 한국어 첫 응답을 빠르게 내는 기기 내 합성 후보다. 실제 전환 판단에서는 대상 기기의 첫 발화와 긴 음성의 처리 속도를 따로 보고 상용 임베딩 라이선스를 확인할 필요가 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6",
+              "s7"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "모바일 비교는 Neuphonic 발표의 결과다. 독립 시험, 한국어 발음 정확도 및 MOS, 스마트폰 외 플랫폼의 동일 측정은 확인되지 않았다. 제품 사양과 배포 카드의 디코더 크기는 서로 다른 공개 원문 수치를 유지했다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "기기에서 한국어 24 kHz 생성",
+          "lead": "Mini 1은 한국어, 영어, 프랑스어, 독일어, 스페인어, 이탈리아어, 포르투갈어, 중국어, 일본어의 모노 24 kHz 스트리밍을 공개했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "기기에서 한국어 24 kHz 생성",
+              "text": "제품 페이지는 합성 백본 37.0M, 디코더 16.8M 및 Q8_0 합계 81.0 MB를 제시한다. 배포 카드의 약 10.7M 디코더와 파일 표시 합계 78.6 MB는 표기 기준이 일치하는지 확인되지 않아 별도 수치로 보존한다. 선택 파일은 두 합성 합계에서 제외했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "이전 NeuTTS와 모바일 경쟁 모델",
+          "lead": "NeuTTS-Air를 함께 지원하지만 Mini 1의 9개 언어 및 휴대폰 평가를 이전 Air로 옮겨 읽을 수 없다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "이전 NeuTTS와 모바일 경쟁 모델",
+              "text": "Neuphonic이 비교한 동일 기종 집합의 중앙값은 iPhone 20대에서 첫 가청 발화 19 대 147 ms, Android 43대에서 48 대 209 ms였다. Phonon 40M 다국어판과 비교한 수치다. 별도 Android 2스레드 표에서 Kokoro-82M의 첫 가청 발화는 2,752 ms, Mini 1은 61 ms였다. Kokoro의 2,690 ms는 같은 표의 첫 오디오 신호다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s5",
+                "s6",
+                "s7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "첫 오디오와 첫 가청 발화의 차이",
+          "lead": "첫 가청 발화는 시작부 무음이 지난 뒤의 시간이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "첫 오디오와 첫 가청 발화의 차이",
+              "text": "공급자 기본 구성의 iPhone 측정에서 첫 오디오 신호는 Mini 1 13 ms, Phonon 11 ms였고, 오디오 길이 대비 합성 시간인 RTF는 0.045 대 0.038로 Phonon이 더 낮았다. 공급자 비교의 영어 문장과 실행 구성을 다른 한국어 품질이나 지속 처리량 보장에 사용할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "모델 파일 접근과 실제 배포 비용",
+          "lead": "공급자는 자체 기기의 다운로드와 실행을 무료로 공시한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 파일 접근과 실제 배포 비용",
+              "text": "Hugging Face에서 가중치를 받으려면 조건을 확인하고 계정 정보 공유에 동의해야 한다. Mini 1 가중치에 NeuTTS Open License 1.1이 적용되며, Apache 2.0인 이전 Air와 같은 권리를 전제할 수 없다. 클라우드 API 월정액은 별도 제품이며 기기, 운영 및 유료 기업 지원 비용도 건별 모델 요금과 구분된다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3",
+                "s4",
+                "s5"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "사양 및 제공",
+            "모바일 첫 가청 발화",
+            "표준 요금 및 라이선스"
+          ],
+          "note": "2026-12-25 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "NeuTTS Mini 1",
+                "한국어 등 9개 언어, 모노 24 kHz. 공식 제품 설명 53.8M, Q8_0 합성 81.0 MB",
+                "iPhone 19 ms, Android 48 ms",
+                "자체 기기의 허용된 다운로드 및 실행 과금 $0. 상용 출시 조건 및 기업 지원 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4",
+                "s5",
+                "s6",
+                "s7"
+              ]
+            },
+            {
+              "values": [
+                "NeuTTS-Air",
+                "같은 런타임이 지원하는 이전 오픈 가중치 모델",
+                "이번 Mini 1 휴대폰 비교 수치 없음",
+                "Apache 2.0, 자체 실행 인프라 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4",
+                "s5",
+                "s6",
+                "s7"
+              ]
+            },
+            {
+              "values": [
+                "Gradium Phonon 40M multilingual",
+                "40M, 단일 다국어 가중치 5개 언어",
+                "iPhone 147 ms, Android 209 ms",
+                "실험용 공개 가중치 조건과 상용 문의를 별도 명시. 공개 상용 단가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4",
+                "s5",
+                "s6",
+                "s7"
+              ]
+            },
+            {
+              "values": [
+                "Kokoro-82M",
+                "82M, Apache 2.0 가중치",
+                "Android 2스레드 2,752 ms. 같은 조건의 Mini 1은 61 ms",
+                "자체 실행 시 호스팅 단가 없음. 외부 API와 운영 비용 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4",
+                "s5",
+                "s6",
+                "s7"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

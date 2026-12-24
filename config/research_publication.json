@@ -193,7 +193,9 @@
     "inclusionai-ming-image-0-2-design-model-guide",
     "glm-5-4-model-guide",
     "ideogram-4-6-layerize-model-guide",
-    "openai-gpt-ada-model-guide"
+    "openai-gpt-ada-model-guide",
+    "tencent-hy4-1-flash-model-guide",
+    "neutts-mini-1-model-guide"
   ],
   "batches": [
     {
@@ -750,6 +752,11 @@
       "id": "model-guides-ada-layerize-2026-12-24",
       "input": "research_reports.2026-12-24.ada-layerize.json",
       "quality": "research_quality.2026-12-24.ada-layerize.json"
+    },
+    {
+      "id": "model-guides-hy-neutts-2026-12-25",
+      "input": "research_reports.2026-12-25.hy-neutts.json",
+      "quality": "research_quality.2026-12-25.hy-neutts.json"
     }
   ]
 }

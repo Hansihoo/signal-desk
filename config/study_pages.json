@@ -221,7 +221,9 @@
     "inclusionai-ming-image-0-2-design-model-guide",
     "glm-5-4-model-guide",
     "ideogram-4-6-layerize-model-guide",
-    "openai-gpt-ada-model-guide"
+    "openai-gpt-ada-model-guide",
+    "tencent-hy4-1-flash-model-guide",
+    "neutts-mini-1-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -857,6 +859,12 @@
     ],
     "openai-gpt-ada-model-guide": [
       "4d7e74705330cc77d31b6367ebf6cf51c917778bfb54dc4278fd6c740bafb7f5"
+    ],
+    "tencent-hy4-1-flash-model-guide": [
+      "6db61188fc7f1ff22fee52962a25ef256552aba82f92e7d974ab9b7268b75ccb"
+    ],
+    "neutts-mini-1-model-guide": [
+      "31e476d847d14b02a0d14765846ba0c2fe2c01e9c722619364c895f19b022fbe"
     ]
   },
   "model_introduction_editions": {
@@ -1431,6 +1439,12 @@
     ],
     "openai-gpt-ada-model-guide": [
       "4d7e74705330cc77d31b6367ebf6cf51c917778bfb54dc4278fd6c740bafb7f5"
+    ],
+    "tencent-hy4-1-flash-model-guide": [
+      "6db61188fc7f1ff22fee52962a25ef256552aba82f92e7d974ab9b7268b75ccb"
+    ],
+    "neutts-mini-1-model-guide": [
+      "31e476d847d14b02a0d14765846ba0c2fe2c01e9c722619364c895f19b022fbe"
     ]
   },
   "model_introduction_purpose_editions": {
@@ -1994,6 +2008,12 @@
     ],
     "openai-gpt-ada-model-guide": [
       "4d7e74705330cc77d31b6367ebf6cf51c917778bfb54dc4278fd6c740bafb7f5"
+    ],
+    "tencent-hy4-1-flash-model-guide": [
+      "6db61188fc7f1ff22fee52962a25ef256552aba82f92e7d974ab9b7268b75ccb"
+    ],
+    "neutts-mini-1-model-guide": [
+      "31e476d847d14b02a0d14765846ba0c2fe2c01e9c722619364c895f19b022fbe"
     ]
   },
   "model_introduction_reader_editions": {
@@ -2489,6 +2509,12 @@
     ],
     "openai-gpt-ada-model-guide": [
       "4d7e74705330cc77d31b6367ebf6cf51c917778bfb54dc4278fd6c740bafb7f5"
+    ],
+    "tencent-hy4-1-flash-model-guide": [
+      "6db61188fc7f1ff22fee52962a25ef256552aba82f92e7d974ab9b7268b75ccb"
+    ],
+    "neutts-mini-1-model-guide": [
+      "31e476d847d14b02a0d14765846ba0c2fe2c01e9c722619364c895f19b022fbe"
     ]
   }
 }
