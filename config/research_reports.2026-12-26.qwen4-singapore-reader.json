@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "qwen4-35b-a3b-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-26",
+      "title": "Qwen4 35B A3B, 공개 가중치와 싱가포르 API 요금",
+      "description": "공개 가중치로 구동할 때와 싱가포르 QwenCloud API를 쓸 때의 문맥, 평가와 비용을 비교한다.",
+      "deck": "Qwen4 35B A3B는 활성 파라미터를 약 3B로 유지하는 공개 가중치 모델이다. 싱가포르 표준 API는 100만 토큰당 입력 0.06달러, 출력 0.36달러다.",
+      "scope": "공식 모델 사양과 제공, 평가 결과 및 요금 조건",
+      "source_note": "최초 사양과 평가 출처는 2026년 12월 23일, QwenCloud 요금은 2026년 12월 26일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "자체 운영에서는 100만 토큰 문맥과 별도로 가중치 적재 크기를 고려해야 한다. 관리형 API의 토큰 및 캐시 단가는 싱가포르 International 표준을 기준으로 비교할 수 있다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "highlights": [
+        "Qwen4 35B A3B는 활성 파라미터를 약 3B로 유지하는 공개 가중치 모델이다. 싱가포르 표준 API는 100만 토큰당 입력 0.06달러, 출력 0.36달러다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md",
+          "title": "Qwen 공식 가중치 카드",
+          "description": "공개 체크포인트와 문맥. 총 규모에 임베딩 및 MTP 계층이 별도 기술된다. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/raw/main/README.md",
+          "title": "NVIDIA 비교 카드 DeepSWE v1.1",
+          "description": "NVIDIA 평가의 Qwen4와 Cascade 3 비교. 확인일 2026-12-23 KST."
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.qwencloud.com/models/qwen4-35b-a3b",
+          "title": "QwenCloud Qwen4 35B A3B 공식 요금",
+          "description": "QwenCloud의 싱가포르 International 표준 API 요금, 캐시 청구 및 문맥 조건. 2026년 12월 26일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "공개 가중치의 장비 비용과 싱가포르 관리형 API의 표준 토큰 요금을 비교할 수 있다. 실제 한국어 문서의 처리 품질과 장비당 동시 처리량은 별도 측정이 필요하다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "직접 운영의 GPU 비용은 확인하지 않았다. 관리형 API 요금은 싱가포르 International의 표준 종량제이며 할인과 베이징 Global 적용 범위는 확인되지 않았다.",
+          "source_ids": [
+            "s3"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "공개 체크포인트의 규모",
+          "lead": "모델 이름의 35B와 활성 3B는 같은 의미가 아니다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공개 체크포인트의 규모",
+              "text": "Qwen 문서는 n-gram 임베딩과 다중 토큰 예측 계층을 별도로 명시한다. 1,048,576토큰 문맥은 구성상 길이로, 긴 입력의 품질이나 장비당 동시 요청을 보장하지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "코딩 평가는 같은 공급자 표에서 비교",
+          "lead": "NVIDIA 표의 DeepSWE v1.1은 Qwen4 61.8%, Cascade 3 55.4%다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "코딩 평가는 같은 공급자 표에서 비교",
+              "text": "Qwen 카드의 별도 Terminal Bench 4.1에서는 Qwen4 21.2보다 이전 Qwen3.8 Flash Next 24.2가 높았다. 두 모델의 카드에 있는 개별 점수를 서로 다른 실행 조건으로 연결하지 않고 해당 표의 열을 사용했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "regional-api-price",
+          "title": "싱가포르 표준 API 요금",
+          "lead": "싱가포르 International 표준 API의 100만 토큰당 입력은 미화 0.06달러, 출력은 0.36달러다. 캐시 읽기는 0.003달러이고, 5분 및 1시간 명시적 캐시 생성은 각각 0.075달러와 0.12달러다. 할인은 제외했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "API 문맥과 출력 한도",
+              "text": "공식 API 문맥은 100만 토큰이다. 출력 한도는 비추론 128K와 추론 256K로 다르고, 입력과 출력을 모두 각 최대치까지 같은 요청에서 쓸 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "평가 확인일 2026년 12월 23일(KST), API 요금 확인일 2026년 12월 26일(KST).",
+          "rows": [
+            {
+              "values": [
+                "Qwen4 35B A3B",
+                "35B 중 활성 3B, 카드 별도 임베딩 20B·MTP 2B",
+                "61.8%",
+                "공개 가중치. QwenCloud 싱가포르 International 표준 입력 $0.06, 출력 $0.36 / 100만 토큰"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Nemotron Labs Cascade 3 30B A3B",
+                "공개 NVIDIA 비교 모델",
+                "55.4%",
+                "공개 가중치"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

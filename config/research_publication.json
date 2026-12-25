@@ -769,6 +769,11 @@
       "id": "qwen4-singapore-guide-2026-12-26",
       "input": "research_reports.2026-12-26.qwen4-singapore.json",
       "quality": "research_quality.2026-12-26.qwen4-singapore.json"
+    },
+    {
+      "id": "qwen4-singapore-reader-2026-12-26",
+      "input": "research_reports.2026-12-26.qwen4-singapore-reader.json",
+      "quality": "research_quality.2026-12-26.qwen4-singapore-reader.json"
     }
   ]
 }
