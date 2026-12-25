@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "agent-venus-35ba3b-spec",
+      "model": "Agent-Venus-35BA3B",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/raw/main/README.md",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "사양",
+        "suite": "inclusionAI 모델 카드와 배포 구성",
+        "condition": "전체와 활성 규모는 개발팀 표기. 문맥값은 BF16 vLLM 공개 구성이고 실제 용량 측정은 제외.",
+        "context": 262144,
+        "status": "공개 가중치",
+        "access": "Apache 2.0",
+        "모델 ID": "inclusionAI/Agent-Venus-35BA3B",
+        "총 파라미터 B": 35,
+        "활성 파라미터 B": 3,
+        "공개 구성 GPU 수": 1,
+        "입력": "텍스트 및 이미지",
+        "출력": "텍스트 및 도구 호출"
+      }
+    },
+    {
+      "id": "agent-venus-35ba3b-access",
+      "model": "Agent-Venus-35BA3B",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/raw/main/LICENSE",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "제공",
+        "suite": "가중치 라이선스 및 제공 확인",
+        "condition": "Apache 2.0 원문은 복제, 수정, 배포의 적용 조건을 정한다. 배포 시 라이선스 및 관련 고지 조건이 적용된다.",
+        "access": "자체 배포",
+        "status": "공개 가중치",
+        "라이선스": "Apache 2.0",
+        "공식 호스팅 표준 요금": "미확인"
+      }
+    },
+    {
+      "id": "agent-venus-35ba3b-mcp-atlas",
+      "model": "Agent-Venus-35BA3B",
+      "provider": "inclusionAI",
+      "source_url": "https://arxiv.org/html/2612.39625v1",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "평가",
+        "suite": "MCP-Atlas",
+        "condition": "Venus Team v1 표 2, 도구 선택·호출 평가. 모델별 추론 방식과 평가 주석은 논문을 따른다. 수치는 공급자 결과이며 추론 및 비교값 조건은 표 2 주석을 참조.",
+        "평가 점수": 85.7,
+        "원문 단위": "%",
+        "평가판": "arXiv:2612.39625v1"
+      }
+    },
+    {
+      "id": "agent-venus-35ba3b-webarena-verified",
+      "model": "Agent-Venus-35BA3B",
+      "provider": "inclusionAI",
+      "source_url": "https://arxiv.org/html/2612.39625v1",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "평가",
+        "suite": "WebArena-Verified",
+        "condition": "Venus Team v1 표 2, 논문의 브라우저 과업 실행 환경. 수치는 공급자 결과이며 추론 및 비교값 조건은 표 2 주석을 참조.",
+        "평가 점수": 65.5,
+        "원문 단위": "%",
+        "평가판": "arXiv:2612.39625v1"
+      }
+    },
+    {
+      "id": "agent-venus-35ba3b-visbrowse",
+      "model": "Agent-Venus-35BA3B",
+      "provider": "inclusionAI",
+      "source_url": "https://arxiv.org/html/2612.39625v1",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "평가",
+        "suite": "VisBrowse",
+        "condition": "Venus Team v1 표 2, 자체 검색 하네스와 Qwen3.6-35B-A3B 비추론 판정. 수치는 공급자 결과이며 추론 및 비교값 조건은 표 2 주석을 참조.",
+        "평가 점수": 72.8,
+        "원문 단위": "%",
+        "평가판": "arXiv:2612.39625v1"
+      }
+    },
+    {
+      "id": "agent-venus-35ba3b-spreadsheetbench-2",
+      "model": "Agent-Venus-35BA3B",
+      "provider": "inclusionAI",
+      "source_url": "https://arxiv.org/html/2612.39625v1",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "평가",
+        "suite": "SpreadsheetBench 2",
+        "condition": "Venus Team v1 표 2, Qwen3.8-Max 시각 판정. 수치는 공급자 결과이며 추론 및 비교값 조건은 표 2 주석을 참조.",
+        "평가 점수": 26.8,
+        "원문 단위": "%",
+        "평가판": "arXiv:2612.39625v1"
+      }
+    },
+    {
+      "id": "agent-venus-35ba3b-osworld-verified",
+      "model": "Agent-Venus-35BA3B",
+      "provider": "inclusionAI",
+      "source_url": "https://arxiv.org/html/2612.39625v1",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "평가",
+        "suite": "OSWorld-Verified",
+        "condition": "Venus Team v1 표 2, 데스크톱 과업. Venus 전용 실행 환경 및 기준 모델별 조건은 논문을 따른다. 수치는 공급자 결과이며 추론 및 비교값 조건은 표 2 주석을 참조.",
+        "평가 점수": 83.1,
+        "원문 단위": "%",
+        "평가판": "arXiv:2612.39625v1"
+      }
+    },
+    {
+      "id": "agent-venus-35ba3b-terminal-bench-4-1",
+      "model": "Agent-Venus-35BA3B",
+      "provider": "inclusionAI",
+      "source_url": "https://arxiv.org/html/2612.39625v1",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "평가",
+        "suite": "Terminal-Bench 4.1",
+        "condition": "Venus Team v1 표 2. Qwen3.8-Flash-Next의 값은 논문이 Artificial Analysis 결과를 인용했다. 수치는 공급자 결과이며 추론 및 비교값 조건은 표 2 주석을 참조.",
+        "평가 점수": 12.1,
+        "원문 단위": "%",
+        "평가판": "arXiv:2612.39625v1"
+      }
+    },
+    {
+      "id": "agent-venus-125ba6b-spec",
+      "model": "Agent-Venus-125BA6B",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B/raw/main/README.md",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "사양",
+        "suite": "inclusionAI 모델 카드와 배포 구성",
+        "condition": "전체와 활성 규모는 개발팀 표기. 문맥값은 BF16 vLLM 공개 구성이고 실제 용량 측정은 제외.",
+        "context": 262144,
+        "status": "공개 가중치",
+        "access": "Qwen Community License 1.0",
+        "모델 ID": "inclusionAI/Agent-Venus-125BA6B",
+        "총 파라미터 B": 125,
+        "활성 파라미터 B": 6,
+        "공개 구성 GPU 수": 4,
+        "입력": "텍스트 및 이미지",
+        "출력": "텍스트 및 도구 호출"
+      }
+    },
+    {
+      "id": "agent-venus-125ba6b-access",
+      "model": "Agent-Venus-125BA6B",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B/raw/main/LICENSE",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "제공",
+        "suite": "가중치 라이선스 및 제공 확인",
+        "condition": "라이선스는 월간 활성 이용자 1억 명 초과 또는 월매출 미화 2,000만 달러 초과인 상업 제품이나 서비스에 모델명 표시를 요구한다. 모델 서비스 또는 AI 업무 비서 사업에는 조항이 정의한 상업 사용에 Qwen 별도 라이선스가 필요하다. 제3자에게 기능, 출력 또는 모델 접근을 제공하지 않는 내부 이용 예외가 별도로 정의돼 있다.",
+        "access": "자체 배포",
+        "status": "공개 가중치",
+        "라이선스": "Qwen Community License 1.0",
+        "공식 호스팅 표준 요금": "미확인"
+      }
+    },
+    {
+      "id": "agent-venus-125ba6b-mcp-atlas",
+      "model": "Agent-Venus-125BA6B",
+      "provider": "inclusionAI",
+      "source_url": "https://arxiv.org/html/2612.39625v1",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "평가",
+        "suite": "MCP-Atlas",
+        "condition": "Venus Team v1 표 2, 도구 선택·호출 평가. 모델별 추론 방식과 평가 주석은 논문을 따른다. 수치는 공급자 결과이며 추론 및 비교값 조건은 표 2 주석을 참조.",
+        "평가 점수": 89.8,
+        "원문 단위": "%",
+        "평가판": "arXiv:2612.39625v1"
+      }
+    },
+    {
+      "id": "agent-venus-125ba6b-webarena-verified",
+      "model": "Agent-Venus-125BA6B",
+      "provider": "inclusionAI",
+      "source_url": "https://arxiv.org/html/2612.39625v1",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "평가",
+        "suite": "WebArena-Verified",
+        "condition": "Venus Team v1 표 2, 논문의 브라우저 과업 실행 환경. 수치는 공급자 결과이며 추론 및 비교값 조건은 표 2 주석을 참조.",
+        "평가 점수": 67.2,
+        "원문 단위": "%",
+        "평가판": "arXiv:2612.39625v1"
+      }
+    },
+    {
+      "id": "agent-venus-125ba6b-visbrowse",
+      "model": "Agent-Venus-125BA6B",
+      "provider": "inclusionAI",
+      "source_url": "https://arxiv.org/html/2612.39625v1",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "평가",
+        "suite": "VisBrowse",
+        "condition": "Venus Team v1 표 2, 자체 검색 하네스와 Qwen3.6-35B-A3B 비추론 판정. 수치는 공급자 결과이며 추론 및 비교값 조건은 표 2 주석을 참조.",
+        "평가 점수": 74.6,
+        "원문 단위": "%",
+        "평가판": "arXiv:2612.39625v1"
+      }
+    },
+    {
+      "id": "agent-venus-125ba6b-spreadsheetbench-2",
+      "model": "Agent-Venus-125BA6B",
+      "provider": "inclusionAI",
+      "source_url": "https://arxiv.org/html/2612.39625v1",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "평가",
+        "suite": "SpreadsheetBench 2",
+        "condition": "Venus Team v1 표 2, Qwen3.8-Max 시각 판정. 수치는 공급자 결과이며 추론 및 비교값 조건은 표 2 주석을 참조.",
+        "평가 점수": 31.2,
+        "원문 단위": "%",
+        "평가판": "arXiv:2612.39625v1"
+      }
+    },
+    {
+      "id": "agent-venus-125ba6b-osworld-verified",
+      "model": "Agent-Venus-125BA6B",
+      "provider": "inclusionAI",
+      "source_url": "https://arxiv.org/html/2612.39625v1",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "평가",
+        "suite": "OSWorld-Verified",
+        "condition": "Venus Team v1 표 2, 데스크톱 과업. Venus 전용 실행 환경 및 기준 모델별 조건은 논문을 따른다. 수치는 공급자 결과이며 추론 및 비교값 조건은 표 2 주석을 참조.",
+        "평가 점수": 85.9,
+        "원문 단위": "%",
+        "평가판": "arXiv:2612.39625v1"
+      }
+    },
+    {
+      "id": "agent-venus-125ba6b-terminal-bench-4-1",
+      "model": "Agent-Venus-125BA6B",
+      "provider": "inclusionAI",
+      "source_url": "https://arxiv.org/html/2612.39625v1",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "평가",
+        "suite": "Terminal-Bench 4.1",
+        "condition": "Venus Team v1 표 2. Qwen3.8-Flash-Next의 값은 논문이 Artificial Analysis 결과를 인용했다. 수치는 공급자 결과이며 추론 및 비교값 조건은 표 2 주석을 참조.",
+        "평가 점수": 34.3,
+        "원문 단위": "%",
+        "평가판": "arXiv:2612.39625v1"
+      }
+    }
+  ]
+}

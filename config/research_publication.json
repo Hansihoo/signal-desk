@@ -195,7 +195,9 @@
     "ideogram-4-6-layerize-model-guide",
     "openai-gpt-ada-model-guide",
     "tencent-hy4-1-flash-model-guide",
-    "neutts-mini-1-model-guide"
+    "neutts-mini-1-model-guide",
+    "agent-venus-35ba3b-model-guide",
+    "agent-venus-125ba6b-model-guide"
   ],
   "batches": [
     {
@@ -757,6 +759,16 @@
       "id": "model-guides-hy-neutts-2026-12-25",
       "input": "research_reports.2026-12-25.hy-neutts.json",
       "quality": "research_quality.2026-12-25.hy-neutts.json"
+    },
+    {
+      "id": "agent-venus-guides-2026-12-26",
+      "input": "research_reports.2026-12-26.agent-venus.json",
+      "quality": "research_quality.2026-12-26.agent-venus.json"
+    },
+    {
+      "id": "qwen4-singapore-guide-2026-12-26",
+      "input": "research_reports.2026-12-26.qwen4-singapore.json",
+      "quality": "research_quality.2026-12-26.qwen4-singapore.json"
     }
   ]
 }

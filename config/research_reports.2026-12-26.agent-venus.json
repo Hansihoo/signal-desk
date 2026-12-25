@@ -1,0 +1,495 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "agent-venus-35ba3b-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-26",
+      "title": "Agent-Venus-35BA3B, 브라우저 시각 검색과 Apache 2.0 가중치",
+      "description": "Agent-Venus-35BA3B의 기반 모델과 경쟁 모델 비교를 통해 성능, 제공 조건과 도입 비용을 판단한다.",
+      "deck": "Agent-Venus-35BA3B는 Qwen4-35B-A3B를 추가 학습한 공개 가중치 모델이다. 공급자 시험에서 VisBrowse는 72.8%였고, 같은 표의 기반 모델은 64.5%였다.",
+      "scope": "공식 사양, 공급자 평가와 제공 조건",
+      "source_note": "공식 원문 확인일은 2026년 12월 26일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "시각 검색 성능과 Apache 2.0 가중치가 우선이면 35B를 검토할 근거가 있다. 일반 웹 작업의 성공률과 문맥 길이가 우선이면 같은 조건의 검증이 더 필요하다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "highlights": [
+        "Agent-Venus-35BA3B는 Qwen4-35B-A3B를 추가 학습한 공개 가중치 모델이다. 공급자 시험에서 VisBrowse는 72.8%였고, 같은 표의 기반 모델은 64.5%였다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/raw/main/README.md",
+          "title": "inclusionAI Agent-Venus-35BA3B 모델 카드",
+          "description": "개발사가 밝힌 모델 규모와 기반 체크포인트, 제공 조건 확인일 2026년 12월 26일(KST)."
+        },
+        {
+          "id": "s2",
+          "url": "https://arxiv.org/html/2612.39625v1",
+          "title": "Venus Team 기술 보고서 v1",
+          "description": "표 2의 네 과업군 평가와 표 5의 같은 기반 모델 대비 출력 토큰 조건 확인일 2026년 12월 26일(KST)."
+        },
+        {
+          "id": "s3",
+          "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/raw/main/LICENSE",
+          "title": "가중치 라이선스 원문",
+          "description": "다운로드할 수 있는 가중치의 배포 및 상업 사용 조건 확인일 2026년 12월 26일(KST)."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md",
+          "title": "Qwen4-35B-A3B 공식 카드",
+          "description": "기반 모델의 자체 문맥 사양 확인일 2026년 12월 26일(KST)."
+        },
+        {
+          "id": "s5",
+          "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1017/endpoints",
+          "title": "OpenRouter DeepSeek Flash 제공자별 요금",
+          "description": "Wafer 표준 단가와 제공자를 대조했다. 수치는 해당 경로의 USD 단가다. 확인일 2026년 12월 26일(KST)."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 판단",
+            "text": "시각 검색 성능과 Apache 2.0 가중치가 우선이면 35B를 검토할 근거가 있다. 일반 웹 작업의 성공률과 문맥 길이가 우선이면 같은 조건의 검증이 더 필요하다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "모든 평가값은 Venus Team 공개 보고서 v1 또는 그 보고서가 인용한 값이다. 독립 재실행, 장시간 지연, 한국어 정확도, 실제 GPU 비용, 개발사 표준 호스팅 API 요금은 확인되지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "모델 개요",
+          "lead": "두 모델은 이미지와 텍스트를 읽고 텍스트 및 도구 호출을 반환한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 개요",
+              "text": "Agent-Venus-35BA3B는 MoE 구조를 사용한다. 입력마다 필요한 일부 전문가 층을 골라 사용하는 방식이다. 개발팀은 총 35B, 활성 3B로 분류했다. 이는 공급자의 규모 표기이며 배포 파일의 텐서 집계나 필요한 GPU 메모리와는 별도다. Hugging Face의 두 저장소 생성일은 12월 22일이고, 이번 판은 12월 25일 수정된 카드와 공개 보고서를 확인했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "기반 모델 대비 변화",
+          "lead": "같은 체크포인트 계열에서 작업 결과를 비교했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "기반 모델 대비 변화",
+              "text": "VisBrowse에서 64.5%가 72.8%가 됐고 같은 하네스의 생성 토큰은 81.4% 줄었다. WebArena-Verified에서는 둘 다 65.5%였으며 35B의 생성 토큰은 36.0% 늘었다. Qwen4 카드의 기본 문맥은 1,048,576토큰이고 Venus 35B의 공개 구성은 262,144토큰이다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "경쟁 모델 대비 장점과 한계",
+          "lead": "시각 검색, 웹과 데스크톱, 스프레드시트 평가는 서로 다른 능력을 본다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "경쟁 모델 대비 장점과 한계",
+              "text": "OSWorld-Verified에서 83.1%로 기반판 61.2%와 DeepSeek의 75.2%보다 높았다. SpreadsheetBench 2는 26.8%로 DeepSeek의 27.4%와 125B의 31.2%보다 낮았다. Terminal-Bench 4.1에서도 12.1%로 DeepSeek 39.4%에 뒤졌다. VisBrowse의 점수는 Venus Team의 자체 검색 하네스와 Qwen3.6-35B-A3B 비추론 판정을 사용했고, SpreadsheetBench 2는 Qwen3.8-Max가 시각 판정을 했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "가중치, 배포 비용과 제공 조건",
+          "lead": "다운로드 조건과 추론 비용은 서로 다른 비용 항목이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "가중치, 배포 비용과 제공 조건",
+              "text": "공식 BF16 구성 예시는 vLLM에서 GPU 1개와 262,144토큰 문맥을 사용한다. 공급자는 구성 점검 결과라고 밝히며 실제 GPU 전체 실행이나 최소 메모리는 검증하지 않았다. Apache 2.0 원문은 복제, 수정, 배포의 적용 조건을 정한다. 배포 시 라이선스 및 관련 고지 조건이 적용된다. 자체 운영의 비용은 하드웨어와 사용량에 따라 달라진다. 비교용 DeepSeek Flash의 Wafer API는 100만 토큰당 입력 0.04달러, 출력 0.30달러다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3",
+                "s5"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "기반 모델 및 경쟁 모델 비교",
+          "columns": [
+            "모델",
+            "규모와 문맥",
+            "가중치와 제공",
+            "VisBrowse (%)",
+            "SpreadsheetBench 2 (%)",
+            "Terminal-Bench 4.1 (%)",
+            "표준 요금 (USD / 100만 토큰)"
+          ],
+          "note": "평가는 Venus Team 기술 보고서 v1 표 2의 백분율이다. 모델별 하네스, 재인용 및 추론 조건은 논문 주석과 본문에 표시한다. 요금은 2026년 12월 26일 확인한 표준 제공 경로의 단가다.",
+          "rows": [
+            {
+              "values": [
+                "Agent-Venus-35BA3B",
+                "35B 전체, 3B 활성, 262,144토큰 공개 구성",
+                "공개 가중치, Apache 2.0",
+                "72.8",
+                "26.8",
+                "12.1",
+                "공식 관리형 API 단가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Qwen4-35B-A3B",
+                "35B, 3B 활성, 1,048,576토큰",
+                "Qwen 공개 가중치",
+                "64.5",
+                "24.9",
+                "5.6",
+                "같은 자체 운영 조건의 단가 미확인"
+              ],
+              "source_ids": [
+                "s2",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Agent-Venus-125BA6B",
+                "125B / 활성 6B",
+                "공개 가중치",
+                "74.6",
+                "31.2",
+                "34.3",
+                "공식 관리형 API 단가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "DeepSeek-V4.1-Flash-1017",
+                "Wafer 경로의 문맥 한도는 제공자별 조건",
+                "OpenRouter Wafer API",
+                "70.4",
+                "27.4",
+                "39.4",
+                "입력 $0.04 / 출력 $0.30"
+              ],
+              "source_ids": [
+                "s2",
+                "s5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agent-venus-125ba6b-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-26",
+      "title": "Agent-Venus-125BA6B, 큰 모델의 화면 작업 성능과 상업 사용 조건",
+      "description": "Agent-Venus-125BA6B의 기반 모델과 경쟁 모델 비교를 통해 성능, 제공 조건과 도입 비용을 판단한다.",
+      "deck": "Agent-Venus-125BA6B는 Qwen3.8-Flash-Next를 추가 학습한 공개 가중치 모델이다. 공급자 시험에서 VisBrowse는 74.6%였고, 같은 표의 기반 모델은 69.2%였다.",
+      "scope": "공식 사양, 공급자 평가와 제공 조건",
+      "source_note": "공식 원문 확인일은 2026년 12월 26일(KST)이다.",
+      "summary": [
+        {
+          "label": "핵심 판단",
+          "text": "화면 조작과 문서 작업 점수가 우선이면 125B를 검토할 근거가 있다. 상업 서비스에서는 배포 비용과 업무 비서 및 모델 서비스 라이선스 조건이 모델 선택을 좌우한다.",
+          "kind": "judgment",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "highlights": [
+        "Agent-Venus-125BA6B는 Qwen3.8-Flash-Next를 추가 학습한 공개 가중치 모델이다. 공급자 시험에서 VisBrowse는 74.6%였고, 같은 표의 기반 모델은 69.2%였다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B/raw/main/README.md",
+          "title": "inclusionAI Agent-Venus-125BA6B 모델 카드",
+          "description": "개발사가 밝힌 모델 규모와 기반 체크포인트, 제공 조건 확인일 2026년 12월 26일(KST)."
+        },
+        {
+          "id": "s2",
+          "url": "https://arxiv.org/html/2612.39625v1",
+          "title": "Venus Team 기술 보고서 v1",
+          "description": "표 2의 네 과업군 평가와 표 5의 같은 기반 모델 대비 출력 토큰 조건 확인일 2026년 12월 26일(KST)."
+        },
+        {
+          "id": "s3",
+          "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B/raw/main/LICENSE",
+          "title": "가중치 라이선스 원문",
+          "description": "다운로드할 수 있는 가중치의 배포 및 상업 사용 조건 확인일 2026년 12월 26일(KST)."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/raw/main/README.md",
+          "title": "Qwen3.8-Flash-Next 공식 카드",
+          "description": "기반 모델의 자체 문맥 사양 확인일 2026년 12월 26일(KST)."
+        },
+        {
+          "id": "s5",
+          "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1017/endpoints",
+          "title": "OpenRouter DeepSeek Flash 제공자별 요금",
+          "description": "Wafer 표준 단가와 제공자를 대조했다. 수치는 해당 경로의 USD 단가다. 확인일 2026년 12월 26일(KST)."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 판단",
+            "text": "화면 조작과 문서 작업 점수가 우선이면 125B를 검토할 근거가 있다. 상업 서비스에서는 배포 비용과 업무 비서 및 모델 서비스 라이선스 조건이 모델 선택을 좌우한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "모든 평가값은 Venus Team 공개 보고서 v1 또는 그 보고서가 인용한 값이다. 독립 재실행, 장시간 지연, 한국어 정확도, 실제 GPU 비용, 개발사 표준 호스팅 API 요금은 확인되지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "section-1",
+          "title": "모델 개요",
+          "lead": "두 모델은 이미지와 텍스트를 읽고 텍스트 및 도구 호출을 반환한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 개요",
+              "text": "Agent-Venus-125BA6B는 MoE 구조를 사용한다. 입력마다 필요한 일부 전문가 층을 골라 사용하는 방식이다. 개발팀은 총 125B, 활성 6B로 분류했다. 이는 공급자의 규모 표기이며 배포 파일의 텐서 집계나 필요한 GPU 메모리와는 별도다. Hugging Face의 두 저장소 생성일은 12월 22일이고, 이번 판은 12월 25일 수정된 카드와 공개 보고서를 확인했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "기반 모델 대비 변화",
+          "lead": "같은 체크포인트 계열에서 작업 결과를 비교했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "기반 모델 대비 변화",
+              "text": "VisBrowse에서 69.2%가 74.6%가 됐고 같은 하네스의 생성 토큰은 61.7% 줄었다. AutomationBench에서는 48.3%에서 63.7%로 올랐지만 생성 토큰은 105.3% 늘었다. 기반 모델의 100만 토큰 확장 표기는 Qwen3.8 모델 카드의 조건이며, Venus의 공개 구성은 262,144토큰이다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "경쟁 모델 대비 장점과 한계",
+          "lead": "시각 검색, 웹과 데스크톱, 스프레드시트 평가는 서로 다른 능력을 본다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "경쟁 모델 대비 장점과 한계",
+              "text": "MCP-Atlas는 89.8%, OSWorld-Verified는 85.9%로 각각 기반판 78.5%, 74.2%보다 높았다. SpreadsheetBench 2에서 31.2%로 35B 26.8%보다 높았지만 절대 점수에는 여유가 작다. Terminal-Bench 4.1에서는 34.3%로 DeepSeek 39.4%보다 낮았다. VisBrowse의 점수는 Venus Team의 자체 검색 하네스와 Qwen3.6-35B-A3B 비추론 판정을 사용했고, SpreadsheetBench 2는 Qwen3.8-Max가 시각 판정을 했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "가중치, 배포 비용과 제공 조건",
+          "lead": "다운로드 조건과 추론 비용은 서로 다른 비용 항목이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "가중치, 배포 비용과 제공 조건",
+              "text": "공식 BF16 구성 예시는 vLLM에서 GPU 4개와 262,144토큰 문맥을 사용한다. 공급자는 구성 점검 결과라고 밝히며 실제 GPU 전체 실행이나 최소 메모리는 검증하지 않았다. 라이선스는 월간 활성 이용자 1억 명 초과 또는 월매출 미화 2,000만 달러 초과인 상업 제품이나 서비스에 모델명 표시를 요구한다. 모델 서비스 또는 AI 업무 비서 사업에는 조항이 정의한 상업 사용에 Qwen 별도 라이선스가 필요하다. 제3자에게 기능, 출력 또는 모델 접근을 제공하지 않는 내부 이용 예외가 별도로 정의돼 있다. 자체 운영의 비용은 하드웨어와 사용량에 따라 달라진다. 비교용 DeepSeek Flash의 Wafer API는 100만 토큰당 입력 0.04달러, 출력 0.30달러다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3",
+                "s5"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "기반 모델 및 경쟁 모델 비교",
+          "columns": [
+            "모델",
+            "규모와 문맥",
+            "가중치와 제공",
+            "VisBrowse (%)",
+            "SpreadsheetBench 2 (%)",
+            "Terminal-Bench 4.1 (%)",
+            "표준 요금 (USD / 100만 토큰)"
+          ],
+          "note": "평가는 Venus Team 기술 보고서 v1 표 2의 백분율이다. 모델별 하네스, 재인용 및 추론 조건은 논문 주석과 본문에 표시한다. 요금은 2026년 12월 26일 확인한 표준 제공 경로의 단가다.",
+          "rows": [
+            {
+              "values": [
+                "Agent-Venus-125BA6B",
+                "125B 전체, 6B 활성, 262,144토큰 공개 구성",
+                "공개 가중치, Qwen Community License 1.0",
+                "74.6",
+                "31.2",
+                "34.3",
+                "공식 관리형 API 단가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Qwen3.8-Flash-Next",
+                "125B, 6B 활성, 262,144 기본, 확장 1,000,000토큰",
+                "Qwen 공개 가중치",
+                "69.2",
+                "27.4",
+                "24.2",
+                "같은 자체 운영 조건의 단가 미확인"
+              ],
+              "source_ids": [
+                "s2",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Agent-Venus-35BA3B",
+                "35B / 활성 3B",
+                "공개 가중치",
+                "72.8",
+                "26.8",
+                "12.1",
+                "공식 관리형 API 단가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "DeepSeek-V4.1-Flash-1017",
+                "Wafer 경로의 문맥 한도는 제공자별 조건",
+                "OpenRouter Wafer API",
+                "70.4",
+                "27.4",
+                "39.4",
+                "입력 $0.04 / 출력 $0.30"
+              ],
+              "source_ids": [
+                "s2",
+                "s5"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

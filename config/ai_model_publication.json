@@ -284,6 +284,14 @@
     {
       "id": "model-observations-hy-neutts-2026-12-25",
       "path": "ai_model_facts.2026-12-25.hy-neutts.json"
+    },
+    {
+      "id": "agent-venus-facts-2026-12-26",
+      "path": "ai_model_facts.2026-12-26.agent-venus.json"
+    },
+    {
+      "id": "qwen4-singapore-fact-2026-12-26",
+      "path": "ai_model_facts.2026-12-26.qwen4-singapore.json"
     }
   ]
 }

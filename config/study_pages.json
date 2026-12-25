@@ -223,7 +223,9 @@
     "ideogram-4-6-layerize-model-guide",
     "openai-gpt-ada-model-guide",
     "tencent-hy4-1-flash-model-guide",
-    "neutts-mini-1-model-guide"
+    "neutts-mini-1-model-guide",
+    "agent-venus-35ba3b-model-guide",
+    "agent-venus-125ba6b-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -814,7 +816,8 @@
       "153ec2a629bee43d8f45ace06e7b7920cdb1106519e8fb9572080bc5191d954e"
     ],
     "qwen4-35b-a3b-model-guide": [
-      "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82"
+      "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82",
+      "54d9b84a59ff0fe10f0309a1bc8abec18cb67b63c4dfce7761dea2ec74e6aefc"
     ],
     "molmo3-family-model-guide": [
       "68a2ed79eeb6166d69aefbd93c96eb84bcccef5194c6aa440577501aee8ef026"
@@ -865,6 +868,12 @@
     ],
     "neutts-mini-1-model-guide": [
       "31e476d847d14b02a0d14765846ba0c2fe2c01e9c722619364c895f19b022fbe"
+    ],
+    "agent-venus-35ba3b-model-guide": [
+      "b995a25881e0b0c1f9704b78bf2bb25b8c2ee1a23f688e073c2c4133fadcf27e"
+    ],
+    "agent-venus-125ba6b-model-guide": [
+      "47e44b31e4db85519b1b61511f282a67cbf714eb3e34fceabbbb1846fc286ad8"
     ]
   },
   "model_introduction_editions": {
@@ -1394,7 +1403,8 @@
       "153ec2a629bee43d8f45ace06e7b7920cdb1106519e8fb9572080bc5191d954e"
     ],
     "qwen4-35b-a3b-model-guide": [
-      "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82"
+      "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82",
+      "54d9b84a59ff0fe10f0309a1bc8abec18cb67b63c4dfce7761dea2ec74e6aefc"
     ],
     "molmo3-family-model-guide": [
       "68a2ed79eeb6166d69aefbd93c96eb84bcccef5194c6aa440577501aee8ef026"
@@ -1445,6 +1455,12 @@
     ],
     "neutts-mini-1-model-guide": [
       "31e476d847d14b02a0d14765846ba0c2fe2c01e9c722619364c895f19b022fbe"
+    ],
+    "agent-venus-35ba3b-model-guide": [
+      "b995a25881e0b0c1f9704b78bf2bb25b8c2ee1a23f688e073c2c4133fadcf27e"
+    ],
+    "agent-venus-125ba6b-model-guide": [
+      "47e44b31e4db85519b1b61511f282a67cbf714eb3e34fceabbbb1846fc286ad8"
     ]
   },
   "model_introduction_purpose_editions": {
@@ -1963,7 +1979,8 @@
       "153ec2a629bee43d8f45ace06e7b7920cdb1106519e8fb9572080bc5191d954e"
     ],
     "qwen4-35b-a3b-model-guide": [
-      "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82"
+      "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82",
+      "54d9b84a59ff0fe10f0309a1bc8abec18cb67b63c4dfce7761dea2ec74e6aefc"
     ],
     "molmo3-family-model-guide": [
       "68a2ed79eeb6166d69aefbd93c96eb84bcccef5194c6aa440577501aee8ef026"
@@ -2014,6 +2031,12 @@
     ],
     "neutts-mini-1-model-guide": [
       "31e476d847d14b02a0d14765846ba0c2fe2c01e9c722619364c895f19b022fbe"
+    ],
+    "agent-venus-35ba3b-model-guide": [
+      "b995a25881e0b0c1f9704b78bf2bb25b8c2ee1a23f688e073c2c4133fadcf27e"
+    ],
+    "agent-venus-125ba6b-model-guide": [
+      "47e44b31e4db85519b1b61511f282a67cbf714eb3e34fceabbbb1846fc286ad8"
     ]
   },
   "model_introduction_reader_editions": {
@@ -2464,7 +2487,8 @@
       "153ec2a629bee43d8f45ace06e7b7920cdb1106519e8fb9572080bc5191d954e"
     ],
     "qwen4-35b-a3b-model-guide": [
-      "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82"
+      "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82",
+      "54d9b84a59ff0fe10f0309a1bc8abec18cb67b63c4dfce7761dea2ec74e6aefc"
     ],
     "molmo3-family-model-guide": [
       "68a2ed79eeb6166d69aefbd93c96eb84bcccef5194c6aa440577501aee8ef026"
@@ -2515,6 +2539,12 @@
     ],
     "neutts-mini-1-model-guide": [
       "31e476d847d14b02a0d14765846ba0c2fe2c01e9c722619364c895f19b022fbe"
+    ],
+    "agent-venus-35ba3b-model-guide": [
+      "b995a25881e0b0c1f9704b78bf2bb25b8c2ee1a23f688e073c2c4133fadcf27e"
+    ],
+    "agent-venus-125ba6b-model-guide": [
+      "47e44b31e4db85519b1b61511f282a67cbf714eb3e34fceabbbb1846fc286ad8"
     ]
   }
 }

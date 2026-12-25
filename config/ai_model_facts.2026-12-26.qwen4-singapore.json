@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "qwen4-standard-singapore",
+      "model": "Qwen4-35B-A3B",
+      "provider": "Qwen",
+      "source_url": "https://docs.qwencloud.com/models/qwen4-35b-a3b",
+      "checked_on": "2026-12-26",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "Standard API singapore",
+        "condition": "QwenCloud 싱가포르 International 표준 API, 할인 제외. 단가 원문 USD / 100만 토큰. 입력과 출력 최대치는 같은 요청에서 동시에 사용할 수 없다.",
+        "입력 USD / 100만 토큰": 0.06,
+        "출력 USD / 100만 토큰": 0.36,
+        "캐시 입력 USD / 100만 토큰": 0.003,
+        "캐시 생성5분 USD / 100만 토큰": 0.075,
+        "캐시 생성1시간 USD / 100만 토큰": 0.12,
+        "API 문맥 토큰": 1000000,
+        "최대 출력 원문": "비추론128K / 추론256K",
+        "배포 범위": "Singapore / International"
+      }
+    }
+  ]
+}
