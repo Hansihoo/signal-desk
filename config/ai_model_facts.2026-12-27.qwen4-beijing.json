@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "qwen4-standard-beijing",
+      "model": "Qwen4-35B-A3B",
+      "provider": "Qwen",
+      "source_url": "https://www.alibabacloud.com/help/zh/model-studio/qwen4-35b-a3b",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "Standard API China North 2 Beijing",
+        "condition": "중국 화북 2 (베이징) 공식 원표의 할인 제외 100만 토큰당 USD. 배포 범위는 이 요금표에 표기되지 않았다.",
+        "입력 USD / 100만 토큰": 0.057,
+        "출력 USD / 100만 토큰": 0.339,
+        "캐시 읽기 USD / 100만 토큰": 0.003,
+        "캐시 생성5분 USD / 100만 토큰": 0.071,
+        "캐시 생성1시간 USD / 100만 토큰": 0.113,
+        "API 문맥 토큰": 1000000,
+        "references": [
+          "https://docs.qwencloud.com/developer-guides/getting-started/beijing-access-information"
+        ]
+      }
+    }
+  ]
+}

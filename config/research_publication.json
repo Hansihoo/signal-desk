@@ -197,7 +197,10 @@
     "tencent-hy4-1-flash-model-guide",
     "neutts-mini-1-model-guide",
     "agent-venus-35ba3b-model-guide",
-    "agent-venus-125ba6b-model-guide"
+    "agent-venus-125ba6b-model-guide",
+    "ling-3-3-flash-model-guide",
+    "picsart-firegoat-1-0-model-guide",
+    "picsart-firegoat-1-0-turbo-model-guide"
   ],
   "batches": [
     {
@@ -774,6 +777,16 @@
       "id": "qwen4-singapore-reader-2026-12-26",
       "input": "research_reports.2026-12-26.qwen4-singapore-reader.json",
       "quality": "research_quality.2026-12-26.qwen4-singapore-reader.json"
+    },
+    {
+      "id": "ling-firegoat-guides-2026-12-27",
+      "input": "research_reports.2026-12-27.ling-firegoat.json",
+      "quality": "research_quality.2026-12-27.ling-firegoat.json"
+    },
+    {
+      "id": "qwen4-beijing-guides-2026-12-27",
+      "input": "research_reports.2026-12-27.qwen4-beijing.json",
+      "quality": "research_quality.2026-12-27.qwen4-beijing.json"
     }
   ]
 }

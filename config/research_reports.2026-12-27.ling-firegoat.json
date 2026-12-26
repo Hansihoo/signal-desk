@@ -1,0 +1,725 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "ling-3-3-flash-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-27",
+      "title": "Ling-3.3-flash, 문서 평가 개선과 캐시 단가 인하",
+      "description": "이전판과 경쟁 모델을 비교해 문서 성능, 실제 입력 범위와 운영 비용을 판단한다.",
+      "deck": "Ling-3.3-flash는 이전판과 같은 약 560B 규모에서 GDP.pdf의 전체 요건 충족률을 24.8%에서 38.0%로 높였다. 직접 API의 출력 단가는 올랐고 캐시 읽기는 낮아졌다.",
+      "scope": "공식 모델 사양과 공개 평가, 이용 조건 및 표준 요금",
+      "source_note": "공식 및 원 평가기관 자료를 2026년 12월 27일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "주요 변화",
+          "text": "같은 개방형 규모에서 문서와 자동화 점수가 올랐다. API 출력 토큰당 비용은 늘고 캐시 읽기 단가는 낮아졌다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "Ling-3.3-flash는 이전판과 같은 약 560B 규모에서 GDP.pdf의 전체 요건 충족률을 24.8%에서 38.0%로 높였다. 직접 API의 출력 단가는 올랐고 캐시 읽기는 낮아졌다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+          "title": "inclusionAI Ling-3.3-flash 모델 카드",
+          "description": "공개 사양과 MIT 표기, 공급자 평가, 대조 차트 및 하네스 주석 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/raw/main/README.md",
+          "title": "inclusionAI Ling-3.2-flash 모델 카드",
+          "description": "이전판의 규모와 입력 형식 및 MIT 표기 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s3",
+          "url": "https://artificialanalysis.ai/models/ling-3-3-flash",
+          "title": "Artificial Analysis Ling 3.3 Flash",
+          "description": "독립 평가기관의 v5.1.1 점수 및 출력 토큰 집계 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s4",
+          "url": "https://developer.ant-ling.com/en/docs/models/price",
+          "title": "Ant Ling 표준 API 요금",
+          "description": "위안화 표준 요율, 입력과 출력 및 캐시 읽기의 구분 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s5",
+          "url": "https://developer.ant-ling.com/en/docs/api-reference/chat/openai/",
+          "title": "Ant Ling Chat Completions 모델별 입력",
+          "description": "호스팅 API의 텍스트 및 이미지 범위 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s6",
+          "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "title": "DeepSeek 공식 Flash 모델과 요금",
+          "description": "비교 대상의 모델 ID, 1M 문맥 및 시간대별 달러 요금 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s7",
+          "url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+          "title": "Ant Ling 12월 26일 공식 발표",
+          "description": "GPU를 맞춘 자체 처리량 시험과 개발팀 설명 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s8",
+          "url": "https://artificialanalysis.ai/models/ling-3-2-flash",
+          "title": "Artificial Analysis Ling 3.2 Flash",
+          "description": "같은 평가기관이 공개한 이전판의 점수 및 생성 토큰 수 2026년 12월 27일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "선택 기준",
+            "text": "캐시 재사용이 많거나 문서 점수가 중요한 흐름에는 검토할 근거가 있다. 생성량이 많거나 영상 입력을 쓰는 경우에는 출력 청구와 제공 경로를 별도로 비교해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공식 카드의 몇몇 과제는 자체 수정판이며, 각 행의 하네스와 추론 설정 공개 정도가 다르다. 한국어 정확도, 실제 비용 청구, 독립 속도 재현과 장비별 처리량은 확인되지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "model-overview",
+          "title": "모델 개요",
+          "lead": "12월 26일 Ant Ling은 Ling-3.3-flash의 공개 가중치와 API 출시를 발표했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 개요",
+              "text": "저장소는 12월 24일 UTC에 만들어졌고 모델 카드는 12월 25일 UTC에 갱신됐다. MIT 모델 카드가 밝힌 규모는 전체 약 560B, 토큰당 활성 약 25B다. 전문가 혼합 방식은 일부 가중치만 토큰마다 계산에 쓰지만 서버에는 전체 가중치를 적재해야 한다. 공개 구성의 문맥 최대 위치는 1,048,576토큰이다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s5",
+                "s7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "previous-model",
+          "title": "이전판과 문서 평가",
+          "lead": "규모와 문맥은 이전판과 같은 급이다. 점수와 토큰 생성량에서 변화가 관찰됐다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "이전판과 문서 평가",
+              "text": "Artificial Analysis v5.1.1 지수는 30에서 41로 올랐다. 이전 모델 카드의 다른 판인 v5.0.2의 33과 직접 비교하면 기준이 달라진다. GDP.pdf v1.1에서 모든 요구를 충족한 과제는 24.8%에서 38.0%로 늘었다. 독립 평가기관의 과제당 출력 토큰은 이전판의 약 26.7만에서 약 19.5만으로 줄었으나, 비교군 중앙값 약 13.4만보다 많았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "relative-results",
+          "title": "강점과 남은 격차",
+          "lead": "같은 공급자 비교표에서 과업에 따라 순서가 바뀐다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "강점과 남은 격차",
+              "text": "AutomationBench-AA v1.5는 78.7 대 75.8로 DeepSeek Flash 1214 max보다 높았고, GDP.pdf v1.1은 38.0% 대 38.8%, OfficeQAPro v2는 68.2 대 69.6으로 뒤졌다. OfficeQAPro v2는 Claude Code 2.1.152에서 PDF 이미지와 공식 사전 파싱 데이터가 주어진 시험이다. SkillsBench 87건 중 32건, Toolathlon 108건 중 28건을 공급자가 수정했으므로 기본 리더보드의 같은 이름과 수치를 직접 연결하기 어렵다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "throughput",
+          "title": "긴 문맥 처리량의 측정 조건",
+          "lead": "공급자 최대 요청 처리량은 긴 코드 생성 조건에서 2.75배였다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "긴 문맥 처리량의 측정 조건",
+              "text": "입력이 128K~256K 토큰인 요청에서 H20-3E GPU 8장, DSpark 추측 디코딩, 같은 지연 제약으로 비교한 최대 처리량이다. API의 서비스 지연과 다른 GPU에서의 성능으로 일반화할 수 없다. 공급자는 공개 서빙 구성으로 H200 또는 B200급 8 GPU, GB300 4 GPU의 예를 제공한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "billing",
+          "title": "요금과 입출력 범위",
+          "lead": "직접 API의 토큰 요율은 입력과 출력이 오른 대신 캐시 읽기는 내려갔다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "요금과 입출력 범위",
+              "text": "100만 토큰당 CNY 입력 2.20, 출력 8.80, 캐시 읽기 0.22다. 이전판의 2.00, 6.00, 0.40에 비해 각각 10% 상승, 약 46.7% 상승, 45% 하락이다. API 문서상 새 모델 Chat Completions는 텍스트와 이미지를 받는다. 동영상은 공개 가중치 사양에는 포함되지만 이 호스팅 경로에서는 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s4",
+                "s5"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "문서 이해와 자동화, 제공 경로 비교",
+          "columns": [
+            "모델과 설정",
+            "문맥 및 입력",
+            "GDP.pdf v1.1 (%)",
+            "AutomationBench-AA v1.5 (%)",
+            "표준 API 입력 / 출력 / 캐시 읽기"
+          ],
+          "rows": [
+            {
+              "values": [
+                "Ling-3.3-flash",
+                "약 560B 전체, 25B 활성. 1,048,576토큰 모델 구성. 공개 가중치는 텍스트, 이미지, 영상. 공식 채팅 API는 텍스트와 이미지",
+                "38.0",
+                "78.7",
+                "CNY 2.20 / 8.80 / 0.22, 100만 토큰당"
+              ],
+              "source_ids": [
+                "s1",
+                "s4",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "Ling-3.2-flash",
+                "약 560B 전체, 25B 활성. 1M 문맥. 공개 MIT 가중치 및 호스팅 API",
+                "24.8",
+                "64.4",
+                "CNY 2.00 / 6.00 / 0.40, 100만 토큰당"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s4",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "DeepSeek-V4.1-Flash-1214 (max)",
+                "공식 API 1M 문맥, 시각 입력 지원. 공개 가중치와 호스팅 API",
+                "38.8",
+                "75.8",
+                "USD 0.30 / 1.20 / 0.006, 100만 토큰당 피크. 비피크는 절반"
+              ],
+              "source_ids": [
+                "s1",
+                "s6"
+              ]
+            }
+          ],
+          "note": "점수는 inclusionAI 카드의 이전판 비교 본문과 경쟁 모델 차트에서 읽었다. DeepSeek의 max는 차트 표기다. 통화별 단가를 환산하지 않았다."
+        }
+      ]
+    },
+    {
+      "id": "picsart-firegoat-1-0-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-27",
+      "title": "Picsart Firegoat 1.0, 해상도와 최종 영상의 디테일",
+      "description": "두 Firegoat 변형과 Veo의 제공 조건, 출력 길이와 표준 비용을 비교한다.",
+      "deck": "Picsart Firegoat 1.0는 5~15초 동영상과 동기화한 음향을 함께 출력한다. 1080p에서 텍스트 또는 이미지 입력의 표준 API 단가는 출력 초당 0.099달러다.",
+      "scope": "공식 모델 사양과 공개 평가, 이용 조건 및 표준 요금",
+      "source_note": "공식 및 원 평가기관 자료를 2026년 12월 27일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "제공과 요금",
+          "text": "현재 제품 안내의 참조 제한과 API의 해상도별 가격을 구분했다.",
+          "kind": "fact",
+          "source_ids": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "Picsart Firegoat 1.0는 5~15초 동영상과 동기화한 음향을 함께 출력한다. 1080p에서 텍스트 또는 이미지 입력의 표준 API 단가는 출력 초당 0.099달러다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+          "title": "Picsart 12월 23일 Firegoat 출시 공지",
+          "description": "두 신규 변형, 공개 제공 경로와 개발사의 품질 및 속도 설명 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s2",
+          "url": "https://picsart.com/api-platform/models/picsart-video-firegoat",
+          "title": "Firegoat 1.0 공식 API 사양과 요금",
+          "description": "정확한 일반판 모델 ID, 출력과 입력별 표준 종량 요금 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s3",
+          "url": "https://picsart.com/api-platform/models/picsart-video-firegoat-turbo",
+          "title": "Firegoat 1.0 Turbo 공식 API 사양과 요금",
+          "description": "정확한 Turbo 모델 ID 및 입출력 조건별 요금 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s4",
+          "url": "https://picsart.com/ai-models/firegoat/",
+          "title": "Picsart 제품 안내, 두 변형 비교",
+          "description": "제품 화면의 동시 참조 제한, 제공 경로와 진행 기간이 제한된 혜택 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s5",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate",
+          "title": "Google Cloud Veo 3.1 Fast 모델 사양",
+          "description": "경쟁 모델의 영상 길이와 입출력, 지원 범위 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s6",
+          "url": "https://cloud.google.com/model-garden/pricing",
+          "title": "Google Cloud Veo 표준 가격",
+          "description": "동기 음향을 포함한 1080p 표기 단가와 단위 2026년 12월 27일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "선택 조건",
+            "text": "일반판은 공급자가 디테일에 중점을 둔 선택지다. 같은 해상도의 비용이나 작업량이 우선이면 Turbo와 실제 결과를 비교할 근거가 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "동일 입력을 쓴 독립 품질 평가, 객관적 렌더 시간, 한국어 프롬프트 정확도, 국내 계정과 실제 청구는 확인되지 않았다. 웹앱 크레딧 및 가입 프로모션은 API 종량제와 별도다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "모델 개요",
+          "lead": "Picsart는 12월 23일 공식 발표에서 Firegoat 두 변형을 처음 선보였다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 개요",
+              "text": "자체 동영상 모델 계열의 첫 발표에 일반판과 Turbo가 함께 포함됐다. 이전 자체 버전의 공식 사양과 결과는 찾지 못했다. 공식 API의 두 ID는 따로 제공되며 장면과 동기화한 음향을 함께 출력한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "formats",
+          "title": "참조 입력과 영상 형식",
+          "lead": "두 변형은 5~15초 길이와 최대 2K 출력의 API 사양을 공유한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "참조 입력과 영상 형식",
+              "text": "입력은 텍스트, 이미지, 동영상 및 음향 참조다. 현재 제품 문서의 동시 참조 상한은 12개이며 유형별 최대는 이미지 9개, 영상 3개, 음향 3개다. 유형별 한도를 단순 합산할 수 없다. 초기 소개의 총 참조 한도와 차이가 있어 현재 제품 안내를 기준으로 했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "quality-and-speed",
+          "title": "품질과 처리 시간의 근거",
+          "lead": "Picsart는 일반판을 더 정교한 출력, Turbo를 더 적은 생성 단계에 맞췄다고 설명한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "품질과 처리 시간의 근거",
+              "text": "공개 공급자 설명은 이 제품의 역할 구분이다. 독립 품질 점수, 초당 생성 처리량이나 영상 완성에 걸리는 시간을 제시하는 같은 조건의 표는 찾지 못했다. Veo 3.1 Fast의 공식 최대 8초와 비교하면 Firegoat 쪽은 15초를 지원한다. 두 모델의 해상도 표기나 API 조건도 동일하지 않다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s4",
+                "s5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cost",
+          "title": "해상도와 입력에 따른 표준 요금",
+          "lead": "공식 API의 1080p 텍스트 또는 이미지 입력 단가는 초당 0.099달러다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "해상도와 입력에 따른 표준 요금",
+              "text": "같은 해상도에 이 단가를 적용하면 Turbo보다 약 2.6배 높다. 480p 텍스트 또는 이미지 입력은 초당 0.025달러, 1080p 동영상 참조 입력은 초당 0.19달러다. 단가는 앱 내 크레딧이나 일부 웹 구독의 한시 혜택과 별도로 제공된다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "일반판, Turbo와 경쟁 서비스",
+          "columns": [
+            "모델",
+            "제공과 해상도",
+            "출력 길이",
+            "1080p 동영상과 음향",
+            "비교 범위"
+          ],
+          "rows": [
+            {
+              "values": [
+                "Picsart Firegoat 1.0",
+                "Picsart 웹, 앱, API. API 최대 2K",
+                "5~15초",
+                "API 텍스트 또는 이미지 입력 $0.099 / 출력 초",
+                "비디오 참조 입력은 API $0.19 / 출력 초"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Picsart Firegoat 1.0 Turbo",
+                "Picsart 웹, 앱, API. API 최대 2K",
+                "5~15초",
+                "API 텍스트 또는 이미지 입력 $0.038 / 출력 초",
+                "비디오 참조 입력은 API $0.072 / 출력 초"
+              ],
+              "source_ids": [
+                "s1",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Google Veo 3.1 Fast",
+                "Google Cloud 제공. 모델 사양에 720p와 1080p",
+                "4초, 6초, 8초",
+                "공식 표 1080p 비디오와 오디오 $0.12 / 1 count",
+                "Google 표의 count를 Picsart 초 단가로 환산하지 않음"
+              ],
+              "source_ids": [
+                "s5",
+                "s6"
+              ]
+            }
+          ],
+          "note": "2026년 12월 27일 확인한 표준 표기다. 두 제품의 공식 동일 조건 품질 시험이나 렌더 시간은 공개 자료에서 확인되지 않았다."
+        }
+      ]
+    },
+    {
+      "id": "picsart-firegoat-1-0-turbo-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-27",
+      "title": "Picsart Firegoat 1.0 Turbo, 영상 생성 비용과 빠른 반복",
+      "description": "두 Firegoat 변형과 Veo의 제공 조건, 출력 길이와 표준 비용을 비교한다.",
+      "deck": "Picsart Firegoat 1.0 Turbo는 5~15초 동영상과 동기화한 음향을 함께 출력한다. 1080p에서 텍스트 또는 이미지 입력의 표준 API 단가는 출력 초당 0.038달러다.",
+      "scope": "공식 모델 사양과 공개 평가, 이용 조건 및 표준 요금",
+      "source_note": "공식 및 원 평가기관 자료를 2026년 12월 27일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "제공과 요금",
+          "text": "현재 제품 안내의 참조 제한과 API의 해상도별 가격을 구분했다.",
+          "kind": "fact",
+          "source_ids": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "Picsart Firegoat 1.0 Turbo는 5~15초 동영상과 동기화한 음향을 함께 출력한다. 1080p에서 텍스트 또는 이미지 입력의 표준 API 단가는 출력 초당 0.038달러다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+          "title": "Picsart 12월 23일 Firegoat 출시 공지",
+          "description": "두 신규 변형, 공개 제공 경로와 개발사의 품질 및 속도 설명 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s2",
+          "url": "https://picsart.com/api-platform/models/picsart-video-firegoat",
+          "title": "Firegoat 1.0 공식 API 사양과 요금",
+          "description": "정확한 일반판 모델 ID, 출력과 입력별 표준 종량 요금 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s3",
+          "url": "https://picsart.com/api-platform/models/picsart-video-firegoat-turbo",
+          "title": "Firegoat 1.0 Turbo 공식 API 사양과 요금",
+          "description": "정확한 Turbo 모델 ID 및 입출력 조건별 요금 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s4",
+          "url": "https://picsart.com/ai-models/firegoat/",
+          "title": "Picsart 제품 안내, 두 변형 비교",
+          "description": "제품 화면의 동시 참조 제한, 제공 경로와 진행 기간이 제한된 혜택 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s5",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate",
+          "title": "Google Cloud Veo 3.1 Fast 모델 사양",
+          "description": "경쟁 모델의 영상 길이와 입출력, 지원 범위 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s6",
+          "url": "https://cloud.google.com/model-garden/pricing",
+          "title": "Google Cloud Veo 표준 가격",
+          "description": "동기 음향을 포함한 1080p 표기 단가와 단위 2026년 12월 27일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "선택 조건",
+            "text": "단가를 낮추고 반복 생성이 많다면 Turbo가 후보가 된다. 일반판과의 실제 품질 차이는 같은 입력에서 확인할 필요가 있다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "동일 입력을 쓴 독립 품질 평가, 객관적 렌더 시간, 한국어 프롬프트 정확도, 국내 계정과 실제 청구는 확인되지 않았다. 웹앱 크레딧 및 가입 프로모션은 API 종량제와 별도다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "모델 개요",
+          "lead": "Picsart는 12월 23일 공식 발표에서 Firegoat 두 변형을 처음 선보였다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 개요",
+              "text": "자체 동영상 모델 계열의 첫 발표에 일반판과 Turbo가 함께 포함됐다. 이전 자체 버전의 공식 사양과 결과는 찾지 못했다. 공식 API의 두 ID는 따로 제공되며 장면과 동기화한 음향을 함께 출력한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "formats",
+          "title": "참조 입력과 영상 형식",
+          "lead": "두 변형은 5~15초 길이와 최대 2K 출력의 API 사양을 공유한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "참조 입력과 영상 형식",
+              "text": "입력은 텍스트, 이미지, 동영상 및 음향 참조다. 현재 제품 문서의 동시 참조 상한은 12개이며 유형별 최대는 이미지 9개, 영상 3개, 음향 3개다. 유형별 한도를 단순 합산할 수 없다. 초기 소개의 총 참조 한도와 차이가 있어 현재 제품 안내를 기준으로 했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "quality-and-speed",
+          "title": "품질과 처리 시간의 근거",
+          "lead": "Picsart는 일반판을 더 정교한 출력, Turbo를 더 적은 생성 단계에 맞췄다고 설명한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "품질과 처리 시간의 근거",
+              "text": "공개 공급자 설명은 이 제품의 역할 구분이다. 독립 품질 점수, 초당 생성 처리량이나 영상 완성에 걸리는 시간을 제시하는 같은 조건의 표는 찾지 못했다. Veo 3.1 Fast의 공식 최대 8초와 비교하면 Firegoat 쪽은 15초를 지원한다. 두 모델의 해상도 표기나 API 조건도 동일하지 않다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s4",
+                "s5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cost",
+          "title": "해상도와 입력에 따른 표준 요금",
+          "lead": "공식 API의 1080p 텍스트 또는 이미지 입력 단가는 초당 0.038달러다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "해상도와 입력에 따른 표준 요금",
+              "text": "같은 해상도에 이 단가를 적용하면 일반판보다 약 61.6% 낮다. 480p 텍스트 또는 이미지 입력은 초당 0.01달러, 1080p 동영상 참조 입력은 초당 0.072달러다. 단가는 앱 내 크레딧이나 일부 웹 구독의 한시 혜택과 별도로 제공된다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "일반판, Turbo와 경쟁 서비스",
+          "columns": [
+            "모델",
+            "제공과 해상도",
+            "출력 길이",
+            "1080p 동영상과 음향",
+            "비교 범위"
+          ],
+          "rows": [
+            {
+              "values": [
+                "Picsart Firegoat 1.0",
+                "Picsart 웹, 앱, API. API 최대 2K",
+                "5~15초",
+                "API 텍스트 또는 이미지 입력 $0.099 / 출력 초",
+                "비디오 참조 입력은 API $0.19 / 출력 초"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Picsart Firegoat 1.0 Turbo",
+                "Picsart 웹, 앱, API. API 최대 2K",
+                "5~15초",
+                "API 텍스트 또는 이미지 입력 $0.038 / 출력 초",
+                "비디오 참조 입력은 API $0.072 / 출력 초"
+              ],
+              "source_ids": [
+                "s1",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Google Veo 3.1 Fast",
+                "Google Cloud 제공. 모델 사양에 720p와 1080p",
+                "4초, 6초, 8초",
+                "공식 표 1080p 비디오와 오디오 $0.12 / 1 count",
+                "Google 표의 count를 Picsart 초 단가로 환산하지 않음"
+              ],
+              "source_ids": [
+                "s5",
+                "s6"
+              ]
+            }
+          ],
+          "note": "2026년 12월 27일 확인한 표준 표기다. 두 제품의 공식 동일 조건 품질 시험이나 렌더 시간은 공개 자료에서 확인되지 않았다."
+        }
+      ]
+    }
+  ]
+}

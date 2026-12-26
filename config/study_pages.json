@@ -225,7 +225,10 @@
     "tencent-hy4-1-flash-model-guide",
     "neutts-mini-1-model-guide",
     "agent-venus-35ba3b-model-guide",
-    "agent-venus-125ba6b-model-guide"
+    "agent-venus-125ba6b-model-guide",
+    "ling-3-3-flash-model-guide",
+    "picsart-firegoat-1-0-model-guide",
+    "picsart-firegoat-1-0-turbo-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -818,7 +821,8 @@
     "qwen4-35b-a3b-model-guide": [
       "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82",
       "54d9b84a59ff0fe10f0309a1bc8abec18cb67b63c4dfce7761dea2ec74e6aefc",
-      "46bbb5011a30a33f4544f9487f23d553dc6892ed24401992b34ea17498167d96"
+      "46bbb5011a30a33f4544f9487f23d553dc6892ed24401992b34ea17498167d96",
+      "570f0613ed6238a59bedafe63c4c1817d9e167fd1efca766954c31f3c7d1c007"
     ],
     "molmo3-family-model-guide": [
       "68a2ed79eeb6166d69aefbd93c96eb84bcccef5194c6aa440577501aee8ef026"
@@ -875,6 +879,15 @@
     ],
     "agent-venus-125ba6b-model-guide": [
       "47e44b31e4db85519b1b61511f282a67cbf714eb3e34fceabbbb1846fc286ad8"
+    ],
+    "ling-3-3-flash-model-guide": [
+      "3eb41b81580013fd027e36d8888ded4f62353625f62ccc1047880fc0ae768d60"
+    ],
+    "picsart-firegoat-1-0-model-guide": [
+      "d5bba7e1a0b5705ca94e18560499724bc038db700d35d7afc09705fc6f607941"
+    ],
+    "picsart-firegoat-1-0-turbo-model-guide": [
+      "38793b8d3347a45e897780faee890cdfbff39b9e0a3e18b1477a7700251f549d"
     ]
   },
   "model_introduction_editions": {
@@ -1406,7 +1419,8 @@
     "qwen4-35b-a3b-model-guide": [
       "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82",
       "54d9b84a59ff0fe10f0309a1bc8abec18cb67b63c4dfce7761dea2ec74e6aefc",
-      "46bbb5011a30a33f4544f9487f23d553dc6892ed24401992b34ea17498167d96"
+      "46bbb5011a30a33f4544f9487f23d553dc6892ed24401992b34ea17498167d96",
+      "570f0613ed6238a59bedafe63c4c1817d9e167fd1efca766954c31f3c7d1c007"
     ],
     "molmo3-family-model-guide": [
       "68a2ed79eeb6166d69aefbd93c96eb84bcccef5194c6aa440577501aee8ef026"
@@ -1463,6 +1477,15 @@
     ],
     "agent-venus-125ba6b-model-guide": [
       "47e44b31e4db85519b1b61511f282a67cbf714eb3e34fceabbbb1846fc286ad8"
+    ],
+    "ling-3-3-flash-model-guide": [
+      "3eb41b81580013fd027e36d8888ded4f62353625f62ccc1047880fc0ae768d60"
+    ],
+    "picsart-firegoat-1-0-model-guide": [
+      "d5bba7e1a0b5705ca94e18560499724bc038db700d35d7afc09705fc6f607941"
+    ],
+    "picsart-firegoat-1-0-turbo-model-guide": [
+      "38793b8d3347a45e897780faee890cdfbff39b9e0a3e18b1477a7700251f549d"
     ]
   },
   "model_introduction_purpose_editions": {
@@ -1983,7 +2006,8 @@
     "qwen4-35b-a3b-model-guide": [
       "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82",
       "54d9b84a59ff0fe10f0309a1bc8abec18cb67b63c4dfce7761dea2ec74e6aefc",
-      "46bbb5011a30a33f4544f9487f23d553dc6892ed24401992b34ea17498167d96"
+      "46bbb5011a30a33f4544f9487f23d553dc6892ed24401992b34ea17498167d96",
+      "570f0613ed6238a59bedafe63c4c1817d9e167fd1efca766954c31f3c7d1c007"
     ],
     "molmo3-family-model-guide": [
       "68a2ed79eeb6166d69aefbd93c96eb84bcccef5194c6aa440577501aee8ef026"
@@ -2040,6 +2064,15 @@
     ],
     "agent-venus-125ba6b-model-guide": [
       "47e44b31e4db85519b1b61511f282a67cbf714eb3e34fceabbbb1846fc286ad8"
+    ],
+    "ling-3-3-flash-model-guide": [
+      "3eb41b81580013fd027e36d8888ded4f62353625f62ccc1047880fc0ae768d60"
+    ],
+    "picsart-firegoat-1-0-model-guide": [
+      "d5bba7e1a0b5705ca94e18560499724bc038db700d35d7afc09705fc6f607941"
+    ],
+    "picsart-firegoat-1-0-turbo-model-guide": [
+      "38793b8d3347a45e897780faee890cdfbff39b9e0a3e18b1477a7700251f549d"
     ]
   },
   "model_introduction_reader_editions": {
@@ -2492,7 +2525,8 @@
     "qwen4-35b-a3b-model-guide": [
       "c74b51264ae487063e4187d030afa619e7e2c991f9f4eec4ac584ddd05692f82",
       "54d9b84a59ff0fe10f0309a1bc8abec18cb67b63c4dfce7761dea2ec74e6aefc",
-      "46bbb5011a30a33f4544f9487f23d553dc6892ed24401992b34ea17498167d96"
+      "46bbb5011a30a33f4544f9487f23d553dc6892ed24401992b34ea17498167d96",
+      "570f0613ed6238a59bedafe63c4c1817d9e167fd1efca766954c31f3c7d1c007"
     ],
     "molmo3-family-model-guide": [
       "68a2ed79eeb6166d69aefbd93c96eb84bcccef5194c6aa440577501aee8ef026"
@@ -2549,6 +2583,15 @@
     ],
     "agent-venus-125ba6b-model-guide": [
       "47e44b31e4db85519b1b61511f282a67cbf714eb3e34fceabbbb1846fc286ad8"
+    ],
+    "ling-3-3-flash-model-guide": [
+      "3eb41b81580013fd027e36d8888ded4f62353625f62ccc1047880fc0ae768d60"
+    ],
+    "picsart-firegoat-1-0-model-guide": [
+      "d5bba7e1a0b5705ca94e18560499724bc038db700d35d7afc09705fc6f607941"
+    ],
+    "picsart-firegoat-1-0-turbo-model-guide": [
+      "38793b8d3347a45e897780faee890cdfbff39b9e0a3e18b1477a7700251f549d"
     ]
   }
 }

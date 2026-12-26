@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "ling33-flash-spec",
+      "model": "Ling-3.3-flash",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/config.json",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "사양",
+        "suite": "Ling-3.3-flash 공개 체크포인트",
+        "condition": "문맥은 text_config.max_position_embeddings 구성값. 전체와 활성 규모, 입력과 MIT는 공급자 모델 카드.",
+        "status": "공개 가중치",
+        "access": "MIT / API",
+        "context": 1048576,
+        "모델 ID": "Ling-3.3-flash",
+        "총 파라미터 B": 560,
+        "활성 파라미터 B": 25,
+        "입력": "텍스트, 이미지, 영상",
+        "출력": "텍스트",
+        "references": [
+          "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md"
+        ]
+      }
+    },
+    {
+      "id": "ling33-flash-api",
+      "model": "Ling-3.3-flash",
+      "provider": "inclusionAI",
+      "source_url": "https://developer.ant-ling.com/en/docs/api-reference/chat/openai/",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 제공",
+        "suite": "Ant Ling Chat Completions",
+        "condition": "공식 API는 모델 ID Ling-3.3-flash에 텍스트 및 이미지 입력을 문서화. 공개 가중치의 영상 범위를 이 API에 적용하지 않는다.",
+        "status": "제공",
+        "access": "Ant Ling API",
+        "입력": "텍스트 및 이미지",
+        "출력": "텍스트"
+      }
+    },
+    {
+      "id": "ling33-flash-aa-v511",
+      "model": "Ling-3.3-flash",
+      "provider": "inclusionAI",
+      "source_url": "https://artificialanalysis.ai/models/ling-3-3-flash",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Artificial Analysis Intelligence Index v5.1.1",
+        "condition": "9개 평가 합성 지수. v5.0.2와 직접 비교하지 않는다.",
+        "평가 점수": 41,
+        "원문 단위": "점"
+      }
+    },
+    {
+      "id": "ling33-flash-gdppdf",
+      "model": "Ling-3.3-flash",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "GDP.pdf v1.1",
+        "condition": "공급자 비교, 모든 요구 충족 과제 비율. 이전판 24.8%, DeepSeek Flash 1214 max 38.8%.",
+        "평가 점수": 38.0,
+        "원문 단위": "%"
+      }
+    },
+    {
+      "id": "ling33-flash-automation-aa",
+      "model": "Ling-3.3-flash",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "AutomationBench-AA v1.5",
+        "condition": "inclusionAI 공개 비교표의 원문 점수. 이전판 64.4, DeepSeek Flash 1214 max 75.8.",
+        "평가 점수": 78.7,
+        "원문 단위": "점"
+      }
+    },
+    {
+      "id": "ling33-flash-officeqa",
+      "model": "Ling-3.3-flash",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "OfficeQAPro v2",
+        "condition": "Claude Code 2.1.152, PDF 이미지와 사전 파싱 JSON 제공, 온라인 정답 검색 제외. DeepSeek Flash 1214 max 69.6.",
+        "평가 점수": 68.2,
+        "원문 단위": "점"
+      }
+    },
+    {
+      "id": "ling33-flash-science",
+      "model": "Ling-3.3-flash",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Terminal-Bench-Science 0.1",
+        "condition": "공급자 원문 비율, 이전판 19.1%. 과제군 상세의 동일성은 원 평가판 주석 범위.",
+        "평가 점수": 39.0,
+        "원문 단위": "%"
+      }
+    },
+    {
+      "id": "ling33-flash-omniscience-hallucination",
+      "model": "Ling-3.3-flash",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "AA-Omniscience v1.1 Hallucination Rate",
+        "condition": "개발팀 카드, 낮을수록 좋음. 이전판 34.7%, 정확도와 다른 지표.",
+        "평가 점수": 20.8,
+        "원문 단위": "%"
+      }
+    },
+    {
+      "id": "ling33-flash-standard-cny",
+      "model": "Ling-3.3-flash",
+      "provider": "inclusionAI",
+      "source_url": "https://developer.ant-ling.com/en/docs/models/price",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "Ant Ling 직접 API CNY 표준",
+        "condition": "2026-12-27 KST 확인. 할인과 제3자 API를 제외한 중국 위안화 표준 종량제.",
+        "access": "Ant Ling API",
+        "입력 CNY / 100만 토큰": 2.2,
+        "출력 CNY / 100만 토큰": 8.8,
+        "캐시 읽기 CNY / 100만 토큰": 0.22
+      }
+    },
+    {
+      "id": "picsart-firegoat-1-0-spec",
+      "model": "Picsart Firegoat 1.0",
+      "provider": "Picsart",
+      "source_url": "https://picsart.com/api-platform/models/picsart-video-firegoat",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "사양",
+        "suite": "Picsart 동영상 API",
+        "condition": "공식 API의 출력 길이와 해상도. 제품 안내의 총 참조 상한은 12개.",
+        "status": "제공",
+        "access": "Picsart 웹, 앱 및 API",
+        "모델 ID": "picsart-video-firegoat",
+        "최소 출력 (초)": 5,
+        "최대 출력 (초)": 15,
+        "최대 해상도": "2K",
+        "입력": "텍스트, 이미지, 영상, 음향 참조",
+        "출력": "동영상과 동기 음향",
+        "references": [
+          "https://picsart.com/ai-models/firegoat/"
+        ]
+      }
+    },
+    {
+      "id": "picsart-firegoat-1-0-480p-text-image",
+      "model": "Picsart Firegoat 1.0",
+      "provider": "Picsart",
+      "source_url": "https://picsart.com/api-platform/models/picsart-video-firegoat",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "Picsart API 480p-text-image",
+        "condition": "480p, 텍스트 또는 이미지에서 동영상. 출력 길이 초당 미국 달러. 웹앱 프로모션 및 크레딧은 제외.",
+        "access": "Picsart API",
+        "동영상 출력 USD / 초": 0.025
+      }
+    },
+    {
+      "id": "picsart-firegoat-1-0-1080p-text-image",
+      "model": "Picsart Firegoat 1.0",
+      "provider": "Picsart",
+      "source_url": "https://picsart.com/api-platform/models/picsart-video-firegoat",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "Picsart API 1080p-text-image",
+        "condition": "1080p, 텍스트 또는 이미지에서 동영상. 출력 길이 초당 미국 달러. 웹앱 프로모션 및 크레딧은 제외.",
+        "access": "Picsart API",
+        "동영상 출력 USD / 초": 0.099
+      }
+    },
+    {
+      "id": "picsart-firegoat-1-0-1080p-video",
+      "model": "Picsart Firegoat 1.0",
+      "provider": "Picsart",
+      "source_url": "https://picsart.com/api-platform/models/picsart-video-firegoat",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "Picsart API 1080p-video",
+        "condition": "1080p, 동영상에서 동영상. 출력 길이 초당 미국 달러. 웹앱 프로모션 및 크레딧은 제외.",
+        "access": "Picsart API",
+        "동영상 출력 USD / 초": 0.19
+      }
+    },
+    {
+      "id": "picsart-firegoat-1-0-turbo-spec",
+      "model": "Picsart Firegoat 1.0 Turbo",
+      "provider": "Picsart",
+      "source_url": "https://picsart.com/api-platform/models/picsart-video-firegoat-turbo",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "사양",
+        "suite": "Picsart 동영상 API",
+        "condition": "공식 API의 출력 길이와 해상도. 제품 안내의 총 참조 상한은 12개.",
+        "status": "제공",
+        "access": "Picsart 웹, 앱 및 API",
+        "모델 ID": "picsart-video-firegoat-turbo",
+        "최소 출력 (초)": 5,
+        "최대 출력 (초)": 15,
+        "최대 해상도": "2K",
+        "입력": "텍스트, 이미지, 영상, 음향 참조",
+        "출력": "동영상과 동기 음향",
+        "references": [
+          "https://picsart.com/ai-models/firegoat/"
+        ]
+      }
+    },
+    {
+      "id": "picsart-firegoat-1-0-turbo-480p-text-image",
+      "model": "Picsart Firegoat 1.0 Turbo",
+      "provider": "Picsart",
+      "source_url": "https://picsart.com/api-platform/models/picsart-video-firegoat-turbo",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "Picsart API 480p-text-image",
+        "condition": "480p, 텍스트 또는 이미지에서 동영상. 출력 길이 초당 미국 달러. 웹앱 프로모션 및 크레딧은 제외.",
+        "access": "Picsart API",
+        "동영상 출력 USD / 초": 0.01
+      }
+    },
+    {
+      "id": "picsart-firegoat-1-0-turbo-1080p-text-image",
+      "model": "Picsart Firegoat 1.0 Turbo",
+      "provider": "Picsart",
+      "source_url": "https://picsart.com/api-platform/models/picsart-video-firegoat-turbo",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "Picsart API 1080p-text-image",
+        "condition": "1080p, 텍스트 또는 이미지에서 동영상. 출력 길이 초당 미국 달러. 웹앱 프로모션 및 크레딧은 제외.",
+        "access": "Picsart API",
+        "동영상 출력 USD / 초": 0.038
+      }
+    },
+    {
+      "id": "picsart-firegoat-1-0-turbo-1080p-video",
+      "model": "Picsart Firegoat 1.0 Turbo",
+      "provider": "Picsart",
+      "source_url": "https://picsart.com/api-platform/models/picsart-video-firegoat-turbo",
+      "checked_on": "2026-12-27",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "Picsart API 1080p-video",
+        "condition": "1080p, 동영상에서 동영상. 출력 길이 초당 미국 달러. 웹앱 프로모션 및 크레딧은 제외.",
+        "access": "Picsart API",
+        "동영상 출력 USD / 초": 0.072
+      }
+    }
+  ]
+}
