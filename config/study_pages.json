@@ -228,7 +228,8 @@
     "agent-venus-125ba6b-model-guide",
     "ling-3-3-flash-model-guide",
     "picsart-firegoat-1-0-model-guide",
-    "picsart-firegoat-1-0-turbo-model-guide"
+    "picsart-firegoat-1-0-turbo-model-guide",
+    "fermion-neutrino-2-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -677,7 +678,8 @@
       "cb2c3b2dd8e6069f81eb5055f3387c8d1dec75c26a60d326b6c3bf11bd9cbc80"
     ],
     "0g-0gm-2-model-guide": [
-      "599fb100f78f9a4b2e1b48e6d7bdaf85ef471e4b58d2dcb3dca6b139f8978c99"
+      "599fb100f78f9a4b2e1b48e6d7bdaf85ef471e4b58d2dcb3dca6b139f8978c99",
+      "62266604191cc9064c099c75d7545d7b485d3384b4df8bac8299a18ae46b21aa"
     ],
     "cohere-transcribe-2-model-guide": [
       "330f6dec379cf9a76c142d5fd7c479bdec1a8e2e5b91f6ee312303c7f459caef",
@@ -888,6 +890,9 @@
     ],
     "picsart-firegoat-1-0-turbo-model-guide": [
       "38793b8d3347a45e897780faee890cdfbff39b9e0a3e18b1477a7700251f549d"
+    ],
+    "fermion-neutrino-2-model-guide": [
+      "1aacb5204cb02b3127ae554ce56e76a40758eb218de036a52b72adbe481032b9"
     ]
   },
   "model_introduction_editions": {
@@ -1275,7 +1280,8 @@
       "cb2c3b2dd8e6069f81eb5055f3387c8d1dec75c26a60d326b6c3bf11bd9cbc80"
     ],
     "0g-0gm-2-model-guide": [
-      "599fb100f78f9a4b2e1b48e6d7bdaf85ef471e4b58d2dcb3dca6b139f8978c99"
+      "599fb100f78f9a4b2e1b48e6d7bdaf85ef471e4b58d2dcb3dca6b139f8978c99",
+      "62266604191cc9064c099c75d7545d7b485d3384b4df8bac8299a18ae46b21aa"
     ],
     "cohere-transcribe-2-model-guide": [
       "330f6dec379cf9a76c142d5fd7c479bdec1a8e2e5b91f6ee312303c7f459caef",
@@ -1486,6 +1492,9 @@
     ],
     "picsart-firegoat-1-0-turbo-model-guide": [
       "38793b8d3347a45e897780faee890cdfbff39b9e0a3e18b1477a7700251f549d"
+    ],
+    "fermion-neutrino-2-model-guide": [
+      "1aacb5204cb02b3127ae554ce56e76a40758eb218de036a52b72adbe481032b9"
     ]
   },
   "model_introduction_purpose_editions": {
@@ -1862,7 +1871,8 @@
       "cb2c3b2dd8e6069f81eb5055f3387c8d1dec75c26a60d326b6c3bf11bd9cbc80"
     ],
     "0g-0gm-2-model-guide": [
-      "599fb100f78f9a4b2e1b48e6d7bdaf85ef471e4b58d2dcb3dca6b139f8978c99"
+      "599fb100f78f9a4b2e1b48e6d7bdaf85ef471e4b58d2dcb3dca6b139f8978c99",
+      "62266604191cc9064c099c75d7545d7b485d3384b4df8bac8299a18ae46b21aa"
     ],
     "cohere-transcribe-2-model-guide": [
       "330f6dec379cf9a76c142d5fd7c479bdec1a8e2e5b91f6ee312303c7f459caef",
@@ -2073,6 +2083,9 @@
     ],
     "picsart-firegoat-1-0-turbo-model-guide": [
       "38793b8d3347a45e897780faee890cdfbff39b9e0a3e18b1477a7700251f549d"
+    ],
+    "fermion-neutrino-2-model-guide": [
+      "1aacb5204cb02b3127ae554ce56e76a40758eb218de036a52b72adbe481032b9"
     ]
   },
   "model_introduction_reader_editions": {
@@ -2381,7 +2394,8 @@
       "cb2c3b2dd8e6069f81eb5055f3387c8d1dec75c26a60d326b6c3bf11bd9cbc80"
     ],
     "0g-0gm-2-model-guide": [
-      "599fb100f78f9a4b2e1b48e6d7bdaf85ef471e4b58d2dcb3dca6b139f8978c99"
+      "599fb100f78f9a4b2e1b48e6d7bdaf85ef471e4b58d2dcb3dca6b139f8978c99",
+      "62266604191cc9064c099c75d7545d7b485d3384b4df8bac8299a18ae46b21aa"
     ],
     "cohere-transcribe-2-model-guide": [
       "330f6dec379cf9a76c142d5fd7c479bdec1a8e2e5b91f6ee312303c7f459caef",
@@ -2592,6 +2606,9 @@
     ],
     "picsart-firegoat-1-0-turbo-model-guide": [
       "38793b8d3347a45e897780faee890cdfbff39b9e0a3e18b1477a7700251f549d"
+    ],
+    "fermion-neutrino-2-model-guide": [
+      "1aacb5204cb02b3127ae554ce56e76a40758eb218de036a52b72adbe481032b9"
     ]
   }
 }

@@ -1,0 +1,619 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "fermion-neutrino-2-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-28",
+      "title": "Neutrino-2, 4.8 GB 가중치와 추론 성능의 변화",
+      "description": "Inkling 2 Mini 파생판이 줄인 파일 크기, 달라진 정확도와 상업 이용 조건을 비교한다.",
+      "deck": "Fermion의 Neutrino-2는 NVIDIA 가중치 파일을 4.80 GB로 줄였다. 원본과 같은 시험에서 일부 코딩 점수가 높았고 과학 추론 점수는 6.82%p 낮았다. 무료 상업 사용에는 조직 규모 기준과 사전 등록이 필요하다.",
+      "scope": "공식 모델 사양과 공개 평가, 이용 조건 및 표준 요금",
+      "source_note": "공식 및 원 평가기관 자료를 2026년 12월 27일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "압축과 성능",
+          "text": "NVIDIA 파일은 원본 공식 배포판의 약 4분의 1이다. 코딩과 도구 호출의 일부 점수는 앞섰지만 과학 추론과 엄격한 지시 준수는 원본이 높았다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "highlights": [
+        "Fermion의 Neutrino-2는 NVIDIA 가중치 파일을 4.80 GB로 줄였다. 원본과 같은 시험에서 일부 코딩 점수가 높았고 과학 추론 점수는 6.82%p 낮았다. 무료 상업 사용에는 조직 규모 기준과 사전 등록이 필요하다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://www.fermionresearch.com/models/neutrino-2/",
+          "title": "Fermion Neutrino-2 사양과 원래 가중치 비교",
+          "description": "아홉 평가, 원본 점수와 비교 장비의 처리량 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/FermionResearch/Neutrino-2/raw/main/README.md",
+          "title": "Fermion Neutrino-2 배포 파일과 가중치",
+          "description": "기반 가중치의 관계와 운영체제별 파일 크기 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s3",
+          "url": "https://www.fermionresearch.com/changelog/",
+          "title": "Fermion 출시 및 실행기 변경 기록",
+          "description": "공식 출시일과 12월 27일 Vulkan의 제공 조건 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/raw/main/README.md",
+          "title": "Thinking Machines Lab Inkling 2 Mini 카드",
+          "description": "원본 모델의 공표 문맥, 입출력 및 배포 조건 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s5",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/raw/main/README.md",
+          "title": "PrismML Bonsai 2.5 27B 카드",
+          "description": "비교 가중치 옵션, 문맥과 Apache 2.0 조건 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s6",
+          "url": "https://huggingface.co/FermionResearch/Neutrino-2/raw/main/LICENSE.md",
+          "title": "Fermion Community License 1.1",
+          "description": "무료 상업 이용과 사전 등록, 평가 기간과 별도 라이선스 조건 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s7",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+          "title": "Tom’s Hardware 사용자 반복 사례 정리",
+          "description": "출시 점수와 다른 조건에서 사용자들이 보고한 반복 사례 2026년 12월 27일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "도입 조건",
+            "text": "작은 파일과 로컬 실행이 우선이라면 비교할 만하다. 원본 수준의 과학 추론이나 상업 배포가 중요하면 평가 차이와 라이선스 조건을 함께 확인해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s4",
+              "s5",
+              "s6",
+              "s7"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "비교표의 정확도와 속도는 공급자 측정이다. 반복 보고의 비율, 운영체제별 속도, 한국어 품질과 별도 상용 계약 가격은 확인되지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "base",
+          "title": "Inkling 2 Mini 기반의 가중치 압축",
+          "lead": "Fermion Research는 12월 23일 Neutrino-2를 공개했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "Inkling 2 Mini 기반의 가중치 압축",
+              "text": "Thinking Machines Lab의 264억 매개변수 모델을 다른 정밀도로 다시 표현한 파생 배포판이다. Fermion은 원본 공식 배포 파일을 19.53 GB로 놓고 비교한다. Neutrino-2의 NVIDIA 파일은 4,795,427,584바이트, Apple silicon 파일은 4,841,920,896바이트다. 두 파일은 실행 시 필요한 전체 메모리와 다르다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "title": "코딩과 도구 호출의 결과, 과학 추론의 하락",
+          "lead": "Fermion의 아홉 평가 평균은 86.97%로 원본의 88.01%보다 1.04%p 낮다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "코딩과 도구 호출의 결과, 과학 추론의 하락",
+              "text": "HumanEval+는 92.68%에서 93.29%, 단일 턴 BFCL은 76.13%에서 78.06%로 올랐다. GPQA-Diamond는 85.61%에서 78.79%로 6.82%p 낮아졌다. IFEval의 프롬프트 엄격 채점에서도 92.98%에서 89.65%로 낮았다. Fermion은 총 11,689개 프롬프트에 추론 토큰 30,000개 한도를 적용했다고 밝힌다. HumanEval+와 MBPP+는 격리된 실행 환경을 썼고 BFCL의 세부 판과 전체 하네스 버전은 표에서 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "runtime",
+          "title": "장비별 속도와 긴 문맥의 조건",
+          "lead": "16 GB M5 MacBook Air에서 보조 모델을 쓰면 102.1토큰/초, 보조 모델 없이 44.4토큰/초였다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "장비별 속도와 긴 문맥의 조건",
+              "text": "102.1은 Metal 4와 131 MB 보조 헤드를 쓴 공급자 디코딩 측정이다. 같은 장비의 Bonsai 2.5 PTQ1_0은 PrismML Metal 런타임에서 16.2토큰/초였다. 런타임과 보조 디코딩 여부가 다르므로 가중치만의 차이로 볼 수 없다. 131,072토큰 문맥에 RAM 6.3 GB를 쓴 결과는 Fermion-KV Compact 설정에서 나왔다. 12월 27일 0.3.41 변경 기록에는 Linux와 Windows에서 AMD 및 Intel GPU용 선택형 Vulkan도 실렸다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "behavior",
+          "title": "반복 생성과 작업 완료의 한계",
+          "lead": "공급자의 정해진 평가에서 무한 반복은 없었고 사용 환경에서는 반복 보고가 나왔다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "반복 생성과 작업 완료의 한계",
+              "text": "12월 26일 보도는 도구 호출을 반복한 사용 사례를 확인했다. 해당 보도는 전체 발생률이나 최신 버전의 해결 여부를 측정하지 않았다. 생성 속도와 도구 작업이 완료되는 비율을 따로 판단할 근거다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3",
+                "s7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "licensing",
+          "title": "무료 이용과 상업 계약",
+          "lead": "개인 비상업용, 교육 및 연구는 무료다. 조직의 제품과 서비스에는 별도 조건이 붙는다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "무료 이용과 상업 계약",
+              "text": "조직과 계열사를 합산해 최근 회계연도 총매출과 누적 조달액이 각각 100만 달러 미만이면 사전 등록 후 무료 상업 이용이 가능하다. 다른 조직은 최대 30일 평가를 할 수 있으며 제품, 서비스 또는 사내 운영에 쓰려면 별도 상업 라이선스가 필요하다. 제품 표기와 재배포 조건도 적용된다. 원본 Inkling 2 Mini와 Bonsai 가중치의 Apache 2.0 표기, 개별 Fermion 구성요소 라이선스와 구분한다. 상업 계약 표준 가격과 공급자 종량 API 단가는 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s4",
+                "s5",
+                "s6"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "models",
+          "title": "가중치, 제공 경로와 비용 조건",
+          "columns": [
+            "모델",
+            "배포 파일",
+            "문맥과 제공",
+            "표준 비용 또는 라이선스"
+          ],
+          "rows": [
+            {
+              "values": [
+                "Neutrino-2",
+                "NVIDIA 4.80 GB, Apple silicon 4.84 GB",
+                "Fermion의 131,072토큰 실측. Apple silicon, CUDA, 선택형 Vulkan 및 CPU",
+                "적격 무료와 별도 상업 계약. 토큰 API 요금 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s6"
+              ]
+            },
+            {
+              "values": [
+                "Inkling 2 Mini",
+                "19.53 GB, Fermion 비교 기준",
+                "Thinking Machines Lab 공표 최대 1M 토큰. 로컬 가중치, Tinker",
+                "가중치 Apache 2.0. Tinker 서비스 가격 별도"
+              ],
+              "source_ids": [
+                "s1",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Ternary Bonsai 2.5 27B",
+                "PrismML PTQ1_0 5.93 GB, Fermion 표의 반올림 6.0 GB",
+                "GGUF, 공표 최대 262,144토큰. 이미지 입력용 파일 별도",
+                "가중치 Apache 2.0. 호스팅 정가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s5"
+              ]
+            }
+          ],
+          "note": "가중치 파일 크기, 실행 메모리, 공표 문맥과 실측 조건을 구분했다. 12월 28일 KST 확인."
+        },
+        {
+          "id": "quality",
+          "title": "Fermion의 같은 조건 평가",
+          "columns": [
+            "평가와 판",
+            "Neutrino-2 (%)",
+            "Inkling 2 Mini (%)",
+            "차이 (%p)"
+          ],
+          "rows": [
+            {
+              "values": [
+                "HumanEval+ 164문항",
+                "93.29",
+                "92.68",
+                "+0.61"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            },
+            {
+              "values": [
+                "BFCL 단일 턴 3,641문항",
+                "78.06",
+                "76.13",
+                "+1.93"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            },
+            {
+              "values": [
+                "GPQA-Diamond 396문항",
+                "78.79",
+                "85.61",
+                "-6.82"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            },
+            {
+              "values": [
+                "IFEval 프롬프트 엄격 채점 541문항",
+                "89.65",
+                "92.98",
+                "-3.33"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            },
+            {
+              "values": [
+                "9개 평가 평균",
+                "86.97",
+                "88.01",
+                "-1.04"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ],
+          "note": "Fermion의 공개 표에서 비교했다. 양쪽에 같은 30,000 추론 토큰 한도를 적용했다. 코딩 평가에 격리 실행을 사용했으며 전체 하네스 버전은 미확인이다."
+        }
+      ]
+    },
+    {
+      "id": "0g-0gm-2-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-28",
+      "title": "0GM-2.0, 장기 메모리와 현재 API 정가 및 할인",
+      "description": "계정 메모리와 요청 문맥을 구분하고 현재 정가, 할인과 저장 비용을 비교한다.",
+      "deck": "0GM-2.0의 공식 실시간 목록은 100만 토큰당 입력 0.12달러, 출력 0.72달러의 정가와 별도 60% 할인율을 표시한다. 계정 메모리의 신규 저장과 갱신에는 따로 요금이 붙는다.",
+      "scope": "공식 모델 사양과 공개 평가, 이용 조건 및 표준 요금",
+      "source_note": "공식 및 원 평가기관 자료를 2026년 12월 27일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "서비스 조건",
+          "text": "표준 추론 단가와 할인 단가, 계정 메모리 보존 요금이 별도로 표시된다. 2.0은 Standard 모드다.",
+          "kind": "fact",
+          "source_ids": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "0GM-2.0의 공식 실시간 목록은 100만 토큰당 입력 0.12달러, 출력 0.72달러의 정가와 별도 60% 할인율을 표시한다. 계정 메모리의 신규 저장과 갱신에는 따로 요금이 붙는다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://0g.ai/blog/0gm-2-0-120m-token-memory",
+          "title": "0G Labs 출시와 공식 메모리 평가",
+          "description": "출시판 평가와 당시 표준 요금 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s2",
+          "url": "https://router-api.0g.ai/v1/models",
+          "title": "0G 공식 실시간 모델 목록",
+          "description": "현재 정가, 표시 할인율, 문맥, 출력과 계정 메모리 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.0g.ai/products/0gm/memory",
+          "title": "0G 메모리 이용과 갱신 문서",
+          "description": "계정 단위의 기억, 첫 30일 보존과 기간 비례 갱신 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s4",
+          "url": "https://docs.0g.ai/products/0gm",
+          "title": "0G 모델 지원 비교",
+          "description": "0GM-1.0 계열과 2.0의 제공 조건 및 과거 요금표 2026년 12월 27일(KST) 확인."
+        },
+        {
+          "id": "s5",
+          "url": "https://docs.0g.ai/api/models",
+          "title": "0G 모델 목록 필드의 원문 단위",
+          "description": "USD/토큰 원문 필드와 100만 토큰당 환산 기준 2026년 12월 27일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비용과 운영",
+            "text": "비용을 계산할 때는 추론과 메모리 보존을 모두 봐야 한다. 계정 단위 공유와 Standard 제공 조건도 도입 비용과 별도로 판단할 근거다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s2",
+              "s3",
+              "s4"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "요금 종료일과 실제 결제, 과거 문서의 요금 변경 효력일, 독립 벤치마크 재현은 확인하지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "existing-memory",
+          "title": "120M 계정 메모리와 요청 한도",
+          "lead": "120M 토큰은 계정 하나에 축적되는 메모리의 최대치다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "120M 계정 메모리와 요청 한도",
+              "text": "현재 목록에 표시된 단일 요청 문맥은 262,144토큰이고 최대 출력은 65,535토큰이다. 같은 계정으로 여러 사용자를 처리하면 메모리가 공유되며, 0GM-2.0은 1.0 계열의 Private와 달리 Standard 모드에서 제공된다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "benchmark",
+          "title": "장기 검색 자체 평가와 상대 약점",
+          "lead": "공급자의 MS MARCO-0G 120M에서 4.66/5였지만 짧은 비교에서도 일관된 선두를 보이지 않았다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "장기 검색 자체 평가와 상대 약점",
+              "text": "동일 표에서 이 모델의 TriviaQA는 4.80, PopQA는 4.09로 각각 대조군 중 더 높은 값이 있었다. 0GM-2.0은 자체 메모리로, 대조군은 별도의 검색 설정으로 평가돼 공통 하네스 실측과 구별한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "token-fees",
+          "title": "추론 요금의 문서판과 현재값",
+          "lead": "공식 실시간 목록에서 추론의 표준 입출력이 100만 토큰당 0.12달러와 0.72달러다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "추론 요금의 문서판과 현재값",
+              "text": "출시 및 12월 초 제품 문서의 같은 단위 표준 입출력은 2달러와 12달러로 적혀 있다. 12월 28일 실시간 목록에는 별도 60% 할인 적용값인 0.048달러와 0.288달러가 같이 표시된다. 현재 목록에서 추론 캐시 읽기 단가를 별도 확인하지 못했다. 구형 캐시 수치를 현재의 무료 메모리 읽기와 합치지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s4",
+                "s5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retention-fees",
+          "title": "계정 메모리 저장과 갱신",
+          "lead": "공식 목록의 메모리 저장 및 갱신 표준 요금은 각각 100만 토큰당 3달러다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "계정 메모리 저장과 갱신",
+              "text": "신규 작성은 첫 30일을 포함하고 갱신은 30일 기준으로 사용 기간에 비례한다. 조회 자체는 무료이며 입력과 출력 요금은 별도다. 현재 목록에는 신규 작성과 갱신 모두 1.20달러의 할인값이 표시된다. 실제 결제는 시험하지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 서비스 비교",
+          "columns": [
+            "모델",
+            "공개 사양",
+            "공개 평가",
+            "표준 요금·제공"
+          ],
+          "note": "2026-12-23 KST 확인. 단위와 평가·호스팅 조건은 각 열과 본문에 표시했다.",
+          "rows": [
+            {
+              "values": [
+                "0GM-2.0",
+                "35B · 계정 메모리 120M 토큰 공표",
+                "MS MARCO 4.66 · TriviaQA 4.80 · PopQA 4.09",
+                "API 및 Playground. 토큰별 청구 조건은 아래 표 참조"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            },
+            {
+              "values": [
+                "Claude Fable 5.2",
+                "공통 검색 구성 · 최고 추론 설정",
+                "4.26 · 4.97 · 4.48",
+                "공급자의 비교 모델"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            },
+            {
+              "values": [
+                "Claude Opus 5.5",
+                "공통 검색 구성 · 최고 추론 설정",
+                "4.28 · 4.93 · 4.44",
+                "공급자의 비교 모델"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            },
+            {
+              "values": [
+                "GPT-6 Astra",
+                "공통 검색 구성 · 최고 추론 설정",
+                "4.20 · 4.95 · 4.21",
+                "공급자의 비교 모델"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "current-rates",
+          "title": "API와 계정 메모리의 가격 (USD / 100만 토큰)",
+          "columns": [
+            "항목",
+            "현재 표준 정가",
+            "표시된 한시 할인",
+            "적용 단위"
+          ],
+          "rows": [
+            {
+              "values": [
+                "추론 입력",
+                "0.12",
+                "0.048",
+                "입력 토큰 100만 개"
+              ],
+              "source_ids": [
+                "s2",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "추론 출력",
+                "0.72",
+                "0.288",
+                "출력 토큰 100만 개"
+              ],
+              "source_ids": [
+                "s2",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "메모리 신규 저장",
+                "3.00",
+                "1.20",
+                "신규 토큰 100만 개와 첫 30일"
+              ],
+              "source_ids": [
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "메모리 갱신",
+                "3.00",
+                "1.20",
+                "토큰 100만 개 및 30일, 기간 비례"
+              ],
+              "source_ids": [
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "메모리 읽기",
+                "0",
+                "0",
+                "메모리 조회 자체, 모델 추론은 별도 청구"
+              ],
+              "source_ids": [
+                "s2",
+                "s3"
+              ]
+            }
+          ],
+          "note": "2026년 12월 28일 KST 공식 공개 모델 목록 확인. 원문 추론 요금은 USD/토큰이다. 여기에 100만을 곱했다. 할인 시작은 12월 15일 02:00 UTC, 종료는 목록에 미표기."
+        }
+      ]
+    }
+  ]
+}

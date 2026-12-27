@@ -200,7 +200,8 @@
     "agent-venus-125ba6b-model-guide",
     "ling-3-3-flash-model-guide",
     "picsart-firegoat-1-0-model-guide",
-    "picsart-firegoat-1-0-turbo-model-guide"
+    "picsart-firegoat-1-0-turbo-model-guide",
+    "fermion-neutrino-2-model-guide"
   ],
   "batches": [
     {
@@ -787,6 +788,11 @@
       "id": "qwen4-beijing-guides-2026-12-27",
       "input": "research_reports.2026-12-27.qwen4-beijing.json",
       "quality": "research_quality.2026-12-27.qwen4-beijing.json"
+    },
+    {
+      "id": "neutrino-0gm-guides-2026-12-28",
+      "input": "research_reports.2026-12-28.neutrino-0gm.json",
+      "quality": "research_quality.2026-12-28.neutrino-0gm.json"
     }
   ]
 }

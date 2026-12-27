@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "neutrino-2-local-spec",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://huggingface.co/FermionResearch/Neutrino-2/raw/main/README.md",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Neutrino-2 released weights",
+        "condition": "12월 23일 공개된 Inkling 2 Mini 파생 가중치. NVIDIA 4.80 GB와 Apple 4.84 GB는 각각 다른 파일 크기다.",
+        "총 파라미터 B": 26.4,
+        "NVIDIA 파일 bytes": 4795427584,
+        "Apple silicon 파일 bytes": 4841920896,
+        "제공 상태": "가중치 제공 중",
+        "references": [
+          "https://www.fermionresearch.com/changelog/"
+        ]
+      }
+    },
+    {
+      "id": "neutrino-2-compact-context",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Fermion-KV Compact long context",
+        "condition": "16 GB M5 MacBook Air의 Fermion-KV Compact 메모리 실측. 다른 장비의 요구량이 아니다.",
+        "문맥 토큰": 131072,
+        "실측 RAM GB": 6.3
+      }
+    },
+    {
+      "id": "neutrino-2-license",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://huggingface.co/FermionResearch/Neutrino-2/raw/main/LICENSE.md",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "공식 이용 조건",
+        "suite": "Fermion Community License 1.1",
+        "condition": "계열사를 합산해 두 한도가 각각 미만인 조직은 무료 상업 사용 전 등록해야 한다. 최대 30일 평가 허용. 별도 상업 계약 가격 미공개.",
+        "연매출 상한 (USD, 미만)": 1000000,
+        "누적 조달액 상한 (USD, 미만)": 1000000,
+        "평가 기간 일수": 30
+      }
+    },
+    {
+      "id": "neutrino-2-humaneval",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "Fermion Research 공식 평가",
+        "suite": "HumanEval+",
+        "condition": "Fermion 자체 측정. 비교 대상 Inkling 2 Mini 공식 19.53 GB 배포판. 30,000 추론 토큰 한도, 전체 하네스 버전 미공개.",
+        "공식 표시 평가값": 93.29,
+        "원문 단위": "%",
+        "기반판 점수 (%)": 92.68,
+        "프롬프트 수": 164
+      }
+    },
+    {
+      "id": "neutrino-2-bfcl",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "Fermion Research 공식 평가",
+        "suite": "BFCL single-turn",
+        "condition": "Fermion 자체 측정. 비교 대상 Inkling 2 Mini 공식 19.53 GB 배포판. 30,000 추론 토큰 한도, 전체 하네스 버전 미공개.",
+        "공식 표시 평가값": 78.06,
+        "원문 단위": "%",
+        "기반판 점수 (%)": 76.13,
+        "프롬프트 수": 3641
+      }
+    },
+    {
+      "id": "neutrino-2-gpqa",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "Fermion Research 공식 평가",
+        "suite": "GPQA-Diamond",
+        "condition": "Fermion 자체 측정. 비교 대상 Inkling 2 Mini 공식 19.53 GB 배포판. 30,000 추론 토큰 한도, 전체 하네스 버전 미공개.",
+        "공식 표시 평가값": 78.79,
+        "원문 단위": "%",
+        "기반판 점수 (%)": 85.61,
+        "프롬프트 수": 396
+      }
+    },
+    {
+      "id": "neutrino-2-ifeval",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "Fermion Research 공식 평가",
+        "suite": "IFEval prompt-strict",
+        "condition": "Fermion 자체 측정. 비교 대상 Inkling 2 Mini 공식 19.53 GB 배포판. 30,000 추론 토큰 한도, 전체 하네스 버전 미공개.",
+        "공식 표시 평가값": 89.65,
+        "원문 단위": "%",
+        "기반판 점수 (%)": 92.98,
+        "프롬프트 수": 541
+      }
+    },
+    {
+      "id": "neutrino-2-avg",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "Fermion Research 공식 평가",
+        "suite": "Nine-benchmark arithmetic average",
+        "condition": "Fermion 자체 측정. 비교 대상 Inkling 2 Mini 공식 19.53 GB 배포판. 30,000 추론 토큰 한도, 전체 하네스 버전 미공개.",
+        "공식 표시 평가값": 86.97,
+        "원문 단위": "%",
+        "기반판 점수 (%)": 88.01,
+        "프롬프트 수": 11689
+      }
+    },
+    {
+      "id": "neutrino-2-speed-draft",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "Fermion Research 공식 평가",
+        "suite": "Metal 4 decode with 131 MB draft head",
+        "condition": "16 GB 팬리스 M5 MacBook Air 10코어 GPU의 공급자 측정. 사양에 따른 속도이며 각 업무의 완료 시간은 측정하지 않았다.",
+        "공식 표시 평가값": 102.1,
+        "원문 단위": "tok/s"
+      }
+    },
+    {
+      "id": "neutrino-2-speed-no-draft",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "Fermion Research 공식 평가",
+        "suite": "Metal 4 decode without draft head",
+        "condition": "16 GB 팬리스 M5 MacBook Air 10코어 GPU의 공급자 측정. 사양에 따른 속도이며 각 업무의 완료 시간은 측정하지 않았다.",
+        "공식 표시 평가값": 44.4,
+        "원문 단위": "tok/s"
+      }
+    },
+    {
+      "id": "0gm2-standard-price",
+      "model": "0GM-2.0",
+      "provider": "0G Labs",
+      "source_url": "https://router-api.0g.ai/v1/models",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "0GM2 current USD1M",
+        "condition": "공식 0G Standard 모드. 원문 USD/토큰을 100만 토큰 단위로 환산. 12월 15일 02:00 UTC 시작으로 표시된 60% 할인 종료일 미공개. 캐시 추론 단가 미표기.",
+        "입력 USD / 100만 토큰": 0.12,
+        "출력 USD / 100만 토큰": 0.72,
+        "할인 입력 USD / 100만 토큰": 0.048,
+        "할인 출력 USD / 100만 토큰": 0.288,
+        "원문 요금": "정가 USD 0.00000012 입력과 USD 0.00000072 출력, 토큰당. 할인가 USD 0.000000048 입력과 USD 0.000000288 출력, 토큰당.",
+        "references": [
+          "https://docs.0g.ai/api/models",
+          "https://docs.0g.ai/products/0gm"
+        ]
+      }
+    },
+    {
+      "id": "0gm2-memory-price",
+      "model": "0GM-2.0",
+      "provider": "0G Labs",
+      "source_url": "https://router-api.0g.ai/v1/models",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "공식 메모리 요금",
+        "suite": "0GM2 memory storage USD",
+        "condition": "계정별. 신규 쓰기에는 첫 30일 포함, 갱신은 30일과 기간 비례. 조회 자체 무료. 현재 60% 할인과 정가를 구분함.",
+        "원문 요금": "정가: 신규 쓰기와 갱신 각 USD 0.000003/토큰. 할인: 각각 USD 0.0000012/토큰. 읽기 USD 0/토큰.",
+        "메모리 쓰기 USD / 100만 토큰": 3,
+        "메모리 갱신 USD / 100만 토큰 / 30일": 3,
+        "할인 쓰기 USD / 100만 토큰": 1.2,
+        "할인 갱신 USD / 100만 토큰 / 30일": 1.2,
+        "references": [
+          "https://docs.0g.ai/products/0gm/memory",
+          "https://docs.0g.ai/api/models"
+        ]
+      }
+    }
+  ]
+}

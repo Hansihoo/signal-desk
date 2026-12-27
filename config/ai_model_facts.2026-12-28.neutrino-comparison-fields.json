@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "neutrino-2-local-spec",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://huggingface.co/FermionResearch/Neutrino-2/raw/main/README.md",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Neutrino-2 released weights",
+        "condition": "12월 23일 공개된 Inkling 2 Mini 파생 가중치. NVIDIA 4.80 GB와 Apple 4.84 GB는 각각 다른 파일 크기다.",
+        "총 파라미터 B": 26.4,
+        "NVIDIA 파일 bytes": 4795427584,
+        "Apple silicon 파일 bytes": 4841920896,
+        "제공 상태": "가중치 제공 중",
+        "references": [
+          "https://www.fermionresearch.com/changelog/"
+        ],
+        "parameters": 26.4,
+        "status": "공개 가중치",
+        "access": "로컬 실행",
+        "local": true,
+        "release": "2026-12-23"
+      }
+    },
+    {
+      "id": "neutrino-2-compact-context",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Fermion-KV Compact long context",
+        "condition": "16 GB M5 MacBook Air의 Fermion-KV Compact 메모리 실측. 다른 장비의 요구량이 아니다.",
+        "문맥 토큰": 131072,
+        "실측 RAM GB": 6.3,
+        "context": 131072,
+        "access": "로컬 실행",
+        "local": true
+      }
+    },
+    {
+      "id": "neutrino-2-humaneval",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "Fermion Research 공식 평가",
+        "suite": "HumanEval+",
+        "condition": "Fermion 자체 측정. 비교 대상 Inkling 2 Mini 공식 19.53 GB 배포판. 30,000 추론 토큰 한도, 전체 하네스 버전 미공개. 원문 단위 %.",
+        "원문 단위": "%",
+        "기반판 점수 (%)": 92.68,
+        "프롬프트 수": 164,
+        "평가 점수": 93.29
+      }
+    },
+    {
+      "id": "neutrino-2-bfcl",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "Fermion Research 공식 평가",
+        "suite": "BFCL single-turn",
+        "condition": "Fermion 자체 측정. 비교 대상 Inkling 2 Mini 공식 19.53 GB 배포판. 30,000 추론 토큰 한도, 전체 하네스 버전 미공개. 원문 단위 %.",
+        "원문 단위": "%",
+        "기반판 점수 (%)": 76.13,
+        "프롬프트 수": 3641,
+        "평가 점수": 78.06
+      }
+    },
+    {
+      "id": "neutrino-2-gpqa",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "Fermion Research 공식 평가",
+        "suite": "GPQA-Diamond",
+        "condition": "Fermion 자체 측정. 비교 대상 Inkling 2 Mini 공식 19.53 GB 배포판. 30,000 추론 토큰 한도, 전체 하네스 버전 미공개. 원문 단위 %.",
+        "원문 단위": "%",
+        "기반판 점수 (%)": 85.61,
+        "프롬프트 수": 396,
+        "평가 점수": 78.79
+      }
+    },
+    {
+      "id": "neutrino-2-ifeval",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "Fermion Research 공식 평가",
+        "suite": "IFEval prompt-strict",
+        "condition": "Fermion 자체 측정. 비교 대상 Inkling 2 Mini 공식 19.53 GB 배포판. 30,000 추론 토큰 한도, 전체 하네스 버전 미공개. 원문 단위 %.",
+        "원문 단위": "%",
+        "기반판 점수 (%)": 92.98,
+        "프롬프트 수": 541,
+        "평가 점수": 89.65
+      }
+    },
+    {
+      "id": "neutrino-2-avg",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "Fermion Research 공식 평가",
+        "suite": "Nine-benchmark arithmetic average",
+        "condition": "Fermion 자체 측정. 비교 대상 Inkling 2 Mini 공식 19.53 GB 배포판. 30,000 추론 토큰 한도, 전체 하네스 버전 미공개. 원문 단위 %.",
+        "원문 단위": "%",
+        "기반판 점수 (%)": 88.01,
+        "프롬프트 수": 11689,
+        "평가 점수": 86.97
+      }
+    },
+    {
+      "id": "neutrino-2-speed-draft",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "Fermion Research 공식 평가",
+        "suite": "Metal 4 decode with 131 MB draft head",
+        "condition": "16 GB 팬리스 M5 MacBook Air 10코어 GPU의 공급자 측정. 사양에 따른 속도이며 각 업무의 완료 시간은 측정하지 않았다. 원문 단위 tok/s.",
+        "원문 단위": "tok/s",
+        "평가 점수": 102.1
+      }
+    },
+    {
+      "id": "neutrino-2-speed-no-draft",
+      "model": "Neutrino-2",
+      "provider": "Fermion Research",
+      "source_url": "https://www.fermionresearch.com/models/neutrino-2/",
+      "checked_on": "2026-12-28",
+      "fields": {
+        "kind": "Fermion Research 공식 평가",
+        "suite": "Metal 4 decode without draft head",
+        "condition": "16 GB 팬리스 M5 MacBook Air 10코어 GPU의 공급자 측정. 사양에 따른 속도이며 각 업무의 완료 시간은 측정하지 않았다. 원문 단위 tok/s.",
+        "원문 단위": "tok/s",
+        "평가 점수": 44.4
+      }
+    }
+  ]
+}
