@@ -793,6 +793,11 @@
       "id": "neutrino-0gm-guides-2026-12-28",
       "input": "research_reports.2026-12-28.neutrino-0gm.json",
       "quality": "research_quality.2026-12-28.neutrino-0gm.json"
+    },
+    {
+      "id": "business-review-2026-12-28",
+      "input": "business_review.2026-12-28.json",
+      "quality": "business_review.2026-12-28.quality.json"
     }
   ]
 }

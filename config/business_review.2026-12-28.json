@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "office-business-directions",
+      "topic_id": "business",
+      "topic_path": [
+        "사업",
+        "경쟁사·시장"
+      ],
+      "checked_on": "2026-12-28",
+      "title": "그룹웨어 문서 편집과 공공 문서 변환의 검수 조건",
+      "description": "편집 후 저장소로 돌아가는 경로와 연구 신청 서류의 포맷 전환, 기존 뷰어의 유지관리 과업을 비교한다.",
+      "deck": "IRIS는 12월 23일부터 HWP 등 구형 문서의 신규 업로드를 제한했다. 그룹웨어에서는 편집 결과의 권한과 이력을, 공공 서류에서는 포맷 전환 뒤의 내용과 출력 정확도를 따로 확인해야 한다.",
+      "scope": "2026년 12월 28일 KST에 확인한 공식 공지, 공개 조달 시방서와 제품 개발 문서. 본문은 구매 기준과 검수 항목의 비교다.",
+      "source_note": "시행일, 공급사 기술 문서의 수정일과 조달 시방서의 과업을 구분했다. 실제 제품 시험, 사용자 성과 및 계약 결과는 확인하지 않았다.",
+      "highlights": [
+        "읽기 권한과 수정본 저장 권한의 구분",
+        "IRIS 제출 전에 구형 문서의 변환과 내용 검수",
+        "기존 뷰어 유지관리와 신규 모듈 구매 구분"
+      ],
+      "metrics": [],
+      "datasets": [],
+      "references": [
+        {
+          "id": "iris",
+          "title": "IRIS 구형 문서 업로드 제한 안내",
+          "url": "https://www.iris.go.kr/main.do",
+          "description": "12월 23일 시행 공지의 적용 업무와 허용 포맷. Chrome에서 실제 표시를 확인했다."
+        },
+        {
+          "id": "kdn",
+          "title": "나라장터 R26BK01923421-000 용역 시방서",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923421&bidPbancOrd=000&fileSeq=1&fileType=&prcmBsneSeCd=03",
+          "description": "특기 시방서의 업무 범위와 유지관리 제출 서류."
+        },
+        {
+          "id": "nuxeo",
+          "title": "ONLYOFFICE Docs Nuxeo 연동 문서",
+          "url": "https://api.onlyoffice.com/docs/docs-api/get-started/ready-to-use-connectors/nuxeo-integration",
+          "description": "공식 커넥터 버전, 파일 형식, 저장 권한 절."
+        },
+        {
+          "id": "tesseract",
+          "title": "Tesseract의 Word와 Excel 편집기 설계",
+          "url": "https://tesseract.dev/blog/word-and-sheet-editors/",
+          "description": "명령 호출, 변경 추적과 편집 제한 절. 11월 3일 게시, 12월 27일 수정."
+        },
+        {
+          "id": "gotenberg",
+          "title": "Gotenberg 9.17.1 공식 변경 이력",
+          "url": "https://github.com/gotenberg/gotenberg/releases/tag/v9.17.1",
+          "description": "12월 27일 패치의 내장 스프레드시트 계산과 PDF/A-1 보정 절."
+        }
+      ],
+      "summary": [
+        {
+          "label": "그룹웨어 편집",
+          "text": "Nuxeo의 커넥터 문서가 사용자 권한과 저장소 반환을 안내한다. Tesseract 개발사는 개별 수정 명령 실행 취소와 변경 추적을 설명한다.",
+          "source_ids": [
+            "nuxeo",
+            "tesseract"
+          ],
+          "kind": "fact"
+        },
+        {
+          "label": "IRIS 제출",
+          "text": "12월 23일부터 IRIS의 연구과제 신청, 협약, 평가, 성과등록 등에서 HWP, DOC, XLS, PPT의 신규 업로드를 제한한다. 허용 형식은 HWPX, DOCX, XLSX, PPTX 또는 PDF 등이다.",
+          "source_ids": [
+            "iris"
+          ],
+          "kind": "fact"
+        },
+        {
+          "label": "공공 문서뷰어",
+          "text": "공개 시방서는 기존 문서뷰어의 라이선스와 정기 점검, 버전 업데이트 등을 명시한다.",
+          "source_ids": [
+            "kdn"
+          ],
+          "kind": "fact"
+        }
+      ],
+      "explanation": [
+        {
+          "id": "editing",
+          "title": "편집한 파일이 원래 저장소로 돌아가는 조건",
+          "lead": "사용자가 문서를 열 수 있는 권한과 변경본이 반영되는 권한을 구분한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "kind": "fact",
+              "title": "연결 패키지와 반환 경로",
+              "text": "ONLYOFFICE 공식 문서는 Nuxeo 2025에 커넥터 3.1.0 이상을 안내한다. 편집 결과는 호스트 저장소로 반환되고 버전 관리에 연결된다. HWP와 HWPX는 변환 형식 목록에 있으므로 원형 편집 왕복을 별도 확인할 근거가 된다.",
+              "source_ids": [
+                "nuxeo"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "kind": "fact",
+              "title": "문서 안의 변경 확인",
+              "text": "Tesseract 개발사의 11월 3일 기술 글은 12월 27일에 갱신됐다. 편집기 명령을 AI와 공유하고 명령 단위를 되돌리며 변경 추적과 편집 제한을 적용한다고 설명한다. 어떤 절이 바뀌었는지나 새 배포는 확인되지 않았다.",
+              "source_ids": [
+                "tesseract"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "kind": "judgment",
+              "title": "검수에서 볼 것",
+              "text": "읽기 전용 계정에서 쓰기가 차단되는지 확인한다. 편집 계정에서는 원래 문서 ID에 새 판이 남는지, 저장이 끊겼을 때 직전 판을 열 수 있는지, 의도하지 않은 문단과 수식이 보존되는지를 각각 본다.",
+              "source_ids": [
+                "nuxeo",
+                "tesseract"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "conversion",
+          "title": "IRIS에 올릴 파일을 변환하고 검수하는 조건",
+          "lead": "신규 업로드 제한이 기존 서류 재사용 과정에 변환과 확인을 추가한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "kind": "fact",
+              "title": "시행 범위",
+              "text": "IRIS는 2026년 12월 23일부터 연구과제 신청, 협약, 평가, 성과등록 등에 기존 HWP, DOC, XLS, PPT를 새로 올리지 못한다고 공지했다. 업무가 허용하는 HWPX 등 편집 형식 또는 PDF로 변환하도록 안내한다. 브라우저에서 공지를 확인했으며 실제 제출은 하지 않았다.",
+              "source_ids": [
+                "iris"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "kind": "fact",
+              "title": "변환 수치와 PDF 글꼴",
+              "text": "Gotenberg 9.17.1은 XLSX 등의 내장 변환 경로에서 소수 반올림을 조정했고, 별도 PDF/A-1 보정 경로에서 일부 한중일 글꼴을 더 복구한다고 밝혔다. 구형 HWP의 변환 지원이나 한국 기관의 검수 통과를 입증하는 자료는 아니다.",
+              "source_ids": [
+                "gotenberg"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "kind": "judgment",
+              "title": "문서 종류별 확인",
+              "text": "표와 각주, 입력란이 있는 대표 신청서에서 원문과 변환본의 표 구조, 페이지 나눔, 입력 위치를 대조한다. 열람용 PDF는 한글 표시와 페이지를, 금액을 다루는 시트는 계산값까지 확인한다.",
+              "source_ids": [
+                "iris",
+                "gotenberg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "procurement",
+          "title": "기존 뷰어 운영 과업과 새 품목",
+          "lead": "시방서에 적힌 산출물에서 해당 계약의 구매 범위를 확인한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "kind": "fact",
+              "title": "유지관리로 공개된 요구",
+              "text": "나라장터 R26BK01923421-000 시방서는 기존 문서뷰어의 유지관리 라이선스, 점검, 버전 업그레이드와 패치 등 운영 과업을 규정한다. 12월 28일 11시 KST 전자시담 제출과 12시 개찰이 공고 화면에 표시됐다.",
+              "source_ids": [
+                "kdn"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "kind": "judgment",
+              "title": "새 도입을 판단하는 자료",
+              "text": "독립 품목의 구매 명세, 지원 포맷과 변환 오류 처리, 호환 기준, 인수 책임이 별도로 공개되면 신규 모듈의 조달을 판단할 수 있다. 현재 시방서에서 대체 제품 선정이나 계약 결과는 확인하지 못했다.",
+              "source_ids": [
+                "kdn"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "purchase-conditions",
+          "title": "업무별로 공개 자료에서 확인되는 범위",
+          "columns": [
+            "업무",
+            "공개 근거",
+            "확인 범위"
+          ],
+          "rows": [
+            {
+              "values": [
+                "그룹웨어 내장 편집",
+                "Nuxeo 커넥터 버전과 저장 경로",
+                "지원 패키지와 권한 흐름"
+              ],
+              "source_ids": [
+                "nuxeo"
+              ]
+            },
+            {
+              "values": [
+                "문서 안의 AI 편집",
+                "명령별 실행 취소와 편집 제한 설명",
+                "공급사 기술 설명"
+              ],
+              "source_ids": [
+                "tesseract"
+              ]
+            },
+            {
+              "values": [
+                "연구과제 서류 제출",
+                "IRIS의 신규 업로드 형식 변경",
+                "2026년 12월 23일 시행"
+              ],
+              "source_ids": [
+                "iris"
+              ]
+            },
+            {
+              "values": [
+                "기존 뷰어 운영",
+                "시방서의 라이선스, 점검, 패치",
+                "공개 유지관리 과업"
+              ],
+              "source_ids": [
+                "kdn"
+              ]
+            }
+          ],
+          "note": "기술 문서, 제출 정책, 구매 과업은 서로 다른 자료다. 공급사 우열 또는 공급 계약 성과를 비교하는 표는 아니다."
+        }
+      ],
+      "result": {
+        "title": "도입 전 비교할 항목",
+        "points": [
+          {
+            "label": "권한과 저장",
+            "text": "수정 권한, 같은 문서의 새 판, 저장 실패 복구와 변경 이력까지 한 번의 흐름에서 확인한다.",
+            "source_ids": [
+              "nuxeo",
+              "tesseract"
+            ],
+            "kind": "judgment"
+          },
+          {
+            "label": "포맷과 품질",
+            "text": "신청서와 증빙의 허용 형식을 구분하고 대표 문서가 내용을 잃지 않고 변환되는지 대조한다.",
+            "source_ids": [
+              "iris",
+              "gotenberg"
+            ],
+            "kind": "judgment"
+          },
+          {
+            "label": "조달 역할",
+            "text": "기존 운영 수의시담을 별도 모듈 구매로 해석하지 않고, 장래 명세에서 독립 품목과 납품 책임을 확인한다.",
+            "source_ids": [
+              "kdn"
+            ],
+            "kind": "judgment"
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "실제 계정의 파일 편집, 제출과 제품 비교 시험, 최종 조달 계약은 확인하지 않았다.",
+          "source_ids": [
+            "iris",
+            "kdn",
+            "nuxeo",
+            "tesseract",
+            "gotenberg"
+          ]
+        }
+      ]
+    }
+  ]
+}
