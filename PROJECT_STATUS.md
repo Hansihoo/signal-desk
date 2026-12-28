@@ -1,5 +1,6 @@
 | Feature Name | Feature Description | Progress Status | Notes |
 | --- | --- | --- | --- |
+| LLM 모델 자료실 공개 목록 | AI 모델 보고서의 분야로 공개 목록을 구성한다. | 로컬 검증, 공개 반영 검사 대상 | 파일명 접미사가 없어 목록에서 빠진 상세 12편을 포함한다. 과거 검증 원고 68편 및 12월 29일 신규 5편의 목록과 전체 비교표 링크를 대조했다. |
 | 우와앙아 리서치 local library | Bring local and published Signal Desk data and records into the renamed reader. | Done | Indexed 25,979 distinct source URLs, 155 reports, 164 report editions and 64 daily archives. All 61 published archive and edition links responded. Existing databases and catalogs were preserved. |
 | Remote delivery and public data access | Push verified Signal Desk changes to `origin/main` and document the public imports. | Done | Standing delivery is documented in `AGENTS.md`. Pages serves the collection, research, topic and source-health JSON with cross-origin reads enabled. The personal reader and SQLite are stored locally. |
 | Daily personal opportunity briefing | Match registered implementations to opportunities and publish one local reading page per selected item. | Done | 07:00 KST schedule uses the item-page format. The dated index links to item pages and source checks. Generic investigations retain their existing layout. |

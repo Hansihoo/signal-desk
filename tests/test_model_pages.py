@@ -146,9 +146,11 @@ class ModelPagesTests(unittest.TestCase):
         source=export_model_pages(self.conn)
         guide={'id':'new-model-guide','topic_path':['개발 동향','AI 모델·API','New'],
                'title':'New & model','description':'Official <facts>', 'checked_on':'2026-10-09'}
+        legacy=dict(guide,id='stepaudio-3',title='StepAudio 3')
         unrelated=dict(guide,id='unrelated-model-guide',topic_path=['사업','영업'])
         companion=dict(guide,id='model-reading-opus-model-guide')
-        html=library_content(source,'../../../preview/',[guide,unrelated,companion])
+        html=library_content(source,'../../../preview/',[guide,legacy,unrelated,companion])
+        self.assertTrue('href="../../../preview/stepaudio-3.html"' in html, 'model report omitted because its ID has no suffix')
         self.assertIn('href="../../../preview/new-model-guide.html"',html)
         self.assertIn('New &amp; model',html);self.assertIn('Official &lt;facts&gt;',html)
         self.assertIn('data-label="공식 원문 확인일">2026-10-09',html)
