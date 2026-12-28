@@ -2,6 +2,11 @@
   "schema_version": 1,
   "featured_report_id": "mcp-apps-workflows",
   "report_ids": [
+    "ant-dt-ocr-1-0-model-guide",
+    "nii-sci-llm-jp-4-8b-thinking-model-guide",
+    "inclusionai-uni-merge-qwen4-35b-a3b-model-guide",
+    "inclusionai-duo-1-2-model-guide",
+    "dexmal-dm1-flash-model-guide",
     "unlimited-ocr-2-model-guide",
     "nemotron-3-5-transcribe-model-guide",
     "gemini-4-carbon-model-guide",
@@ -798,6 +803,11 @@
       "id": "business-review-2026-12-28",
       "input": "business_review.2026-12-28.json",
       "quality": "business_review.2026-12-28.quality.json"
+    },
+    {
+      "id": "open-model-guides-2026-12-29",
+      "input": "research_reports.2026-12-29.open-models.json",
+      "quality": "research_quality.2026-12-29.open-models.json"
     }
   ]
 }

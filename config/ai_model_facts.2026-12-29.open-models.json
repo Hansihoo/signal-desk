@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "dt-ocr-1-0-spec",
+      "model": "DT-OCR-1.0",
+      "provider": "Ant Digital Technologies",
+      "source_url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "DT-OCR-1.0 recognition and layout",
+        "condition": "2026-12-28 공개. 0.8B는 공식 카드의 BF16 인식기 규모. PP-DocLayoutV4는 별도. 다중 페이지 표 병합은 제외.",
+        "공식 인식 파라미터 B": 0.8,
+        "가중치 라이선스": "Apache 2.0",
+        "제공 상태": "자체 호스팅 가중치 공개",
+        "확인된 API 정가": "미공개 또는 미확인",
+        "references": [
+          "https://github.com/ant-research/DT-OCR"
+        ],
+        "release": "2026-12-28",
+        "access": "Apache 2.0",
+        "status": "공개 가중치, 공급자 호스팅 API 단가 미확인",
+        "원문 요금": "공급자 호스팅 API 표준 요금은 확인되지 않음. 가중치 조건과 자체 운영비 별도."
+      }
+    },
+    {
+      "id": "dt-ocr-1-0-omni16",
+      "model": "DT-OCR-1.0",
+      "provider": "Ant Digital Technologies",
+      "source_url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "OmniDocBench v1.6",
+        "condition": "Ant 자체 평가 1,651쪽. 표와 수식 등의 합성 종합. 텍스트 편집거리는 낮을수록 좋음.",
+        "원문 단위": "종합 점수",
+        "평가 쪽 수": 1651,
+        "표 TEDS": 97.11,
+        "수식 CDM": 98.9,
+        "텍스트 편집거리": 0.0251,
+        "평가 점수": 97.83,
+        "release": "2026-12-28",
+        "access": "Apache 2.0",
+        "status": "공개 가중치, 공급자 호스팅 API 단가 미확인"
+      }
+    },
+    {
+      "id": "dt-ocr-1-0-real5",
+      "model": "DT-OCR-1.0",
+      "provider": "Ant Digital Technologies",
+      "source_url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Real5-OmniDocBench",
+        "condition": "Ant가 18개를 비교한 표에서 2위. 두 모델은 Ant 평가, 타 16개는 Baidu 카드에서 인용.",
+        "원문 단위": "종합 점수",
+        "비교 모델 수": 18,
+        "평가 점수": 94.07,
+        "release": "2026-12-28",
+        "access": "Apache 2.0",
+        "status": "공개 가중치, 공급자 호스팅 API 단가 미확인"
+      }
+    },
+    {
+      "id": "dt-ocr-1-0-a800",
+      "model": "DT-OCR-1.0",
+      "provider": "Ant Digital Technologies",
+      "source_url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "동기 문서 처리 on A800",
+        "condition": "A800 한 장, 동시성 160의 Ant 측정. 6.77은 별도 PaddleX HPS 조건.",
+        "원문 단위": "pages/s",
+        "HPS pages/s": 6.77,
+        "평가 점수": 4.09,
+        "release": "2026-12-28",
+        "access": "Apache 2.0",
+        "status": "공개 가중치, 공급자 호스팅 API 단가 미확인"
+      }
+    },
+    {
+      "id": "sci-llm-jp4-8b-spec",
+      "model": "sci-llm-jp-4-8b-thinking",
+      "provider": "NII LLMC",
+      "source_url": "https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Sci-LLM-jp public weights",
+        "condition": "일본어와 영어 연구용 텍스트 모델. 2026-12-28 공식 발표. 출력 포함 문맥 한도.",
+        "문맥 토큰": 65536,
+        "공식 총 파라미터": 8590200832,
+        "라이선스": "Apache 2.0",
+        "직접 API 정가": "미확인",
+        "references": [
+          "https://llmc.nii.ac.jp/topics/20261228/"
+        ],
+        "release": "2026-12-28",
+        "access": "Apache 2.0",
+        "status": "연구용 공개 가중치, 공급자 호스팅 API 단가 미확인",
+        "원문 요금": "공급자 호스팅 API 표준 요금은 확인되지 않음. 가중치 조건과 자체 운영비 별도.",
+        "context": 65536
+      }
+    },
+    {
+      "id": "sci-llm-jp4-8b-bench12",
+      "model": "sci-llm-jp-4-8b-thinking",
+      "provider": "NII LLMC",
+      "source_url": "https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "SciBench v1.1, 12 tasks",
+        "condition": "NII 모델 카드. AdaXEval 포함, 무예시. 모델별 권장 디코딩. Sci 모델 high, 온도 0.6, 총 65,536토큰. swallow-evaluation-instruct 계열.",
+        "원문 단위": "점",
+        "동일 표 Qwen3.5-9B": 73.7,
+        "이전판 4.1 8B": 54.5,
+        "평가 점수": 65.8,
+        "release": "2026-12-28",
+        "access": "Apache 2.0",
+        "status": "연구용 공개 가중치, 공급자 호스팅 API 단가 미확인"
+      }
+    },
+    {
+      "id": "sci-llm-jp4-8b-bench11",
+      "model": "sci-llm-jp-4-8b-thinking",
+      "provider": "NII LLMC",
+      "source_url": "https://llmc.nii.ac.jp/en/llm-jp/blog/sci-llm-jp-4-8b-thinking/",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "공식 기술 글 11 tasks",
+        "condition": "NII 기술 글의 11항목 산술평균, AdaXEval 제외. 12항목 평가판과 구분.",
+        "원문 단위": "점",
+        "동일 표 Qwen3.5-9B": 73.6,
+        "평가 점수": 64.9,
+        "release": "2026-12-28",
+        "access": "Apache 2.0",
+        "status": "연구용 공개 가중치, 공급자 호스팅 API 단가 미확인"
+      }
+    },
+    {
+      "id": "sci-llm-jp4-8b-scicode",
+      "model": "sci-llm-jp-4-8b-thinking",
+      "provider": "NII LLMC",
+      "source_url": "https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "SciCode-Verified (subproblem)",
+        "condition": "NII 자체 평가. SciBench v1.1 하위 문제 점수이며 전체 과제 성공률 아님.",
+        "원문 단위": "점",
+        "동일 표 Qwen3.5-9B": 39.4,
+        "이전판 4.1 8B": 36.6,
+        "평가 점수": 46.7,
+        "release": "2026-12-28",
+        "access": "Apache 2.0",
+        "status": "연구용 공개 가중치, 공급자 호스팅 API 단가 미확인"
+      }
+    },
+    {
+      "id": "unimerge-qwen4-35b-weights",
+      "model": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "BF16 and GGUF public weights",
+        "condition": "2026-12-27 생성 확인. Q4와 별도의 시각 파일. 가중치 크기와 VRAM은 구분. 별도 호스팅 정가 미확인.",
+        "가중치 라이선스": "Apache 2.0",
+        "BF16 GiB": 105.9,
+        "Q8_0 GiB": 55.33,
+        "Q4_K_M GiB": 41.1,
+        "별도 시각 파일 MiB": 857.6,
+        "API 정가": "공개 확인 안 됨",
+        "release": "2026-12-27",
+        "access": "Apache 2.0",
+        "status": "병합판 공개 가중치, 공급자 호스팅 API 단가 미확인",
+        "원문 요금": "공급자 호스팅 API 표준 요금은 확인되지 않음. 가중치 조건과 자체 운영비 별도."
+      }
+    },
+    {
+      "id": "unimerge-qwen4-35b-all22",
+      "model": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/raw/7283d499c2d9e167c234cecbc5d587907995cadd/README.md",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "All-22 benchmark average",
+        "condition": "inclusionAI 고정 카드 7283d49의 자체 평가. 22개 중 14개 기반점수 상회. BF16 핵심 평가 최대 8,192토큰. 하네스 전체 판 미공개.",
+        "원문 단위": "%",
+        "기반판 (%)": 70.5,
+        "평가 점수": 72.64,
+        "release": "2026-12-27",
+        "access": "Apache 2.0",
+        "status": "병합판 공개 가중치, 공급자 호스팅 API 단가 미확인"
+      }
+    },
+    {
+      "id": "unimerge-qwen4-35b-aime25",
+      "model": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/raw/7283d499c2d9e167c234cecbc5d587907995cadd/README.md",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "AIME-2025 avg@4",
+        "condition": "고정 카드의 avg@4. 공급자 비교에서 기반판이 높음.",
+        "원문 단위": "%",
+        "기반판 (%)": 77.5,
+        "평가 점수": 67.5,
+        "release": "2026-12-27",
+        "access": "Apache 2.0",
+        "status": "병합판 공개 가중치, 공급자 호스팅 API 단가 미확인"
+      }
+    },
+    {
+      "id": "unimerge-qwen4-35b-livecode",
+      "model": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/raw/7283d499c2d9e167c234cecbc5d587907995cadd/README.md",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "LiveCodeBench",
+        "condition": "inclusionAI BF16 비교. 원문 LiveCodeBench 세부 시점 미확인.",
+        "원문 단위": "%",
+        "기반판 (%)": 48.0,
+        "평가 점수": 50.86,
+        "release": "2026-12-27",
+        "access": "Apache 2.0",
+        "status": "병합판 공개 가중치, 공급자 호스팅 API 단가 미확인"
+      }
+    },
+    {
+      "id": "duo-1-2-release",
+      "model": "Duo 1.2",
+      "provider": "inclusionAI",
+      "source_url": "https://github.com/inclusionAI/Duo",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Duo 1.2 streaming deployment",
+        "condition": "2026-12-28 버전. 공식 vLLM-Omni 온라인 프로필의 GPU 수. 전체 통화 지연이나 최소 하드웨어가 아님. 3시간은 단일 공급자 데모.",
+        "공식 프로필 NVIDIA GPU 수": 8,
+        "공급자 데모 시간 (h)": 3,
+        "제공 상태": "기본판과 증류 및 FP8 공개",
+        "release": "2026-12-28",
+        "access": "MiniMax H3 Community License",
+        "status": "공개 가중치, 지역 및 상업 조건 별도",
+        "원문 요금": "공급자 호스팅 API 표준 요금은 확인되지 않음. 가중치 조건과 자체 운영비 별도."
+      }
+    },
+    {
+      "id": "duo-1-2-sampler",
+      "model": "Duo 1.2",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Duo-1.2-distill",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Duo 1.2 Realization sampler",
+        "condition": "증류판 카드에서 Euler 4단계, 기본판 문서에서 50단계. 생성 속도 배수로 환산할 수 없음.",
+        "증류 Euler 단계": 4,
+        "기본 Euler 단계": 50,
+        "references": [
+          "https://huggingface.co/inclusionAI/Duo-1.2-causal-base",
+          "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant"
+        ],
+        "release": "2026-12-28",
+        "access": "MiniMax H3 Community License",
+        "status": "공개 가중치, 지역 및 상업 조건 별도"
+      }
+    },
+    {
+      "id": "duo-1-2-license",
+      "model": "Duo 1.2",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base/blob/main/LICENSE",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 이용 조건",
+        "suite": "MiniMax H3 Community License agreement",
+        "condition": "동봉 모델 라이선스에 따른 공급 조건. 한국의 별도 권한이나 계약 단가는 확인되지 않았음.",
+        "원문 요금": "공개 API 및 상용 계약 정가 미확인",
+        "지역 범위": "한국, 미국, 영국 및 유럽연합 제외",
+        "적용 라이선스": "MiniMax H3 Community License",
+        "release": "2026-12-28",
+        "access": "MiniMax H3 Community License",
+        "status": "공개 가중치, 지역 및 상업 조건 별도"
+      }
+    },
+    {
+      "id": "dm1-flash-spec",
+      "model": "DM1-Flash",
+      "provider": "Dexmal",
+      "source_url": "https://huggingface.co/Dexmal/DM1-Flash",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Dexmal 5B public weights",
+        "condition": "2026-12-28 공개. Qwen3.5-4B 기반 5B급. 가중치와 기반은 Apache 2.0. 공식 호스팅 단가 미확인.",
+        "공급자 표기 모델 규모 B": 5,
+        "라이선스": "Apache 2.0",
+        "제공 상태": "가중치 공개",
+        "references": [
+          "https://github.com/dexmal/opendm"
+        ],
+        "release": "2026-12-28",
+        "access": "Apache 2.0",
+        "status": "공개 가중치, 공급자 호스팅 API 단가 미확인",
+        "원문 요금": "공급자 호스팅 API 표준 요금은 확인되지 않음. 가중치 조건과 자체 운영비 별도."
+      }
+    },
+    {
+      "id": "dm1-flash-vlm13",
+      "model": "DM1-Flash",
+      "provider": "Dexmal",
+      "source_url": "https://github.com/dexmal/opendm",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "13 public vision-language benchmarks",
+        "condition": "Dexmal의 무예시 13개 단순 평균. 점수 0~100. 실제 로봇 작업 성공률이 아님.",
+        "원문 단위": "점",
+        "PhysBrain 1.5": 74.35,
+        "Gemini 4 Neon High": 86.66,
+        "평가 점수": 76.39,
+        "release": "2026-12-28",
+        "access": "Apache 2.0",
+        "status": "공개 가중치, 공급자 호스팅 API 단가 미확인"
+      }
+    },
+    {
+      "id": "dm1-flash-spatial3d",
+      "model": "DM1-Flash",
+      "provider": "Dexmal",
+      "source_url": "https://github.com/dexmal/opendm",
+      "checked_on": "2026-12-29",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "3D Spatial Reasoning",
+        "condition": "공급자 표의 한 평가. 13개 합산이 아니며 PhysBrain 1.5가 앞섰음.",
+        "원문 단위": "점",
+        "PhysBrain 1.5": 86.2,
+        "평가 점수": 85.05,
+        "release": "2026-12-28",
+        "access": "Apache 2.0",
+        "status": "공개 가중치, 공급자 호스팅 API 단가 미확인"
+      }
+    }
+  ]
+}

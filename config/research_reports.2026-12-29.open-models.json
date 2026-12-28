@@ -1,0 +1,1079 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "ant-dt-ocr-1-0-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-29",
+      "title": "DT-OCR-1.0, 0.8B 문서 인식의 표와 수식 성능",
+      "description": "문서 인식과 전체 페이지 파싱의 차이, PaddleOCR와 점수 및 운영 조건을 비교한다.",
+      "deck": "DT-OCR-1.0은 글자, 표, 수식을 읽는 0.8B 모델이다. OmniDocBench v1.6은 97.83점, Real5는 94.07점으로 두 평가에서 경쟁 모델과 순서가 달라졌다.",
+      "scope": "공식 모델 사양과 공개 평가, 이용 조건 및 표준 요금",
+      "source_note": "공식 및 원 평가기관 자료를 2026년 12월 29일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "대표 평가",
+          "text": "1,651쪽 OmniDocBench v1.6에서 97.83점, 실제 변형이 있는 Real5에서 94.07점을 발표했다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "highlights": [
+        "DT-OCR-1.0은 글자, 표, 수식을 읽는 0.8B 모델이다. OmniDocBench v1.6은 97.83점, Real5는 94.07점으로 두 평가에서 경쟁 모델과 순서가 달라졌다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+          "title": "Ant Digital DT-OCR-1.0 공식 카드",
+          "description": "영역별 인식, 평가군과 처리량, Apache 2.0 및 미지원 범위 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s2",
+          "url": "https://github.com/ant-research/DT-OCR",
+          "title": "Ant Digital 공개 기록과 평가 경로",
+          "description": "2026년 12월 28일 배포일과 문서 전체를 읽는 파서 구성 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s3",
+          "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+          "title": "PaddleOCR-VL-1.8 공식 카드",
+          "description": "Baidu 비교 모델의 실제 촬영 문서와 표준 문서 점수 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B-Base",
+          "title": "Qwen3.5-0.8B-Base 카드",
+          "description": "Qwen3.5 계열 소형 기반 모델의 공개 형식. DT-OCR 카드에는 기반 계열만 표기됐다. 2026년 12월 29일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "선택 조건",
+            "text": "글자, 표와 수식 구조를 로컬에서 복원할 때 비교할 만하다. 여러 쪽 표와 한국어가 핵심이면 공개 점수만으로 우선순위를 확정하기 어렵다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s3"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "Ant와 Baidu가 공개한 모델과 평가를 대조했다. 상대 속도는 서로 다른 장비와 처리 경로를 포함한다. 한국어, 손글씨, 장문서의 실제 검수 시간과 호스팅 비용은 확인되지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "모델 개요와 전체 페이지 분석",
+          "lead": "Ant Digital은 12월 28일 DT-OCR의 가중치와 파서 코드를 공개했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 개요와 전체 페이지 분석",
+              "text": "공식 카드는 Qwen3.5 계열을 기반으로 조정한 0.8B BF16 인식기를 밝히지만 정확한 기반 체크포인트 이름은 명시하지 않는다. 개별 영역에서는 글자, 표의 구조를 표현한 마크업, LaTeX 수식을 만든다. PDF 전체는 별도의 PP-DocLayoutV4가 영역과 읽는 순서를 잡아 Markdown이나 좌표를 포함한 JSON으로 조합한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "accuracy",
+          "title": "표준 문서와 실제 촬영 문서의 순위",
+          "lead": "일반 문서 평가와 변형이나 빛 조건이 있는 문서 평가에서 결과가 다르다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "표준 문서와 실제 촬영 문서의 순위",
+              "text": "Ant의 OmniDocBench v1.6 1,651쪽에서는 전체 97.83점, 수식 CDM 98.90점, 표 TEDS 97.11점, 텍스트 편집 거리는 0.0251이었다. 편집 거리는 낮을수록 좋다. Real5 종합은 18개 비교 모델 중 2위인 94.07점이었다. Ant는 PaddleOCR-VL-1.8을 자체 설정에서도 평가했고 다른 16개는 Baidu 카드에서 가져왔다. 표의 Paddle 수치는 Baidu 쪽 공개판이라 동일 설정으로 합치지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "speed",
+          "title": "단일 GPU 처리량과 비용 조건",
+          "lead": "Ant의 동기 실행 측정은 A800 한 장에서 초당 4.09쪽이었다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "단일 GPU 처리량과 비용 조건",
+              "text": "동시성 160 기준이다. PaddleX HPS 사용 시 6.77쪽과 두 평가 평균 95.94점을 보고했다. 기본 경로는 평균 95.95점이지만 이 평균 자체는 한국어 평가가 아니다. 가중치와 코드의 공개 조건은 Apache 2.0이며 타사 구성요소에는 각각의 라이선스가 적용된다. 공급자의 상용 호스팅 API 정가와 실제 인프라 비용은 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "여러 쪽 표와 한국어의 한계",
+          "lead": "공식 파서는 페이지 단위로 처리한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "여러 쪽 표와 한국어의 한계",
+              "text": "여러 쪽에 걸친 표를 이어 붙이는 기능이나 차트 질의응답은 포함되지 않았다. 숫자 분리, 수식 오독, 읽기 순서 오류도 모델 카드가 지적한다. 영어와 중국어를 표시한 카드와 별개로 한국어 문서의 품질은 공개 수치로 확인하지 못했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "인식 구조, 종합 점수와 제공 조건",
+          "columns": [
+            "모델",
+            "범위",
+            "OmniDocBench v1.6",
+            "Real5",
+            "가중치와 가격"
+          ],
+          "rows": [
+            {
+              "values": [
+                "DT-OCR-1.0",
+                "0.8B BF16 개별 인식기. 전체 페이지는 PP-DocLayoutV4 별도",
+                "97.83",
+                "94.07",
+                "Apache 2.0 공개 가중치. 호스팅 API 정가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "PaddleOCR-VL-1.8",
+                "0.9B 인식기와 별도 페이지 처리",
+                "97.44",
+                "94.67",
+                "공개 가중치. 이 표는 배포 패키지의 라이선스와 API 단가를 비교하지 않음"
+              ],
+              "source_ids": [
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Qwen3.5-0.8B-Base",
+                "일반 멀티모달 기반 계열. DT-OCR의 정확한 출발 판은 미표기",
+                "같은 시험 미확인",
+                "같은 시험 미확인",
+                "공개 가중치. DT-OCR의 호스팅 경로와 별개"
+              ],
+              "source_ids": [
+                "s1",
+                "s4"
+              ]
+            }
+          ],
+          "note": "DT-OCR 수치는 Ant 모델 카드, Paddle 수치는 Baidu 모델 카드의 전체 점수다. 자체 측정의 비교표이며 실사용 독립 검증은 아니다."
+        }
+      ]
+    },
+    {
+      "id": "nii-sci-llm-jp-4-8b-thinking-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-29",
+      "title": "Sci-LLM-jp 4 8B Thinking, 일본어와 영어의 과학 추론",
+      "description": "일본어 학술 모델이 기반판과 비교 모델에 비해 달라진 점, 두 공식 평가판을 비교한다.",
+      "deck": "NII가 공개한 학술 특화 모델은 SciCode-Verified 하위 과제에서 46.7점을 기록했다. 모델 카드의 12과제 평균은 65.8점으로 Qwen3.5-9B의 73.7점보다 낮았다.",
+      "scope": "공식 모델 사양과 공개 평가, 이용 조건 및 표준 요금",
+      "source_note": "공식 및 원 평가기관 자료를 2026년 12월 29일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "장점과 반대 결과",
+          "text": "SciCode-Verified 하위 과제는 46.7점으로 가장 높았다. 종합 평균은 Qwen3.5-9B가 앞섰다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "highlights": [
+        "NII가 공개한 학술 특화 모델은 SciCode-Verified 하위 과제에서 46.7점을 기록했다. 모델 카드의 12과제 평균은 65.8점으로 Qwen3.5-9B의 73.7점보다 낮았다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking",
+          "title": "NII 공식 모델 카드",
+          "description": "모델 규모, 공개 가중치, SciBench v1.1의 12과제 표 및 라이선스 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s2",
+          "url": "https://llmc.nii.ac.jp/en/llm-jp/blog/sci-llm-jp-4-8b-thinking/",
+          "title": "LLMC 공식 평가 기술 글",
+          "description": "11과제 묶음, 사용한 하네스 계열과 디코딩, 생성 반복 한계 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s3",
+          "url": "https://llmc.nii.ac.jp/topics/20261228/",
+          "title": "NII 12월 28일 공개 발표",
+          "description": "공식 공개 날짜와 일본어 및 영어 연구 모델의 범위 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/llm-jp/llm-jp-4-8b-base",
+          "title": "LLM-jp 4 8B 기반 모델 카드",
+          "description": "기반 체크포인트의 공개 경로와 조건 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s5",
+          "url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+          "title": "Qwen3.5-9B 모델 카드",
+          "description": "비교 대상의 공개 가중치와 자체 제공 경로 2026년 12월 29일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "선택 조건",
+            "text": "일본어와 영어 연구 코딩을 비교할 때 우선 검토할 근거가 있다. 어려운 일반 과학 문제나 긴 출력의 신뢰성을 종합 점수로 보장할 수 없다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s5"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "모두 공급 기관 평가다. 모델별 문맥 및 디코딩 설정이 다르다. 외부 도구를 쓰는 실제 작업, 한국어, 임상 용도 및 상용 API는 검증하지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "model",
+          "title": "8B 기반판과 학술 특화 학습",
+          "lead": "NII LLMC는 12월 28일 일본어와 영어에 초점을 둔 첫 학술 특화 가중치를 공개했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "8B 기반판과 학술 특화 학습",
+              "text": "별도 모델 ID를 갖는 llm-jp-4-8b-base의 후속 연구판이다. 모델 카드의 실제 매개변수는 8,590,200,832개, 입력과 출력 합산 문맥은 65,536토큰이다. 논문 자료로 추가 사전학습하고 지도학습 및 검증 가능한 보상을 쓰는 강화학습을 거쳤다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "title": "공식 11과제와 12과제, 과학 코드 및 종합",
+          "lead": "기술 글과 카드의 평균은 분모가 다르다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공식 11과제와 12과제, 과학 코드 및 종합",
+              "text": "공식 기술 글의 11과제 평균은 64.9점이었고 AdaXEval을 포함한 카드의 SciBench v1.1 12과제에서는 65.8점이었다. 12과제에서 이전 일반 추론판 llm-jp-4.1-8b-thinking의 54.5점과 Qwen3-8B의 60.6점을 앞섰다. Qwen3.5-9B는 73.7점으로 높았지만 SciCode-Verified 하위 과제에서는 39.4점으로 새 모델의 46.7점보다 낮았다. GPQA Diamond 일본어 68.6점과 영어 68.5점은 비슷했으나 HLE-Diamond는 3.2점이다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "method",
+          "title": "출력 한도와 평가 조건",
+          "lead": "시험은 무예시이며 모델별 권장 디코딩으로 비교했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "출력 한도와 평가 조건",
+              "text": "새 모델은 high, 온도 0.6, top-p 0.95, top-k 20과 65,536토큰 문맥을 사용했다. 카드의 12과제는 swallow-evaluation-instruct 계열이며 내부 평가판의 전체 구현은 카드 시점에 공개 예고 상태다. Qwen3.5-9B에는 thinking, 온도 1.0과 90,112토큰 문맥을 적용했다. 공급자 내부 시험에서 영어 GPQA의 5.7%는 문맥 상한에서 잘렸다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "availability",
+          "title": "가중치와 운영 비용",
+          "lead": "모델 카드에 Apache 2.0 공개 가중치로 표시된다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "가중치와 운영 비용",
+              "text": "NII의 범위는 연구 개발 모델이고 일반 프로덕션 서비스 적합성을 보장하지 않는다. 직접 제공하는 호스팅 API와 토큰 단가는 확인되지 않았다. 가중치 이용 가능 여부와 장비 운영비, 연구 환경의 일본어 문장 자연스러움은 따로 판단해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "scores",
+          "title": "NII의 공개 표, 12과제와 하위 과제",
+          "columns": [
+            "비교 모델",
+            "12과제 평균",
+            "SciCode 하위 과제",
+            "GPQA 일본어",
+            "제공 및 정가"
+          ],
+          "rows": [
+            {
+              "values": [
+                "sci-llm-jp-4-8b-thinking",
+                "65.8",
+                "46.7",
+                "68.6",
+                "Apache 2.0 가중치. 직접 API 정가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "llm-jp-4.1-8b-thinking",
+                "54.5",
+                "36.6",
+                "51.3",
+                "LLM-jp 비교판. 공급자 직접 요금 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "Qwen3-8B (thinking)",
+                "60.6",
+                "38.3",
+                "54.9",
+                "비교 가중치. 이 시험은 API 가격을 포함하지 않음"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "Qwen3.5-9B (thinking)",
+                "73.7",
+                "39.4",
+                "78.4",
+                "공개 가중치. 이 시험은 API 가격을 포함하지 않음"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s5"
+              ]
+            }
+          ],
+          "note": "동일 평가기관의 모델 카드 SciBench v1.1이다. 문맥 및 디코딩 설정은 모델별로 달랐다."
+        }
+      ]
+    },
+    {
+      "id": "inclusionai-uni-merge-qwen4-35b-a3b-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-29",
+      "title": "Uni-Merge Qwen4, 10개 전문가 병합과 점수의 역전",
+      "description": "Qwen4 파생 가중치의 실제 배포 크기와 좋아진 평가 및 낮아진 평가를 비교한다.",
+      "deck": "Uni-Merge Qwen4는 10개 특화 모델을 병합했다. 공급자가 공개한 22개 평가 평균은 2.14%p 올랐지만 AIME 2025는 10.00%p 낮아졌다.",
+      "scope": "공식 모델 사양과 공개 평가, 이용 조건 및 표준 요금",
+      "source_note": "공식 및 원 평가기관 자료를 2026년 12월 29일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "평가 교차",
+          "text": "22개 전체 평균과 코딩 및 지시 준수 일부는 높았다. AIME 2025와 GPQA-Diamond는 기반판이 앞섰다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "highlights": [
+        "Uni-Merge Qwen4는 10개 특화 모델을 병합했다. 공급자가 공개한 22개 평가 평균은 2.14%p 올랐지만 AIME 2025는 10.00%p 낮아졌다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+          "title": "inclusionAI 현재 공식 모델 카드",
+          "description": "공식 가중치 크기, 비교 설정과 Apache 2.0 제공 조건 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/raw/7283d499c2d9e167c234cecbc5d587907995cadd/README.md",
+          "title": "inclusionAI 고정 원본 판 7283d49",
+          "description": "현재 요약표에서 생략된 22개 전체 점수와 역전 결과 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s3",
+          "url": "https://huggingface.co/api/models/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+          "title": "Hugging Face 공개 모델 메타데이터",
+          "description": "저장소 생성 시각으로 카드 개정일과 구분 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "title": "Qwen4-35B-A3B 기반 모델 카드",
+          "description": "기반 모델 사양, 공개 가중치와 문맥 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s5",
+          "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+          "title": "inclusionAI Agent-Venus-35BA3B 카드",
+          "description": "동일 기반판에서 만들어진 단일 특화 모델의 배포 2026년 12월 29일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "선택 조건",
+            "text": "특화판을 하나로 묶을 필요가 있을 때 비교할 만하다. 수학이 주된 업무라면 기반판의 높은 AIME 점수와 운영 메모리를 함께 봐야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s4"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "측정은 inclusionAI의 BF16 자체 평가다. 전체 실행 하네스 판과 양자화판의 같은 과제 점수, 장치별 지연이나 한국어 사용성은 미확인이다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "derived",
+          "title": "기반판과 별도 배포된 병합판",
+          "lead": "12월 27일 UTC에 별도 모델 저장소가 만들어졌다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "기반판과 별도 배포된 병합판",
+              "text": "Qwen4-35B-A3B를 바탕으로 한 완전 가중치 3개와 어댑터 7개를 공급자가 CalibFlow로 합쳤다. 서로 다른 전문 결과를 하나의 가중치로 모은 공개 파생 모델이다. 기반판은 언어 35B, 토큰당 약 3B 활성 외에 별도 임베딩 및 예측 구성의 규모를 안내한다. 35B 명칭과 배포 파일의 용량을 같게 볼 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "22개 평가의 평균과 수학 결과의 하락",
+          "lead": "현재 카드의 좋은 결과 목록과 고정 과거 판의 전체 표를 함께 읽었다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "22개 평가의 평균과 수학 결과의 하락",
+              "text": "inclusionAI 전체 22개 평균은 70.50%에서 72.64%로 올랐고 14개에서 기반판보다 높았다. LiveCodeBench는 48.00%에서 50.86%, IFEval은 76.34%에서 81.70%였다. 반대로 GPQA-Diamond는 76.26%에서 74.75%, AIME 2025는 77.50%에서 67.50%로 낮았다. 핵심 시험은 BF16, 최대 생성 8,192토큰 및 해당 과제의 추론 설정을 썼다. AIME 2025는 avg@4 원문 조건이다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "weights",
+          "title": "가중치 크기와 시각 입력",
+          "lead": "BF16 파일은 105.9 GiB다. GGUF의 낮은 정밀도는 별도 검증 대상이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "가중치 크기와 시각 입력",
+              "text": "GGUF Q8_0은 55.33 GiB, Q4_K_M은 41.10 GiB, 비양자화 시각 처리 파일은 857.6 MiB다. 공식 서빙 예시의 32,768토큰 설정은 기반 모델 카드의 최대 1,048,576토큰과 구분한다. 파일 합계는 KV 캐시를 포함한 필요 메모리와 다르다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": "Apache 2.0 공개와 자체 운영",
+          "lead": "병합 가중치와 기반 가중치 모두 Apache 2.0으로 안내된다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "Apache 2.0 공개와 자체 운영",
+              "text": "병합판 전용 공식 호스팅 API 및 토큰 정가는 확인되지 않았다. 호스팅 Qwen4의 요금을 병합판에 대입할 수 없다. 특정 분야만 필요하다면 병합에 사용된 Agent-Venus와 같은 별도 특화판도 선택지다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s4",
+                "s5"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "versions",
+          "title": "기반, 병합 및 단일 특화판",
+          "columns": [
+            "모델",
+            "주요 사양과 배포",
+            "22개 평균",
+            "AIME 2025",
+            "가중치와 요금"
+          ],
+          "rows": [
+            {
+              "values": [
+                "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+                "Qwen4 파생. BF16 105.9 GiB, Q4_K_M 41.10 GiB",
+                "72.64%",
+                "67.50%",
+                "공개 Apache 2.0. 전용 호스팅 정가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "Qwen4-35B-A3B",
+                "기반 공개 가중치, 공표 최대 1,048,576토큰",
+                "70.50%",
+                "77.50%",
+                "공개 Apache 2.0. 자체 서버와 별도 Qwen 서비스는 구분"
+              ],
+              "source_ids": [
+                "s2",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Agent-Venus-35BA3B",
+                "같은 기반의 단일 특화 공개판",
+                "같은 종합 미확인",
+                "같은 조건 미확인",
+                "별도 공개 가중치. 병합판 요금에 합산하지 않음"
+              ],
+              "source_ids": [
+                "s1",
+                "s5"
+              ]
+            }
+          ],
+          "note": "72.64% 및 역전 수치는 공급자의 고정 과거 카드 7283d49에서 확인했다. 현재 카드는 개선값 위주다."
+        }
+      ]
+    },
+    {
+      "id": "inclusionai-duo-1-2-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-29",
+      "title": "Duo 1.2, 들으면서 응답하는 영상 모델의 공개 가중치",
+      "description": "실시간 영상 대화와 오디오 기반 영상 생성의 차이, 기본판과 증류판의 운영 및 라이선스 조건을 비교한다.",
+      "deck": "Duo 1.2는 카메라와 음성을 받으면서 영상과 음성으로 응답한다. 공식 가중치에는 50단계 기본판과 4단계 증류판이 있지만 공개 스트리밍 구성은 GPU 8장을 사용한다.",
+      "scope": "공식 모델 사양과 공개 평가, 이용 조건 및 표준 요금",
+      "source_note": "공식 및 원 평가기관 자료를 2026년 12월 29일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "공개 범위",
+          "text": "1.2의 새 가중치를 다운로드할 수 있으며 증류 및 양자화판은 기본 묶음을 함께 사용한다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "Duo 1.2는 카메라와 음성을 받으면서 영상과 음성으로 응답한다. 공식 가중치에는 50단계 기본판과 4단계 증류판이 있지만 공개 스트리밍 구성은 GPU 8장을 사용한다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://github.com/inclusionAI/Duo",
+          "title": "Duo 공식 저장소, 1.2 공개와 스트리밍 프로필",
+          "description": "12월 28일 안내, 1.0 비교, 3시간 데모와 8 GPU 구성 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base",
+          "title": "Duo 1.2 causal-base 공식 카드",
+          "description": "기본판의 구성과 공급자 지정 50단계 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s3",
+          "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill",
+          "title": "Duo 1.2 distill 카드",
+          "description": "기본 묶음에 추가하는 4단계 증류판 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant",
+          "title": "Duo 1.2 FP8 카드",
+          "description": "별도 공개된 양자화 파일과 기본판 의존성 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s5",
+          "url": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base/blob/main/LICENSE",
+          "title": "Duo 가중치에 동봉된 라이선스",
+          "description": "MiniMax H3 Community License의 지역과 상업 이용 조건, 서비스 별도 가격 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s6",
+          "url": "https://huggingface.co/inclusionAI/Duo-1.0-causal-base",
+          "title": "Duo 1.0 causal-base 카드",
+          "description": "직전판의 기본 가중치와 구조 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s7",
+          "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-Avatar",
+          "title": "Tencent HunyuanVideo-Avatar 공식 저장소",
+          "description": "업로드한 오디오를 바탕으로 하는 영상 생성 형태 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s8",
+          "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-Avatar/blob/main/LICENSE",
+          "title": "Tencent HunyuanVideo-Avatar 라이선스",
+          "description": "다른 공급자의 가중치 계약 범위 2026년 12월 29일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "선택 조건",
+            "text": "실시간 양방향 대화가 필요할 때 후보가 된다. 긴 통화의 실제 지연과 한국의 사용권은 공개 데모로 확정할 수 없다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s5"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "3시간은 제작사가 공개한 한 세션의 프레임이다. 평균 통화 지연, 여러 사용자 동시 처리량, 한국어 인식률과 라이선스 실제 계약 가격은 확인되지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "launch",
+          "title": "양방향 영상 대화와 1.2의 변화",
+          "lead": "Duo는 자신의 응답을 내는 동안에도 사용자 입력을 받는다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "양방향 영상 대화와 1.2의 변화",
+              "text": "1.0에서도 양방향 대화가 가능했다. 공급자는 12월 28일 1.2에서 영상 품질, 발언 순서, 화면 질의와 음성 인식이 개선됐다고 밝혔다. 일반적인 이벤트 기반 상호작용 일부는 후속 2.0으로 안내했다. 1.2의 기본, 증류 및 양자화 모델 카드는 실제 열렸다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4",
+                "s6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "3시간 데모와 확인되지 않은 지연",
+          "lead": "공급자가 공개한 3시간 통화 예시는 정량 품질 시험과 구분한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "3시간 데모와 확인되지 않은 지연",
+              "text": "같은 세션의 프레임에서 인물과 배경이 유지되는 모습을 보여줬다. 1.0과 같은 조건의 오류율이나 통화 지연 분포, 장시간 안정 구간의 분모는 공개 자료에서 대조할 수 없었다. HunyuanVideo-Avatar는 주어진 음성으로 영상을 만드는 모델이며 양방향 응답 시간의 대조군으로 쓸 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s6",
+                "s7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "deployment",
+          "title": "기본판과 증류판의 배포 차이",
+          "lead": "4단계 증류판과 FP8은 별도의 기본 묶음을 필요로 한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "기본판과 증류판의 배포 차이",
+              "text": "공통 판단 모듈과 영상 및 음성 구성은 기본판에 있다. 기본판의 공개 Euler 설정은 50단계, 증류판은 4단계다. 단계 수는 처리량 비율이 아니다. 문서의 온라인 스트리밍 프로필은 NVIDIA GPU 8장이고 오프라인 경로는 따로 제공된다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "commercial",
+          "title": "공개 가중치와 한국 사용 조건",
+          "lead": "가중치의 MiniMax H3 Community License와 코드의 공개 조건은 구분된다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공개 가중치와 한국 사용 조건",
+              "text": "동봉 계약은 미국, 유럽연합, 영국, 한국을 허용 지역에서 제외하고 연매출 조건과 상용 표시 조항도 둔다. 한국에서 무료 사용이 가능하다고 볼 근거가 없다. 한국 사업에 적용할 별도 권한과 표준 API 또는 상업 계약 가격은 확인되지 않았다. Tencent 가중치도 별도 커뮤니티 계약을 따르므로 조건을 서로 대입할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s5",
+                "s8"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "formats",
+          "title": "두 Duo 버전과 오디오 기반 대안",
+          "columns": [
+            "모델",
+            "출력 및 제공",
+            "성능 확인 범위",
+            "권리와 가격"
+          ],
+          "rows": [
+            {
+              "values": [
+                "Duo 1.2",
+                "실시간 영상과 음성 대화. 50단계 기본과 4단계 및 FP8 보조 파일",
+                "공급자 3시간 세션. 동일 조건 점수 미공개",
+                "MiniMax H3 Community License 지역 제한. 공개 표준 API 정가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "Duo 1.0",
+                "양방향 대화와 가중치. 기본 50단계",
+                "이전 버전. 같은 조건의 1.2 개선율 미확인",
+                "직전판 카드와 적용 조건 확인 필요"
+              ],
+              "source_ids": [
+                "s1",
+                "s6"
+              ]
+            },
+            {
+              "values": [
+                "HunyuanVideo-Avatar",
+                "주어진 음성에 맞춘 영상 출력. 실시간 양방향 대화 설정과 다름",
+                "같은 통화 평가 미확인",
+                "Tencent Hunyuan Community License 별도. 공급자 정가 미확인"
+              ],
+              "source_ids": [
+                "s7",
+                "s8"
+              ]
+            }
+          ],
+          "note": "비디오 출력과 실시간 대화의 작업 차이로 비교했다. 추론 단계는 시간 단위가 아니다."
+        }
+      ]
+    },
+    {
+      "id": "dexmal-dm1-flash-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-29",
+      "title": "DM1-Flash, 5B 로봇 모델의 시각 추론 강점과 한계",
+      "description": "공급자 공개 벤치마크와 실제 로봇 작업의 차이, 이전판과 경쟁 모델의 제공 조건을 비교한다.",
+      "deck": "Dexmal이 공개한 DM1-Flash는 13개 시각 언어 평가에서 76.39점을 기록했다. 비교한 전문 모델보다 높았지만 Gemini 4 Neon보다 낮았다. 이 점수는 실제 로봇 작업의 성공률과 별개다.",
+      "scope": "공식 모델 사양과 공개 평가, 이용 조건 및 표준 요금",
+      "source_note": "공식 및 원 평가기관 자료를 2026년 12월 29일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "대표 결과",
+          "text": "공간 배치 결과와 3D 추론 결과는 경쟁 비교에서 순서가 바뀐다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "highlights": [
+        "Dexmal이 공개한 DM1-Flash는 13개 시각 언어 평가에서 76.39점을 기록했다. 비교한 전문 모델보다 높았지만 Gemini 4 Neon보다 낮았다. 이 점수는 실제 로봇 작업의 성공률과 별개다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://github.com/dexmal/opendm",
+          "title": "Dexmal 12월 28일 공식 OpenDM 발표 및 점수",
+          "description": "배포일, DM0.5 공개 이력과 13개 제로샷 평가 표 2026년 12월 29일(KST) 확인."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/Dexmal/DM1-Flash",
+          "title": "Dexmal DM1-Flash 공식 카드",
+          "description": "기반 모델 및 Apache 2.0 배포 조건 2026년 12월 29일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "선택 기준",
+            "text": "공개 가중치로 시각과 언어의 해석을 비교할 수 있다. 장치별 작업 성과와 제공 비용은 이 평가에서 판단할 수 없다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 조사에서 공개 시각 벤치마크를 비교했다. 로봇 형태별 일반화나 실제 작업 안전성과 신뢰성, 장비 및 지원 비용을 독립 측정하지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "5B급 모델의 역할",
+          "lead": "Dexmal은 12월 28일 새 가중치를 공개했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "5B급 모델의 역할",
+              "text": "공식 카드는 Qwen3.5-4B가 배경인 5B급 모델로 안내한다. 시각 및 언어 해석과 동작 선택을 같은 모델에 포함하고, 추론 표시 여부에 따라 Thinking 및 Non-Thinking을 구분한다. 이전 DM0.5의 별도 저장소와 가중치도 확인했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "public-results",
+          "title": "13개 평가에서 달라지는 순서",
+          "lead": "13개 공개 시각 언어 과제의 제로샷 산술평균은 76.39점이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "13개 평가에서 달라지는 순서",
+              "text": "Dexmal 표의 PhysBrain 1.5는 74.35점, Hy-E-VLM-1.0은 71.44점, Gemini 4 Neon High는 86.66점이다. Spatial Placement 네 과제에서는 DM1이 74.99점으로 PhysBrain의 66.30점보다 높지만 3D Spatial Reasoning에서는 85.05점으로 PhysBrain의 86.20점보다 낮다. 로봇의 실제 작업 성공률과 다른 평가다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "availability",
+          "title": "공개 제공과 비용의 경계",
+          "lead": "Dexmal 가중치와 기반 Qwen에는 Apache 2.0이 명시됐다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공개 제공과 비용의 경계",
+              "text": "공급자는 vLLM-Omni의 단일 GPU 모델 제공을 안내한다. 이는 실물 장치 전체나 현장 안전 기준을 충족하는 데 필요한 자원 또는 비용을 나타내지 않는다. 유료 호스팅 및 로봇 운영 표준 비용은 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "models",
+          "title": "이전 제품과 공개 시각 평가의 비교",
+          "columns": [
+            "모델",
+            "규모와 범위",
+            "13개 평균",
+            "3D Spatial Reasoning",
+            "제공과 비용 범위"
+          ],
+          "rows": [
+            {
+              "values": [
+                "DM1-Flash",
+                "5B급 시각과 언어 및 동작 모델",
+                "76.39",
+                "85.05",
+                "Apache 2.0 공개 가중치. 호스팅 정가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "DM0.5",
+                "Dexmal 이전 로봇 모델",
+                "동일 표 미포함",
+                "동일 표 미포함",
+                "별도 공개 가중치. 운영 비용 미확인"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            },
+            {
+              "values": [
+                "PhysBrain 1.5",
+                "8B, 공급자 시각 과제 비교군",
+                "74.35",
+                "86.20",
+                "이번 비교는 공급자 평가표 확인까지"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            },
+            {
+              "values": [
+                "Gemini 4 Neon High",
+                "범용 모델의 High 설정. 시각 과제 비교군",
+                "86.66",
+                "95.90",
+                "직접 API 가격 확인 범위 외"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ],
+          "note": "Dexmal 자체 비교의 제로샷 점수이며 범위는 0~100이다. 하네스 상세는 요약표에서 공개하지 않았다."
+        }
+      ]
+    }
+  ]
+}

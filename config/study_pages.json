@@ -229,7 +229,12 @@
     "ling-3-3-flash-model-guide",
     "picsart-firegoat-1-0-model-guide",
     "picsart-firegoat-1-0-turbo-model-guide",
-    "fermion-neutrino-2-model-guide"
+    "fermion-neutrino-2-model-guide",
+    "ant-dt-ocr-1-0-model-guide",
+    "nii-sci-llm-jp-4-8b-thinking-model-guide",
+    "inclusionai-uni-merge-qwen4-35b-a3b-model-guide",
+    "inclusionai-duo-1-2-model-guide",
+    "dexmal-dm1-flash-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -893,6 +898,21 @@
     ],
     "fermion-neutrino-2-model-guide": [
       "1aacb5204cb02b3127ae554ce56e76a40758eb218de036a52b72adbe481032b9"
+    ],
+    "ant-dt-ocr-1-0-model-guide": [
+      "002c1916fe5ba46fcbea3733b59b00ba2a68d1c104d674a5f6bfa9e25782e668"
+    ],
+    "nii-sci-llm-jp-4-8b-thinking-model-guide": [
+      "9321442f9b2d22eda6eb00097916c668d192bd92b9f609d54574e5070990b9c5"
+    ],
+    "inclusionai-uni-merge-qwen4-35b-a3b-model-guide": [
+      "39d07fd8649a35fcbdf3f96d51ae99b2d6a552b3cbda5ee09f69b3b6bfa85a42"
+    ],
+    "inclusionai-duo-1-2-model-guide": [
+      "3c9d633b36d64f355fdb1bbb0a9cb61b9db6286803066b091dcf62e9433bfa60"
+    ],
+    "dexmal-dm1-flash-model-guide": [
+      "914a627ad7d0ea58742f57621e220c98da89c5176d46a821d4f5627c87b13b11"
     ]
   },
   "model_introduction_editions": {
@@ -1495,6 +1515,21 @@
     ],
     "fermion-neutrino-2-model-guide": [
       "1aacb5204cb02b3127ae554ce56e76a40758eb218de036a52b72adbe481032b9"
+    ],
+    "ant-dt-ocr-1-0-model-guide": [
+      "002c1916fe5ba46fcbea3733b59b00ba2a68d1c104d674a5f6bfa9e25782e668"
+    ],
+    "nii-sci-llm-jp-4-8b-thinking-model-guide": [
+      "9321442f9b2d22eda6eb00097916c668d192bd92b9f609d54574e5070990b9c5"
+    ],
+    "inclusionai-uni-merge-qwen4-35b-a3b-model-guide": [
+      "39d07fd8649a35fcbdf3f96d51ae99b2d6a552b3cbda5ee09f69b3b6bfa85a42"
+    ],
+    "inclusionai-duo-1-2-model-guide": [
+      "3c9d633b36d64f355fdb1bbb0a9cb61b9db6286803066b091dcf62e9433bfa60"
+    ],
+    "dexmal-dm1-flash-model-guide": [
+      "914a627ad7d0ea58742f57621e220c98da89c5176d46a821d4f5627c87b13b11"
     ]
   },
   "model_introduction_purpose_editions": {
@@ -2086,6 +2121,21 @@
     ],
     "fermion-neutrino-2-model-guide": [
       "1aacb5204cb02b3127ae554ce56e76a40758eb218de036a52b72adbe481032b9"
+    ],
+    "ant-dt-ocr-1-0-model-guide": [
+      "002c1916fe5ba46fcbea3733b59b00ba2a68d1c104d674a5f6bfa9e25782e668"
+    ],
+    "nii-sci-llm-jp-4-8b-thinking-model-guide": [
+      "9321442f9b2d22eda6eb00097916c668d192bd92b9f609d54574e5070990b9c5"
+    ],
+    "inclusionai-uni-merge-qwen4-35b-a3b-model-guide": [
+      "39d07fd8649a35fcbdf3f96d51ae99b2d6a552b3cbda5ee09f69b3b6bfa85a42"
+    ],
+    "inclusionai-duo-1-2-model-guide": [
+      "3c9d633b36d64f355fdb1bbb0a9cb61b9db6286803066b091dcf62e9433bfa60"
+    ],
+    "dexmal-dm1-flash-model-guide": [
+      "914a627ad7d0ea58742f57621e220c98da89c5176d46a821d4f5627c87b13b11"
     ]
   },
   "model_introduction_reader_editions": {
