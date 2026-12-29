@@ -206,7 +206,14 @@
     "ling-3-3-flash-model-guide",
     "picsart-firegoat-1-0-model-guide",
     "picsart-firegoat-1-0-turbo-model-guide",
-    "fermion-neutrino-2-model-guide"
+    "fermion-neutrino-2-model-guide",
+    "simeron-marlin-4b-model-guide",
+    "simeron-marlin-9b-model-guide",
+    "simeron-marlin-4b-dory-model-guide",
+    "vllm-sr-mobius-1-model-guide",
+    "vllm-sr-mobius-1-flash-model-guide",
+    "loyal-puli-1-5-30b-model-guide",
+    "kanti-tiny-model-guide"
   ],
   "batches": [
     {
@@ -808,6 +815,11 @@
       "id": "open-model-guides-2026-12-29",
       "input": "research_reports.2026-12-29.open-models.json",
       "quality": "research_quality.2026-12-29.open-models.json"
+    },
+    {
+      "id": "local-decision-guides-2026-12-30",
+      "input": "research_reports.2026-12-30.local-decision-models.json",
+      "quality": "research_quality.2026-12-30.local-decision-models.json"
     }
   ]
 }

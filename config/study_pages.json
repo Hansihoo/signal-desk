@@ -234,7 +234,14 @@
     "nii-sci-llm-jp-4-8b-thinking-model-guide",
     "inclusionai-uni-merge-qwen4-35b-a3b-model-guide",
     "inclusionai-duo-1-2-model-guide",
-    "dexmal-dm1-flash-model-guide"
+    "dexmal-dm1-flash-model-guide",
+    "simeron-marlin-4b-model-guide",
+    "simeron-marlin-9b-model-guide",
+    "simeron-marlin-4b-dory-model-guide",
+    "vllm-sr-mobius-1-model-guide",
+    "vllm-sr-mobius-1-flash-model-guide",
+    "loyal-puli-1-5-30b-model-guide",
+    "kanti-tiny-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -913,7 +920,14 @@
     ],
     "dexmal-dm1-flash-model-guide": [
       "914a627ad7d0ea58742f57621e220c98da89c5176d46a821d4f5627c87b13b11"
-    ]
+    ],
+    "simeron-marlin-4b-model-guide": "8c6fdd66554c33876e88e294f3e07e96153388f5494b956adba6109e588f6043",
+    "simeron-marlin-9b-model-guide": "6ec833959e27252efe25e13e78dc1b2f64b25fc0854d9ca4897c14d5883615b8",
+    "simeron-marlin-4b-dory-model-guide": "f285dd3b27e26d659d3f0baccc9bf6870c0cd83e27d31750124945742fdca61c",
+    "vllm-sr-mobius-1-model-guide": "a8e2b4e2ecd61a42cbc66f9addebf8282f49a35f5b4e9d72088a27d0d553491a",
+    "vllm-sr-mobius-1-flash-model-guide": "d5b6c4bb5eb7caf64cd6c90025e8973e1237b285f7357a145edea3032ba804d0",
+    "loyal-puli-1-5-30b-model-guide": "999077766cd05fd6d12d0e5c187f48eefbc190151289b7e7008a9c37a212bf6e",
+    "kanti-tiny-model-guide": "f7dbd3a56a90c8d23dcf26195d5ffe3320771bf3bab56ce219b40dfe538b91c6"
   },
   "model_introduction_editions": {
     "muse-wonder-model-guide": [
@@ -1530,7 +1544,14 @@
     ],
     "dexmal-dm1-flash-model-guide": [
       "914a627ad7d0ea58742f57621e220c98da89c5176d46a821d4f5627c87b13b11"
-    ]
+    ],
+    "simeron-marlin-4b-model-guide": "8c6fdd66554c33876e88e294f3e07e96153388f5494b956adba6109e588f6043",
+    "simeron-marlin-9b-model-guide": "6ec833959e27252efe25e13e78dc1b2f64b25fc0854d9ca4897c14d5883615b8",
+    "simeron-marlin-4b-dory-model-guide": "f285dd3b27e26d659d3f0baccc9bf6870c0cd83e27d31750124945742fdca61c",
+    "vllm-sr-mobius-1-model-guide": "a8e2b4e2ecd61a42cbc66f9addebf8282f49a35f5b4e9d72088a27d0d553491a",
+    "vllm-sr-mobius-1-flash-model-guide": "d5b6c4bb5eb7caf64cd6c90025e8973e1237b285f7357a145edea3032ba804d0",
+    "loyal-puli-1-5-30b-model-guide": "999077766cd05fd6d12d0e5c187f48eefbc190151289b7e7008a9c37a212bf6e",
+    "kanti-tiny-model-guide": "f7dbd3a56a90c8d23dcf26195d5ffe3320771bf3bab56ce219b40dfe538b91c6"
   },
   "model_introduction_purpose_editions": {
     "lfm-2-5-24b-a2b-model-guide": [
@@ -2136,7 +2157,14 @@
     ],
     "dexmal-dm1-flash-model-guide": [
       "914a627ad7d0ea58742f57621e220c98da89c5176d46a821d4f5627c87b13b11"
-    ]
+    ],
+    "simeron-marlin-4b-model-guide": "8c6fdd66554c33876e88e294f3e07e96153388f5494b956adba6109e588f6043",
+    "simeron-marlin-9b-model-guide": "6ec833959e27252efe25e13e78dc1b2f64b25fc0854d9ca4897c14d5883615b8",
+    "simeron-marlin-4b-dory-model-guide": "f285dd3b27e26d659d3f0baccc9bf6870c0cd83e27d31750124945742fdca61c",
+    "vllm-sr-mobius-1-model-guide": "a8e2b4e2ecd61a42cbc66f9addebf8282f49a35f5b4e9d72088a27d0d553491a",
+    "vllm-sr-mobius-1-flash-model-guide": "d5b6c4bb5eb7caf64cd6c90025e8973e1237b285f7357a145edea3032ba804d0",
+    "loyal-puli-1-5-30b-model-guide": "999077766cd05fd6d12d0e5c187f48eefbc190151289b7e7008a9c37a212bf6e",
+    "kanti-tiny-model-guide": "f7dbd3a56a90c8d23dcf26195d5ffe3320771bf3bab56ce219b40dfe538b91c6"
   },
   "model_introduction_reader_editions": {
     "nemotron-3-5-super-vl-model-guide": [
