@@ -316,6 +316,10 @@
     {
       "id": "local-decision-facts-2026-12-30",
       "path": "ai_model_facts.2026-12-30.local-decision-models.json"
+    },
+    {
+      "id": "ai-model-facts-2026-12-30-local-decision-models-display-r2",
+      "path": "ai_model_facts.2026-12-30.local-decision-models-display-r2.json"
     }
   ]
 }

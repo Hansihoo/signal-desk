@@ -1,6 +1,6 @@
 | Feature Name | Feature Description | Progress Status | Notes |
 | --- | --- | --- | --- |
-| LLM 모델 상세와 누적 비교표 | 12월 30일 공식 근거로 상세 7편과 비교 관측 23행을 같은 발행에 연결했다. | 로컬 발행 및 검증 | Marlin 3종, MOBIUS 2종, Loyal Puli 1.5와 Kanti Tiny. Theo 원본 404에서 기존 판을 보존했다. [검토 기록](docs/AI_MODEL_REVIEW.2026-12-30.md). |
+| LLM 모델 상세와 누적 비교표 | 12월 30일 공식 근거로 상세 7편과 비교 관측 24행을 같은 발행에 연결했다. | 로컬 발행 및 검증 | Marlin 3종, MOBIUS 2종, Loyal Puli 1.5와 Kanti Tiny. Theo 원본 404에서 기존 판을 보존했다. [검토 기록](docs/AI_MODEL_REVIEW.2026-12-30.md). |
 | LLM 모델 자료실 공개 목록 | AI 모델 보고서의 분야로 공개 목록을 구성한다. | 로컬 검증, 공개 반영 검사 대상 | 파일명 접미사가 없어 목록에서 빠진 상세 12편을 포함한다. 과거 검증 원고 68편 및 12월 29일 신규 5편의 목록과 전체 비교표 링크를 대조했다. |
 | 우와앙아 리서치 local library | Bring local and published Signal Desk data and records into the renamed reader. | Done | Indexed 25,979 distinct source URLs, 155 reports, 164 report editions and 64 daily archives. All 61 published archive and edition links responded. Existing databases and catalogs were preserved. |
 | Remote delivery and public data access | Push verified Signal Desk changes to `origin/main` and document the public imports. | Done | Standing delivery is documented in `AGENTS.md`. Pages serves the collection, research, topic and source-health JSON with cross-origin reads enabled. The personal reader and SQLite are stored locally. |

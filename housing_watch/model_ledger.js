@@ -210,7 +210,7 @@
     status.append(node('span',' · 마지막 동기화 '+successful.checked_at.replace('T',' ').replace('Z',' UTC')));
     status.append(node('div','이번 갱신: 신규 '+stats.inserted+' · 변경 '+stats.updated+' · 동일 '+stats.unchanged+' · 원본에서 빠진 기록 '+stats.retained+'개 보존'));
   }else status.append(node('span',records.length?'누적 '+records.length+'개 기록 · 원본 동기화 기록은 아직 없습니다.':'아직 가져온 모델 자료가 없습니다.'));
-  if(latest && !latest.ok) {status.dataset.failed='true';status.append(node('div','최근 갱신 실패 · 이전 비교표를 유지하고 있습니다.'));}
+  if(latest && !latest.ok) {status.dataset.failed='true';status.append(node('div','Theo 원본 수집에 실패했습니다. 이전에 받은 원본과 검토된 공식 관측을 함께 표시합니다.'));}
   const initial=data.history.length?data.history.map(row=>row.saved_at).sort()[0]:null;
   const updates=data.history.filter(row=>row.revision>1 || row.saved_at!==initial).slice(0,30),changeBox=$('model-change-list');
   if(!updates.length)changeBox.append(node('p',records.length?'기준 자료를 저장했습니다. 이후 새 모델·변경 내용이 생기면 표시합니다.':'아직 변경 기록이 없습니다.'));

@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "marlin4b-spec",
+      "model": "Marlin-4B",
+      "provider": "SimeronAI",
+      "source_url": "https://raw.githubusercontent.com/simeronAI/marlin/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Qwen3.5-4B derived Q4_K_M",
+        "condition": "12월 29일 공개 모델 ID. 공급자 문서 256K 문맥 표기. 파일 크기와 실제 장치 메모리는 별개.",
+        "Q4 가중치 GB": 2.6,
+        "문맥 원문": "256K",
+        "적용 라이선스": "Apache 2.0",
+        "원문 요금": "공급자 표준 API 요금 미확인",
+        "release": "2026-12-29",
+        "access": "Apache 2.0, Q4_K_M",
+        "status": "공개 가중치, 공급자 표준 API 요금 미확인"
+      }
+    },
+    {
+      "id": "marlin4b-six-exam",
+      "model": "Marlin-4B",
+      "provider": "SimeronAI",
+      "source_url": "https://raw.githubusercontent.com/simeronAI/marlin/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "No-Think 6-Exam Average",
+        "condition": "공급자 무예시 6과제, 온도 0.0, 상한 2,048토큰, Marlin 제한 B=512. 별도 math_verify로 바꾼 67.8%와 구분.",
+        "원문 단위": "%",
+        "공급자 표 Gemma 4 12B": 78,
+        "공급자 표 Qwen3.5-9B": 68.8,
+        "평가 점수": 66
+      }
+    },
+    {
+      "id": "marlin4b-m4-max-decode",
+      "model": "Marlin-4B",
+      "provider": "SimeronAI",
+      "source_url": "https://raw.githubusercontent.com/simeronAI/marlin/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Apple M4 Max decoding",
+        "condition": "공급자의 Apple M4 Max 디코딩 실측. 대역폭 100 GB/s 가정의 11.2초와 구분.",
+        "원문 단위": "tok/s",
+        "평가 점수": 114.9
+      }
+    },
+    {
+      "id": "marlin4b-livecode-v6",
+      "model": "Marlin-4B",
+      "provider": "SimeronAI",
+      "source_url": "https://raw.githubusercontent.com/simeronAI/marlin/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "LiveCodeBench v6 Pass@1",
+        "condition": "공급자의 무예시 결과. 175건, B=512 제한, 같은 표 결과만 비교.",
+        "원문 단위": "%",
+        "공급자 표 Qwen3.5-9B": 32.6,
+        "평가 점수": 27.4
+      }
+    },
+    {
+      "id": "marlin9b-spec",
+      "model": "Marlin-9B",
+      "provider": "SimeronAI",
+      "source_url": "https://raw.githubusercontent.com/simeronAI/marlin/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Qwen3.5-9B derived Q4_K_M",
+        "condition": "12월 29일 k=1 표준 가중치 별도 공개. API 표준 요금 미확인.",
+        "Q4 가중치 GB": 5.3,
+        "적용 라이선스": "Apache 2.0",
+        "원문 요금": "확인되지 않음",
+        "release": "2026-12-29",
+        "access": "Apache 2.0, Q4_K_M",
+        "status": "공개 가중치, 공급자 표준 API 요금 미확인"
+      }
+    },
+    {
+      "id": "marlin9b-gpqa",
+      "model": "Marlin-9B",
+      "provider": "SimeronAI",
+      "source_url": "https://raw.githubusercontent.com/simeronAI/marlin/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "GPQA Diamond",
+        "condition": "공급자 k=1 결과. 대조군 Qwen3.5-9B 49.5%. 실제 업무 정확도로 환산하지 않음.",
+        "원문 단위": "%",
+        "기반판 %": 49.5,
+        "평가 점수": 62.1
+      }
+    },
+    {
+      "id": "marlin9b-gsm8k",
+      "model": "Marlin-9B",
+      "provider": "SimeronAI",
+      "source_url": "https://raw.githubusercontent.com/simeronAI/marlin/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "GSM8K",
+        "condition": "공급자 k=1 결과. 전체 여섯 과제와 단일 수학 과제를 구분.",
+        "원문 단위": "%",
+        "평가 점수": 93.2
+      }
+    },
+    {
+      "id": "marlin4b-dory-spec",
+      "model": "Marlin-4B-Dory",
+      "provider": "SimeronAI",
+      "source_url": "https://raw.githubusercontent.com/simeronAI/marlin/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "NVIDIA Dory 2.0-4B derived",
+        "condition": "12월 29일 별도 공개. 2.5 GB는 공급자의 추정치다.",
+        "예상 가중치 GB": 2.5,
+        "적용 라이선스": "OpenMDW-1.1",
+        "원문 요금": "공급자 표준 API 단가 미확인",
+        "release": "2026-12-29",
+        "access": "OpenMDW-1.1, GGUF",
+        "status": "공개 가중치, 공급자 표준 API 요금 미확인"
+      }
+    },
+    {
+      "id": "marlin4b-dory-math",
+      "model": "Marlin-4B-Dory",
+      "provider": "SimeronAI",
+      "source_url": "https://raw.githubusercontent.com/simeronAI/marlin/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "MATH-500 Fast K=2 k=8",
+        "condition": "공급자 자체 증류 모델. 21.4%는 초기 Dory 비추론 설정, 46.8%는 256토큰 초기 Dory.",
+        "원문 단위": "%",
+        "Dory 초기 비추론 %": 21.4,
+        "Dory 초기 B=256 %": 46.8,
+        "평가 점수": 70
+      }
+    },
+    {
+      "id": "marlin4b-dory-ifeval",
+      "model": "Marlin-4B-Dory",
+      "provider": "SimeronAI",
+      "source_url": "https://raw.githubusercontent.com/simeronAI/marlin/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "IFEval Fast K=2 k=8",
+        "condition": "공급자 빠른 설정. 초기 Dory 비추론 설정이 74.5%로 높았다.",
+        "원문 단위": "%",
+        "Dory 초기 비추론 %": 74.5,
+        "평가 점수": 71.2
+      }
+    },
+    {
+      "id": "mobius1-spec",
+      "model": "MOBIUS-1",
+      "provider": "vLLM Semantic Router",
+      "source_url": "https://huggingface.co/vllm-sr/mobius-1/raw/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "MOBIUS-1 30B class decision checkpoint",
+        "condition": "모델 카드의 시각 처리기 포함 수치. 입력과 가장 긴 질문 합산 위치 표기. vLLM-SR 요청과 직접 호출 한도는 다름.",
+        "context": 65536,
+        "총 파라미터 B": 28.4,
+        "언어 모델 B": 26.51,
+        "적용 라이선스": "Apache 2.0",
+        "공식 API 표준 요금": "미확인",
+        "release": "2026-12-22",
+        "access": "Apache 2.0, 공개 가중치와 평가 API 예시",
+        "status": "공개 가중치와 평가 API 예시. 호스팅 제공 범위와 표준 요금 미확인"
+      }
+    },
+    {
+      "id": "mobius1-decision-bench-v4",
+      "model": "MOBIUS-1",
+      "provider": "vLLM Semantic Router",
+      "source_url": "https://huggingface.co/vllm-sr/mobius-1/raw/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Decision Bench bench-v4",
+        "condition": "2026-12-24 보드. 공급자가 공식 하네스에서 공개 API로 실행. 1,071건 중 1,019건. 관찰 중앙 지연 208 ms.",
+        "원문 단위": "%",
+        "정답 수": 1019,
+        "표본 수": 1071,
+        "보드 중앙 지연 ms": 208,
+        "평가 점수": 95.14
+      }
+    },
+    {
+      "id": "mobius1-jev03-holdback",
+      "model": "MOBIUS-1",
+      "provider": "vLLM Semantic Router",
+      "source_url": "https://huggingface.co/vllm-sr/mobius-1/raw/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Jev Decision Index public edition 0.3 held-back half",
+        "condition": "개발팀이 보존한 공개 세트의 절반에서 측정. 전체 보드 점수 또는 부트스트랩 구간 정의로 해석하지 않음.",
+        "원문 단위": "지수",
+        "원문 표기 오차": 0.48,
+        "평가 점수": 74.02
+      }
+    },
+    {
+      "id": "mobius1-flash-spec",
+      "model": "MOBIUS-1 Flash",
+      "provider": "vLLM Semantic Router",
+      "source_url": "https://huggingface.co/vllm-sr/mobius-1-flash/raw/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "MOBIUS-1 Flash INT4 FP8 BF16",
+        "condition": "12월 28일 별도 공개. 32층 중 12개 중간 층을 반복해 실행 깊이 44. 12 GB는 INT4 권장 GPU.",
+        "공식 규모 B": 9,
+        "INT4 GiB": 6.4,
+        "FP8 GiB": 9.2,
+        "BF16 GiB": 15.7,
+        "INT4 권장 GPU GB": 12,
+        "적용 라이선스": "Apache 2.0",
+        "공식 API 표준 요금": "미확인",
+        "release": "2026-12-28",
+        "access": "Apache 2.0, BF16, FP8 및 INT4 공개 가중치",
+        "status": "BF16, FP8, INT4 공개 가중치, 표준 API 요금 미확인"
+      }
+    },
+    {
+      "id": "mobius1-flash-decision-bench-bf16",
+      "model": "MOBIUS-1 Flash",
+      "provider": "vLLM Semantic Router",
+      "source_url": "https://huggingface.co/vllm-sr/mobius-1-flash/raw/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Decision Bench BF16",
+        "condition": "공급자가 보드 하네스에서 실행한 공개 카드 점수.",
+        "원문 단위": "%",
+        "평가 점수": 93.1
+      }
+    },
+    {
+      "id": "mobius1-flash-decision-bench-int4",
+      "model": "MOBIUS-1 Flash",
+      "provider": "vLLM Semantic Router",
+      "source_url": "https://huggingface.co/vllm-sr/mobius-1-flash/raw/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Decision Bench INT4",
+        "condition": "동일 카드의 INT4 결과. BF16 93.1%, FP8 92.8%.",
+        "원문 단위": "%",
+        "FP8 비교 %": 92.8,
+        "평가 점수": 92.3
+      }
+    },
+    {
+      "id": "mobius1-flash-mi325x-64",
+      "model": "MOBIUS-1 Flash",
+      "provider": "vLLM Semantic Router",
+      "source_url": "https://huggingface.co/vllm-sr/mobius-1-flash/raw/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "MI325X FP8 64 decisions one read",
+        "condition": "공급자 MI325X 한 장, FP8, 약 2,000토큰 입력 64개 질문의 일괄 시간.",
+        "원문 단위": "ms",
+        "질문 수": 64,
+        "평가 점수": 222
+      }
+    },
+    {
+      "id": "loyal-puli15-packed-spec",
+      "model": "Loyal Puli 1.5 30B",
+      "provider": "Loyal AI",
+      "source_url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B/raw/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Packed ternary and 16-bit footprint",
+        "condition": "공급자 요약 6.9 GB, 구성표는 6.98 GB. 55.74 GB는 원본 16비트. 단위 GB.",
+        "패킹 가중치 GB": 6.98,
+        "기반 16비트 GB": 55.74,
+        "적용 라이선스": "No Anthropic License v1.0",
+        "공식 API 표준 요금": "미확인",
+        "release": "2026-12-24",
+        "access": "NAL 1.0, PyTorch 및 GGUF",
+        "status": "공개 가중치, 공급자 표준 API 요금 미확인"
+      }
+    },
+    {
+      "id": "loyal-puli15-parallel-tool",
+      "model": "Loyal Puli 1.5 30B",
+      "provider": "Loyal AI",
+      "source_url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B/raw/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Underdog Tool Bench 100 BFCL cases",
+        "condition": "공급자 자체 도구 시험. 62 병렬, 38 병렬 다중. 기존은 92/100.",
+        "원문 단위": "%",
+        "Meta 원본 %": 92,
+        "표본 수": 100,
+        "평가 점수": 91
+      }
+    },
+    {
+      "id": "loyal-puli15-tau3",
+      "model": "Loyal Puli 1.5 30B",
+      "provider": "Loyal AI",
+      "source_url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B/raw/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "τ³-bench v1.0.1",
+        "condition": "공급자 374과제 중 248건 성공. 은행 과제 포함, 5번 과제 제외를 원문에 명시. 원본 306건.",
+        "원문 단위": "%",
+        "Meta 원본 %": 81.8,
+        "표본 수": 374,
+        "평가 점수": 66.3
+      }
+    },
+    {
+      "id": "kanti-tiny-esp32s3-package",
+      "model": "Kanti Tiny",
+      "provider": "Kanti AI",
+      "source_url": "https://raw.githubusercontent.com/kantiai/kanti-tts/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "ESP32-S3 English engine bundle",
+        "condition": "코드·사전 포함 259,878바이트, 가중치 189,893바이트. 24 kHz 영어 합성. C3 별도 빌드 287 KB.",
+        "S3 전체 바이트": 259878,
+        "가중치 바이트": 189893,
+        "출력 kHz": 24,
+        "적용 라이선스": "Apache 2.0",
+        "호스팅 API 요금": "미확인",
+        "release": "2026-12-27",
+        "access": "온디바이스 엔진과 가중치, 각 라이선스 적용",
+        "status": "영어 음성 모델 공개, 호스팅 표준 요금 미확인"
+      }
+    },
+    {
+      "id": "kanti-tiny-esp32c3-rtf",
+      "model": "Kanti Tiny",
+      "provider": "Kanti AI",
+      "source_url": "https://raw.githubusercontent.com/kantiai/kanti-tts/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "실기기 ESP32-C3 작업시간",
+        "condition": "공급자 실기기에서 1.65초 영어 음성 생성까지 9.96초. 문서 요약의 음성 1초당 약 6초.",
+        "원문 단위": "계산 초 / 음성 초",
+        "원문 측정 음성 초": 1.65,
+        "원문 측정 계산 초": 9.96,
+        "평가 점수": 6
+      }
+    },
+    {
+      "id": "kanti-tiny-esp32p4-rtf",
+      "model": "Kanti Tiny",
+      "provider": "Kanti AI",
+      "source_url": "https://raw.githubusercontent.com/kantiai/kanti-tts/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "실기기 ESP32-P4 작업시간",
+        "condition": "공급자 실기기, 두 코어 및 벡터 연산의 원문 표. C3, S3 추정과 구분.",
+        "원문 단위": "계산 초 / 음성 초",
+        "평가 점수": 0.5
+      }
+    },
+    {
+      "id": "mobius1-flash-decision-bench-fp8",
+      "model": "MOBIUS-1 Flash",
+      "provider": "vLLM Semantic Router",
+      "source_url": "https://huggingface.co/vllm-sr/mobius-1-flash/raw/main/README.md",
+      "checked_on": "2026-12-30",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Decision Bench FP8",
+        "condition": "동일 공급자 카드의 보드 하네스에서 BF16 93.1%, FP8 92.8%, INT4 92.3%.",
+        "원문 단위": "%",
+        "평가 점수": 92.8
+      }
+    }
+  ]
+}
