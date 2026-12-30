@@ -1,0 +1,958 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "openbmb-minicpm-o-5-5-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-31",
+      "title": "MiniCPM-o 5.5, 실시간 음성과 영상에 도구 호출을 더한 공개 가중치",
+      "description": "이전 4.5와 Gemini 4 Live를 기준으로 통화 중 도구 호출, 평가와 로컬 배포 비용을 비교한다.",
+      "deck": "OpenBMB는 12월 23일 API를 열고 29일에 35B-A3B MiniCPM-o 5.5 가중치를 Apache 2.0으로 공개했다. FDB v3 공급자 비교는 60.0 대 Gemini 4 Live 59.0이다. Apple Silicon Mac의 별도 Q4_K_M 배포 안내는 통합 메모리 32 GB를 권장한다.",
+      "scope": "공식 모델 사양과 공개 평가, 이용 조건 및 표준 요금",
+      "source_note": "공식 및 원 평가기관 자료를 2026년 12월 31일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "OpenBMB는 12월 23일 API를 열고 29일에 35B-A3B MiniCPM-o 5.5 가중치를 Apache 2.0으로 공개했다. FDB v3 공급자 비교는 60.0 대 Gemini 4 Live 59.0이다. Apple Silicon Mac의 별도 Q4_K_M 배포 안내는 통합 메모리 32 GB를 권장한다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "highlights": [
+        "OpenBMB는 12월 23일 API를 열고 29일에 35B-A3B MiniCPM-o 5.5 가중치를 Apache 2.0으로 공개했다. FDB v3 공급자 비교는 60.0 대 Gemini 4 Live 59.0이다. Apple Silicon Mac의 별도 Q4_K_M 배포 안내는 통합 메모리 32 GB를 권장한다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5/raw/main/README.md",
+          "title": "OpenBMB 5.5 모델 카드",
+          "description": "모델 규모, 공개 가중치 및 실시간 평가별 비교 대상과 수치 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s2",
+          "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/README.md",
+          "title": "OpenBMB 출시 기록",
+          "description": "12월 23일 API와 29일 가중치 공개를 구분 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s3",
+          "url": "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md",
+          "title": "OpenBMB 4.5 모델 카드",
+          "description": "이전판 규모, 라이선스와 영상 및 음성 실시간 대화 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s4",
+          "url": "https://raw.githubusercontent.com/OpenBMB/CPM-o-Desktop/main/docs/local-o55.md",
+          "title": "OpenBMB Apple Silicon 배포 안내",
+          "description": "로컬 기기의 메모리와 디스크 요구, 한 세션 조건 및 도구 호출 지연 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s5",
+          "url": "https://ai.google.dev/gemini-api/docs/pricing",
+          "title": "Google Gemini 4 Live 요금",
+          "description": "Google 표준 유료 실시간 음성 단가와 API 단위 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s6",
+          "url": "https://raw.githubusercontent.com/sgl-project/sglang-omni/main/docs/cookbook/minicpm_o_5_5.md",
+          "title": "SGLang-Omni 모델 배포 문서",
+          "description": "서버 프레임워크의 BF16 용량 및 병렬 배포 제약 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s7",
+          "url": "https://raw.githubusercontent.com/OpenBMB/CPM-o-Desktop/main/README.md",
+          "title": "OpenBMB 데스크톱 변경 기록",
+          "description": "12월 30일 Q4_K_M Apple Silicon 안내와 공식 가중치 공개 이력 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s8",
+          "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf/raw/main/README.md",
+          "title": "OpenBMB GGUF 공개 모델 카드",
+          "description": "별도 정밀도와 공개 모델 패키지 라이선스 2026년 12월 31일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "음성과 영상을 받으면서 도구를 호출하는 자체 배포가 필요하면 5.5를 비교할 근거가 있다. 이전판보다 큰 가중치와 Mac 로컬 실행의 한 세션 제한 때문에 가용 메모리, 동시 처리량과 공식 API 요금을 별도로 확인해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6",
+              "s7",
+              "s8"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "호스팅 정가, 한국어의 음성 응답 품질, 장시간 연속 실행과 동시 세션의 독립 재현은 확인되지 않았다. 5.5의 공급자 평가와 M4 iPad 기기 측정을 구분했다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "identity",
+          "title": "모델 개요와 제공 시점",
+          "lead": "12월 23일 공개 API와 12월 29일 공개 가중치는 같은 모델의 서로 다른 제공 이력이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 개요와 제공 시점",
+              "text": "OpenBMB가 말하는 35B-A3B는 전체 파라미터 규모와 토큰 계산에 관여하는 활성 규모를 구분한 표기다. 대화 앱은 끝까지 듣고 한 번씩 답하는 순서에만 의존하지 않고 말하면서 영상과 음성을 계속 받아들일 수 있다. 백그라운드 도구 실행은 연동한 실행 환경이 담당하며, API 발표가 가중치 제공을 뜻하지는 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s7",
+                "s8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "change",
+          "title": "4.5 대비 바뀐 실시간 제어",
+          "lead": "4.5는 9B 규모로 이미 음성과 영상의 양방향 상호작용을 제공했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "4.5 대비 바뀐 실시간 제어",
+              "text": "5.5의 구체적인 변화는 모델이 실시간 입력과 음성 출력 사이에 추론과 도구 호출을 배치하고, 외부 실행이 진행되는 동안에도 대화를 이어가도록 설계했다는 점이다. 설정에 따라 음성이나 화면 요소를 선택하는 DuFlex는 배포 환경의 정책이며 외부 도구의 처리 능력은 별도다. 로컬 데스크톱 문서는 동시에 한 세션으로 제한한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "results",
+          "title": "대화와 도구 평가의 차이",
+          "lead": "공급자는 Omni-StreamingEval 76.6, FDB v1.5 86.4, FDB v3 60.0을 보고했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "대화와 도구 평가의 차이",
+              "text": "76.6은 Doubao Seed Realtime 1.0의 61.5와, 86.4는 GPT-Live-1의 80.1과 각각 같은 평가 안에서 비교한 값이다. FDB v3의 Gemini 4 Live 59.0 대비 우위는 1.0점이다. 이 점수는 서로 다른 평가를 같은 순위로 합칠 근거가 되지 않는다. 공급자 발췌 카드에서 모든 모델의 하네스와 추론 예산이 같은지 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "devices",
+          "title": "로컬 메모리와 표준 요금",
+          "lead": "M4 iPad의 최적화 실험과 12월 30일의 Mac 설치 안내는 설정이 다르다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "로컬 메모리와 표준 요금",
+              "text": "OpenBMB가 M4 iPad에서 밝힌 메모리는 42.4 GiB에서 7.58 GiB로, 프레임 판단 P95는 2.28초에서 0.88초로 바뀌었다. 이는 LES 2.0과 기기별 메모리 및 양자화 최적화를 함께 적용한 값이다. Mac용 Q4_K_M는 약 23 GiB 다운로드, 초기 설치 공간 50 GiB와 통합 메모리 32 GB 권장이다. SGLang-Omni의 별도 BF16 배포 문서는 가중치에 약 72 GB가 필요하다고 한다. ModelBest 5.5의 호스팅 정가는 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s4",
+                "s5",
+                "s6",
+                "s7"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "MiniCPM-o 5.5, 이전판과 유료 실시간 API 비교",
+          "columns": [
+            "모델",
+            "사양과 제공 경로",
+            "도구 호출 평가",
+            "표준 요금 또는 설치 조건"
+          ],
+          "rows": [
+            {
+              "values": [
+                "MiniCPM-o 5.5",
+                "35B-A3B, 공식 실시간 API, Apache 2.0 공개 가중치",
+                "공급자 FDB v3 60.0",
+                "API 정가 미확인, Mac Q4_K_M 통합 메모리 32 GB 권장"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s4",
+                "s7",
+                "s8"
+              ]
+            },
+            {
+              "values": [
+                "MiniCPM-o 4.5",
+                "9B, 음성과 영상 실시간 대화, Apache 2.0 공개판",
+                "5.5와 동일한 FDB v3 조건의 4.5 값 미확인",
+                "자체 배포 운영비 별도"
+              ],
+              "source_ids": [
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Gemini 4 Live",
+                "Google 유료 실시간 멀티모달 API와 일부 무료 제공",
+                "OpenBMB가 인용한 FDB v3 59.0",
+                "유료 음성 입력 USD 3.00 / 100만 토큰 또는 분당 0.005, 음성 출력 USD 12.00 / 100만 토큰 또는 분당 0.018"
+              ],
+              "source_ids": [
+                "s1",
+                "s5"
+              ]
+            }
+          ],
+          "note": "요금에는 각 서비스의 원문 단위를 사용했다. 평가의 수치와 운영 장비의 메모리를 한 기준으로 비교하지 않았다."
+        }
+      ]
+    },
+    {
+      "id": "inclusionai-llada3-0-live-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-31",
+      "title": "LLaDA3.0-Live, 끼어들기에 응답하는 중국어와 영어 실시간 음성 모델",
+      "description": "음성 끼어들기와 백그라운드 작업 위임의 평가를 이전 LLaDA 및 공개 음성 대안과 비교한다.",
+      "deck": "LLaDA3.0-Live는 중국어와 영어를 들으면서 말한다. Ant 연구진은 음성 끼어들기 시작부터 모델 발화가 멈출 때까지 평균 600 ms, 종료 뒤 응답까지 990 ms를 보고했다. 외부 모델 세 가지를 연결한 FDB v3 결과는 각각 53.0%였다.",
+      "scope": "공식 모델 사양과 공개 평가, 이용 조건 및 표준 요금",
+      "source_note": "공식 및 원 평가기관 자료를 2026년 12월 31일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "LLaDA3.0-Live는 중국어와 영어를 들으면서 말한다. Ant 연구진은 음성 끼어들기 시작부터 모델 발화가 멈출 때까지 평균 600 ms, 종료 뒤 응답까지 990 ms를 보고했다. 외부 모델 세 가지를 연결한 FDB v3 결과는 각각 53.0%였다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "highlights": [
+        "LLaDA3.0-Live는 중국어와 영어를 들으면서 말한다. Ant 연구진은 음성 끼어들기 시작부터 모델 발화가 멈출 때까지 평균 600 ms, 종료 뒤 응답까지 990 ms를 보고했다. 외부 모델 세 가지를 연결한 FDB v3 결과는 각각 53.0%였다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live/raw/main/README.md",
+          "title": "inclusionAI 음성 모델 카드",
+          "description": "공개 모델 구성, 언어, 공급자 평가, 실행 경로와 라이선스 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s2",
+          "url": "https://arxiv.org/abs/2612.44721",
+          "title": "공급자 기술 보고서 arXiv:2612.44721",
+          "description": "논문 초록의 위임 성공률과 끼어들기 수치, 제출 이력 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s3",
+          "url": "https://huggingface.co/api/models/inclusionAI/LLaDA3.0-Live",
+          "title": "Hugging Face 음성 모델 메타데이터",
+          "description": "공식 저장소 생성일과 공개 메타데이터 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/inclusionAI/LLaDA2.1-mini/raw/main/README.md",
+          "title": "inclusionAI LLaDA2.1-mini 카드",
+          "description": "앞선 계열의 텍스트 생성 방식과 공개 가중치 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s5",
+          "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5/raw/main/README.md",
+          "title": "OpenBMB MiniCPM-o 5.5 카드",
+          "description": "경쟁 모델의 공급자 도구 사용 평가와 멀티모달 범위 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s6",
+          "url": "https://raw.githubusercontent.com/inclusionAI/LLaDA3.0-Live/main/README.md",
+          "title": "inclusionAI 서버 코드 및 조건",
+          "description": "코드와 SGLang 및 SGLang-Omni 연동의 범위 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s7",
+          "url": "https://ai.google.dev/gemini-api/docs/pricing",
+          "title": "Google Gemini 4 Live 공시 요금",
+          "description": "비교 후보의 음성 입출력 표준 API 가격과 원문 단위 2026년 12월 31일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "중국어와 영어의 끼어들기 반응을 로컬 환경에서 검토할 후보로 볼 수 있다. 외부 작업의 완료 여부는 음성 자연스러움이나 짧은 반응 시간과 구별해 백엔드별로 측정해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6",
+              "s7"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "한국어, 실제 통화망 왕복 지연, 장시간 작업 성공률, 공식 구독 및 호스팅 정가를 확인하지 못했다. 논문 원문의 HTML 변환 경로가 열리지 않아 저자 초록과 모델 카드 및 코드 문서에서 확인한 범위를 사용했다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "identity",
+          "title": "모델 개요와 언어 지원",
+          "lead": "12월 28일 UTC에 생성된 공식 저장소와 같은 날 최초 제출한 기술 보고서를 확인했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 개요와 언어 지원",
+              "text": "하나의 실행기가 말하는 동안 입력을 계속 받는다. 모델 카드는 입력을 중국어와 영어로 설명한다. Thinker는 전체 7.9B, 활성 1.3B 파라미터의 언어 부분이고, Talker는 답변 텍스트를 24 kHz 단일 채널 음성으로 바꾼다. 7.9B는 전체 음성 시스템의 모델 크기로 제시된 값이 아니다. 한국어 품질은 공식 평가 범위에서 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "change",
+          "title": "앞선 LLaDA와 음성 처리의 변화",
+          "lead": "LLaDA2.1-mini 카드는 텍스트 언어 모델의 확산 방식과 편집 기능을 설명한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "앞선 LLaDA와 음성 처리의 변화",
+              "text": "Live는 16 kHz 입력을 400 ms 단위로 받아 내부 표현으로 바꾸며, Talker는 80 ms 프레임으로 출력한다. 블록에서 여러 토큰 후보를 만든 뒤 같은 Thinker가 검증한다. 평균 2.63토큰이라는 값은 한 번의 순전파당 산출량이며 전체 음성 응답 시간을 의미하지 않는다. 프레임 생성과 엔드투엔드 지연은 구분해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "title": "대화 지연과 위임 성공률",
+          "lead": "개발사는 대화 역학에서 94.3/100점을 기록했다고 밝혔다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "대화 지연과 위임 성공률",
+              "text": "이 수치는 Ant가 Artificial Analysis의 대화 평가를 사용해 보고한 결과다. FDB v1.5에서 600 ms와 990 ms는 서로 다른 기준점의 평균이며, 공개 카드 차트의 호스팅 API 지연에서는 측정한 네트워크 왕복시간을 제외했다. FDB v3에서는 Qwen3.5-9B, DeepSeek4.1-Flash, Ling3.2-Flash를 백엔드로 쓸 때 각각 53.0% Pass@1이었다. 다른 공급자의 MiniCPM-o 5.5가 보고한 60.0보다 낮지만 백엔드와 실행기가 같다고 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": "배포 환경과 제공 조건",
+          "lead": "공식 카드는 한 GPU의 음성 데모와 CPU에서 실행 가능한 독립 Talker를 구분한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "배포 환경과 제공 조건",
+              "text": "Thinker의 예시는 BF16을 지원하는 CUDA GPU에서 실행된다. 공개 카드 메타데이터에는 Apache 2.0이 표시되며 GitHub에서는 추론 코드의 Apache 2.0을 명시한다. 외부 에이전트와 구성품은 별도 조건을 적용한다. 모델 공급자의 공개 호스팅 요금과 실제 동시 통화 처리량은 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3",
+                "s6"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "공개 음성 모델, 이전 LLaDA와 제공 조건",
+          "columns": [
+            "모델",
+            "사양과 상호작용",
+            "도구 위임 측정",
+            "제공 및 표준 요금"
+          ],
+          "rows": [
+            {
+              "values": [
+                "LLaDA3.0-Live",
+                "Thinker 7.9B 전체, 1.3B 활성. 중국어와 영어, 24 kHz 음성 출력",
+                "Ant FDB v3 53.0% Pass@1, 세 백엔드",
+                "공개 가중치와 추론 코드, 호스팅 정가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s6"
+              ]
+            },
+            {
+              "values": [
+                "LLaDA2.1-mini",
+                "확산 기반 텍스트 모델, 편집 지원",
+                "동일 음성 위임 시험 없음",
+                "공개 가중치. 별도 flash API와 혼동하지 않음"
+              ],
+              "source_ids": [
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "MiniCPM-o 5.5",
+                "35B-A3B, 음성 및 영상 입력에서 도구 호출",
+                "OpenBMB FDB v3 60.0, 백엔드 비교 제한",
+                "공개 가중치와 공식 API, 5.5 표준 요금 미확인"
+              ],
+              "source_ids": [
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "Gemini 4 Live",
+                "관리형 실시간 멀티모달 API",
+                "여기서 연결 백엔드를 통일한 동일 시험은 미확인",
+                "유료 음성 입력 USD 3.00, 출력 12.00 / 100만 토큰"
+              ],
+              "source_ids": [
+                "s7"
+              ]
+            }
+          ],
+          "note": "동일 이름의 FDB v3를 사용해도 공급자, 연결 도구, 대화 실행 조건을 맞춰 다시 측정해야 한다."
+        }
+      ]
+    },
+    {
+      "id": "inclusionai-llada3-0-air-preview-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-31",
+      "title": "LLaDA3.0-Air-Preview, 이미지 이해와 병렬 토큰 생성의 속도 차이",
+      "description": "같은 BF16 가중치 안의 속도와 Ling 및 Qwen의 배포 조건을 비교한다.",
+      "deck": "12월 30일 공개 저장소에서 확인한 LLaDA3.0-Air-Preview는 이미지와 텍스트를 받는 MIT 공개 모델이다. 공급자의 같은 BF16 모델 비교에서 일반 과제는 3.27배, 비전 과제는 2.58배였다. 도구 과제의 2.44배는 전체 실행이 아닌 모델 단계의 평균이다.",
+      "scope": "공식 모델 사양과 공개 평가, 이용 조건 및 표준 요금",
+      "source_note": "공식 및 원 평가기관 자료를 2026년 12월 31일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "12월 30일 공개 저장소에서 확인한 LLaDA3.0-Air-Preview는 이미지와 텍스트를 받는 MIT 공개 모델이다. 공급자의 같은 BF16 모델 비교에서 일반 과제는 3.27배, 비전 과제는 2.58배였다. 도구 과제의 2.44배는 전체 실행이 아닌 모델 단계의 평균이다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "highlights": [
+        "12월 30일 공개 저장소에서 확인한 LLaDA3.0-Air-Preview는 이미지와 텍스트를 받는 MIT 공개 모델이다. 공급자의 같은 BF16 모델 비교에서 일반 과제는 3.27배, 비전 과제는 2.58배였다. 도구 과제의 2.44배는 전체 실행이 아닌 모델 단계의 평균이다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview/raw/main/README.md",
+          "title": "inclusionAI Air Preview 공개 카드",
+          "description": "동일 BF16의 일반, 에이전트 및 비전 속도와 각 평가의 주석 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/api/models/inclusionAI/LLaDA3.0-Air-Preview",
+          "title": "Hugging Face Air Preview 모델 메타데이터",
+          "description": "공식 저장소 생성 시각과 공개 식별자 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s3",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview/raw/main/config.json",
+          "title": "LLaDA3.0-Air-Preview 공개 구성",
+          "description": "기본 문맥 구성값과 모델 카드의 1M 확장 조건 구분 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.2-air/raw/main/README.md",
+          "title": "inclusionAI Ling-3.2-air 공개 카드",
+          "description": "기반 모델의 전체 및 활성 규모, 공개 배포와 별도 평가의 조건 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s5",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md",
+          "title": "Qwen4-35B-A3B 공개 카드",
+          "description": "경쟁 모델의 전체 및 활성 규모와 별도 모듈, API 경로 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s6",
+          "url": "https://docs.qwencloud.com/models/qwen4-35b-a3b",
+          "title": "QwenCloud 싱가포르 공식 요금",
+          "description": "International 지역 표준 입력 및 출력 단위와 가격 2026년 12월 31일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "공개 이미지 입력과 디코딩 최적화가 중요하다면 Air Preview를 비교할 근거가 있다. 동일 백본에서도 도구 시간은 별도로 측정해야 하며, 1M 문맥과 동시 요청을 운영 기준으로 쓰기 전에 필요한 장비와 캐시를 확인해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "독립 성능, 한국어 품질, 공급자 API 제공 범위와 정가를 확인하지 못했다. 속도 시험과 정답률 평가의 AutomationBench 판은 각각 v1.5와 v1.0.6으로 다르다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "identity",
+          "title": "모델 개요와 기반 모델",
+          "lead": "공개 카드는 Air Preview를 100B 이상 규모의 비전 언어 모델로 소개한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 개요와 기반 모델",
+              "text": "기반 Ling-3.2-air의 124B 전체와 5.5B 활성 규모를 명시했으나 두 수치를 Preview 전체의 정확한 파라미터 수로 제시하지 않았다. 모델은 이미지와 텍스트를 입력받아 텍스트를 생성하며 MIT로 표기된다. 앞선 모델의 표에는 4 GPU 환경과 256K 권장 설정이 설명돼 있다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "changes",
+          "title": "Self-Spec과 측정 범위",
+          "lead": "여러 토큰 후보를 한꺼번에 만든 후 같은 모델로 확인하는 방식이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "Self-Spec과 측정 범위",
+              "text": "동일 BF16 모델을 순차적으로 생성하는 조건과 비교한 결과다. 일반 과제 6종에서 종단간 평균 3.27배, 비전 과제 4종에서 2.58배였다. 에이전트 과제 6종의 2.44배는 모델 단계 기준이므로 원격 도구의 호출 지연이나 전체 작업의 완료 시간으로 해석할 수 없다. 결과에는 공급자의 표본을 사용했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evaluation",
+          "title": "문서, 터미널과 코드 평가",
+          "lead": "공급자 표에서 OmniDocBench 1.5는 90.82, Terminal-Bench 2.1은 73.03이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "문서, 터미널과 코드 평가",
+              "text": "SWE-bench Pro는 Claude Code 하네스에서 51.98을 보고했다. 개발사는 모델마다 설정이 다르다고 명시한다. Ling-3.2-air의 Terminal-Bench 4.0 27%나 AutomationBench-AA 61%는 표본과 평가판이 달라 이번 수치와 직접 차감할 수 없다. 공급자 시험에서 Terminal-Bench 2.1의 디코딩은 2.61배, 종단간은 2.41배로 보고됐다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "deploy",
+          "title": "문맥과 공개 배포 조건",
+          "lead": "공개 구성의 기본 문맥은 262,144 토큰이고 공급자 예시는 1,048,576 토큰까지 별도 확장한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "문맥과 공개 배포 조건",
+              "text": "확장 한도는 입력과 출력을 더한 값이며 장문을 실제 서비스하려면 KV 캐시 용량을 확인해야 한다. 공식 Self-Spec SGLang 예시는 BF16과 FlashAttention-3을 지원하는 GPU 4개, 단일 활성 요청 조건이다. 호스팅 표준 요금은 확인되지 않았다. Qwen4 경쟁 모델은 공개 가중치 외에 상용 API 경로도 확인됐다. 싱가포르 표준 입력 및 출력 요금은 100만 토큰당 USD 0.06과 0.36이며 Air Preview의 자체 운영 비용과 단순 비교할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3",
+                "s4",
+                "s5",
+                "s6"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "LLaDA3.0-Air-Preview와 기존 멀티모달 모델 비교",
+          "columns": [
+            "모델",
+            "규모와 입력",
+            "공개 평가",
+            "배포 및 표준 요금"
+          ],
+          "rows": [
+            {
+              "values": [
+                "LLaDA3.0-Air-Preview",
+                "100B 이상, 이미지와 텍스트. 기본 262,144, 별도 1M 확장",
+                "OmniDocBench 1.5 90.82 / Terminal-Bench 2.1 73.03",
+                "MIT 공개, 공급자 BF16 4 GPU 예시. 호스팅 정가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Ling-3.2-air",
+                "124B 전체, 5.5B 활성. 이미지와 텍스트 계열",
+                "이전 카드: Terminal-Bench 4.0 27%, AutomationBench-AA 61%",
+                "MIT 공개, 문서의 4 GPU 256K 예시. 이 글에서 표준 요금 미확인"
+              ],
+              "source_ids": [
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Qwen4-35B-A3B",
+                "35B 전체, 3B 활성, 별도 20B 임베딩과 2B MTP",
+                "동일 하네스로 재측정한 공개 수치는 확인 못함",
+                "공개 및 QwenCloud. 싱가포르 표준 USD 0.06 입력, 0.36 출력 / 100만 토큰"
+              ],
+              "source_ids": [
+                "s5",
+                "s6"
+              ]
+            }
+          ],
+          "note": "카드마다 하네스, 정밀도 및 평가판이 일치하지 않아 수치를 직접 순위로 합산하지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "speridlabs-mundus-dev-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2026-12-31",
+      "title": "Mundus Dev, 24 GB GPU의 탐색형 3D 장면과 가중치 이용 조건",
+      "description": "빠른 판과 기본판, Mundus Pro 및 Atlas의 장면 생성 범위와 제공 조건을 비교한다.",
+      "deck": "Speridlabs의 Mundus Dev는 문장, 사진 또는 360도 파노라마를 탐색할 수 있는 3D 장면으로 만든다. 공급자의 RTX 4090 24 GB 측정에서 Fast는 약 1분, 가려진 공간까지 만드는 Dev는 11~15분이었다. 두 판의 공개 가중치에는 별도 상업 이용 조건이 있다.",
+      "scope": "공식 모델 사양과 공개 평가, 이용 조건 및 표준 요금",
+      "source_note": "공식 및 원 평가기관 자료를 2026년 12월 31일(KST)에 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "Speridlabs의 Mundus Dev는 문장, 사진 또는 360도 파노라마를 탐색할 수 있는 3D 장면으로 만든다. 공급자의 RTX 4090 24 GB 측정에서 Fast는 약 1분, 가려진 공간까지 만드는 Dev는 11~15분이었다. 두 판의 공개 가중치에는 별도 상업 이용 조건이 있다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "highlights": [
+        "Speridlabs의 Mundus Dev는 문장, 사진 또는 360도 파노라마를 탐색할 수 있는 3D 장면으로 만든다. 공급자의 RTX 4090 24 GB 측정에서 Fast는 약 1분, 가려진 공간까지 만드는 Dev는 11~15분이었다. 두 판의 공개 가중치에는 별도 상업 이용 조건이 있다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/speridlabs/mundus-dev/raw/main/README.md",
+          "title": "Speridlabs Mundus Dev 모델 카드",
+          "description": "입력, 두 변형의 생성 범위, 다운로드와 GPU별 공급자 측정 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/speridlabs/mundus-dev/raw/main/LICENSE.md",
+          "title": "Mundus Dev 가중치 이용 약관",
+          "description": "상업 결과물의 매출 및 장비 조건, 서비스 배포의 별도 계약 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s3",
+          "url": "https://huggingface.co/api/models/speridlabs/mundus-dev",
+          "title": "Mundus Dev 공개 저장소 메타데이터",
+          "description": "가중치 저장소의 생성일과 공개 식별자 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/speridlabs/iris-360/raw/main/LICENSE.md",
+          "title": "Iris-360 DEV 가중치 이용 약관",
+          "description": "파노라마 생성 단계의 별도 비상업 라이선스 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s5",
+          "url": "https://docs.atlas.worldlabs.ai/task-overview.md",
+          "title": "World Labs Atlas API 기능표",
+          "description": "경쟁 API의 카메라 위치와 깊이 추정, 장면 및 메시 생성 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s6",
+          "url": "https://docs.atlas.worldlabs.ai/billing.md",
+          "title": "World Labs Atlas Developer API 과금 규칙",
+          "description": "크레딧 환산과 요청별 단가를 플랫폼에서 확인하는 조건 2026년 12월 31일(KST) 확인."
+        },
+        {
+          "id": "s7",
+          "url": "https://raw.githubusercontent.com/speridlabs/mundus-dev/main/README.md",
+          "title": "Speridlabs 공식 소스 저장소",
+          "description": "공급자의 Pro와 Dev 구분 및 로컬 실행 조건 2026년 12월 31일(KST) 확인."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "자체 장비에서 시작 위치 중심의 시안을 확인할 때는 Fast, 이동 범위가 중요하면 기본판을 비교할 근거가 있다. 외부 제공과 상업 결과물은 사용하는 구성품과 제어하는 장비를 포함해 실제 라이선스를 대조해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6",
+              "s7"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "외부 평가의 동일 장면 시험과 실제 상업 계약 가격은 확인되지 않았다. Iris-360 또는 다른 외부 구성품의 조건은 Mundus 자체의 예외를 그대로 따르지 않는다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "identity",
+          "title": "모델 개요와 입력",
+          "lead": "12월 28일 UTC에 생성된 공개 가중치 저장소에는 이름이 다른 두 가지 실행 판이 들어 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "모델 개요와 입력",
+              "text": "텍스트나 최대 네 장의 사진, 사진과 텍스트, 또는 360도 파노라마를 받는다. 출력의 한 형태는 색과 위치를 가진 여러 점의 형태를 조합한 3D Gaussian Splat이다. 공급자가 서비스에서 제공하는 Mundus Pro와 Dev는 구조가 다르다고 안내한다. 따라서 Dev의 로컬 처리 시간이나 장면 품질을 이전 또는 상위 서비스의 공식 수치로 볼 수는 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3",
+                "s7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "change",
+          "title": "시야와 탐색 범위",
+          "lead": "Fast는 시작 위치에서 보이는 영역을 생성하고 Dev는 뒤에 가려진 부분도 추정한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "시야와 탐색 범위",
+              "text": "같은 RTX 4090 24 GB로 가중치를 미리 적재한 상태에서 Fast는 약 1분, Dev는 11~15분이었다. 공급자는 각 조건에 2~5개 장면을 사용했다. Fast의 최초 다운로드 20 GB와 Dev 64 GB는 실행 중 메모리와 다른 수치다. Dev에는 다른 작업이 GPU 메모리를 점유하지 않는 24 GB 및 시스템 메모리 64 GB 권장이 붙는다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "quality",
+          "title": "로컬 출력과 경쟁 모델",
+          "lead": "출발 위치가 중요한 빠른 시각화에는 Fast의 짧은 시간이 장점이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "로컬 출력과 경쟁 모델",
+              "text": "반대 방향 이동이나 가려진 구조가 중요한 경우 Dev가 추가 공간을 생성하지만, 숨은 공간은 모델이 채운 결과다. 공급자는 Atlas나 Pro와 같은 이미지로 기하 정확도를 대조한 수치를 공개하지 않았다. Atlas에는 카메라 위치와 깊이를 추정하는 단계 및 3D Splat을 만드는 별도 API 작업이 있어 단일 장면 생성 시간이나 가격을 그대로 대응시키기 어렵다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s5",
+                "s7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "자체 장비, 상업 결과물과 과금",
+          "lead": "Mundus Dev는 가중치 접근을 허용하지만 결과물 이용과 모델 배포의 범위가 다르다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "자체 장비, 상업 결과물과 과금",
+              "text": "공식 약관은 직전 회계연도 관계사 합산 매출이 USD 500만 미만이고 해당 연도에 기준에 도달하지 않은 사용자의 자체 제어 장비에서 만든 결과물에 한해 예외를 둔다. 모델 자체를 유료 서비스, 외부 API 또는 배포 제품에 넣으려면 매출과 관계없이 별도 라이선스가 필요하다. 텍스트와 사진으로 파노라마를 생성하는 Iris-360 DEV의 별도 비상업 조건도 확인해야 한다. 자체 파노라마를 쓰는 경로는 그 모델을 받지 않는다. Mundus Dev의 별도 상업 계약 표준가는 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s4",
+                "s6"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "Mundus 로컬 변형과 호스팅형 경쟁 제품",
+          "columns": [
+            "모델",
+            "출력과 위치 이동",
+            "공급자가 측정한 시간",
+            "제공 및 표준 요금"
+          ],
+          "rows": [
+            {
+              "values": [
+                "Mundus Dev Fast",
+                "출발 위치에서 보이는 영역의 Splat, 다운로드 20 GB",
+                "RTX 4090 24 GB 약 1분",
+                "공개 가중치, 별도 상업 조건과 자체 장비비"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "Mundus Dev 기본판",
+                "가려진 부분도 추정, 다운로드 64 GB",
+                "RTX 4090 24 GB 11~15분",
+                "공개 가중치, 상업 계약 표준가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "Mundus Pro",
+                "Speridlabs 플랫폼의 별도 구조",
+                "직접 대조할 같은 환경 수치 미확인",
+                "호스팅 플랫폼, 비교 가능한 모델별 정가 미확인"
+              ],
+              "source_ids": [
+                "s7"
+              ]
+            },
+            {
+              "values": [
+                "World Labs Atlas",
+                "깊이 및 카메라 위치와 다른 시점 생성, Splat이나 메시 작업",
+                "같은 장면 및 조건의 결과 미확인",
+                "Developer API, USD 1당 1,000 크레딧. 작업별 표준 단가는 플랫폼 표시"
+              ],
+              "source_ids": [
+                "s5",
+                "s6"
+              ]
+            }
+          ],
+          "note": "공급자의 측정은 가중치 적재 뒤 장면 생성까지이며 설치나 다운로드 시간은 포함하지 않는다."
+        }
+      ]
+    }
+  ]
+}

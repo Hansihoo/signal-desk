@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "minicpm-o55-release",
+      "model": "MiniCPM-o 5.5",
+      "provider": "OpenBMB",
+      "source_url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 제공",
+        "suite": "5.5 API와 가중치 공개",
+        "condition": "12월 23일 공급자 WebSocket API 발표, 29일 가중치 공개. 모델 저장소의 생성 시각은 별도 사실이다.",
+        "status": "API 및 공개 가중치",
+        "access": "ModelBest WebSocket, OpenBMB Apache 2.0",
+        "release": "2026-12-29",
+        "API 발표일": "2026-12-23",
+        "API 표준 요금": "미확인",
+        "모델 ID": "MiniCPM-o-5.5",
+        "총 파라미터 B": 35,
+        "활성 파라미터 B": 3
+      }
+    },
+    {
+      "id": "minicpm-o55-desktop",
+      "model": "MiniCPM-o 5.5",
+      "provider": "OpenBMB",
+      "source_url": "https://raw.githubusercontent.com/OpenBMB/CPM-o-Desktop/main/docs/local-o55.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "CPM-o Desktop Apple Silicon Q4_K_M",
+        "condition": "12월 30일 배포 안내, 한 번에 한 세션이며 도구 호출은 실시간보다 느릴 수 있다.",
+        "status": "Apple Silicon 로컬 제공",
+        "access": "Q4_K_M",
+        "release": "2026-12-30",
+        "다운로드 GiB": 23,
+        "통합 메모리 권장 GB": 32,
+        "첫 설치 여유 공간 GiB": 50
+      }
+    },
+    {
+      "id": "minicpm-o55-bf16",
+      "model": "MiniCPM-o 5.5",
+      "provider": "OpenBMB",
+      "source_url": "https://raw.githubusercontent.com/sgl-project/sglang-omni/main/docs/cookbook/minicpm_o_5_5.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "SGLang-Omni BF16",
+        "condition": "SGLang 구현 문서가 기록한 BF16 가중치 크기. 시스템 전체 VRAM이나 iPad 권장 요구량으로 환산하지 않는다.",
+        "harness": "SGLang-Omni",
+        "가중치 약 GB": 72,
+        "설정": "2×H100 80GB 병렬 예시"
+      }
+    },
+    {
+      "id": "minicpm-o55-omnistream",
+      "model": "MiniCPM-o 5.5",
+      "provider": "OpenBMB",
+      "source_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Omni-StreamingEval",
+        "condition": "OpenBMB 모델 카드의 평가. Doubao Seed Realtime 1.0은 61.5. 동일 GPU와 하네스의 모든 조건은 확인되지 않았다.",
+        "평가 점수": 76.6,
+        "원문 단위": "원문 점수"
+      }
+    },
+    {
+      "id": "minicpm-o55-fdb15",
+      "model": "MiniCPM-o 5.5",
+      "provider": "OpenBMB",
+      "source_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Full-Duplex-Bench v1.5",
+        "condition": "OpenBMB 모델 카드에서 GPT-Live-1은 80.1로 보고됐다.",
+        "평가 점수": 86.4,
+        "원문 단위": "원문 점수"
+      }
+    },
+    {
+      "id": "minicpm-o55-fdb3",
+      "model": "MiniCPM-o 5.5",
+      "provider": "OpenBMB",
+      "source_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Full-Duplex-Bench v3",
+        "condition": "OpenBMB 공급자 카드에서 Gemini 4 Live 59.0. LLaDA 계열의 다른 백엔드 결과와 직접 비교할 수 없다.",
+        "평가 점수": 60,
+        "원문 단위": "원문 점수"
+      }
+    },
+    {
+      "id": "minicpm-o55-ipad-memory",
+      "model": "MiniCPM-o 5.5",
+      "provider": "OpenBMB",
+      "source_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "LES 2.0 M4 iPad 메모리",
+        "condition": "양자화, 런타임 및 기기 최적화를 함께 적용했다. 최적화 전 값은 42.4 GiB. Mac의 별도 권장 메모리와 구분한다.",
+        "평가 점수": 7.58,
+        "원문 단위": "GiB",
+        "원문 기준값": 42.4
+      }
+    },
+    {
+      "id": "minicpm-o55-ipad-latency",
+      "model": "MiniCPM-o 5.5",
+      "provider": "OpenBMB",
+      "source_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "LES 2.0 M4 iPad 프레임 판단 P95",
+        "condition": "OpenBMB 기기 측정. 최적화 전 2.28초. 전체 대화 한 턴의 응답 시간을 뜻하지 않는다.",
+        "평가 점수": 0.88,
+        "원문 단위": "s",
+        "원문 기준값": 2.28
+      }
+    },
+    {
+      "id": "llada30-live-spec",
+      "model": "LLaDA3.0-Live",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Thinker와 Talker 공개 음성 모델",
+        "condition": "Thinker 전체 및 활성 파라미터를 음성 파이프라인 전체로 일반화하지 않는다. 카드가 명시한 언어는 중국어와 영어다.",
+        "release": "2026-12-28",
+        "access": "공개 가중치와 추론 코드",
+        "status": "공개, 공급자 호스팅 요금 미확인",
+        "Thinker 총 파라미터 B": 7.9,
+        "Thinker 활성 파라미터 B": 1.3,
+        "입력 샘플률 kHz": 16,
+        "출력 샘플률 kHz": 24,
+        "추론 코드": "Apache 2.0",
+        "지원 언어": "중국어와 영어",
+        "references": [
+          "https://huggingface.co/inclusionAI/LLaDA3.0-Live/raw/main/thinker/LICENSE-APACHE-2.0",
+          "https://arxiv.org/abs/2612.44721"
+        ]
+      }
+    },
+    {
+      "id": "llada30-live-conversation-dynamics",
+      "model": "LLaDA3.0-Live",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Artificial Analysis Conversational Dynamics",
+        "condition": "Ant가 해당 평가를 사용해 발표한 점수. 기관이 독립적으로 검증 및 게시한 점수로 해석하지 않는다.",
+        "평가 점수": 94.3,
+        "원문 단위": "점 / 100"
+      }
+    },
+    {
+      "id": "llada30-live-fdb15-stop",
+      "model": "LLaDA3.0-Live",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Full-Duplex-Bench v1.5 끼어들기 중단 평균",
+        "condition": "사용자가 끼어들기 시작한 뒤 모델이 말하기를 멈출 때까지. 카드의 호스팅 API 지연 비교는 측정 네트워크 왕복 시간을 제외한다.",
+        "평가 점수": 600,
+        "원문 단위": "ms"
+      }
+    },
+    {
+      "id": "llada30-live-fdb15-resume",
+      "model": "LLaDA3.0-Live",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Full-Duplex-Bench v1.5 끼어들기 뒤 재응답 평균",
+        "condition": "사용자가 끼어들기를 끝낸 뒤 모델이 다시 응답할 때까지.",
+        "평가 점수": 990,
+        "원문 단위": "ms"
+      }
+    },
+    {
+      "id": "llada30-live-fdb3",
+      "model": "LLaDA3.0-Live",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Full-Duplex-Bench v3 Pass@1",
+        "condition": "Qwen3.5-9B, DeepSeek4.1-Flash, Ling3.2-Flash의 각 백엔드를 사용했을 때 동일 53.0%.",
+        "평가 점수": 53,
+        "원문 단위": "% Pass@1"
+      }
+    },
+    {
+      "id": "llada30-live-draft-perpass",
+      "model": "LLaDA3.0-Live",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Thinker 토큰 후보 검증",
+        "condition": "공급자 Self-Spec 변형의 평균 한 순전파당 토큰. 음성 응답 지연 혹은 초당 토큰과 구분한다.",
+        "평가 점수": 2.63,
+        "원문 단위": "토큰 / 순전파"
+      }
+    },
+    {
+      "id": "llada30-air-preview-spec",
+      "model": "LLaDA3.0-Air-Preview",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Air Preview BF16 공개 체크포인트",
+        "condition": "원문은 Preview 전체 100B 이상으로 표기. 124B-A5.5B는 기반 Ling-3.2-air 규모. 기본 구성 262,144에서 공식 별도 설정으로 1,048,576까지 확장한다.",
+        "release": "2026-12-30",
+        "context": 262144,
+        "access": "MIT 공개 가중치",
+        "status": "공개 Preview, 호스팅 표준 요금 미확인",
+        "확장 입력 및 출력 합계 토큰": 1048576,
+        "입력": "이미지와 텍스트",
+        "출력": "텍스트",
+        "예시 GPU 수": 4,
+        "동시 활성 요청 예시": 1,
+        "references": [
+          "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview/raw/main/config.json",
+          "https://huggingface.co/api/models/inclusionAI/LLaDA3.0-Air-Preview"
+        ]
+      }
+    },
+    {
+      "id": "llada30-air-preview-gpqa",
+      "model": "LLaDA3.0-Air-Preview",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "GPQA Diamond",
+        "condition": "공급자 카드의 일반 추론 결과. 측정 설정을 공개하지 않은 다른 모델과 직접 순위 비교하지 않는다.",
+        "평가 점수": 86.11,
+        "원문 단위": "원문 점수"
+      }
+    },
+    {
+      "id": "llada30-air-preview-terminal",
+      "model": "LLaDA3.0-Air-Preview",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Terminal-Bench 2.1",
+        "condition": "공급자 평가. Ling-3.2-air 카드의 Terminal-Bench 4.0과 다르다.",
+        "평가 점수": 73.03,
+        "원문 단위": "원문 점수"
+      }
+    },
+    {
+      "id": "llada30-air-preview-swe",
+      "model": "LLaDA3.0-Air-Preview",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "SWE-bench Pro",
+        "condition": "공급자 카드가 Claude Code 하네스를 명시했다. 상세 버전과 전체 모델의 동등 추론 조건은 미확인.",
+        "harness": "Claude Code",
+        "평가 점수": 51.98,
+        "원문 단위": "원문 점수"
+      }
+    },
+    {
+      "id": "llada30-air-preview-omnidoc",
+      "model": "LLaDA3.0-Air-Preview",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "OmniDocBench 1.5",
+        "condition": "공급자의 시각 문서 처리 평가. 한국어 독립 문서 시험이 아니다.",
+        "평가 점수": 90.82,
+        "원문 단위": "원문 점수"
+      }
+    },
+    {
+      "id": "llada30-air-preview-selfspec-general",
+      "model": "LLaDA3.0-Air-Preview",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Self-Spec 일반 과제 6개 기준 비교",
+        "condition": "동일 BF16 모델의 AR 기준 1배. 종단간 평균 3.27배이며 디코딩만의 평균은 3.38배다.",
+        "평가 점수": 3.27,
+        "원문 단위": "배",
+        "디코딩 배수": 3.38
+      }
+    },
+    {
+      "id": "llada30-air-preview-selfspec-agent",
+      "model": "LLaDA3.0-Air-Preview",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Self-Spec 에이전트 과제 6개 모델 단계 비교",
+        "condition": "같은 BF16 모델의 순차 AR 기준. 모델 단계의 평균, 도구 대기 및 전체 완료 시간과 다르다.",
+        "평가 점수": 2.44,
+        "원문 단위": "배",
+        "디코딩 배수": 3.35
+      }
+    },
+    {
+      "id": "llada30-air-preview-selfspec-vision",
+      "model": "LLaDA3.0-Air-Preview",
+      "provider": "inclusionAI",
+      "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Self-Spec 비전 언어 과제 4개 비교",
+        "condition": "같은 BF16 모델의 순차 AR 기준. 공급자 종단간 평균 2.58배와 디코딩 2.65배.",
+        "평가 점수": 2.58,
+        "원문 단위": "배",
+        "디코딩 배수": 2.65
+      }
+    },
+    {
+      "id": "sperid-mundus-dev-spec",
+      "model": "Mundus Dev",
+      "provider": "Speridlabs",
+      "source_url": "https://huggingface.co/speridlabs/mundus-dev/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Mundus Dev 통합 모델 카드",
+        "condition": "Fast와 Dev는 별도 동작의 변형이지만 공식 모델 자료와 ID를 공유한다. 자체 360도 파노라마를 쓸 때 Iris-360이 필요하지 않다.",
+        "access": "Mundus Dev 가중치 계약",
+        "status": "공개 가중치, 상업 계약 표준 요금 미확인",
+        "권장 VRAM GB": 24,
+        "최초 다운로드 Fast GB": 20,
+        "최초 다운로드 Dev GB": 64,
+        "권장 시스템 RAM Dev GB": 64,
+        "입력": "텍스트, 1~4장 사진, 또는 360도 파노라마"
+      }
+    },
+    {
+      "id": "sperid-mundus-dev-fast-rtx4090",
+      "model": "Mundus Dev",
+      "provider": "Speridlabs",
+      "source_url": "https://huggingface.co/speridlabs/mundus-dev/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Mundus Fast RTX 4090 사전 적재",
+        "condition": "24 GB GPU, 공급자 2~5개 장면, 입력부터 장면 생성까지 약 1분. Fast는 시작 위치에 보이는 장면을 우선한다.",
+        "평가 점수": 1,
+        "원문 단위": "분 (약)"
+      }
+    },
+    {
+      "id": "sperid-mundus-dev-dev-rtx4090-min",
+      "model": "Mundus Dev",
+      "provider": "Speridlabs",
+      "source_url": "https://huggingface.co/speridlabs/mundus-dev/raw/main/README.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Mundus Dev RTX 4090 사전 적재 범위 하한",
+        "condition": "24 GB GPU, 공급자 2~5개 장면. 가중치 적재 뒤 장면 생성 11~15분. 11은 범위의 하한이다.",
+        "평가 점수": 11,
+        "원문 단위": "분 (범위 하한)",
+        "원문 범위 상한 분": 15
+      }
+    },
+    {
+      "id": "sperid-mundus-dev-license",
+      "model": "Mundus Dev",
+      "provider": "Speridlabs",
+      "source_url": "https://huggingface.co/speridlabs/mundus-dev/raw/main/LICENSE.md",
+      "checked_on": "2026-12-31",
+      "fields": {
+        "kind": "공식 제공",
+        "suite": "Mundus Dev 상업 이용 약관",
+        "condition": "직전 회계연도 관계사 합산 USD 500만 미만과 당해 기준 미도달 및 자체 제어 장비로 생성한 결과물의 예외. 외부 서비스, API, 제품 포함과 상업 배포는 별도 계약. Iris-360은 별도 조건.",
+        "access": "조건부 결과물 활용 및 별도 상업 계약",
+        "status": "라이선스 원문 공개",
+        "매출 기준 USD": 5000000,
+        "공식 상업 계약 요금": "미확인",
+        "references": [
+          "https://huggingface.co/speridlabs/iris-360/raw/main/LICENSE.md"
+        ]
+      }
+    }
+  ]
+}

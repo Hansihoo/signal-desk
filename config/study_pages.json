@@ -241,7 +241,11 @@
     "vllm-sr-mobius-1-model-guide",
     "vllm-sr-mobius-1-flash-model-guide",
     "loyal-puli-1-5-30b-model-guide",
-    "kanti-tiny-model-guide"
+    "kanti-tiny-model-guide",
+    "openbmb-minicpm-o-5-5-model-guide",
+    "inclusionai-llada3-0-live-model-guide",
+    "inclusionai-llada3-0-air-preview-model-guide",
+    "speridlabs-mundus-dev-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -927,7 +931,11 @@
     "vllm-sr-mobius-1-model-guide": "a8e2b4e2ecd61a42cbc66f9addebf8282f49a35f5b4e9d72088a27d0d553491a",
     "vllm-sr-mobius-1-flash-model-guide": "d5b6c4bb5eb7caf64cd6c90025e8973e1237b285f7357a145edea3032ba804d0",
     "loyal-puli-1-5-30b-model-guide": "999077766cd05fd6d12d0e5c187f48eefbc190151289b7e7008a9c37a212bf6e",
-    "kanti-tiny-model-guide": "f7dbd3a56a90c8d23dcf26195d5ffe3320771bf3bab56ce219b40dfe538b91c6"
+    "kanti-tiny-model-guide": "f7dbd3a56a90c8d23dcf26195d5ffe3320771bf3bab56ce219b40dfe538b91c6",
+    "openbmb-minicpm-o-5-5-model-guide": "fb1cafcee835e434a3affdd53c6acf5a29a4fb9637bf7e8b50050d2d9bf78026",
+    "inclusionai-llada3-0-live-model-guide": "290762c192916efdc685b9d1114c5a132c725087b21a740e7ecbf43e7dd710f5",
+    "inclusionai-llada3-0-air-preview-model-guide": "6b2066b27a2053f9e254ff6dea1a2c9e24cd10c69f067fd1508b607854fc5fbb",
+    "speridlabs-mundus-dev-model-guide": "9957ff0011df1a726f9de55f4c9c88a66fc55753c316bf386b57dab575ccfab5"
   },
   "model_introduction_editions": {
     "muse-wonder-model-guide": [
@@ -1551,7 +1559,11 @@
     "vllm-sr-mobius-1-model-guide": "a8e2b4e2ecd61a42cbc66f9addebf8282f49a35f5b4e9d72088a27d0d553491a",
     "vllm-sr-mobius-1-flash-model-guide": "d5b6c4bb5eb7caf64cd6c90025e8973e1237b285f7357a145edea3032ba804d0",
     "loyal-puli-1-5-30b-model-guide": "999077766cd05fd6d12d0e5c187f48eefbc190151289b7e7008a9c37a212bf6e",
-    "kanti-tiny-model-guide": "f7dbd3a56a90c8d23dcf26195d5ffe3320771bf3bab56ce219b40dfe538b91c6"
+    "kanti-tiny-model-guide": "f7dbd3a56a90c8d23dcf26195d5ffe3320771bf3bab56ce219b40dfe538b91c6",
+    "openbmb-minicpm-o-5-5-model-guide": "fb1cafcee835e434a3affdd53c6acf5a29a4fb9637bf7e8b50050d2d9bf78026",
+    "inclusionai-llada3-0-live-model-guide": "290762c192916efdc685b9d1114c5a132c725087b21a740e7ecbf43e7dd710f5",
+    "inclusionai-llada3-0-air-preview-model-guide": "6b2066b27a2053f9e254ff6dea1a2c9e24cd10c69f067fd1508b607854fc5fbb",
+    "speridlabs-mundus-dev-model-guide": "9957ff0011df1a726f9de55f4c9c88a66fc55753c316bf386b57dab575ccfab5"
   },
   "model_introduction_purpose_editions": {
     "lfm-2-5-24b-a2b-model-guide": [
@@ -2164,7 +2176,11 @@
     "vllm-sr-mobius-1-model-guide": "a8e2b4e2ecd61a42cbc66f9addebf8282f49a35f5b4e9d72088a27d0d553491a",
     "vllm-sr-mobius-1-flash-model-guide": "d5b6c4bb5eb7caf64cd6c90025e8973e1237b285f7357a145edea3032ba804d0",
     "loyal-puli-1-5-30b-model-guide": "999077766cd05fd6d12d0e5c187f48eefbc190151289b7e7008a9c37a212bf6e",
-    "kanti-tiny-model-guide": "f7dbd3a56a90c8d23dcf26195d5ffe3320771bf3bab56ce219b40dfe538b91c6"
+    "kanti-tiny-model-guide": "f7dbd3a56a90c8d23dcf26195d5ffe3320771bf3bab56ce219b40dfe538b91c6",
+    "openbmb-minicpm-o-5-5-model-guide": "fb1cafcee835e434a3affdd53c6acf5a29a4fb9637bf7e8b50050d2d9bf78026",
+    "inclusionai-llada3-0-live-model-guide": "290762c192916efdc685b9d1114c5a132c725087b21a740e7ecbf43e7dd710f5",
+    "inclusionai-llada3-0-air-preview-model-guide": "6b2066b27a2053f9e254ff6dea1a2c9e24cd10c69f067fd1508b607854fc5fbb",
+    "speridlabs-mundus-dev-model-guide": "9957ff0011df1a726f9de55f4c9c88a66fc55753c316bf386b57dab575ccfab5"
   },
   "model_introduction_reader_editions": {
     "nemotron-3-5-super-vl-model-guide": [

@@ -213,7 +213,11 @@
     "vllm-sr-mobius-1-model-guide",
     "vllm-sr-mobius-1-flash-model-guide",
     "loyal-puli-1-5-30b-model-guide",
-    "kanti-tiny-model-guide"
+    "kanti-tiny-model-guide",
+    "openbmb-minicpm-o-5-5-model-guide",
+    "inclusionai-llada3-0-live-model-guide",
+    "inclusionai-llada3-0-air-preview-model-guide",
+    "speridlabs-mundus-dev-model-guide"
   ],
   "batches": [
     {
@@ -820,6 +824,11 @@
       "id": "local-decision-guides-2026-12-30",
       "input": "research_reports.2026-12-30.local-decision-models.json",
       "quality": "research_quality.2026-12-30.local-decision-models.json"
+    },
+    {
+      "id": "duplex-vision-world-guides-2026-12-31",
+      "input": "research_reports.2026-12-31.duplex-vision-world.json",
+      "quality": "research_quality.2026-12-31.duplex-vision-world.json"
     }
   ]
 }
