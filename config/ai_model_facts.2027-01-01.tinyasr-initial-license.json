@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "tinyasr-license",
+      "model": "TinyASR",
+      "provider": "Telegram Messenger",
+      "fields": {
+        "kind": "공식 제공",
+        "suite": "TinyASR 가중치 LICENSE",
+        "condition": "초기 공개 커밋 444b8ff30da9237f4b0e9532bf483d158dde40cb의 동결된 원문. 이번 조사에서 과거 조건을 확인.",
+        "status": "초기 공개판",
+        "access": "공개 가중치 GPLv3",
+        "release": "2026-12-17",
+        "라이선스": "GPLv3"
+      },
+      "source_url": "https://huggingface.co/TelegramMessenger/TinyASR/raw/444b8ff30da9237f4b0e9532bf483d158dde40cb/LICENSE",
+      "checked_on": "2027-01-01"
+    }
+  ]
+}

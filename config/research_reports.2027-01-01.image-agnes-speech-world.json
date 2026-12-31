@@ -1,0 +1,1099 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "qwen-image-3-5-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2027-01-01",
+      "title": "Qwen-Image-3.5, 반복 편집과 투명 이미지의 제공 범위",
+      "description": "Qwen-Image-3.0 Pro와 Wan 2.7 이미지 모델을 기준으로 참조 이미지, 투명 출력과 지역별 과금 단위를 비교한다.",
+      "deck": "Alibaba Cloud는 Qwen-Image-3.5에 참조 이미지 최대 10장과 RGBA 출력 경로를 제공한다. 싱가포르 International 표준 요금은 입력 USD 0.008/장, 1K 출력 USD 0.012/장, 2K 출력 USD 0.024/장이다. 공급자 시연의 편집 횟수와 API에서 보장하는 조건은 구분해야 한다.",
+      "scope": "모델 사양, 평가와 제공 조건",
+      "source_note": "2027년 1월 1일 KST에 공식 원문을 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "Alibaba Cloud는 Qwen-Image-3.5에 참조 이미지 최대 10장과 RGBA 출력 경로를 제공한다. 싱가포르 International 표준 요금은 입력 USD 0.008/장, 1K 출력 USD 0.012/장, 2K 출력 USD 0.024/장이다. 공급자 시연의 편집 횟수와 API에서 보장하는 조건은 구분해야 한다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "highlights": [
+        "Alibaba Cloud는 Qwen-Image-3.5에 참조 이미지 최대 10장과 RGBA 출력 경로를 제공한다. 싱가포르 International 표준 요금은 입력 USD 0.008/장, 1K 출력 USD 0.012/장, 2K 출력 USD 0.024/장이다. 공급자 시연의 편집 횟수와 API에서 보장하는 조건은 구분해야 한다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://www.alibabacloud.com/blog/qwen-image-3-5-from-generation-to-the-100th-edit_603950",
+          "title": "Alibaba Cloud 12월 31일 공식 소개",
+          "description": "반복 편집 시연, 최대 10개 참조와 RGBA 기능을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-image-3-5",
+          "title": "모델별 사양 및 배포 조건",
+          "description": "배포 지역과 지원 기능 및 모델별 사양을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-image-generation-and-editing-api-reference",
+          "title": "Qwen-Image 세대별 API 사양",
+          "description": "3.0과 3.5 참조 개수, RGB 반복 편집 및 RGBA 조건을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s4",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+          "title": "Alibaba Cloud Model Studio 요금 원문",
+          "description": "배포 범위와 해상도별 입력 및 출력 가격을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s5",
+          "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/image-model",
+          "title": "Model Studio 이미지 모델 비교",
+          "description": "Qwen 3.5와 Wan 2.7의 기능 범위을 2027년 1월 1일 KST에 확인했다."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "입력 이미지 여러 장을 유지하며 편집하거나 투명 소재를 바로 받는 경우 3.5의 기능 차이를 활용할 수 있다. 입력 이미지 수와 출력 해상도가 비용을 바꾸므로 종전 출력 전용 과금과 시트 단가를 같은 것으로 다루면 안 된다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 안내에서 공개 가중치, 전체 모델 파라미터, 동일 조건의 독립 품질 평가, 한국어 문자 오류율과 편집 반복의 실패율은 확인하지 못했다. 원문에서 여러 배포 지역의 표를 분리한다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "이미지 생성과 편집을 받는 방식",
+          "lead": "공식 12월 31일 소개와 Model Studio API는 같은 ID의 기능과 제공 조건을 설명한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "이미지 생성과 편집을 받는 방식",
+              "text": "텍스트와 이미지를 받아 새 이미지로 내보낸다. 3.5는 참조 이미지 최대 10개를 받고, 3.0 계열의 참조 최대 3개에 비해 한 요청에 넣을 수 있는 입력이 늘었다. 같은 최대 참조 개수는 2.1 계열에도 표시되므로 10장 자체를 3.5만의 기능으로 해석할 수 없다. 정사각형 예시 해상도 상한은 2,048×2,048이고 모델 비교 문서는 최대 출력 6장을 표시한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "editing",
+          "title": "기존 픽셀 보존과 투명 채널의 제약",
+          "lead": "RGBA는 이미지의 각 픽셀에 투명도를 별도로 담는다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "기존 픽셀 보존과 투명 채널의 제약",
+              "text": "API에서 편집 대상을 선명하게 지정하면 영역 밖 특징을 유지하도록 요청할 수 있다. 여러 편집을 잇는 경우에는 이전 결과를 새 참조 이미지로 넘겨야 하고, 문서는 RGB 참조와 투명 배경을 요청하지 않는 반복 경로를 안내한다. 따라서 투명 출력과 반복 편집을 독립 기능으로 확인하는 편이 정확하다. 출시 글의 수십 또는 수백 회 편집은 공급자 시연이며 입력별 유지 성공률을 제시한 통제 실험은 아니다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "품질 근거와 비교의 한계",
+          "lead": "3.5의 장점은 비교 가능한 API 기능과 출력 요금에서 확인된다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "품질 근거와 비교의 한계",
+              "text": "공식 소개는 이전판보다 추론이 빠르고 반복 편집의 일관성이 높다고 설명한다. 지연의 중앙값과 상위 백분위수, 모델 버전과 프롬프트를 맞춘 품질 점수는 확인하지 못했다. 3.0 Pro는 참조 상한이 낮지만 API에 negative prompt가 있고 3.5에는 동일한 옵션이 표시되지 않는다. 영어와 다른 언어 글자의 예시가 한국어 서체까지 검증한 것은 아니다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3",
+                "s5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pricing",
+          "title": "싱가포르에서 입력과 출력을 따로 청구하는 요금",
+          "lead": "해상도와 배포 범위가 일치할 때만 요율을 비교할 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "싱가포르에서 입력과 출력을 따로 청구하는 요금",
+              "text": "싱가포르 International 표에서 3.5는 입력 성공 결과를 생성하는 요청의 입력 이미지 수와 성공 출력 이미지 수를 기준으로 청구한다. 1K 입력과 출력의 표준 단가는 각각 USD 0.008과 0.012이고, 2K 출력은 USD 0.024다. 싱가포르 Global의 입력은 0.007067, 출력은 1K 0.011307 및 2K 0.022613이다. International 10장 무료 표기는 입력과 출력 합산이며 원문의 계정별 90일 조건을 따른다. Wan 2.7 이미지의 표는 출력 과금이므로 Qwen 3.5의 입력 개수와 함께 계산해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s4",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 제공 조건 비교",
+          "columns": [
+            "모델",
+            "사양과 제공 방식",
+            "공식 평가와 조건",
+            "표준 요금과 이용 조건"
+          ],
+          "note": "평가판, 배포 범위와 원문 단위가 같은 경우에만 수치를 직접 비교할 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "Qwen-Image-3.5",
+                "참조 최대 10개, 2K, 투명 PNG 경로",
+                "공급자 반복 편집 시연, 독립 정량 평가 미확인",
+                "싱가포르 International 입력 0.008, 출력 1K 0.012 / 2K 0.024 USD/장"
+              ],
+              "source_ids": [
+                "s1",
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Qwen-Image-3.0 Pro",
+                "참조 최대 3개, 이미지 생성과 편집, negative prompt",
+                "3.5와 동일 조건의 비교 점수 미확인",
+                "싱가포르 International 입력 0.003, 출력 1K 0.040 / 2K 0.075 USD/장"
+              ],
+              "source_ids": [
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Wan 2.7 Image",
+                "Model Studio 생성 및 편집 API, 2,048×2,048 예시",
+                "3.5와 같은 편집 반복 시험 미확인",
+                "싱가포르 International 출력 0.030 USD/장"
+              ],
+              "source_ids": [
+                "s5",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agnes-3-1-pro-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2027-01-01",
+      "title": "Agnes 3.1 Pro, 198B 공개 BF16의 문서 평가와 배포 조건",
+      "description": "공개 Pro 계열의 사양과 문서 및 코딩 평가를 비교하고 공개 가중치의 계약 조건을 정리한다.",
+      "deck": "Agnes AI는 12월 31일 Agnes 3.1 Pro의 약 198B 규모 가중치를 공개했다. 공급자 표의 OfficeQA Pro v2는 64.44%이고 Terminal-Bench 4.1은 50.8%다. BF16 배포 설명의 GPU 가중치 몫은 약 345 GB이며, 호스트 RAM과 실행 중 메모리는 별도로 필요하다.",
+      "scope": "모델 사양, 평가와 제공 조건",
+      "source_note": "2027년 1월 1일 KST에 공식 원문을 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "Agnes AI는 12월 31일 Agnes 3.1 Pro의 약 198B 규모 가중치를 공개했다. 공급자 표의 OfficeQA Pro v2는 64.44%이고 Terminal-Bench 4.1은 50.8%다. BF16 배포 설명의 GPU 가중치 몫은 약 345 GB이며, 호스트 RAM과 실행 중 메모리는 별도로 필요하다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "highlights": [
+        "Agnes AI는 12월 31일 Agnes 3.1 Pro의 약 198B 규모 가중치를 공개했다. 공급자 표의 OfficeQA Pro v2는 64.44%이고 Terminal-Bench 4.1은 50.8%다. BF16 배포 설명의 GPU 가중치 몫은 약 345 GB이며, 호스트 RAM과 실행 중 메모리는 별도로 필요하다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/raw/main/README.md",
+          "title": "Agnes AI Pro 카드",
+          "description": "평가표, 모델 구성, 배포 및 제한을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/api/models/Agnes-AI/Agnes-3.1-Pro",
+          "title": "Hugging Face 공개 판과 Safetensors 메타",
+          "description": "저장소 생성 시점, 공개 상태와 총 텐서 바이트을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s3",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/raw/main/LICENSE",
+          "title": "Agnes 3.1 Pro LICENSE",
+          "description": "공급자 저장소가 지정한 조건, 제품명 표시 및 일부 판매 조건을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-2.5-Pro-Theta/raw/main/README.md",
+          "title": "Agnes 2.5 Pro Theta 카드",
+          "description": "이전 공개 Pro 계열의 사양과 라이선스을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s5",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/raw/main/README.md",
+          "title": "Agnes 3.1 Flash 카드",
+          "description": "같은 날 공개한 소형판의 디스크, 문맥 및 평가을 2027년 1월 1일 KST에 확인했다."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "Pro는 동일 계열 Flash보다 공급자 보고의 문서와 터미널 점수가 높지만, 서버 메모리와 계약 범위가 크게 다르다. 가중치 공개가 모델을 타사 제품에 호스팅할 수 있다는 뜻은 아니다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "선택한 비교 수치는 공급자 자체 평가와 다른 제공자의 공개 기록을 한 표에서 대조했다. 전체 추론 예산, 하네스와 언어별 실측을 통제하지 않았다. 공식 호스팅 정가와 Pro의 독립 이미지 및 긴 문맥 실측은 확인되지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "텍스트 디코더와 전체 가중치",
+          "lead": "카드는 계산에 쓰이는 활성 파라미터와 전체 공개 패키지를 따로 센다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "텍스트 디코더와 전체 가중치",
+              "text": "약 147B 언어 모델 중 토큰마다 약 8.3B가 활성화된다. 호스트 메모리에 놓는 51B n-gram 표와 약 0.45B 시각 인코더까지 포함한 패키지는 약 198B다. BF16 텐서 메타의 총 바이트는 396,263,718,371이다. 입력은 텍스트, 이미지와 영상이고 문맥 설정 상한은 1,000,000 토큰이다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "changes",
+          "title": "이전 Pro 공개판과 실행 구성",
+          "lead": "2.5 Pro Theta는 비교 가능한 이전 공개 Pro 계열이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "이전 Pro 공개판과 실행 구성",
+              "text": "이전 2.5 Pro Theta는 약 187.8B, 설정상 262,144 토큰과 BF16 375.5 GB를 표시했다. 3.1 Pro는 일부 중간층을 반복 적용하는 구성을 체크포인트에 포함한다. 호스트에 n-gram 표를 두어 GPU와 CPU 메모리가 모두 필요하다. 1M은 설정 상한으로, 길이나 동시 사용 상황별 속도와 정확도를 뜻하지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "title": "문서와 코딩의 장점, 터미널과 범용 문제의 약점",
+          "lead": "Pro의 수치는 공급자 내부 측정이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "문서와 코딩의 장점, 터미널과 범용 문제의 약점",
+              "text": "OfficeQA Pro v2의 64.44%는 인용된 Kimi K3.1 Pro 64.4%와 사실상 근접하고 DeepSWE 1.1은 79.6% 대 75.5%다. GPQA-Diamond는 94.42%로 GPT-6.3 Astra 96.6%보다 낮다. Terminal-Bench 4.1은 50.8%로 표에 실린 6종 중 가장 낮고 Kimi K3.1 Pro는 68.2%다. τ³-Banking의 54.2%도 Kimi 59.8%를 밑돈다. 서로 다른 에이전트 설정, 예산과 평가 절차를 사용했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "deployment",
+          "title": "가중치 공개, 메모리와 재배포 조건",
+          "lead": "호스팅 가격표는 확인되지 않았으나 BF16 요구량과 LICENSE 원문을 확인했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "가중치 공개, 메모리와 재배포 조건",
+              "text": "카드는 가중치에 GPU 약 345 GB와 호스트에 n-gram 표용 약 100 GB를 설명한다. 추론 캐시와 입력 처리 메모리는 별도다. 모델이 연결한 LICENSE의 제목은 Qwen Community License 1.0이다. 문구상 특정 모델 서비스 또는 업무 보조 사업자는 상업적 이용 전 별도 라이선스가 필요하며 내부 사용 예외는 제3자 제공에 적용되지 않는다. 이 범위는 Flash의 Apache 2.0과 다르다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3",
+                "s5"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 제공 조건 비교",
+          "columns": [
+            "모델",
+            "사양과 제공 방식",
+            "공식 평가와 조건",
+            "표준 요금과 이용 조건"
+          ],
+          "note": "평가판, 배포 범위와 원문 단위가 같은 경우에만 수치를 직접 비교할 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "Agnes 3.1 Pro",
+                "약 198B 총 패키지, 1,000,000 토큰, 공개 BF16",
+                "OfficeQA Pro v2 64.44%, Terminal-Bench 4.1 50.8%",
+                "정가 미확인, GPU 약 345 GB와 호스트 약 100 GB, Qwen Community License 1.0"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Agnes 2.5 Pro Theta",
+                "약 187.8B, 262,144 토큰, 공개 BF16",
+                "GPQA Diamond 92.9의 이전 카드 별도 측정",
+                "BF16 텐서 약 375.5 GB, Apache 2.0, 호스팅 정가 미확인"
+              ],
+              "source_ids": [
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Agnes 3.1 Flash",
+                "약 63.6B 전체, 1,048,576 토큰, 공개 BF16",
+                "자체 카드 OfficeQA Pro v2 34.40%, Terminal-Bench 4.1 27.87%",
+                "BF16 카드 약 127.2 GB, Apache 2.0, 호스팅 정가 미확인"
+              ],
+              "source_ids": [
+                "s5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agnes-3-1-flash-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2027-01-01",
+      "title": "Agnes 3.1 Flash, 1M 문맥 공개판과 가벼워진 Pro 대안",
+      "description": "Flash 두 공개판과 3.1 Pro를 비교해 동일한 Flash 이름에서 달라진 문맥과 런타임 요구를 구분한다.",
+      "deck": "12월 31일 공개된 Agnes 3.1 Flash의 BF16 텐서 파일 합계는 약 127.2 GB다. 설정상 1,048,576 토큰과 이미지 및 영상 입력을 지원하고 Apache 2.0을 명시한다. 공급자 DeepSWE 1.1 점수는 73.45%이며 τ³-Banking은 28.90%로 표의 4종 가운데 가장 낮다.",
+      "scope": "모델 사양, 평가와 제공 조건",
+      "source_note": "2027년 1월 1일 KST에 공식 원문을 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "12월 31일 공개된 Agnes 3.1 Flash의 BF16 텐서 파일 합계는 약 127.2 GB다. 설정상 1,048,576 토큰과 이미지 및 영상 입력을 지원하고 Apache 2.0을 명시한다. 공급자 DeepSWE 1.1 점수는 73.45%이며 τ³-Banking은 28.90%로 표의 4종 가운데 가장 낮다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "highlights": [
+        "12월 31일 공개된 Agnes 3.1 Flash의 BF16 텐서 파일 합계는 약 127.2 GB다. 설정상 1,048,576 토큰과 이미지 및 영상 입력을 지원하고 Apache 2.0을 명시한다. 공급자 DeepSWE 1.1 점수는 73.45%이며 τ³-Banking은 28.90%로 표의 4종 가운데 가장 낮다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/raw/main/README.md",
+          "title": "Agnes AI Flash 카드",
+          "description": "구성, 가중치, xhigh 하네스 및 성능 비교을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/api/models/Agnes-AI/Agnes-3.1-Flash",
+          "title": "Flash HF 공개 메타",
+          "description": "모델 생성 시점과 Safetensors 총 텐서 바이트을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s3",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/raw/main/LICENSE",
+          "title": "Flash Apache 라이선스 원문",
+          "description": "등록된 가중치와 코드 공개 조건을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-3.0-Flash/raw/main/README.md",
+          "title": "3.0 Flash Preview 공식 카드",
+          "description": "이전 공개판의 262,144 토큰, 약 66 GB와 운영 API의 구분을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s5",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/raw/main/README.md",
+          "title": "같은 날 공개된 Pro 모델 카드",
+          "description": "Pro의 별도 용량, 메모리와 비교 성능을 2027년 1월 1일 KST에 확인했다."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "Flash는 Pro보다 작은 모델을 자체 운영해야 할 때 비교할 수 있다. 이전 Flash Preview에 비해 가중치가 커졌고, 공개 평가에서 도구 작업과 시각 이해의 약점이 있으므로 문서 편집 점수만으로 운영 요구를 정하기 어렵다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "공급자 비교표의 모델마다 에이전트 실행 구성, 토큰 예산과 도구가 다를 수 있다. 실시간 지연, 한국어, 1M 전 구간의 작업 품질, 공식 호스팅 단가는 확인되지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "Flash의 모델 크기와 입력",
+          "lead": "전체 가중치 저장량과 토큰별 활성 규모는 구분해야 한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "Flash의 모델 크기와 입력",
+              "text": "언어 모델은 약 42B이고 토큰당 약 4.4B가 활성화된다. 20B n-gram 표, 0.9B MTP와 0.45B 시각 인코더까지 포함한 텐서 메타는 약 63.6B와 127,245,022,612바이트다. 텍스트, 이미지와 영상을 입력으로 받고 텍스트와 도구 호출을 출력한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "change",
+          "title": "3.0 Preview에서 달라진 문맥과 크기",
+          "lead": "이전 Flash Preview의 33B와 BF16 약 66 GB는 이번 공개판의 비교 기준이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "3.0 Preview에서 달라진 문맥과 크기",
+              "text": "3.0 카드의 공개판은 262,144 토큰이고 1M 운영 API는 별도 체크포인트였다. 3.1 Flash의 1,048,576은 공개 구성의 상한이다. 저장량은 이전보다 늘었지만 3.1 Pro의 약 396 GB보다 작다. 3.1 Flash 카드는 가중치에 GPU 약 84 GB와 호스트 약 41 GB를 안내하고, 여기에 캐시와 시각 입력 메모리를 더 보아야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s4",
+                "s1",
+                "s5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "title": "코딩 평가와 문서 및 도구 작업의 편차",
+          "lead": "카드는 xhigh, temperature 1.0, top_p 0.95, top_k 20 설정으로 자체 평가했다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "코딩 평가와 문서 및 도구 작업의 편차",
+              "text": "DeepSWE 1.1은 73.45%로 인용된 Qwen4-35B-A3B 61.8%보다 높다. OfficeQA Pro v2의 34.40%는 Claude Opus 4.8의 Genie 34.4%와 같고 Claude Code 32.2%와는 다르다. τ³-Banking 28.90%는 GLM-5.3 Flash 47.2%를 밑돌고, MMMU-Pro Standard 74.05%는 표 안 4종 중 최저였다. 각 점수는 해당 하네스와 모델판 안에서 읽어야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "license",
+          "title": "Apache 2.0 공개와 실행 비용",
+          "lead": "코드와 체크포인트에는 Flash의 Apache 2.0 문서가 연결된다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "Apache 2.0 공개와 실행 비용",
+              "text": "모델 파일을 자체 배포할 수 있지만 가중치를 내려받는 가격과 GPU, 메모리, 저장 및 유지보수 비용은 별개다. 공급자 호스팅 정가와 사용자별 제공 범위는 확인하지 못했다. 카드의 참조 런타임은 별도 모델 코드와 플러그인을 필요로 한다. 배포 환경에서는 해당 코드와 모델판을 고정하는 것이 중요하다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 제공 조건 비교",
+          "columns": [
+            "모델",
+            "사양과 제공 방식",
+            "공식 평가와 조건",
+            "표준 요금과 이용 조건"
+          ],
+          "note": "평가판, 배포 범위와 원문 단위가 같은 경우에만 수치를 직접 비교할 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "Agnes 3.1 Flash",
+                "공개 BF16, 약 127.2 GB, 설정 1,048,576 토큰",
+                "자체 DeepSWE 1.1 73.45%, OfficeQA Pro v2 34.40%",
+                "Apache 2.0, 공식 API 표준 요금 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            },
+            {
+              "values": [
+                "Agnes 3.0 Flash Preview",
+                "공개 33B, BF16 약 66 GB, 설정 262,144 토큰",
+                "운영 API 평가값은 공개 Preview에 귀속되지 않음",
+                "공개 가중치, 3.0 운영 API는 별도 판"
+              ],
+              "source_ids": [
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Agnes 3.1 Pro",
+                "공개 BF16 약 396 GB, 1,000,000 토큰",
+                "자체 DeepSWE 1.1 79.6%, OfficeQA Pro v2 64.44%",
+                "호스팅 정가 미확인, 라이선스는 Flash와 별도"
+              ],
+              "source_ids": [
+                "s5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "telegram-tinyasr-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2027-01-01",
+      "title": "TinyASR, 한국어 로컬 전사 성능과 Apache 2.0 전환",
+      "description": "초기 공개판과 라이선스 변경을 구분하고, 한국어용 소형 전사 모델을 Apple 및 Google의 온디바이스 경로와 비교한다.",
+      "deck": "TinyASR은 12월 17일 처음 가중치를 올렸고 12월 29일 코드와 가중치의 라이선스를 Apache 2.0으로 바꿨다. 공급자 표에서 한국어 가중치는 압축 36.0 MiB이며 FLEURS의 첫 번째 한국어 오류율은 5.5, Common Voice 17에서는 5.1이다.",
+      "scope": "모델 사양, 평가와 제공 조건",
+      "source_note": "2027년 1월 1일 KST에 공식 원문을 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "TinyASR은 12월 17일 처음 가중치를 올렸고 12월 29일 코드와 가중치의 라이선스를 Apache 2.0으로 바꿨다. 공급자 표에서 한국어 가중치는 압축 36.0 MiB이며 FLEURS의 첫 번째 한국어 오류율은 5.5, Common Voice 17에서는 5.1이다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ]
+        }
+      ],
+      "highlights": [
+        "TinyASR은 12월 17일 처음 가중치를 올렸고 12월 29일 코드와 가중치의 라이선스를 Apache 2.0으로 바꿨다. 공급자 표에서 한국어 가중치는 압축 36.0 MiB이며 FLEURS의 첫 번째 한국어 오류율은 5.5, Common Voice 17에서는 5.1이다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://huggingface.co/TelegramMessenger/TinyASR/raw/main/README.md",
+          "title": "Telegram TinyASR 모델 카드",
+          "description": "파일 크기, 한국어 표의 열과 제한, 전체 언어 모델 사양을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s2",
+          "url": "https://huggingface.co/api/models/TelegramMessenger/TinyASR/commits/main",
+          "title": "Hugging Face 공개 가중치 판 이력",
+          "description": "12월 17일 첫 공개와 29일 라이선스 갱신 날짜을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s3",
+          "url": "https://api.github.com/repos/dkaraush/tinyasr/commits?path=LICENSE&per_page=10",
+          "title": "개발자 저장소 라이선스 변경",
+          "description": "코드 LICENSE 변경의 원래 커밋을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/TelegramMessenger/TinyASR/raw/main/LICENSE",
+          "title": "가중치 저장소 Apache 2.0 전문",
+          "description": "다운로드와 재배포에 적용된 라이선스 원문을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s5",
+          "url": "https://raw.githubusercontent.com/dkaraush/tinyasr/main/README.md",
+          "title": "TinyASR 공개 코드와 배포 문서",
+          "description": "온디바이스 경로, 개발자 배포와 함께 라이선스 표기을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s6",
+          "url": "https://huggingface.co/openai/whisper-large-v3-turbo/raw/main/README.md",
+          "title": "OpenAI Whisper large-v3-turbo 카드",
+          "description": "공개 전사 경쟁군의 라이선스와 언어별 한계을 2027년 1월 1일 KST에 확인했다."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "로컬 로딩이 필요한 한국어 전사라면 모델 크기와 한국어 비교표를 검토할 근거가 있다. 표의 두 데이터셋에서 경쟁 결과가 달라지고, 실제 제품에는 지연과 전사 정확도, 의존성 범위를 따로 적용해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "벤치마크는 공급자 측 비교다. 한국어 행에 WER/CER 표 머리글이 있으나 각각 단일 숫자만 표시되어 두 지표를 복제해 채우지 않았다. 한국어 한국 방언, 전문용어 및 화자 분리의 별도 결과와 공식 호스팅 가격은 확인되지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "장치에서 음성을 문자로 바꾸는 구성",
+          "lead": "TinyASR은 음성 인식 전용 모델과 경량 라이브러리의 조합이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "장치에서 음성을 문자로 바꾸는 구성",
+              "text": "4비트 INT4 가중치의 공급자 압축 파일은 언어군별 약 30~38 MiB다. 한국어의 표기 크기는 36.0 MiB다. 공급자는 모바일, 데스크톱과 WebAssembly 브라우저 경로를 제공하며 실시간 중간 문자 출력 후 전체 문장을 다시 보는 두 번째 패스를 설명한다. 언어군 파일 크기와 실제 실행 메모리는 다르다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "change",
+          "title": "초기 공개와 배포 조건 변경",
+          "lead": "가중치 저장소 첫 공개와 라이선스 갱신은 별도 사건이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "초기 공개와 배포 조건 변경",
+              "text": "가중치 변경 이력의 첫 공개는 12월 17일이며 12월 29일 LICENSE를 갱신했다. 코드 저장소의 같은 날 변경도 GPLv3에서 Apache 2.0으로 표시한다. 현재 모델 카드는 INT4 모델과 부동소수점 체크포인트를 Apache 2.0 범위로 적는다. 이전 배포판의 라이선스를 소급해서 바꾸거나 데이터 및 제3자 의존성이 같은 라이선스라고 해석할 근거는 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4",
+                "s5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "quality",
+          "title": "한국어 표에서 달라지는 상대 성능",
+          "lead": "공급자 표의 낮은 오류 수치가 전사 비교의 기준이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "한국어 표에서 달라지는 상대 성능",
+              "text": "FLEURS 한국어에서 TinyASR 5.5는 MLKit 8.2보다 낮지만 Apple Speech 5.3보다 높다. Common Voice 17 한국어에서는 TinyASR 5.1, Apple Speech 6.4, MLKit 11.9로 순서가 바뀐다. Apple Dict는 FLEURS 8.5와 Common Voice 17의 15.9다. 한국어 열은 한 셀에 숫자 하나라 별도 CER로 등록하지 않았다. 숫자가 작은 파일의 언어별 우위나 제품별 현장 정확도를 보장하지는 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": "운영 형태와 비용 범위",
+          "lead": "공개 모델 파일을 로컬에 설치하는 방식으로 제공된다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "운영 형태와 비용 범위",
+              "text": "공급자에게 별도로 호출하는 표준 호스팅 요금은 확인하지 못했다. 공개 가중치 이용 조건과 자체 실행 환경의 비용을 구분해야 한다. Whisper large-v3-turbo는 MIT 가중치를 제공하는 다른 전사 대안이지만 TinyASR 카드의 같은 한국어 비교표에는 포함되지 않았다. 원문에 없는 동일 조건의 경합 결과는 단정할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s4",
+                "s6"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 제공 조건 비교",
+          "columns": [
+            "모델",
+            "사양과 제공 방식",
+            "공식 평가와 조건",
+            "표준 요금과 이용 조건"
+          ],
+          "note": "평가판, 배포 범위와 원문 단위가 같은 경우에만 수치를 직접 비교할 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "TinyASR 한국어",
+                "온디바이스 전사, 압축 36.0 MiB",
+                "FLEURS 5.5 / Common Voice 17 5.1",
+                "Apache 2.0 공개 가중치, 호스팅 표준가 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Apple Speech",
+                "공급자 비교표의 기기 음성 인식 경로",
+                "FLEURS 5.3 / Common Voice 17 6.4",
+                "동일 시험의 기기와 계정별 표준가 미확인"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            },
+            {
+              "values": [
+                "MLKit",
+                "공급자 비교표의 Google 음성 인식 경로",
+                "FLEURS 8.2 / Common Voice 17 11.9",
+                "동일 시험의 기기와 계정별 표준가 미확인"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            },
+            {
+              "values": [
+                "Whisper large-v3-turbo",
+                "별도 로컬 전사 모델, MIT 공개 카드",
+                "해당 TinyASR 한국어 표에는 포함되지 않음",
+                "공개 가중치, 자체 실행비 별도"
+              ],
+              "source_ids": [
+                "s6",
+                "s1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bytedance-seedworld-1-0-preview-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2027-01-01",
+      "title": "SeedWorld 1.0 Preview, 장면 이동과 이벤트를 제어하는 세계 모델",
+      "description": "기업 초대 Preview의 상호작용 범위를 경쟁 세계 모델과 비교하고 공개 평가값의 측정 범위를 정리한다.",
+      "deck": "ByteDance Seed는 12월 29일 SeedWorld 1.0 Preview를 초대 기업 파트너에게 열었다. 공급자 발표의 WBench는 87.64, AV-Phys Bench는 82.46%다. 일반 API 요금과 공개 가중치, 독립 지연 측정은 확인되지 않았다.",
+      "scope": "모델 사양, 평가와 제공 조건",
+      "source_note": "2027년 1월 1일 KST에 공식 원문을 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "ByteDance Seed는 12월 29일 SeedWorld 1.0 Preview를 초대 기업 파트너에게 열었다. 공급자 발표의 WBench는 87.64, AV-Phys Bench는 82.46%다. 일반 API 요금과 공개 가중치, 독립 지연 측정은 확인되지 않았다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "ByteDance Seed는 12월 29일 SeedWorld 1.0 Preview를 초대 기업 파트너에게 열었다. 공급자 발표의 WBench는 87.64, AV-Phys Bench는 82.46%다. 일반 API 요금과 공개 가중치, 독립 지연 측정은 확인되지 않았다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+          "title": "ByteDance 12월 29일 출시와 평가 그래프",
+          "description": "초대 출시일과 공개 그래프, 평가 기준일을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s2",
+          "url": "https://seed.bytedance.com/en/seedworld",
+          "title": "SeedWorld 제품 설명",
+          "description": "장면 설정과 카메라 및 사건 제어 문서을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/",
+          "title": "Google Project Genie 공식 제공 안내",
+          "description": "경쟁 프로토타입의 구독 조건, 제한 및 접근 경로을 2027년 1월 1일 KST에 확인했다."
+        },
+        {
+          "id": "s4",
+          "url": "https://deepmind.google/models/genie/",
+          "title": "Google DeepMind Genie 정본",
+          "description": "경쟁 세계 모델의 공개 접근과 제어 모델 소개을 2027년 1월 1일 KST에 확인했다."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "장면을 다시 보는 것과 사용자가 제어한 상태를 지속시키는 것이 필요한 경우 SeedWorld는 비교할 만하다. Preview 접근 폭과 독립 운용 검증이 제한돼 공급자 평가만으로 실제 프로젝트의 지연이나 재현률을 추정하기 어렵다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "ByteDance 발표의 12월 15일 기준 그래프이며, 비교 모델 버전과 추론 예산, 반복 횟수, 하네스 세부 조건은 공개 기사에서 확인하지 못했다. WBench, Physics-IQ, SANA-WM 및 Camera Movement 수치를 같은 단위로 합치지 않았다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "상호작용을 받는 세계 상태",
+          "lead": "장면을 고정된 영상으로 재생하는 방식과 달리, 입력이 들어오면 다음 상태와 화면을 다시 계산한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "상호작용을 받는 세계 상태",
+              "text": "공급자는 텍스트와 이미지, 영상, 스케치, 공간에 배치한 요소를 사용할 수 있다고 안내한다. 별도 카메라 경로와 키보드 입력을 받아 화면을 이동하고, 물체 경로와 사건을 지정할 수 있다. 영상과 현장음, 대화 및 음악을 병렬로 생성한다고 설명한다. 전체 파라미터와 최대 세션 길이의 표준 보장은 공개 기사에서 확인되지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "카메라, 물리와 장시간 평가의 차이",
+          "lead": "12월 15일 기준 공급자 그래프의 원래 표기 단위를 유지한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "카메라, 물리와 장시간 평가의 차이",
+              "text": "WBench 87.64에서 MiracleVision-World는 85.68이었다. Physics-IQ Verified는 61.00 대 Cosmos3-Super 55.10이다. Camera Movement는 1,612 대 Atlas 1,434이고 AV-Phys Bench는 82.46% 대 Seedance 2.5 63.43%다. 장시간 시뮬레이션 SANA-WM-Bench는 83.01 대 LingBot-World 81.86으로 격차가 1.15다. 다른 단위와 과업을 합친 전체 서열로 바꿀 근거는 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tradeoffs",
+          "title": "제어 가능성의 장점과 제한",
+          "lead": "공식 비교는 영상 품질과 사용자가 바꿀 수 있는 세계 상태를 서로 다른 축으로 설명한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "제어 가능성의 장점과 제한",
+              "text": "ByteDance의 진단에서는 프롬프트 기반 세계 모델보다 제어를 더 잘 따르고, 코드로 만든 세계보다 시각적인 세부 묘사가 풍부했다고 한다. 공급자는 제어 정확도와 영상 품질이 조건에 따라 갈리는 사례도 보여준다. 로봇용 적응 연구의 실제 장치 검증을 일반 웹 Preview의 기능이나 사용자의 시스템에서 검증한 성능으로 바꾸면 안 된다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": "초대 제공과 프로젝트 접근 비용",
+          "lead": "지금 확인된 제공 경로는 초대 기업 파트너 또는 대기 등록이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "초대 제공과 프로젝트 접근 비용",
+              "text": "공개 가중치와 표준 API 호출 단가는 확인되지 않았다. Google Project Genie의 공식 안내는 Google AI Ultra 구독자의 실험 접근과 생성 최대 60초를 설명한다. 이 60초는 Google 프로토타입 조건이다. SeedWorld의 세션 상한이나 상업 배포 조건으로 사용할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 제공 조건 비교",
+          "columns": [
+            "모델",
+            "사양과 제공 방식",
+            "공식 평가와 조건",
+            "표준 요금과 이용 조건"
+          ],
+          "note": "평가판, 배포 범위와 원문 단위가 같은 경우에만 수치를 직접 비교할 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "SeedWorld 1.0 Preview",
+                "이미지와 영상 및 카메라 경로, 사건 제어, 네이티브 오디오",
+                "WBench 87.64, Camera Movement 1,612, AV-Phys Bench 82.46%",
+                "초대 파트너, API 정가 및 공개 가중치 미확인"
+              ],
+              "source_ids": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "values": [
+                "MiracleVision-World 및 Atlas",
+                "공급자 그래프의 서로 다른 비교 대상",
+                "WBench 85.68은 MiracleVision-World, Camera Movement 1,434는 Atlas",
+                "평가 그래프에서 실제 계약 단가 미확인"
+              ],
+              "source_ids": [
+                "s1"
+              ]
+            },
+            {
+              "values": [
+                "Google Project Genie",
+                "Genie 3 기반 상호작용형 연구 프로토타입",
+                "SeedWorld 공급자 그래프에서 동일판 점수 미확인, 제공 화면 안내는 생성 최대 60초",
+                "Google AI Ultra 구독 제공 경로, 단일 세션 API 요율 미확인"
+              ],
+              "source_ids": [
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

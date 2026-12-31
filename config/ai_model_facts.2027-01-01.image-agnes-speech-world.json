@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "qwen-image-35-features",
+      "model": "Qwen-Image-3.5",
+      "provider": "Alibaba Cloud",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "Model Studio API 3.5",
+        "condition": "텍스트 또는 이미지에서 이미지 생성, 편집 참조 최대 10장, 입력 효과와 출력 해상도는 API 조건에 따름.",
+        "status": "Model Studio API",
+        "access": "Alibaba Cloud 호스팅",
+        "release": "2026-12-31",
+        "모델 ID": "qwen-image-3.5",
+        "참조 이미지 최대 장수": 10,
+        "최대 출력 수": 6,
+        "정사각형 최대 가로 픽셀": 2048
+      },
+      "source_url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/image-model",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "qwen-image-35-singapore-intl-1k",
+      "model": "Qwen-Image-3.5",
+      "provider": "Alibaba Cloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "싱가포르 International 1K",
+        "condition": "Model Studio 싱가포르 International 표준 단가, 출력 1K. 입력과 성공 출력은 별도 계산. 공식 무료 한도 10장 합산, 적용 계정의 90일 조건은 표 각주.",
+        "status": "표준 종량제",
+        "access": "싱가포르 International",
+        "입력 USD / 이미지": 0.008,
+        "출력 USD / 이미지": 0.012,
+        "출력 해상도": "1K"
+      },
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "qwen-image-35-singapore-intl-2k",
+      "model": "Qwen-Image-3.5",
+      "provider": "Alibaba Cloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "싱가포르 International 2K",
+        "condition": "Model Studio 싱가포르 International 표준 단가, 출력 2K. 입력과 성공 출력은 별도 계산. 공식 무료 한도 10장 합산, 적용 계정의 90일 조건은 표 각주.",
+        "status": "표준 종량제",
+        "access": "싱가포르 International",
+        "입력 USD / 이미지": 0.008,
+        "출력 USD / 이미지": 0.024,
+        "출력 해상도": "2K"
+      },
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "qwen-image-35-singapore-global-1k",
+      "model": "Qwen-Image-3.5",
+      "provider": "Alibaba Cloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "싱가포르 Global 1K",
+        "condition": "Model Studio 싱가포르 Global 표준 단가, 출력 1K. 입력과 성공 출력은 별도 계산. Global 배포 범위. International 무료 및 표준 단가를 이 행에 합치지 않음.",
+        "status": "표준 종량제",
+        "access": "싱가포르 Global",
+        "입력 USD / 이미지": 0.007067,
+        "출력 USD / 이미지": 0.011307,
+        "출력 해상도": "1K"
+      },
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "qwen-image-35-singapore-global-2k",
+      "model": "Qwen-Image-3.5",
+      "provider": "Alibaba Cloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "싱가포르 Global 2K",
+        "condition": "Model Studio 싱가포르 Global 표준 단가, 출력 2K. 입력과 성공 출력은 별도 계산. Global 배포 범위. International 무료 및 표준 단가를 이 행에 합치지 않음.",
+        "status": "표준 종량제",
+        "access": "싱가포르 Global",
+        "입력 USD / 이미지": 0.007067,
+        "출력 USD / 이미지": 0.022613,
+        "출력 해상도": "2K"
+      },
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "qwen-image-35-beijing-1k",
+      "model": "Qwen-Image-3.5",
+      "provider": "Alibaba Cloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "중국 베이징 1K",
+        "condition": "Model Studio 중국 베이징 표준 단가, 출력 1K. 입력과 성공 출력은 별도 계산. 공개 영문 가격표 원문 USD. 별도 중국 내수 계정의 CNY 요금으로 환산하지 않음.",
+        "status": "표준 종량제",
+        "access": "중국 베이징",
+        "입력 USD / 이미지": 0.007067,
+        "출력 USD / 이미지": 0.011307,
+        "출력 해상도": "1K"
+      },
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "qwen-image-35-beijing-2k",
+      "model": "Qwen-Image-3.5",
+      "provider": "Alibaba Cloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "중국 베이징 2K",
+        "condition": "Model Studio 중국 베이징 표준 단가, 출력 2K. 입력과 성공 출력은 별도 계산. 공개 영문 가격표 원문 USD. 별도 중국 내수 계정의 CNY 요금으로 환산하지 않음.",
+        "status": "표준 종량제",
+        "access": "중국 베이징",
+        "입력 USD / 이미지": 0.007067,
+        "출력 USD / 이미지": 0.022613,
+        "출력 해상도": "2K"
+      },
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-pro-spec",
+      "model": "Agnes 3.1 Pro",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "공개 BF16 모델 카드",
+        "condition": "카드의 언어 모델 규모와 패키지 메타의 전체 체적은 별도다. GPU 메모리는 실행 중 KV 캐시를 제외하고, n-gram 표는 호스트에서 별도다.",
+        "status": "공개 BF16",
+        "access": "가중치 공개, 호스팅 표준가 미확인",
+        "release": "2026-12-31",
+        "context": 1000000,
+        "전체 파라미터 B": 198.131639251,
+        "언어 모델 파라미터 B": 147,
+        "활성 파라미터 B": 8.3,
+        "Safetensors 총 텐서 바이트": 396263718371,
+        "BF16 GPU 가중치 GB": 345,
+        "BF16 호스트 n-gram GB": 100
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-pro-license",
+      "model": "Agnes 3.1 Pro",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 제공",
+        "suite": "저장소 LICENSE",
+        "condition": "공급자의 가중치와 코드 조건. 제3자 권리와 유료 호스팅 조건은 이 행에 포함되지 않음.",
+        "status": "공개 가중치",
+        "access": "Qwen Community License 1.0",
+        "호스팅 정가": "미확인",
+        "라이선스": "Qwen Community License 1.0"
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/raw/main/LICENSE",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-pro-deepswe",
+      "model": "Agnes 3.1 Pro",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "DeepSWE 1.1",
+        "condition": "Agnes AI 자체 평가 2026-12-31 공개 스냅샷. 경쟁 수치는 원문 표에 인용된 값이며 같은 하네스로 재실행한 기록은 아님. Kimi K3.1 Pro 75.5%, Claude Opus 5.5 74.2%.",
+        "status": "공급자 카드",
+        "harness": "공급자 자체 평가, 전체 실행 설정 미공개",
+        "평가 점수": 79.6,
+        "평가 단위": "%",
+        "비교 조건": "Kimi K3.1 Pro 75.5%, Claude Opus 5.5 74.2%."
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-pro-office",
+      "model": "Agnes 3.1 Pro",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "OfficeQA Pro v2",
+        "condition": "Agnes AI 자체 평가 2026-12-31 공개 스냅샷. 경쟁 수치는 원문 표에 인용된 값이며 같은 하네스로 재실행한 기록은 아님. Kimi K3.1 Pro 64.4%, Claude Opus 5.5 62.2%.",
+        "status": "공급자 카드",
+        "harness": "공급자 자체 평가, 전체 실행 설정 미공개",
+        "평가 점수": 64.44,
+        "평가 단위": "%",
+        "비교 조건": "Kimi K3.1 Pro 64.4%, Claude Opus 5.5 62.2%."
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-pro-gpqa",
+      "model": "Agnes 3.1 Pro",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "GPQA-Diamond",
+        "condition": "Agnes AI 자체 평가 2026-12-31 공개 스냅샷. 경쟁 수치는 원문 표에 인용된 값이며 같은 하네스로 재실행한 기록은 아님. GPT-6.3 Astra 96.6%.",
+        "status": "공급자 카드",
+        "harness": "공급자 자체 평가, 전체 실행 설정 미공개",
+        "평가 점수": 94.42,
+        "평가 단위": "%",
+        "비교 조건": "GPT-6.3 Astra 96.6%."
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-pro-terminal",
+      "model": "Agnes 3.1 Pro",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Terminal-Bench 4.1",
+        "condition": "Agnes AI 자체 평가 2026-12-31 공개 스냅샷. 경쟁 수치는 원문 표에 인용된 값이며 같은 하네스로 재실행한 기록은 아님. Kimi K3.1 Pro 68.2%.",
+        "status": "공급자 카드",
+        "harness": "공급자 자체 평가, 전체 실행 설정 미공개",
+        "평가 점수": 50.8,
+        "평가 단위": "%",
+        "비교 조건": "Kimi K3.1 Pro 68.2%."
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-pro-bank",
+      "model": "Agnes 3.1 Pro",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "τ³-Banking",
+        "condition": "Agnes AI 자체 평가 2026-12-31 공개 스냅샷. 경쟁 수치는 원문 표에 인용된 값이며 같은 하네스로 재실행한 기록은 아님. Mercor Pass@1 기준, Kimi K3.1 Pro 59.8%.",
+        "status": "공급자 카드",
+        "harness": "공급자 자체 평가, 전체 실행 설정 미공개",
+        "평가 점수": 54.2,
+        "평가 단위": "%",
+        "비교 조건": "Mercor Pass@1 기준, Kimi K3.1 Pro 59.8%."
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-pro-hle",
+      "model": "Agnes 3.1 Pro",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "HLE-Diamond",
+        "condition": "Agnes AI 자체 평가 2026-12-31 공개 스냅샷. 경쟁 수치는 원문 표에 인용된 값이며 같은 하네스로 재실행한 기록은 아님. GPT-6.3 Astra 73.9%.",
+        "status": "공급자 카드",
+        "harness": "공급자 자체 평가, 전체 실행 설정 미공개",
+        "평가 점수": 40.7,
+        "평가 단위": "%",
+        "비교 조건": "GPT-6.3 Astra 73.9%."
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-flash-spec",
+      "model": "Agnes 3.1 Flash",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "공개 BF16 모델 카드",
+        "condition": "카드의 언어 모델 규모와 패키지 메타의 전체 체적은 별도다. GPU 메모리는 실행 중 KV 캐시를 제외하고, n-gram 표는 호스트에서 별도다.",
+        "status": "공개 BF16",
+        "access": "가중치 공개, 호스팅 표준가 미확인",
+        "release": "2026-12-31",
+        "context": 1048576,
+        "전체 파라미터 B": 63.622313235,
+        "언어 모델 파라미터 B": 42,
+        "활성 파라미터 B": 4.4,
+        "Safetensors 총 텐서 바이트": 127245022612,
+        "BF16 GPU 가중치 GB": 84,
+        "BF16 호스트 n-gram GB": 41
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-flash-license",
+      "model": "Agnes 3.1 Flash",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 제공",
+        "suite": "저장소 LICENSE",
+        "condition": "공급자의 가중치와 코드 조건. 제3자 권리와 유료 호스팅 조건은 이 행에 포함되지 않음.",
+        "status": "공개 가중치",
+        "access": "Apache 2.0",
+        "호스팅 정가": "미확인",
+        "라이선스": "Apache 2.0"
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/raw/main/LICENSE",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-flash-deepswe",
+      "model": "Agnes 3.1 Flash",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "DeepSWE 1.1",
+        "condition": "Agnes AI 자체 평가 2026-12-31 공개 스냅샷. 경쟁 수치는 원문 표에 인용된 값이며 같은 하네스로 재실행한 기록은 아님. Qwen4-35B-A3B 61.8%.",
+        "status": "공급자 카드",
+        "effort": "xhigh",
+        "harness": "Agnes AI 자체, temperature 1.0 / top_p 0.95 / top_k 20",
+        "평가 점수": 73.45,
+        "평가 단위": "%",
+        "비교 조건": "Qwen4-35B-A3B 61.8%."
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-flash-office",
+      "model": "Agnes 3.1 Flash",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "OfficeQA Pro v2",
+        "condition": "Agnes AI 자체 평가 2026-12-31 공개 스냅샷. 경쟁 수치는 원문 표에 인용된 값이며 같은 하네스로 재실행한 기록은 아님. Claude Opus 4.8 Claude Code 32.2%, Genie 34.4%.",
+        "status": "공급자 카드",
+        "effort": "xhigh",
+        "harness": "Agnes AI 자체, temperature 1.0 / top_p 0.95 / top_k 20",
+        "평가 점수": 34.4,
+        "평가 단위": "%",
+        "비교 조건": "Claude Opus 4.8 Claude Code 32.2%, Genie 34.4%."
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-flash-gpqa",
+      "model": "Agnes 3.1 Flash",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "GPQA-Diamond",
+        "condition": "Agnes AI 자체 평가 2026-12-31 공개 스냅샷. 경쟁 수치는 원문 표에 인용된 값이며 같은 하네스로 재실행한 기록은 아님. GLM-5.3 Flash 91.2%.",
+        "status": "공급자 카드",
+        "effort": "xhigh",
+        "harness": "Agnes AI 자체, temperature 1.0 / top_p 0.95 / top_k 20",
+        "평가 점수": 85.86,
+        "평가 단위": "%",
+        "비교 조건": "GLM-5.3 Flash 91.2%."
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-flash-terminal",
+      "model": "Agnes 3.1 Flash",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Terminal-Bench 4.1",
+        "condition": "Agnes AI 자체 평가 2026-12-31 공개 스냅샷. 경쟁 수치는 원문 표에 인용된 값이며 같은 하네스로 재실행한 기록은 아님. GLM-5.3 Flash 32.8%.",
+        "status": "공급자 카드",
+        "effort": "xhigh",
+        "harness": "Agnes AI 자체, temperature 1.0 / top_p 0.95 / top_k 20",
+        "평가 점수": 27.87,
+        "평가 단위": "%",
+        "비교 조건": "GLM-5.3 Flash 32.8%."
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-flash-bank",
+      "model": "Agnes 3.1 Flash",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "τ³-Banking",
+        "condition": "Agnes AI 자체 평가 2026-12-31 공개 스냅샷. 경쟁 수치는 원문 표에 인용된 값이며 같은 하네스로 재실행한 기록은 아님. GLM-5.3 Flash 47.2%.",
+        "status": "공급자 카드",
+        "effort": "xhigh",
+        "harness": "Agnes AI 자체, temperature 1.0 / top_p 0.95 / top_k 20",
+        "평가 점수": 28.9,
+        "평가 단위": "%",
+        "비교 조건": "GLM-5.3 Flash 47.2%."
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "agnes31-flash-mmmu",
+      "model": "Agnes 3.1 Flash",
+      "provider": "Agnes AI",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "MMMU-Pro (Standard)",
+        "condition": "Agnes AI 자체 평가 2026-12-31 공개 스냅샷. 경쟁 수치는 원문 표에 인용된 값이며 같은 하네스로 재실행한 기록은 아님. GPT-6 Luna 80%.",
+        "status": "공급자 카드",
+        "effort": "xhigh",
+        "harness": "Agnes AI 자체, temperature 1.0 / top_p 0.95 / top_k 20",
+        "평가 점수": 74.05,
+        "평가 단위": "%",
+        "비교 조건": "GPT-6 Luna 80%."
+      },
+      "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "tinyasr-ko-spec",
+      "model": "TinyASR",
+      "provider": "Telegram Messenger",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "TinyASR 한국어 INT4 공개 모델",
+        "condition": "공급자 모델 카드의 gzip 가중치 크기와 수치. 다운로드 크기와 실행 메모리는 구분.",
+        "status": "가중치 공개",
+        "access": "모바일, 데스크톱, 브라우저 WebAssembly",
+        "release": "2026-12-17",
+        "한국어 압축 가중치 MiB": 36,
+        "언어 및 문자 변형 수": 75
+      },
+      "source_url": "https://huggingface.co/TelegramMessenger/TinyASR/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "tinyasr-license",
+      "model": "TinyASR",
+      "provider": "Telegram Messenger",
+      "fields": {
+        "kind": "공식 제공",
+        "suite": "TinyASR 가중치 LICENSE",
+        "condition": "12월 29일 모델 LICENSE와 코드 LICENSE가 Apache 2.0으로 바뀜. 기존 파일 판과 별도의 현재 조건.",
+        "status": "현재 공개판",
+        "access": "공개 가중치 Apache 2.0",
+        "release": "2026-12-17",
+        "라이선스": "Apache 2.0",
+        "라이선스 변경일": "2026-12-29",
+        "호스팅 정가": "미확인"
+      },
+      "source_url": "https://huggingface.co/TelegramMessenger/TinyASR/raw/main/LICENSE",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "tinyasr-fleurs-ko",
+      "model": "TinyASR",
+      "provider": "Telegram Messenger",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "FLEURS 한국어",
+        "condition": "공급자 카드의 한국어 셀 순서 대조, 낮을수록 좋음. 머리글 WER/CER에 수치가 1개만 있어 CER 별도 입력 없음. Apple Speech 5.3, MLKit 8.2, Apple Dict 8.5.",
+        "harness": "Telegram TinyASR 공급자 비교표, 한국어 행",
+        "평가 점수": 5.5,
+        "평가 단위": "원문 한국어 오류율 값",
+        "비교 조건": "Apple Speech 5.3, MLKit 8.2, Apple Dict 8.5."
+      },
+      "source_url": "https://huggingface.co/TelegramMessenger/TinyASR/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "tinyasr-cv17-ko",
+      "model": "TinyASR",
+      "provider": "Telegram Messenger",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Common Voice 17 한국어",
+        "condition": "공급자 카드의 한국어 셀 순서 대조, 낮을수록 좋음. 머리글 WER/CER에 수치가 1개만 있어 CER 별도 입력 없음. Apple Speech 6.4, MLKit 11.9, Apple Dict 15.9.",
+        "harness": "Telegram TinyASR 공급자 비교표, 한국어 행",
+        "평가 점수": 5.1,
+        "평가 단위": "원문 한국어 오류율 값",
+        "비교 조건": "Apple Speech 6.4, MLKit 11.9, Apple Dict 15.9."
+      },
+      "source_url": "https://huggingface.co/TelegramMessenger/TinyASR/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "tinyasr-desktop-second-pass",
+      "model": "TinyASR",
+      "provider": "Telegram Messenger",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Full-context second pass beam 4, Apple Silicon",
+        "condition": "M5 Pro의 4개 스레드, 실시간 발화가 아닌 공급자 두 번째 전체 문맥 처리 단계의 속도.",
+        "harness": "공급자 M5 Pro 4스레드, beam=4",
+        "평가 점수": 120,
+        "평가 단위": "실시간 대비 배"
+      },
+      "source_url": "https://huggingface.co/TelegramMessenger/TinyASR/raw/main/README.md",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "seedworld10-release",
+      "model": "SeedWorld 1.0 Preview",
+      "provider": "ByteDance Seed",
+      "fields": {
+        "kind": "공식 제공",
+        "suite": "SeedWorld 1.0 Preview 초대 제공",
+        "condition": "12월 29일 공식 원문. 기업 초대 파트너 대상. 일반 API 정가, 가중치 및 시행 지역은 미공개 확인 범위.",
+        "status": "기업 초대 Preview",
+        "access": "초대 기업 파트너 및 대기 등록",
+        "release": "2026-12-29",
+        "API 정가": "미확인"
+      },
+      "source_url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "seedworld10-wbench",
+      "model": "SeedWorld 1.0 Preview",
+      "provider": "ByteDance Seed",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "WBench, Interactive Navigation",
+        "condition": "ByteDance 발표 그래프의 2026-12-15 기준 수치. 전체 하네스와 샘플 설정 미공개. 같은 그래프의 비교값 MiracleVision-World 85.68.",
+        "harness": "ByteDance Seed 공식 발표 평가",
+        "평가 점수": 87.64,
+        "평가 단위": "원문 점수",
+        "평가 데이터 기준일": "2026-12-15",
+        "경쟁 모델 점수": "MiracleVision-World 85.68"
+      },
+      "source_url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "seedworld10-physics",
+      "model": "SeedWorld 1.0 Preview",
+      "provider": "ByteDance Seed",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Physics-IQ Verified, Physical Prediction",
+        "condition": "ByteDance 발표 그래프의 2026-12-15 기준 수치. 전체 하네스와 샘플 설정 미공개. 같은 그래프의 비교값 Cosmos3-Super 55.10.",
+        "harness": "ByteDance Seed 공식 발표 평가",
+        "평가 점수": 61,
+        "평가 단위": "원문 점수",
+        "평가 데이터 기준일": "2026-12-15",
+        "경쟁 모델 점수": "Cosmos3-Super 55.10"
+      },
+      "source_url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "seedworld10-avphys",
+      "model": "SeedWorld 1.0 Preview",
+      "provider": "ByteDance Seed",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "AV-Phys Bench, Audio-Visual Physics",
+        "condition": "ByteDance 발표 그래프의 2026-12-15 기준 수치. 전체 하네스와 샘플 설정 미공개. 같은 그래프의 비교값 Seedance 2.5 63.43%.",
+        "harness": "ByteDance Seed 공식 발표 평가",
+        "평가 점수": 82.46,
+        "평가 단위": "%",
+        "평가 데이터 기준일": "2026-12-15",
+        "경쟁 모델 점수": "Seedance 2.5 63.43%"
+      },
+      "source_url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "seedworld10-camera",
+      "model": "SeedWorld 1.0 Preview",
+      "provider": "ByteDance Seed",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Camera Movement, Camera Control",
+        "condition": "ByteDance 발표 그래프의 2026-12-15 기준 수치. 전체 하네스와 샘플 설정 미공개. 같은 그래프의 비교값 Atlas 1434.",
+        "harness": "ByteDance Seed 공식 발표 평가",
+        "평가 점수": 1612,
+        "평가 단위": "원문 점수",
+        "평가 데이터 기준일": "2026-12-15",
+        "경쟁 모델 점수": "Atlas 1434"
+      },
+      "source_url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "seedworld10-sana",
+      "model": "SeedWorld 1.0 Preview",
+      "provider": "ByteDance Seed",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "SANA-WM-Bench, Long-Horizon Simulation",
+        "condition": "ByteDance 발표 그래프의 2026-12-15 기준 수치. 전체 하네스와 샘플 설정 미공개. 같은 그래프의 비교값 LingBot-World 81.86.",
+        "harness": "ByteDance Seed 공식 발표 평가",
+        "평가 점수": 83.01,
+        "평가 단위": "원문 점수",
+        "평가 데이터 기준일": "2026-12-15",
+        "경쟁 모델 점수": "LingBot-World 81.86"
+      },
+      "source_url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+      "checked_on": "2027-01-01"
+    }
+  ]
+}

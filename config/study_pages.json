@@ -245,7 +245,12 @@
     "openbmb-minicpm-o-5-5-model-guide",
     "inclusionai-llada3-0-live-model-guide",
     "inclusionai-llada3-0-air-preview-model-guide",
-    "speridlabs-mundus-dev-model-guide"
+    "speridlabs-mundus-dev-model-guide",
+    "qwen-image-3-5-model-guide",
+    "agnes-3-1-pro-model-guide",
+    "agnes-3-1-flash-model-guide",
+    "telegram-tinyasr-model-guide",
+    "bytedance-seedworld-1-0-preview-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -935,7 +940,12 @@
     "openbmb-minicpm-o-5-5-model-guide": "fb1cafcee835e434a3affdd53c6acf5a29a4fb9637bf7e8b50050d2d9bf78026",
     "inclusionai-llada3-0-live-model-guide": "290762c192916efdc685b9d1114c5a132c725087b21a740e7ecbf43e7dd710f5",
     "inclusionai-llada3-0-air-preview-model-guide": "6b2066b27a2053f9e254ff6dea1a2c9e24cd10c69f067fd1508b607854fc5fbb",
-    "speridlabs-mundus-dev-model-guide": "9957ff0011df1a726f9de55f4c9c88a66fc55753c316bf386b57dab575ccfab5"
+    "speridlabs-mundus-dev-model-guide": "9957ff0011df1a726f9de55f4c9c88a66fc55753c316bf386b57dab575ccfab5",
+    "qwen-image-3-5-model-guide": "67bb0668a31b5b96ae09cbfafb4273f3d6a3575a05a7a03e3ff5df61756da9b9",
+    "agnes-3-1-pro-model-guide": "e4c0bb70cf32dc4201fc2928753f760db78784f2ec21989cca1d6460984afeba",
+    "agnes-3-1-flash-model-guide": "4a7df6ada2fe2a0f3e6669dfb9e60b354d848efb7b6791d83b3f391c96e0e961",
+    "telegram-tinyasr-model-guide": "805b7bd10d8572177de39e14ee88f4ceefbcaea820105c5cae4cd0ee8ec832b9",
+    "bytedance-seedworld-1-0-preview-model-guide": "386045471a697e6235f1680da8405237837bb1547fd4ac717aeae3f139371c2b"
   },
   "model_introduction_editions": {
     "muse-wonder-model-guide": [
@@ -1563,7 +1573,12 @@
     "openbmb-minicpm-o-5-5-model-guide": "fb1cafcee835e434a3affdd53c6acf5a29a4fb9637bf7e8b50050d2d9bf78026",
     "inclusionai-llada3-0-live-model-guide": "290762c192916efdc685b9d1114c5a132c725087b21a740e7ecbf43e7dd710f5",
     "inclusionai-llada3-0-air-preview-model-guide": "6b2066b27a2053f9e254ff6dea1a2c9e24cd10c69f067fd1508b607854fc5fbb",
-    "speridlabs-mundus-dev-model-guide": "9957ff0011df1a726f9de55f4c9c88a66fc55753c316bf386b57dab575ccfab5"
+    "speridlabs-mundus-dev-model-guide": "9957ff0011df1a726f9de55f4c9c88a66fc55753c316bf386b57dab575ccfab5",
+    "qwen-image-3-5-model-guide": "67bb0668a31b5b96ae09cbfafb4273f3d6a3575a05a7a03e3ff5df61756da9b9",
+    "agnes-3-1-pro-model-guide": "e4c0bb70cf32dc4201fc2928753f760db78784f2ec21989cca1d6460984afeba",
+    "agnes-3-1-flash-model-guide": "4a7df6ada2fe2a0f3e6669dfb9e60b354d848efb7b6791d83b3f391c96e0e961",
+    "telegram-tinyasr-model-guide": "805b7bd10d8572177de39e14ee88f4ceefbcaea820105c5cae4cd0ee8ec832b9",
+    "bytedance-seedworld-1-0-preview-model-guide": "386045471a697e6235f1680da8405237837bb1547fd4ac717aeae3f139371c2b"
   },
   "model_introduction_purpose_editions": {
     "lfm-2-5-24b-a2b-model-guide": [
@@ -2180,7 +2195,12 @@
     "openbmb-minicpm-o-5-5-model-guide": "fb1cafcee835e434a3affdd53c6acf5a29a4fb9637bf7e8b50050d2d9bf78026",
     "inclusionai-llada3-0-live-model-guide": "290762c192916efdc685b9d1114c5a132c725087b21a740e7ecbf43e7dd710f5",
     "inclusionai-llada3-0-air-preview-model-guide": "6b2066b27a2053f9e254ff6dea1a2c9e24cd10c69f067fd1508b607854fc5fbb",
-    "speridlabs-mundus-dev-model-guide": "9957ff0011df1a726f9de55f4c9c88a66fc55753c316bf386b57dab575ccfab5"
+    "speridlabs-mundus-dev-model-guide": "9957ff0011df1a726f9de55f4c9c88a66fc55753c316bf386b57dab575ccfab5",
+    "qwen-image-3-5-model-guide": "67bb0668a31b5b96ae09cbfafb4273f3d6a3575a05a7a03e3ff5df61756da9b9",
+    "agnes-3-1-pro-model-guide": "e4c0bb70cf32dc4201fc2928753f760db78784f2ec21989cca1d6460984afeba",
+    "agnes-3-1-flash-model-guide": "4a7df6ada2fe2a0f3e6669dfb9e60b354d848efb7b6791d83b3f391c96e0e961",
+    "telegram-tinyasr-model-guide": "805b7bd10d8572177de39e14ee88f4ceefbcaea820105c5cae4cd0ee8ec832b9",
+    "bytedance-seedworld-1-0-preview-model-guide": "386045471a697e6235f1680da8405237837bb1547fd4ac717aeae3f139371c2b"
   },
   "model_introduction_reader_editions": {
     "nemotron-3-5-super-vl-model-guide": [
@@ -2703,6 +2723,21 @@
     ],
     "fermion-neutrino-2-model-guide": [
       "1aacb5204cb02b3127ae554ce56e76a40758eb218de036a52b72adbe481032b9"
+    ],
+    "qwen-image-3-5-model-guide": [
+      "67bb0668a31b5b96ae09cbfafb4273f3d6a3575a05a7a03e3ff5df61756da9b9"
+    ],
+    "agnes-3-1-pro-model-guide": [
+      "e4c0bb70cf32dc4201fc2928753f760db78784f2ec21989cca1d6460984afeba"
+    ],
+    "agnes-3-1-flash-model-guide": [
+      "4a7df6ada2fe2a0f3e6669dfb9e60b354d848efb7b6791d83b3f391c96e0e961"
+    ],
+    "telegram-tinyasr-model-guide": [
+      "805b7bd10d8572177de39e14ee88f4ceefbcaea820105c5cae4cd0ee8ec832b9"
+    ],
+    "bytedance-seedworld-1-0-preview-model-guide": [
+      "386045471a697e6235f1680da8405237837bb1547fd4ac717aeae3f139371c2b"
     ]
   }
 }

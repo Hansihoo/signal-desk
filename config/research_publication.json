@@ -2,6 +2,11 @@
   "schema_version": 1,
   "featured_report_id": "mcp-apps-workflows",
   "report_ids": [
+    "qwen-image-3-5-model-guide",
+    "agnes-3-1-pro-model-guide",
+    "agnes-3-1-flash-model-guide",
+    "telegram-tinyasr-model-guide",
+    "bytedance-seedworld-1-0-preview-model-guide",
     "ant-dt-ocr-1-0-model-guide",
     "nii-sci-llm-jp-4-8b-thinking-model-guide",
     "inclusionai-uni-merge-qwen4-35b-a3b-model-guide",
@@ -829,6 +834,11 @@
       "id": "duplex-vision-world-guides-2026-12-31",
       "input": "research_reports.2026-12-31.duplex-vision-world.json",
       "quality": "research_quality.2026-12-31.duplex-vision-world.json"
+    },
+    {
+      "id": "image-agnes-speech-world-guides-2027-01-01",
+      "input": "research_reports.2027-01-01.image-agnes-speech-world.json",
+      "quality": "research_quality.2027-01-01.image-agnes-speech-world.json"
     }
   ]
 }

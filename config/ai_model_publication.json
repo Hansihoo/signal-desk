@@ -324,6 +324,14 @@
     {
       "id": "official-ai-model-facts-2026-12-31-duplex-vision-world",
       "path": "ai_model_facts.2026-12-31.duplex-vision-world.json"
+    },
+    {
+      "id": "official-ai-model-facts-2027-01-01-tinyasr-initial-license",
+      "path": "ai_model_facts.2027-01-01.tinyasr-initial-license.json"
+    },
+    {
+      "id": "official-ai-model-facts-2027-01-01-image-agnes-speech-world",
+      "path": "ai_model_facts.2027-01-01.image-agnes-speech-world.json"
     }
   ]
 }
