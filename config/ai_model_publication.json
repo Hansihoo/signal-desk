@@ -332,6 +332,10 @@
     {
       "id": "official-ai-model-facts-2027-01-01-image-agnes-speech-world",
       "path": "ai_model_facts.2027-01-01.image-agnes-speech-world.json"
+    },
+    {
+      "id": "official-grok-5-beta-facts-2027-01-02",
+      "path": "ai_model_facts.2027-01-02.grok-5-beta.json"
     }
   ]
 }

@@ -250,7 +250,8 @@
     "agnes-3-1-pro-model-guide",
     "agnes-3-1-flash-model-guide",
     "telegram-tinyasr-model-guide",
-    "bytedance-seedworld-1-0-preview-model-guide"
+    "bytedance-seedworld-1-0-preview-model-guide",
+    "xai-grok-5-beta-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -945,7 +946,8 @@
     "agnes-3-1-pro-model-guide": "e4c0bb70cf32dc4201fc2928753f760db78784f2ec21989cca1d6460984afeba",
     "agnes-3-1-flash-model-guide": "4a7df6ada2fe2a0f3e6669dfb9e60b354d848efb7b6791d83b3f391c96e0e961",
     "telegram-tinyasr-model-guide": "805b7bd10d8572177de39e14ee88f4ceefbcaea820105c5cae4cd0ee8ec832b9",
-    "bytedance-seedworld-1-0-preview-model-guide": "386045471a697e6235f1680da8405237837bb1547fd4ac717aeae3f139371c2b"
+    "bytedance-seedworld-1-0-preview-model-guide": "386045471a697e6235f1680da8405237837bb1547fd4ac717aeae3f139371c2b",
+    "xai-grok-5-beta-model-guide": "a66189f435b3560ae98d244e0f00599f73e9e0183cf382c3fe61f652e4780fcf"
   },
   "model_introduction_editions": {
     "muse-wonder-model-guide": [
@@ -1578,7 +1580,8 @@
     "agnes-3-1-pro-model-guide": "e4c0bb70cf32dc4201fc2928753f760db78784f2ec21989cca1d6460984afeba",
     "agnes-3-1-flash-model-guide": "4a7df6ada2fe2a0f3e6669dfb9e60b354d848efb7b6791d83b3f391c96e0e961",
     "telegram-tinyasr-model-guide": "805b7bd10d8572177de39e14ee88f4ceefbcaea820105c5cae4cd0ee8ec832b9",
-    "bytedance-seedworld-1-0-preview-model-guide": "386045471a697e6235f1680da8405237837bb1547fd4ac717aeae3f139371c2b"
+    "bytedance-seedworld-1-0-preview-model-guide": "386045471a697e6235f1680da8405237837bb1547fd4ac717aeae3f139371c2b",
+    "xai-grok-5-beta-model-guide": "a66189f435b3560ae98d244e0f00599f73e9e0183cf382c3fe61f652e4780fcf"
   },
   "model_introduction_purpose_editions": {
     "lfm-2-5-24b-a2b-model-guide": [
@@ -2200,7 +2203,8 @@
     "agnes-3-1-pro-model-guide": "e4c0bb70cf32dc4201fc2928753f760db78784f2ec21989cca1d6460984afeba",
     "agnes-3-1-flash-model-guide": "4a7df6ada2fe2a0f3e6669dfb9e60b354d848efb7b6791d83b3f391c96e0e961",
     "telegram-tinyasr-model-guide": "805b7bd10d8572177de39e14ee88f4ceefbcaea820105c5cae4cd0ee8ec832b9",
-    "bytedance-seedworld-1-0-preview-model-guide": "386045471a697e6235f1680da8405237837bb1547fd4ac717aeae3f139371c2b"
+    "bytedance-seedworld-1-0-preview-model-guide": "386045471a697e6235f1680da8405237837bb1547fd4ac717aeae3f139371c2b",
+    "xai-grok-5-beta-model-guide": "a66189f435b3560ae98d244e0f00599f73e9e0183cf382c3fe61f652e4780fcf"
   },
   "model_introduction_reader_editions": {
     "nemotron-3-5-super-vl-model-guide": [
@@ -2738,6 +2742,9 @@
     ],
     "bytedance-seedworld-1-0-preview-model-guide": [
       "386045471a697e6235f1680da8405237837bb1547fd4ac717aeae3f139371c2b"
+    ],
+    "xai-grok-5-beta-model-guide": [
+      "a66189f435b3560ae98d244e0f00599f73e9e0183cf382c3fe61f652e4780fcf"
     ]
   }
 }

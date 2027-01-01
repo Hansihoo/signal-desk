@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "grok5-beta-availability",
+      "model": "Grok 5 Beta",
+      "provider": "SpaceX Super Intelligence",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "모델 및 제공",
+        "condition": "2026-12-31 공식 발표. API는 권한을 받은 기업 팀만 접근. 공식 가격표의 공개 제품 문맥이며 외부 평가 문맥과 구분.",
+        "status": "선정 기업 팀 Beta",
+        "access": "글로벌 Grok API",
+        "release": "2026-12-31",
+        "모델 ID": "grok-5-beta",
+        "문맥 토큰": 576000,
+        "추론 단계": "low, medium, high, max",
+        "기본 추론 단계": "medium"
+      },
+      "source_url": "https://docs.grok.com/developers/pricing",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "grok5-beta-short-standard",
+      "model": "Grok 5 Beta",
+      "provider": "SpaceX Super Intelligence",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "글로벌 정가, 프롬프트 256k 미만",
+        "condition": "글로벌 기준 USD / 100만 토큰. 입력 프롬프트 256k 미만. 구간 요금은 요청의 모든 토큰에 적용하며 정가 조건이다.",
+        "status": "선정 기업 팀 Beta",
+        "access": "글로벌 Grok API",
+        "release": "2026-12-31",
+        "모델 ID": "grok-5-beta",
+        "입력 USD / 100만 토큰": 2,
+        "캐시 입력 USD / 100만 토큰": 0.2,
+        "출력 USD / 100만 토큰": 6
+      },
+      "source_url": "https://docs.grok.com/developers/pricing",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "grok5-beta-long-standard",
+      "model": "Grok 5 Beta",
+      "provider": "SpaceX Super Intelligence",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "글로벌 정가, 프롬프트 256k 이상",
+        "condition": "글로벌 기준 USD / 100만 토큰. 입력 프롬프트 256k 이상. 구간 요금은 요청의 모든 토큰에 적용하며 정가 조건이다.",
+        "status": "선정 기업 팀 Beta",
+        "access": "글로벌 Grok API",
+        "release": "2026-12-31",
+        "모델 ID": "grok-5-beta",
+        "입력 USD / 100만 토큰": 4,
+        "캐시 입력 USD / 100만 토큰": 0.4,
+        "출력 USD / 100만 토큰": 12
+      },
+      "source_url": "https://docs.grok.com/developers/pricing",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "grok5-beta-short-promo",
+      "model": "Grok 5 Beta",
+      "provider": "SpaceX Super Intelligence",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "글로벌 베타 50% 할인, 프롬프트 256k 미만",
+        "condition": "글로벌 기준 USD / 100만 토큰. 입력 프롬프트 256k 미만. 구간 요금은 요청의 모든 토큰에 적용하며 베타 50% 할인 조건이다.",
+        "status": "선정 기업 팀 Beta",
+        "access": "글로벌 Grok API",
+        "release": "2026-12-31",
+        "모델 ID": "grok-5-beta",
+        "입력 USD / 100만 토큰": 1,
+        "캐시 입력 USD / 100만 토큰": 0.1,
+        "출력 USD / 100만 토큰": 3
+      },
+      "source_url": "https://docs.grok.com/developers/pricing",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "grok5-beta-long-promo",
+      "model": "Grok 5 Beta",
+      "provider": "SpaceX Super Intelligence",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "글로벌 베타 50% 할인, 프롬프트 256k 이상",
+        "condition": "글로벌 기준 USD / 100만 토큰. 입력 프롬프트 256k 이상. 구간 요금은 요청의 모든 토큰에 적용하며 베타 50% 할인 조건이다.",
+        "status": "선정 기업 팀 Beta",
+        "access": "글로벌 Grok API",
+        "release": "2026-12-31",
+        "모델 ID": "grok-5-beta",
+        "입력 USD / 100만 토큰": 2,
+        "캐시 입력 USD / 100만 토큰": 0.2,
+        "출력 USD / 100만 토큰": 6
+      },
+      "source_url": "https://docs.grok.com/developers/pricing",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "grok5-beta-terminal-41-provider",
+      "model": "Grok 5 Beta",
+      "provider": "SpaceX Super Intelligence",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Terminal-Bench 4.1",
+        "condition": "SpaceXSI 발표 표 기준. Grok 4.7 xhigh 25.3%, Claude Opus 5.6 max 73.7%. 개별 도구판과 반복은 미확인.",
+        "status": "선정 기업 팀 Beta",
+        "access": "글로벌 Grok API",
+        "release": "2026-12-31",
+        "모델 ID": "grok-5-beta",
+        "평가 점수": 67.7,
+        "평가 단위": "%",
+        "추론 설정": "max",
+        "측정 주체": "SpaceXSI 발표 비교표",
+        "측정 기준일": "2026-12-31 발표"
+      },
+      "source_url": "https://spacexsi.com/news/grok-5",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "grok5-beta-officeqa-v2-provider",
+      "model": "Grok 5 Beta",
+      "provider": "SpaceX Super Intelligence",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "OfficeQA Pro V2",
+        "condition": "SpaceXSI 발표 표 기준. Grok 4.7 xhigh 51.1%, Claude Opus 5.6 max 68.9%. 개별 도구판과 반복은 미확인.",
+        "status": "선정 기업 팀 Beta",
+        "access": "글로벌 Grok API",
+        "release": "2026-12-31",
+        "모델 ID": "grok-5-beta",
+        "평가 점수": 78.9,
+        "평가 단위": "%",
+        "추론 설정": "max",
+        "측정 주체": "SpaceXSI 발표 비교표",
+        "측정 기준일": "2026-12-31 발표"
+      },
+      "source_url": "https://spacexsi.com/news/grok-5",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "grok5-beta-gbdp-provider",
+      "model": "Grok 5 Beta",
+      "provider": "SpaceX Super Intelligence",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "GDPx 1.0",
+        "condition": "SpaceXSI 발표 표의 세부값 29.9%. 발표 화면의 반올림 30%와 동일 관측. Grok 4.7 xhigh 3.9%, Claude Opus 5.6 max 33.7%.",
+        "status": "선정 기업 팀 Beta",
+        "access": "글로벌 Grok API",
+        "release": "2026-12-31",
+        "모델 ID": "grok-5-beta",
+        "평가 점수": 29.9,
+        "평가 단위": "%",
+        "추론 설정": "max",
+        "측정 주체": "SpaceXSI 발표 비교표",
+        "측정 기준일": "2026-12-31 발표"
+      },
+      "source_url": "https://spacexsi.com/news/grok-5",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "grok5-beta-terminal-science-aa",
+      "model": "Grok 5 Beta",
+      "provider": "SpaceX Super Intelligence",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Terminal-Bench-Science 0.1",
+        "condition": "Artificial Analysis 12월 31일 평가 기준. Grok 4.7 xhigh 13%. 실험별 에이전트 구성을 별도 확인해야 한다.",
+        "status": "선정 기업 팀 Beta",
+        "access": "글로벌 Grok API",
+        "release": "2026-12-31",
+        "모델 ID": "grok-5-beta",
+        "평가 점수": 79,
+        "평가 단위": "%",
+        "추론 설정": "max",
+        "측정 주체": "Artificial Analysis",
+        "측정 기준일": "2026-12-31 발표"
+      },
+      "source_url": "https://artificialanalysis.ai/articles/grok-5",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "grok5-beta-briefcase-aa",
+      "model": "Grok 5 Beta",
+      "provider": "SpaceX Super Intelligence",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "AA-Briefcase v1.1",
+        "condition": "Artificial Analysis의 지식 업무 결과 쌍대 비교. Grok 4.7 xhigh 1628 Elo. 성공률이 아니다.",
+        "status": "선정 기업 팀 Beta",
+        "access": "글로벌 Grok API",
+        "release": "2026-12-31",
+        "모델 ID": "grok-5-beta",
+        "평가 점수": 1822,
+        "평가 단위": "Elo",
+        "추론 설정": "max",
+        "측정 주체": "Artificial Analysis",
+        "측정 기준일": "2026-12-31 발표"
+      },
+      "source_url": "https://artificialanalysis.ai/articles/grok-5",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "grok5-beta-intelligence-aa-high",
+      "model": "Grok 5 Beta",
+      "provider": "SpaceX Super Intelligence",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Artificial Analysis Intelligence Index v5.1.1",
+        "condition": "12월 31일 공개한 9개 평가 종합. 해당 시험 과제당 USD 2.98. 측정 비용이며 서비스 고정 요금이 아니다.",
+        "status": "선정 기업 팀 Beta",
+        "access": "글로벌 Grok API",
+        "release": "2026-12-31",
+        "모델 ID": "grok-5-beta",
+        "평가 점수": 60,
+        "평가 단위": "지수 점",
+        "추론 설정": "high",
+        "측정 주체": "Artificial Analysis",
+        "측정 기준일": "2026-12-31 발표"
+      },
+      "source_url": "https://artificialanalysis.ai/articles/grok-5",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "grok5-beta-intelligence-aa-max",
+      "model": "Grok 5 Beta",
+      "provider": "SpaceX Super Intelligence",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Artificial Analysis Intelligence Index v5.1.1",
+        "condition": "12월 31일 공개한 9개 평가 종합. 해당 시험 과제당 USD 6.97. 측정 비용이며 서비스 고정 요금이 아니다.",
+        "status": "선정 기업 팀 Beta",
+        "access": "글로벌 Grok API",
+        "release": "2026-12-31",
+        "모델 ID": "grok-5-beta",
+        "평가 점수": 60,
+        "평가 단위": "지수 점",
+        "추론 설정": "max",
+        "측정 주체": "Artificial Analysis",
+        "측정 기준일": "2026-12-31 발표"
+      },
+      "source_url": "https://artificialanalysis.ai/articles/grok-5",
+      "checked_on": "2027-01-02"
+    }
+  ]
+}
