@@ -957,7 +957,7 @@
     "qwen-audio-4-asr-model-guide": "e9f659d2e784bb8aea11ef54823f76043e0bfa1eb10626e4f857c885e888a878",
     "qwen-audio-4-asr-streaming-model-guide": "b5cae895f56b9f7f9929cb9106abbdc52e4f93b38e1c98d7034597ed8881fae6",
     "qwen-audio-4-tts-model-guide": "2cae3634daa574178c967a941dafab3454477e6122020351699d4c49e80de61e",
-    "qwen3-7-text-embedding-model-guide": "8bc87a75efd90ba21afddf2d76d87e219d95fc1f8fc1aff336f434cfbbe763a4"
+    "qwen3-7-text-embedding-model-guide": "d1ee79dad084ecc232f62016b067f3fffb9871e8d207ded7021c6aaaeacadbdb"
   },
   "model_introduction_editions": {
     "muse-wonder-model-guide": [
@@ -1596,7 +1596,7 @@
     "qwen-audio-4-asr-model-guide": "e9f659d2e784bb8aea11ef54823f76043e0bfa1eb10626e4f857c885e888a878",
     "qwen-audio-4-asr-streaming-model-guide": "b5cae895f56b9f7f9929cb9106abbdc52e4f93b38e1c98d7034597ed8881fae6",
     "qwen-audio-4-tts-model-guide": "2cae3634daa574178c967a941dafab3454477e6122020351699d4c49e80de61e",
-    "qwen3-7-text-embedding-model-guide": "8bc87a75efd90ba21afddf2d76d87e219d95fc1f8fc1aff336f434cfbbe763a4"
+    "qwen3-7-text-embedding-model-guide": "d1ee79dad084ecc232f62016b067f3fffb9871e8d207ded7021c6aaaeacadbdb"
   },
   "model_introduction_purpose_editions": {
     "lfm-2-5-24b-a2b-model-guide": [
@@ -2224,7 +2224,7 @@
     "qwen-audio-4-asr-model-guide": "e9f659d2e784bb8aea11ef54823f76043e0bfa1eb10626e4f857c885e888a878",
     "qwen-audio-4-asr-streaming-model-guide": "b5cae895f56b9f7f9929cb9106abbdc52e4f93b38e1c98d7034597ed8881fae6",
     "qwen-audio-4-tts-model-guide": "2cae3634daa574178c967a941dafab3454477e6122020351699d4c49e80de61e",
-    "qwen3-7-text-embedding-model-guide": "8bc87a75efd90ba21afddf2d76d87e219d95fc1f8fc1aff336f434cfbbe763a4"
+    "qwen3-7-text-embedding-model-guide": "d1ee79dad084ecc232f62016b067f3fffb9871e8d207ded7021c6aaaeacadbdb"
   },
   "model_introduction_reader_editions": {
     "nemotron-3-5-super-vl-model-guide": [
@@ -2779,7 +2779,8 @@
       "2cae3634daa574178c967a941dafab3454477e6122020351699d4c49e80de61e"
     ],
     "qwen3-7-text-embedding-model-guide": [
-      "8bc87a75efd90ba21afddf2d76d87e219d95fc1f8fc1aff336f434cfbbe763a4"
+      "8bc87a75efd90ba21afddf2d76d87e219d95fc1f8fc1aff336f434cfbbe763a4",
+      "d1ee79dad084ecc232f62016b067f3fffb9871e8d207ded7021c6aaaeacadbdb"
     ]
   }
 }

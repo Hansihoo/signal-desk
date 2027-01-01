@@ -340,6 +340,10 @@
     {
       "id": "official-qwen-audio-embedding-facts-2027-01-02",
       "path": "ai_model_facts.2027-01-02.qwen-audio-embedding.json"
+    },
+    {
+      "id": "official-qwen-embedding-regional-facts-2027-01-02",
+      "path": "ai_model_facts.2027-01-02.qwen-embedding-regions.json"
     }
   ]
 }

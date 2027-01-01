@@ -855,6 +855,11 @@
       "id": "qwen-audio-embedding-guides-2027-01-02",
       "input": "research_reports.2027-01-02.qwen-audio-embedding.json",
       "quality": "research_quality.2027-01-02.qwen-audio-embedding.json"
+    },
+    {
+      "id": "qwen-embedding-regional-availability-revision-2027-01-02",
+      "input": "research_reports.2027-01-02.qwen-embedding-regions.json",
+      "quality": "research_quality.2027-01-02.qwen-embedding-regions.json"
     }
   ]
 }

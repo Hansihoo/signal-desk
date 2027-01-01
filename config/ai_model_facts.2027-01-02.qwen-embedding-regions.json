@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "qwen3-7-text-embedding-spec",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "벡터 차원과 입력 제한",
+        "condition": "제품 비교 문서의 입력 제한 128000 토큰. 모델 카드 문맥 표기 131072와 구분. 벡터 256~2560, 기본 1024. 공급사 최초 중국 카탈로그 2026-07-15, 싱가포르 International 2026-07-31. 2026-12-31은 여러 글로벌 리전의 추가 등록일이다.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-07-15",
+        "모델 ID": "qwen3.7-text-embedding",
+        "context": 128000,
+        "기본 벡터 차원": 1024,
+        "최대 벡터 차원": 2560,
+        "글로벌 리전 확대": "2026-12-31"
+      },
+      "source_url": "https://help.aliyun.com/en/model-studio/embedding",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-sg-international",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "싱가포르 International",
+        "condition": "일반 입력 100만 토큰의 USD 정가. Global 경로와 구분. 공급사 최초 중국 카탈로그 2026-07-15, 싱가포르 International 2026-07-31. 2026-12-31은 여러 글로벌 리전의 추가 등록일이다.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-07-15",
+        "모델 ID": "qwen3.7-text-embedding",
+        "입력 USD / 100만 토큰": 0.07,
+        "글로벌 리전 확대": "2026-12-31"
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-sg-global",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "싱가포르 Global",
+        "condition": "일반 입력 100만 토큰의 USD 정가. 공급사 최초 중국 카탈로그 2026-07-15, 싱가포르 International 2026-07-31. 2026-12-31은 여러 글로벌 리전의 추가 등록일이다.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-07-15",
+        "모델 ID": "qwen3.7-text-embedding",
+        "입력 USD / 100만 토큰": 0.069,
+        "글로벌 리전 확대": "2026-12-31"
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-bj-standard",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "중국 베이징 일반",
+        "condition": "QwenCloud 영문 표의 USD 일반 입력 정가. 공급사 최초 중국 카탈로그 2026-07-15, 싱가포르 International 2026-07-31. 2026-12-31은 여러 글로벌 리전의 추가 등록일이다.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-07-15",
+        "모델 ID": "qwen3.7-text-embedding",
+        "입력 USD / 100만 토큰": 0.069,
+        "글로벌 리전 확대": "2026-12-31"
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-bj-batch",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "중국 베이징 배치",
+        "condition": "QwenCloud 영문 표의 USD 배치 입력 단가. 원문의 값 0.035. 공급사 최초 중국 카탈로그 2026-07-15, 싱가포르 International 2026-07-31. 2026-12-31은 여러 글로벌 리전의 추가 등록일이다.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-07-15",
+        "모델 ID": "qwen3.7-text-embedding",
+        "입력 USD / 100만 토큰": 0.035,
+        "글로벌 리전 확대": "2026-12-31"
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-bj-cny",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "중국 베이징 일반 CNY",
+        "condition": "Alibaba Cloud Model Studio CNY 정가. USD 표에서 환산하지 않음. 공급사 최초 중국 카탈로그 2026-07-15, 싱가포르 International 2026-07-31. 2026-12-31은 여러 글로벌 리전의 추가 등록일이다.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-07-15",
+        "모델 ID": "qwen3.7-text-embedding",
+        "입력 CNY / 100만 토큰": 0.5,
+        "글로벌 리전 확대": "2026-12-31"
+      },
+      "source_url": "https://help.aliyun.com/en/model-studio/qwen3-7-text-embedding",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-bj-batch-cny",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "중국 베이징 배치 CNY",
+        "condition": "Alibaba Cloud Model Studio CNY 배치 정가. 공급사 최초 중국 카탈로그 2026-07-15, 싱가포르 International 2026-07-31. 2026-12-31은 여러 글로벌 리전의 추가 등록일이다.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-07-15",
+        "모델 ID": "qwen3.7-text-embedding",
+        "입력 CNY / 100만 토큰": 0.25,
+        "글로벌 리전 확대": "2026-12-31"
+      },
+      "source_url": "https://help.aliyun.com/en/model-studio/qwen3-7-text-embedding",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-supplier-mteb",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "MTEB 다국어, 중국어·영어 및 코드 검색",
+        "condition": "Alibaba Cloud 모델 카드의 v4 대비 공급사 상대 개선 주장. 절대 점수, 세부 평가판 및 한국어 점수 미공개. 공급사 최초 중국 카탈로그 2026-07-15, 싱가포르 International 2026-07-31. 2026-12-31은 여러 글로벌 리전의 추가 등록일이다.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-07-15",
+        "모델 ID": "qwen3.7-text-embedding",
+        "평가 점수": 20,
+        "평가 단위": "상대 개선율 %",
+        "측정 주체": "Alibaba Cloud",
+        "글로벌 리전 확대": "2026-12-31"
+      },
+      "source_url": "https://help.aliyun.com/en/model-studio/qwen3-7-text-embedding",
+      "checked_on": "2027-01-02"
+    }
+  ]
+}

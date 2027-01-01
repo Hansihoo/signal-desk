@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "qwen3-7-text-embedding-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2027-01-02",
+      "title": "Qwen3.7 Text Embedding, 글로벌 배포 확대와 긴 입력 조건",
+      "description": "7월에 공개된 임베딩 모델이 지원하는 검색 조건과 12월 31일 글로벌 배포를 구분한다.",
+      "deck": "Qwen3.7 Text Embedding은 7월 15일 중국 카탈로그에 처음 등록됐고, 12월 31일 글로벌 제공 지역이 확대됐다. 제품 비교 안내는 128,000 입력 토큰과 기본 1,024차원을 명시한다. 싱가포르 International 입력 100만 토큰 정가는 USD 0.07이다.",
+      "scope": "모델 사양, 평가와 제공 조건",
+      "source_note": "2027년 1월 2일 KST에 공식 원문을 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "Qwen3.7 Text Embedding은 7월 15일 중국 카탈로그에 처음 등록됐고, 12월 31일 글로벌 제공 지역이 확대됐다. 제품 비교 안내는 128,000 입력 토큰과 기본 1,024차원을 명시한다. 싱가포르 International 입력 100만 토큰 정가는 USD 0.07이다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ]
+        }
+      ],
+      "highlights": [
+        "Qwen3.7 Text Embedding은 7월 15일 중국 카탈로그에 처음 등록됐고, 12월 31일 글로벌 제공 지역이 확대됐다. 제품 비교 안내는 128,000 입력 토큰과 기본 1,024차원을 명시한다. 싱가포르 International 입력 100만 토큰 정가는 USD 0.07이다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://docs.qwencloud.com/changelog/models",
+          "title": "QwenCloud 날짜별 공식 출시 목록",
+          "description": "모델 ID가 올라온 날짜와 제공 리전을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s2",
+          "url": "https://help.aliyun.com/en/model-studio/qwen3-7-text-embedding",
+          "title": "Alibaba Cloud Qwen3.7 임베딩 모델",
+          "description": "공급사 상대 성능 설명, 지역과 문맥 사양을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s3",
+          "url": "https://help.aliyun.com/en/model-studio/embedding",
+          "title": "Alibaba Cloud 임베딩 모델 세대 비교",
+          "description": "벡터 차원, 입력 제한, 지원 언어와 이전 v4을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/BAAI/bge-m3",
+          "title": "BAAI BGE-M3 공식 모델 카드",
+          "description": "로컬 실행 가능한 공개 경쟁 모델의 차원과 입력 길이을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s5",
+          "url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+          "title": "QwenCloud 공식 모델 가격",
+          "description": "지역, 정가, 무료 한도와 과금 규칙을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s6",
+          "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+          "title": "Alibaba Cloud 중국 최초 등록 및 지역 이력",
+          "description": "7월 중국 카탈로그의 최초 등록과 7월 국제 등록, 9월 Flash 및 연말 지역 표기을 2027년 1월 2일 KST에 확인했다."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "긴 문서 본문을 한 번에 벡터화할 수 있는 길이와 요청량이 늘었다. 기존 벡터 재생성 비용 및 같은 검색 자료에서의 비교가 실제 이전 판단에 필요하다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "128,000은 비교 문서의 입력 제한이며 개별 모델 카드의 문맥 창 표기 131,072와 구분했다. 공급사 20%의 상대값에서 원점수·데이터 분할·평가판 및 한국어 개별 값은 확인하지 못했다. 12월 31일 항목은 여러 리전의 제공 변화이며 새로운 가중치 판의 근거는 확인하지 못했다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "긴 입력과 벡터 차원",
+          "lead": "임베딩은 검색과 분류에 쓰는 수치 벡터다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "긴 입력과 벡터 차원",
+              "text": "기존 text-embedding-v4와 기본 1,024차원은 같지만 동일 차원이라는 이유로 서로 다른 모델의 벡터를 한 색인에서 섞을 수 없다. 공식 비교표의 입력 길이는 33,000에서 128,000 토큰으로 늘고, 요청 내 텍스트 수는 10에서 20으로 늘었다. 새 모델은 최대 2,560차원이며 64와 128차원 선택은 비교표의 이전 모델에만 있다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s3",
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rollout",
+          "title": "중국 선공개와 글로벌 제공 확대",
+          "lead": "모델의 이름은 같으며 최초 등록과 배포 지역이 달라진 시점은 다르다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "중국 선공개와 글로벌 제공 확대",
+              "text": "Alibaba Cloud 중국 공식 목록은 2026년 7월 15일 텍스트 벡터 모델을 등록했다. 7월 31일에는 싱가포르 International 제공을 표시했다. QwenCloud 12월 31일 목록은 여러 지역의 Global 제공을 별도로 기록한다. 9월 1일 중국 공식 목록의 Flash는 또 다른 모델 ID로 이미 등록돼 있어 이번 확대와 구분한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s6",
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evaluation",
+          "title": "공급사 검색 평가의 범위",
+          "lead": "공급사는 MTEB 다국어 및 중국어·영어, 코드 검색에서 20%의 개선을 제시한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공급사 검색 평가의 범위",
+              "text": "검색·분류 전반의 독립 검증이나 평균 정확도와 같지 않다. 로컬 BGE-M3는 1,024차원, 입력 8,192토큰의 공개 비교군이다. 같은 데이터 분할과 차원에서 검색 품질을 비교한 수치는 확인하지 못했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pricing",
+          "title": "리전과 배치의 과금 차이",
+          "lead": "싱가포르 International은 USD 0.07, Global은 USD 0.069로 100만 입력 토큰 기준이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "리전과 배치의 과금 차이",
+              "text": "베이징 QwenCloud USD 표에서 일반 USD 0.069, 배치 USD 0.035다. Alibaba Cloud Model Studio 문서는 별도 CNY 정가 일반 0.5, 배치 0.25를 제시한다. 두 통화를 임의 환산하지 않았다. 모델 카드에서 베이징은 배치 가능, 싱가포르와 미국 Virginia는 배치 미지원으로 기재한다. 검색 색인 재생성에는 입력 비용이 다시 든다.",
+              "kind": "fact",
+              "source_ids": [
+                "s5",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 제공 조건 비교",
+          "columns": [
+            "모델",
+            "사양과 제공 방식",
+            "공식 평가와 조건",
+            "표준 요금과 이용 조건"
+          ],
+          "note": "평가판, 배포 범위와 원문 단위가 같은 경우에만 수치를 직접 비교할 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "Qwen3.7 Text Embedding",
+                "기본 1,024차원, 최대 2,560차원, 안내 입력 128,000토큰",
+                "공급사 MTEB 검색 계열 20% 개선 보고. 절대값 미확인.",
+                "싱가포르 International USD 0.07/100만 입력 토큰"
+              ],
+              "source_ids": [
+                "s2",
+                "s3",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "text-embedding-v4",
+                "기본 1,024차원, 최대 2,048차원, 안내 입력 33,000토큰",
+                "동일 공급사 서술의 이전 세대. 동일 판 절대값 미확인.",
+                "싱가포르 International USD 0.07/100만 입력 토큰"
+              ],
+              "source_ids": [
+                "s2",
+                "s3",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "BGE-M3",
+                "공개 모델, 1,024차원, 최대 8,192토큰",
+                "동일 시험의 대응 수치는 미확인.",
+                "로컬 실행 가능. 이 기준의 호스팅 정가와 인프라 비용 미확인."
+              ],
+              "source_ids": [
+                "s4",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
