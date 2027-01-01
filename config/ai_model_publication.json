@@ -336,6 +336,10 @@
     {
       "id": "official-grok-5-beta-facts-2027-01-02",
       "path": "ai_model_facts.2027-01-02.grok-5-beta.json"
+    },
+    {
+      "id": "official-qwen-audio-embedding-facts-2027-01-02",
+      "path": "ai_model_facts.2027-01-02.qwen-audio-embedding.json"
     }
   ]
 }

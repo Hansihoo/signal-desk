@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "qwen-audio-4-live-spec",
+      "model": "Qwen-Audio-4-Live",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "음성 입출력과 기본 beta",
+        "condition": "WebSocket 안내 입력 16kHz, 출력 24kHz PCM. session.model 기본 beta. 백엔드 작업 위임은 별도.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-live",
+        "기본 세션 모델": "beta",
+        "입력 샘플링 Hz": 16000,
+        "출력 샘플링 Hz": 24000
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/speech/qwen-audio-live",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-live-sg",
+      "model": "Qwen-Audio-4-Live",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "싱가포르 International",
+        "condition": "세션 일시 정지 이벤트 후에만 대기 단가. 백엔드 토큰 별도.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-live",
+        "활성 USD / 초": 0.00065,
+        "대기 USD / 초": 0.000325
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-live-bj",
+      "model": "Qwen-Audio-4-Live",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "중국 베이징",
+        "condition": "영문 원문 USD 기준. 활성·대기 세션 시간 및 백엔드 토큰은 별도.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-live",
+        "활성 USD / 초": 0.000424,
+        "대기 USD / 초": 0.000212
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-live-aa-index",
+      "model": "Qwen-Audio-4-Live",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Speech to Speech Index 2027-01-02 표본",
+        "condition": "alpha 설정. 기본 beta와 구분. 대화 역학과 에이전트 성능 공란.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-live",
+        "평가 점수": 89,
+        "평가 단위": "지수 점",
+        "측정 주체": "Artificial Analysis"
+      },
+      "source_url": "https://artificialanalysis.ai/speech-to-speech",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-live-aa-preference",
+      "model": "Qwen-Audio-4-Live",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Arena Preference Elo 2027-01-02 표본",
+        "condition": "alpha 설정. Grok Voice 3.0 1064, 3.1 Realtime Flash 982.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-live",
+        "평가 점수": 970,
+        "평가 단위": "Elo",
+        "측정 주체": "Artificial Analysis"
+      },
+      "source_url": "https://artificialanalysis.ai/speech-to-speech",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-live-aa-ttfa",
+      "model": "Qwen-Audio-4-Live",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Big Bench Audio 첫 음성 2027-01-02 표본",
+        "condition": "alpha 설정에서 음성의 첫 응답까지 걸린 시간. Grok Voice 3.0은 0.81초.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-live",
+        "평가 점수": 1.76,
+        "평가 단위": "초",
+        "측정 주체": "Artificial Analysis"
+      },
+      "source_url": "https://artificialanalysis.ai/speech-to-speech",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-asr-spec",
+      "model": "Qwen-Audio-4-ASR",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "녹음 음성 인식",
+        "condition": "비실시간 전사, 언어 자동 감지 및 화자 구분. 한국어 포함.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-asr",
+        "지원 언어 수": 153
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/speech/speech-to-text-models",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-asr-sg",
+      "model": "Qwen-Audio-4-ASR",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "싱가포르 International",
+        "condition": "녹음 전체와 무음 포함. 출력 미청구. 조건 충족 계정 무료 36000초.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-asr",
+        "입력 USD / 초": 3e-05
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-asr-bj",
+      "model": "Qwen-Audio-4-ASR",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "중국 베이징",
+        "condition": "영문 원문 USD 기준. 전체 입력 오디오, 무음 포함. 출력 미청구.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-asr",
+        "입력 USD / 초": 2.8e-05
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-asr-eu",
+      "model": "Qwen-Audio-4-ASR",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "프랑크푸르트 EU",
+        "condition": "전체 입력 오디오 및 무음 포함. 출력 미청구.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-asr",
+        "입력 USD / 초": 3e-05
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-asr-aa-wer",
+      "model": "Qwen-Audio-4-ASR",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "AA-WER v2.2 비실시간",
+        "condition": "약 8시간 세 데이터셋, 음성 길이 가중. Seed ASR 2.5 1.59%. Streaming 모델에 적용하지 않음.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-asr",
+        "평가 점수": 1.58,
+        "평가 단위": "% 단어 오류율",
+        "측정 주체": "Artificial Analysis"
+      },
+      "source_url": "https://artificialanalysis.ai/speech-to-text/non-streaming/",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-asr-streaming-spec",
+      "model": "Qwen-Audio-4-ASR Streaming",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "스트리밍 중간 결과",
+        "condition": "한국어 포함. 실시간 화자 구분은 초대 전용. 비실시간 평가를 승계하지 않는다.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-asr-streaming",
+        "지원 언어 수": 153
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/speech/speech-to-text-models",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-asr-streaming-sg",
+      "model": "Qwen-Audio-4-ASR Streaming",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "싱가포르 International",
+        "condition": "마지막 감지 문장 이후 무음 제외, 앞 무음과 중간 공백 포함. 초 단위 반올림.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-asr-streaming",
+        "입력 USD / 초": 5e-05
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-asr-streaming-bj",
+      "model": "Qwen-Audio-4-ASR Streaming",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "중국 베이징",
+        "condition": "영문 원문 USD, 마지막 감지 문장 뒤는 제외. 출력 미청구.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-asr-streaming",
+        "입력 USD / 초": 3.5e-05
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-tts-spec",
+      "model": "Qwen-Audio-4-TTS",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "음성 합성",
+        "condition": "텍스트 입력. 말투와 음색을 분리하고 길이 및 단어 강조를 조절.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-tts"
+      },
+      "source_url": "https://www.qwencloud.com/models/qwen-audio-4-tts?region=ap-southeast-1",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-tts-sg",
+      "model": "Qwen-Audio-4-TTS",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "싱가포르 International",
+        "condition": "입력 글자 과금. 출력 별도 미청구.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-tts",
+        "입력 USD / 1만 글자": 0.2
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-tts-bj",
+      "model": "Qwen-Audio-4-TTS",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "중국 베이징",
+        "condition": "영문 원문 USD 기준. 입력 글자 과금.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-tts",
+        "입력 USD / 1만 글자": 0.197866
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen-audio-4-tts-aa-preference",
+      "model": "Qwen-Audio-4-TTS",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "Provider Voice Arena 2027-01-02 표본",
+        "condition": "공급자 음성의 청취 선호도 상대평점. 한국어 발음 정확도와는 구분.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-30",
+        "모델 ID": "qwen-audio-4-tts",
+        "평가 점수": 1370,
+        "평가 단위": "Elo",
+        "측정 주체": "Artificial Analysis"
+      },
+      "source_url": "https://artificialanalysis.ai/text-to-speech/models/qwen-audio-4-tts-provider-voice",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-spec",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 사양",
+        "suite": "벡터 차원과 입력 제한",
+        "condition": "제품 비교 문서의 입력 제한 128000 토큰. 모델 카드 문맥 표기 131072와 구분. 벡터 256~2560, 기본 1024.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-31",
+        "모델 ID": "qwen3.7-text-embedding",
+        "context": 128000,
+        "기본 벡터 차원": 1024,
+        "최대 벡터 차원": 2560
+      },
+      "source_url": "https://help.aliyun.com/en/model-studio/embedding",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-sg-international",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "싱가포르 International",
+        "condition": "일반 입력 100만 토큰의 USD 정가. Global 경로와 구분.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-31",
+        "모델 ID": "qwen3.7-text-embedding",
+        "입력 USD / 100만 토큰": 0.07
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-sg-global",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "싱가포르 Global",
+        "condition": "일반 입력 100만 토큰의 USD 정가.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-31",
+        "모델 ID": "qwen3.7-text-embedding",
+        "입력 USD / 100만 토큰": 0.069
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-bj-standard",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "중국 베이징 일반",
+        "condition": "QwenCloud 영문 표의 USD 일반 입력 정가.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-31",
+        "모델 ID": "qwen3.7-text-embedding",
+        "입력 USD / 100만 토큰": 0.069
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-bj-batch",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "중국 베이징 배치",
+        "condition": "QwenCloud 영문 표의 USD 배치 입력 단가. 원문의 값 0.035.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-31",
+        "모델 ID": "qwen3.7-text-embedding",
+        "입력 USD / 100만 토큰": 0.035
+      },
+      "source_url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-bj-cny",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "중국 베이징 일반 CNY",
+        "condition": "Alibaba Cloud Model Studio CNY 정가. USD 표에서 환산하지 않음.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-31",
+        "모델 ID": "qwen3.7-text-embedding",
+        "입력 CNY / 100만 토큰": 0.5
+      },
+      "source_url": "https://help.aliyun.com/en/model-studio/qwen3-7-text-embedding",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-bj-batch-cny",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 요금",
+        "suite": "중국 베이징 배치 CNY",
+        "condition": "Alibaba Cloud Model Studio CNY 배치 정가.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-31",
+        "모델 ID": "qwen3.7-text-embedding",
+        "입력 CNY / 100만 토큰": 0.25
+      },
+      "source_url": "https://help.aliyun.com/en/model-studio/qwen3-7-text-embedding",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "qwen3-7-text-embedding-supplier-mteb",
+      "model": "Qwen3.7 Text Embedding",
+      "provider": "Alibaba Cloud / QwenCloud",
+      "fields": {
+        "kind": "공식 평가",
+        "suite": "MTEB 다국어, 중국어·영어 및 코드 검색",
+        "condition": "Alibaba Cloud 모델 카드의 v4 대비 공급사 상대 개선 주장. 절대 점수, 세부 평가판 및 한국어 점수 미공개.",
+        "status": "공개 호스팅 API",
+        "access": "공식 지역별 API",
+        "release": "2026-12-31",
+        "모델 ID": "qwen3.7-text-embedding",
+        "평가 점수": 20,
+        "평가 단위": "상대 개선율 %",
+        "측정 주체": "Alibaba Cloud"
+      },
+      "source_url": "https://help.aliyun.com/en/model-studio/qwen3-7-text-embedding",
+      "checked_on": "2027-01-02"
+    }
+  ]
+}

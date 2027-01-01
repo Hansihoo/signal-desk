@@ -2,6 +2,11 @@
   "schema_version": 1,
   "featured_report_id": "mcp-apps-workflows",
   "report_ids": [
+    "qwen-audio-4-live-model-guide",
+    "qwen-audio-4-asr-model-guide",
+    "qwen-audio-4-asr-streaming-model-guide",
+    "qwen-audio-4-tts-model-guide",
+    "qwen3-7-text-embedding-model-guide",
     "xai-grok-5-beta-model-guide",
     "qwen-image-3-5-model-guide",
     "agnes-3-1-pro-model-guide",
@@ -845,6 +850,11 @@
       "id": "xai-grok-5-beta-guide-2027-01-02",
       "input": "research_reports.2027-01-02.grok-5-beta.json",
       "quality": "research_quality.2027-01-02.grok-5-beta.json"
+    },
+    {
+      "id": "qwen-audio-embedding-guides-2027-01-02",
+      "input": "research_reports.2027-01-02.qwen-audio-embedding.json",
+      "quality": "research_quality.2027-01-02.qwen-audio-embedding.json"
     }
   ]
 }

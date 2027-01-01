@@ -1,0 +1,1013 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "qwen-audio-4-live-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2027-01-02",
+      "title": "Qwen-Audio-4-Live, 양방향 음성 대화와 대기 과금",
+      "description": "Qwen의 새 음성 대화 API를 3.1 Live와 외부 평가의 경쟁 제품에 대조한다.",
+      "deck": "12월 30일 출시된 Qwen-Audio-4-Live는 말하는 도중의 끼어들기와 작업 위임을 지원한다. 싱가포르 International은 활성 USD 0.000650/초, 대기 USD 0.000325/초다. 독립 평가에서 89점을 받은 것은 API 기본 beta와 별도로 구분되는 alpha다.",
+      "scope": "모델 사양, 평가와 제공 조건",
+      "source_note": "2027년 1월 2일 KST에 공식 원문을 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "12월 30일 출시된 Qwen-Audio-4-Live는 말하는 도중의 끼어들기와 작업 위임을 지원한다. 싱가포르 International은 활성 USD 0.000650/초, 대기 USD 0.000325/초다. 독립 평가에서 89점을 받은 것은 API 기본 beta와 별도로 구분되는 alpha다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "highlights": [
+        "12월 30일 출시된 Qwen-Audio-4-Live는 말하는 도중의 끼어들기와 작업 위임을 지원한다. 싱가포르 International은 활성 USD 0.000650/초, 대기 USD 0.000325/초다. 독립 평가에서 89점을 받은 것은 API 기본 beta와 별도로 구분되는 alpha다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://docs.qwencloud.com/changelog/models",
+          "title": "QwenCloud 날짜별 공식 출시 목록",
+          "description": "모델 ID가 올라온 날짜와 제공 리전을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.qwencloud.com/developer-guides/speech/qwen-audio-live",
+          "title": "QwenCloud 실시간 음성 안내",
+          "description": "동시 발화, 음성 연결, 백엔드 위임과 버전을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s3",
+          "url": "https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1",
+          "title": "QwenCloud Audio 4 Live 공식 모델",
+          "description": "공급자의 양방향 음성 제품 사양과 지원 모드을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s4",
+          "url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+          "title": "QwenCloud 공식 모델 가격",
+          "description": "지역, 정가, 무료 한도와 과금 규칙을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s5",
+          "url": "https://artificialanalysis.ai/speech-to-speech",
+          "title": "Artificial Analysis 음성 대화 원본 평가",
+          "description": "독립 조사에서 시험한 alpha의 품질과 지연 수치을 2027년 1월 2일 KST에 확인했다."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "활성·대기 시간의 비율과 추가 백엔드 비용이 예산을 바꾼다. alpha의 평가 결과만으로 기본 beta의 대화 품질이나 실제 지연을 단정할 수 없다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "독립 평가의 alpha 점수를 beta에 귀속할 수 없다. API 안내와 테스트의 음성·백엔드가 일치하는지, 한국어 성능 및 서비스 지연은 확인하지 못했다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "양방향 음성과 응답 모드",
+          "lead": "음성을 보내는 동안 모델의 음성을 함께 받을 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "양방향 음성과 응답 모드",
+              "text": "공식 안내의 WebSocket 예에서는 입력 16kHz 및 출력 24kHz PCM을 사용한다. 연결 모델 ID는 qwen-audio-4-live이며 세션 모델 기본값은 beta다. 백엔드가 붙는 Responses 모드에서는 대화와 작업 위임을 분리한다. 지정한 백엔드의 토큰 요금은 세션 요금에 별도로 더해진다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evaluation",
+          "title": "alpha 평가에서 달라진 품질과 지연",
+          "lead": "Artificial Analysis의 음성 대화 종합 지수에서 alpha는 89점이었다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "alpha 평가에서 달라진 품질과 지연",
+              "text": "같은 표의 3.1 Realtime Flash는 85점이고, 첫 음성까지 2.09초 대 alpha 1.76초였다. 선호도는 각각 982와 970 Elo로 순서가 반대다. Grok Voice 3.0은 86점이지만 첫 음성은 0.81초, 선호도 1,064 Elo다. alpha의 대화 역학과 에이전트 성능 열은 비어 있어 그 두 기준의 우위를 판단할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s5",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pricing",
+          "title": "활성 시간과 대기 시간의 단가",
+          "lead": "대기 상태는 공식 일시 정지 이벤트가 도달한 뒤부터 계산한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "활성 시간과 대기 시간의 단가",
+              "text": "음소거나 입력이 없는 것만으로 대기 단가로 내려가지 않는다. 싱가포르 International에서 3.1 Live는 USD 0.000710/초이고 별도 대기 단가가 없다. 베이징의 4 Live는 활성 USD 0.000424 및 대기 USD 0.000212/초다. 평가지의 시간당 테스트 비용과 공급사의 초당 요금은 다른 값이다.",
+              "kind": "fact",
+              "source_ids": [
+                "s4",
+                "s2",
+                "s5"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 제공 조건 비교",
+          "columns": [
+            "모델",
+            "사양과 제공 방식",
+            "공식 평가와 조건",
+            "표준 요금과 이용 조건"
+          ],
+          "note": "평가판, 배포 범위와 원문 단위가 같은 경우에만 수치를 직접 비교할 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "Qwen-Audio-4-Live",
+                "음성 대화, 기본 beta, 16kHz 입력과 24kHz 출력 예시",
+                "alpha 종합 89점, 첫 음성 1.76초, 선호도 970 Elo",
+                "싱가포르 활성 0.000650, 대기 0.000325 USD/초"
+              ],
+              "source_ids": [
+                "s2",
+                "s5",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Qwen-Audio-3.1-Live",
+                "이전 세대 실시간 음성 API",
+                "같은 평가 표의 3.1 Realtime Flash는 별도 모델로 점수를 옮겨 쓸 수 없다.",
+                "싱가포르 활성 USD 0.000710/초. 별도 대기 단가 없음."
+              ],
+              "source_ids": [
+                "s4",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "Grok Voice 3.0",
+                "독립 평가의 실시간 음성 비교 대상",
+                "종합 86점, 첫 음성 0.81초, 선호도 1,064 Elo",
+                "같은 테스트 기준의 별도 표준 단가 미확인"
+              ],
+              "source_ids": [
+                "s5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qwen-audio-4-asr-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2027-01-02",
+      "title": "Qwen-Audio-4-ASR, 녹음 전사와 화자 구분",
+      "description": "비실시간 전사의 정확도, 화자 정보와 초당 가격을 실시간 모델 및 이전 세대와 비교한다.",
+      "deck": "12월 30일 등록된 Qwen-Audio-4-ASR은 녹음의 발화 구간과 화자를 표시한다. 독립 비실시간 AA-WER v2.2에서 단어 오류율 1.58%를 기록했다. 싱가포르 International 정가는 녹음 전체 1초당 USD 0.00003이다.",
+      "scope": "모델 사양, 평가와 제공 조건",
+      "source_note": "2027년 1월 2일 KST에 공식 원문을 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "12월 30일 등록된 Qwen-Audio-4-ASR은 녹음의 발화 구간과 화자를 표시한다. 독립 비실시간 AA-WER v2.2에서 단어 오류율 1.58%를 기록했다. 싱가포르 International 정가는 녹음 전체 1초당 USD 0.00003이다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "highlights": [
+        "12월 30일 등록된 Qwen-Audio-4-ASR은 녹음의 발화 구간과 화자를 표시한다. 독립 비실시간 AA-WER v2.2에서 단어 오류율 1.58%를 기록했다. 싱가포르 International 정가는 녹음 전체 1초당 USD 0.00003이다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://docs.qwencloud.com/changelog/models",
+          "title": "QwenCloud 날짜별 공식 출시 목록",
+          "description": "모델 ID가 올라온 날짜와 제공 리전을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.qwencloud.com/developer-guides/speech/speech-to-text-models",
+          "title": "QwenCloud 음성 인식 모델 비교",
+          "description": "실시간 중간 결과와 파일 인식의 범위, 언어, 화자 구분 조건을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s3",
+          "url": "https://www.qwencloud.com/models/qwen-audio-4-asr?region=ap-southeast-1&service-site=international",
+          "title": "QwenCloud Audio 4 ASR 공식 모델",
+          "description": "비실시간 API와 문서 출력의 사양을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s4",
+          "url": "https://artificialanalysis.ai/speech-to-text/non-streaming/",
+          "title": "Artificial Analysis 비실시간 전사 원본 평가",
+          "description": "평가 구성, 비실시간 단어 오류율과 경쟁 모델을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s5",
+          "url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+          "title": "QwenCloud 공식 모델 가격",
+          "description": "지역, 정가, 무료 한도와 과금 규칙을 2027년 1월 2일 KST에 확인했다."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "파일 전사에서 화자와 시간표시를 함께 보존할 때 검토할 가치가 있다. 한국어 검수 비용과 화자 혼동은 공개 평균 단어 오류율과 별도로 비교해야 한다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "독립 WER은 해당 데이터의 단어 오류율이다. 한국어·동시 발화·화자 구분의 실측 점수 및 운영 환경 속도까지 확인한 것은 아니다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "녹음 전사와 화자 표기",
+          "lead": "파일 기반 전사에서는 녹음과 문맥을 함께 전달할 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "녹음 전사와 화자 표기",
+              "text": "공식 지원은 한국어를 포함한 153개 언어와 언어 전환이다. 화자 표시와 시간표시, 미리 등록한 단어 목록 또는 요청별 키워드를 사용할 수 있다. 화자 표기 지원 자체는 화자 식별 정확도 보장과 다르며, 출력 구조와 오류율을 별도로 판단해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evaluation",
+          "title": "비실시간 단어 오류율과 근소한 차이",
+          "lead": "Artificial Analysis 비실시간 AA-WER v2.2에서 1.58%다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "비실시간 단어 오류율과 근소한 차이",
+              "text": "기관은 AA-AgentTalk 50%, VoxPopuli-Cleaned-AA 25%, Earnings22-Cleaned-AA 25%에 걸쳐 약 8시간 분량의 음성에 오류율을 계산했다. 같은 표에서 Seed ASR 2.5는 1.59%다. 0.01%포인트 차이는 표본과 언어가 달라질 때 유지된다고 볼 근거가 없다. 실시간판에는 이 점수를 옮기지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "s4",
+                "s2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pricing",
+          "title": "녹음 길이 기준 과금과 배포",
+          "lead": "공식 표는 녹음에 포함된 무음까지 입력 시간으로 센다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "녹음 길이 기준 과금과 배포",
+              "text": "싱가포르 International과 프랑크푸르트 EU는 USD 0.00003/초, 베이징은 USD 0.000028/초다. 출력 전사는 별도로 과금되지 않는다. 싱가포르의 무료 한도는 조건 충족 계정의 36,000초다. 앞선 3.1 ASR Flash는 입출력 토큰 과금이라 초당 단가만으로 비용 순위를 정할 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s1",
+                "s5",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 제공 조건 비교",
+          "columns": [
+            "모델",
+            "사양과 제공 방식",
+            "공식 평가와 조건",
+            "표준 요금과 이용 조건"
+          ],
+          "note": "평가판, 배포 범위와 원문 단위가 같은 경우에만 수치를 직접 비교할 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "Qwen-Audio-4-ASR",
+                "비실시간 전사, 화자와 시간표시, 한국어 포함 153개 언어",
+                "AA-WER v2.2 1.58%, 단어 오류율",
+                "싱가포르 USD 0.00003/입력 초, 무음 포함"
+              ],
+              "source_ids": [
+                "s2",
+                "s3",
+                "s4",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "Qwen-Audio-3.1-ASR Flash",
+                "이전 녹음 전사, 화자 지원",
+                "같은 평가판 점수 미확인",
+                "싱가포르 100만 토큰당 입력 USD 0.15, 출력 USD 0.47"
+              ],
+              "source_ids": [
+                "s2",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "Qwen-Audio-4-ASR Streaming",
+                "중간 자막 제공, 실시간 화자 구분은 초대",
+                "같은 비실시간 평가 대상과 구분",
+                "싱가포르 USD 0.00005/과금 입력 초"
+              ],
+              "source_ids": [
+                "s2",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "Seed ASR 2.5",
+                "독립 평가의 비실시간 경쟁 모델",
+                "같은 AA-WER v2.2 1.59%",
+                "동일 제공 지역의 공식 정가는 미확인"
+              ],
+              "source_ids": [
+                "s4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qwen-audio-4-asr-streaming-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2027-01-02",
+      "title": "Qwen-Audio-4-ASR Streaming, 중간 전사와 끊김 조건",
+      "description": "실시간 전사의 중간 결과와 비용을 비실시간 4 ASR 및 기존 스트리밍 전사와 비교한다.",
+      "deck": "12월 30일 등록된 Streaming은 말하는 도중 자막 중간 결과를 낸다. 한국어가 포함된 153개 언어를 지원하며 실시간 화자 구분은 초대 조건이다. 싱가포르 표준 단가는 입력 USD 0.00005/과금 초다.",
+      "scope": "모델 사양, 평가와 제공 조건",
+      "source_note": "2027년 1월 2일 KST에 공식 원문을 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "12월 30일 등록된 Streaming은 말하는 도중 자막 중간 결과를 낸다. 한국어가 포함된 153개 언어를 지원하며 실시간 화자 구분은 초대 조건이다. 싱가포르 표준 단가는 입력 USD 0.00005/과금 초다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "highlights": [
+        "12월 30일 등록된 Streaming은 말하는 도중 자막 중간 결과를 낸다. 한국어가 포함된 153개 언어를 지원하며 실시간 화자 구분은 초대 조건이다. 싱가포르 표준 단가는 입력 USD 0.00005/과금 초다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://docs.qwencloud.com/changelog/models",
+          "title": "QwenCloud 날짜별 공식 출시 목록",
+          "description": "모델 ID가 올라온 날짜와 제공 리전을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.qwencloud.com/developer-guides/speech/speech-to-text-models",
+          "title": "QwenCloud 음성 인식 모델 비교",
+          "description": "실시간 중간 결과와 파일 인식의 범위, 언어, 화자 구분 조건을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s3",
+          "url": "https://artificialanalysis.ai/speech-to-text/non-streaming/",
+          "title": "Artificial Analysis 비실시간 전사 원본 평가",
+          "description": "평가 구성, 비실시간 단어 오류율과 경쟁 모델을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s4",
+          "url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+          "title": "QwenCloud 공식 모델 가격",
+          "description": "지역, 정가, 무료 한도와 과금 규칙을 2027년 1월 2일 KST에 확인했다."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "즉시 자막이 필요한 경우 중간 결과와 비용 조건이 분명하다. 실시간 화자 구분 승인이 필요하며, 파일 전사 데이터로 생방송 지연이나 오류를 추정할 수 없다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "Streaming 모델 자체의 동일 조건 오류율과 한국어 중간 결과 안정화 지연을 확인하지 못했다. 비스트리밍의 1.58%는 이 모델의 점수가 아니다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "실시간 자막과 초대 기능",
+          "lead": "발화 도중 임시 자막을 확인할 수 있는 실시간 전사 모델이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "실시간 자막과 초대 기능",
+              "text": "발화 도중 임시 자막을 미리 보여 줄 수 있다. 전사 결과의 문장 정리와 키워드 힌트가 지원된다. 한국어는 명시돼 있으나 실시간 화자 구분은 초대가 필요하다. 파일 기반 4 ASR의 화자 출력과 같은 제공 조건으로 볼 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evaluation",
+          "title": "정확도와 지연을 읽는 조건",
+          "lead": "현재 확인한 독립 1.58%는 비실시간 4 ASR을 대상으로 한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "정확도와 지연을 읽는 조건",
+              "text": "중간 자막의 진동, 확정까지 시간, 화자 분리와 언어 혼용을 비교하는 실시간 성능값은 확인하지 못했다. 이전 스트리밍과 파일 전사의 가격 구조를 아래와 같이 대조할 수 있으나 비용 차이가 품질 우위를 증명하지 않는다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pricing",
+          "title": "마지막 문장까지의 입력 기준",
+          "lead": "싱가포르 International USD 0.00005, 베이징 USD 0.000035가 1초 기준이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "마지막 문장까지의 입력 기준",
+              "text": "녹음 시작부터 마지막 감지 문장 끝까지, 초 단위 반올림한 길이가 과금 대상이다. 앞 무음과 문장 사이 공백은 포함하고 마지막 문장 뒤 무음은 제외한다. 출력은 별도 청구되지 않는다. 3.1 ASR Flash Streaming의 싱가포르 가격은 토큰 단위여서 동일 초당 비용을 표에서 읽을 수 없다.",
+              "kind": "fact",
+              "source_ids": [
+                "s4",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 제공 조건 비교",
+          "columns": [
+            "모델",
+            "사양과 제공 방식",
+            "공식 평가와 조건",
+            "표준 요금과 이용 조건"
+          ],
+          "note": "평가판, 배포 범위와 원문 단위가 같은 경우에만 수치를 직접 비교할 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "Qwen-Audio-4-ASR Streaming",
+                "실시간 임시 결과, 153개 언어 및 초대 전용 실시간 화자 구분",
+                "동일 평가판 및 실시간 한국어 안정화 지표 미확인",
+                "싱가포르 입력 USD 0.00005/과금 초"
+              ],
+              "source_ids": [
+                "s2",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Qwen-Audio-3.1-ASR Flash Streaming",
+                "이전 실시간 인식 모델",
+                "공개 동일 실시간 시험 범위 미확인",
+                "싱가포르 입력 USD 0.93, 출력 USD 0.70/100만 토큰"
+              ],
+              "source_ids": [
+                "s2",
+                "s4"
+              ]
+            },
+            {
+              "values": [
+                "Qwen-Audio-4-ASR",
+                "파일 기반 전사, 화자와 시간표시",
+                "비실시간 AA-WER v2.2 오류율 1.58%",
+                "싱가포르 USD 0.00003/입력 초. 모든 무음 포함."
+              ],
+              "source_ids": [
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qwen-audio-4-tts-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2027-01-02",
+      "title": "Qwen-Audio-4-TTS, 목소리와 말투 제어 및 글자 과금",
+      "description": "Qwen의 문자 음성 합성을 이전 세대와 비교하고 선호도 평가와 지역별 원문 요금을 구분한다.",
+      "deck": "12월 30일 QwenCloud에 등록된 Audio 4 TTS는 화자의 음색과 말투를 따로 제어한다. Artificial Analysis의 Provider Voice Arena에서 1,370 Elo가 관측됐다. 싱가포르 International 표준 가격은 입력 1만 글자당 USD 0.20이다.",
+      "scope": "모델 사양, 평가와 제공 조건",
+      "source_note": "2027년 1월 2일 KST에 공식 원문을 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "12월 30일 QwenCloud에 등록된 Audio 4 TTS는 화자의 음색과 말투를 따로 제어한다. Artificial Analysis의 Provider Voice Arena에서 1,370 Elo가 관측됐다. 싱가포르 International 표준 가격은 입력 1만 글자당 USD 0.20이다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "highlights": [
+        "12월 30일 QwenCloud에 등록된 Audio 4 TTS는 화자의 음색과 말투를 따로 제어한다. Artificial Analysis의 Provider Voice Arena에서 1,370 Elo가 관측됐다. 싱가포르 International 표준 가격은 입력 1만 글자당 USD 0.20이다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://docs.qwencloud.com/changelog/models",
+          "title": "QwenCloud 날짜별 공식 출시 목록",
+          "description": "모델 ID가 올라온 날짜와 제공 리전을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s2",
+          "url": "https://www.qwencloud.com/models/qwen-audio-4-tts?region=ap-southeast-1",
+          "title": "QwenCloud Audio 4 TTS 공식 모델",
+          "description": "화자, 말투, 길이와 강조 조절의 제품 사양을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.qwencloud.com/developer-guides/speech/realtime-streaming",
+          "title": "QwenCloud 음성 합성 가이드",
+          "description": "기본 및 복제 음색의 지시어와 이전 모델 차이을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s4",
+          "url": "https://artificialanalysis.ai/text-to-speech/models/qwen-audio-4-tts-provider-voice",
+          "title": "Artificial Analysis 음성 합성 원본 평가",
+          "description": "Provider Voice Arena의 듣기 선호도 Elo을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s5",
+          "url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+          "title": "QwenCloud 공식 모델 가격",
+          "description": "지역, 정가, 무료 한도와 과금 규칙을 2027년 1월 2일 KST에 확인했다."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "정해진 음색의 말투를 바꾸며 글자 수 예산을 정하는 편집 업무에서는 조건이 읽힌다. 발표의 자연스러움과 실제 한국어 낭독을 같은 값으로 볼 수 없다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "목소리 선호도는 상대 평점이다. 제공 음색, 평가 프롬프트와 청취자 분포가 다른 한국어 발음 및 실시간 지연을 이 수치로 보장할 수 없다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "음색과 낭독 방식의 분리",
+          "lead": "같은 음색에 말투와 감정, 길이 및 강조 조건을 다르게 줄 수 있다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "음색과 낭독 방식의 분리",
+              "text": "QwenCloud 모델 카드는 텍스트를 받아 음성을 내는 모델로 등록한다. 공식 합성 가이드는 기본 음색과 복제 음색에서 자연어 지시가 가능하다고 설명한다. 개별 음색에 허용되는 입력 방식과 한국어 표현의 품질은 실제 운영에서 별도로 확인해야 한다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s3",
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evaluation",
+          "title": "선호도 Elo의 의미",
+          "lead": "Artificial Analysis의 Provider Voice 목록에서 1,370 Elo가 표시된다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "선호도 Elo의 의미",
+              "text": "표에는 청취자 비교 기반 선호도를 사용한다. 해당 점수는 한국어 접근성, 발음 오류율, 1초 내 음성 출력이나 화자 보존율을 따로 측정한 결과가 아니다. 이전 3.1 TTS Plus와 Flash의 동일 조건 청취비교는 확인하지 못했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s4",
+                "s3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pricing",
+          "title": "1만 글자당 입력 요금",
+          "lead": "출력 음성의 길이 대신 원문 입력 글자 수로 계산한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "1만 글자당 입력 요금",
+              "text": "싱가포르 International 1만 글자 USD 0.20, 베이징 같은 단위 USD 0.197866이다. 싱가포르에서 3.1 TTS Plus는 USD 0.30이지만 Flash는 입력 토큰과 출력 토큰을 분리하므로 같은 가격 비교를 할 수 없다. 별도 음색 생성 조건은 기본 합성 단가에 합치지 않았다.",
+              "kind": "fact",
+              "source_ids": [
+                "s5",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 제공 조건 비교",
+          "columns": [
+            "모델",
+            "사양과 제공 방식",
+            "공식 평가와 조건",
+            "표준 요금과 이용 조건"
+          ],
+          "note": "평가판, 배포 범위와 원문 단위가 같은 경우에만 수치를 직접 비교할 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "Qwen-Audio-4-TTS",
+                "텍스트 입력, 음성 출력, 말투와 음색 조절",
+                "Provider Voice Arena 1,370 Elo",
+                "싱가포르 USD 0.20/입력 1만 글자"
+              ],
+              "source_ids": [
+                "s2",
+                "s4",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "Qwen-Audio-3.1-TTS Plus",
+                "이전 모델, 기본 및 복제 음색 지시 조건 확인",
+                "같은 표의 현재판 직접 대응 평가 미확인",
+                "싱가포르 USD 0.30/입력 1만 글자"
+              ],
+              "source_ids": [
+                "s3",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "Qwen-Audio-3.1-TTS Flash",
+                "이전의 별도 토큰 과금 모델",
+                "같은 조건의 공개 결과 미확인",
+                "싱가포르 100만 토큰당 입력 USD 0.23, 출력 USD 1.87"
+              ],
+              "source_ids": [
+                "s3",
+                "s5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qwen3-7-text-embedding-model-guide",
+      "topic_id": "opportunities",
+      "topic_path": [
+        "개발 동향",
+        "AI 모델·API"
+      ],
+      "checked_on": "2027-01-02",
+      "title": "Qwen3.7 Text Embedding, 긴 문서 검색과 벡터 이전",
+      "description": "문서를 벡터로 바꾸는 새 모델의 문맥, 벡터 차원과 검색 평가를 기존 API 및 로컬 모델과 비교한다.",
+      "deck": "12월 31일 등록된 Qwen3.7 Text Embedding은 입력 길이 128,000 토큰의 제품 안내와 기본 1,024차원을 제공한다. 싱가포르 International 입력 100만 토큰은 USD 0.07이다. 공급사는 MTEB 검색 계열 과제에서 20% 개선을 설명했다.",
+      "scope": "모델 사양, 평가와 제공 조건",
+      "source_note": "2027년 1월 2일 KST에 공식 원문을 확인했다.",
+      "summary": [
+        {
+          "label": "요약",
+          "text": "12월 31일 등록된 Qwen3.7 Text Embedding은 입력 길이 128,000 토큰의 제품 안내와 기본 1,024차원을 제공한다. 싱가포르 International 입력 100만 토큰은 USD 0.07이다. 공급사는 MTEB 검색 계열 과제에서 20% 개선을 설명했다.",
+          "kind": "fact",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "highlights": [
+        "12월 31일 등록된 Qwen3.7 Text Embedding은 입력 길이 128,000 토큰의 제품 안내와 기본 1,024차원을 제공한다. 싱가포르 International 입력 100만 토큰은 USD 0.07이다. 공급사는 MTEB 검색 계열 과제에서 20% 개선을 설명했다."
+      ],
+      "datasets": [],
+      "metrics": [],
+      "references": [
+        {
+          "id": "s1",
+          "url": "https://docs.qwencloud.com/changelog/models",
+          "title": "QwenCloud 날짜별 공식 출시 목록",
+          "description": "모델 ID가 올라온 날짜와 제공 리전을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s2",
+          "url": "https://help.aliyun.com/en/model-studio/qwen3-7-text-embedding",
+          "title": "Alibaba Cloud Qwen3.7 임베딩 모델",
+          "description": "공급사 상대 성능 설명, 지역과 문맥 사양을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s3",
+          "url": "https://help.aliyun.com/en/model-studio/embedding",
+          "title": "Alibaba Cloud 임베딩 모델 세대 비교",
+          "description": "벡터 차원, 입력 제한, 지원 언어와 이전 v4을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s4",
+          "url": "https://huggingface.co/BAAI/bge-m3",
+          "title": "BAAI BGE-M3 공식 모델 카드",
+          "description": "로컬 실행 가능한 공개 경쟁 모델의 차원과 입력 길이을 2027년 1월 2일 KST에 확인했다."
+        },
+        {
+          "id": "s5",
+          "url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+          "title": "QwenCloud 공식 모델 가격",
+          "description": "지역, 정가, 무료 한도와 과금 규칙을 2027년 1월 2일 KST에 확인했다."
+        }
+      ],
+      "result": {
+        "title": "결론",
+        "points": [
+          {
+            "label": "비교 판단",
+            "text": "긴 문서 본문을 한 번에 벡터화할 수 있는 길이와 요청량이 늘었다. 기존 벡터 재생성 비용 및 같은 검색 자료에서의 비교가 실제 이전 판단에 필요하다.",
+            "kind": "judgment",
+            "source_ids": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        {
+          "text": "128,000은 비교 문서의 입력 제한이며 개별 모델 카드의 문맥 창 표기 131,072와 구분했다. 공급사 20%의 상대값에서 원점수·데이터 분할·평가판 및 한국어 개별 값은 확인하지 못했다.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "explanation": [
+        {
+          "id": "overview",
+          "title": "긴 입력과 벡터 차원",
+          "lead": "임베딩은 검색과 분류에 쓰는 수치 벡터다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "긴 입력과 벡터 차원",
+              "text": "기존 text-embedding-v4와 기본 1,024차원은 같지만 동일 차원이라는 이유로 서로 다른 모델의 벡터를 한 색인에서 섞을 수 없다. 공식 비교표의 입력 길이는 33,000에서 128,000 토큰으로 늘고, 요청 내 텍스트 수는 10에서 20으로 늘었다. 새 모델은 최대 2,560차원이며 64와 128차원 선택은 비교표의 이전 모델에만 있다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s3",
+                "s1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evaluation",
+          "title": "공급사 검색 평가의 범위",
+          "lead": "공급사는 MTEB 다국어 및 중국어·영어, 코드 검색에서 20%의 개선을 제시한다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "공급사 검색 평가의 범위",
+              "text": "검색·분류 전반의 독립 검증이나 평균 정확도와 같지 않다. 로컬 BGE-M3는 1,024차원, 입력 8,192토큰의 공개 비교군이다. 같은 데이터 분할과 차원에서 검색 품질을 비교한 수치는 확인하지 못했다.",
+              "kind": "fact",
+              "source_ids": [
+                "s2",
+                "s3",
+                "s4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pricing",
+          "title": "리전과 배치의 과금 차이",
+          "lead": "싱가포르 International은 USD 0.07, Global은 USD 0.069로 100만 입력 토큰 기준이다.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "title": "리전과 배치의 과금 차이",
+              "text": "베이징 QwenCloud USD 표에서 일반 USD 0.069, 배치 USD 0.035다. Alibaba Cloud Model Studio 문서는 별도 CNY 정가 일반 0.5, 배치 0.25를 제시한다. 두 통화를 임의 환산하지 않았다. 모델 카드에서 베이징은 배치 가능, 싱가포르와 미국 Virginia는 배치 미지원으로 기재한다. 검색 색인 재생성에는 입력 비용이 다시 든다.",
+              "kind": "fact",
+              "source_ids": [
+                "s5",
+                "s2",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "model-comparison",
+          "title": "모델과 제공 조건 비교",
+          "columns": [
+            "모델",
+            "사양과 제공 방식",
+            "공식 평가와 조건",
+            "표준 요금과 이용 조건"
+          ],
+          "note": "평가판, 배포 범위와 원문 단위가 같은 경우에만 수치를 직접 비교할 수 있다.",
+          "rows": [
+            {
+              "values": [
+                "Qwen3.7 Text Embedding",
+                "기본 1,024차원, 최대 2,560차원, 안내 입력 128,000토큰",
+                "공급사 MTEB 검색 계열 20% 개선 보고. 절대값 미확인.",
+                "싱가포르 International USD 0.07/100만 입력 토큰"
+              ],
+              "source_ids": [
+                "s2",
+                "s3",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "text-embedding-v4",
+                "기본 1,024차원, 최대 2,048차원, 안내 입력 33,000토큰",
+                "동일 공급사 서술의 이전 세대. 동일 판 절대값 미확인.",
+                "싱가포르 International USD 0.07/100만 입력 토큰"
+              ],
+              "source_ids": [
+                "s2",
+                "s3",
+                "s5"
+              ]
+            },
+            {
+              "values": [
+                "BGE-M3",
+                "공개 모델, 1,024차원, 최대 8,192토큰",
+                "동일 시험의 대응 수치는 미확인.",
+                "로컬 실행 가능. 이 기준의 호스팅 정가와 인프라 비용 미확인."
+              ],
+              "source_ids": [
+                "s4",
+                "s3"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -251,7 +251,12 @@
     "agnes-3-1-flash-model-guide",
     "telegram-tinyasr-model-guide",
     "bytedance-seedworld-1-0-preview-model-guide",
-    "xai-grok-5-beta-model-guide"
+    "xai-grok-5-beta-model-guide",
+    "qwen-audio-4-live-model-guide",
+    "qwen-audio-4-asr-model-guide",
+    "qwen-audio-4-asr-streaming-model-guide",
+    "qwen-audio-4-tts-model-guide",
+    "qwen3-7-text-embedding-model-guide"
   ],
   "catalogs": {
     "devops-implementation-guide": "devops_tools.2026-10-10.r4.json"
@@ -947,7 +952,12 @@
     "agnes-3-1-flash-model-guide": "4a7df6ada2fe2a0f3e6669dfb9e60b354d848efb7b6791d83b3f391c96e0e961",
     "telegram-tinyasr-model-guide": "805b7bd10d8572177de39e14ee88f4ceefbcaea820105c5cae4cd0ee8ec832b9",
     "bytedance-seedworld-1-0-preview-model-guide": "386045471a697e6235f1680da8405237837bb1547fd4ac717aeae3f139371c2b",
-    "xai-grok-5-beta-model-guide": "a66189f435b3560ae98d244e0f00599f73e9e0183cf382c3fe61f652e4780fcf"
+    "xai-grok-5-beta-model-guide": "a66189f435b3560ae98d244e0f00599f73e9e0183cf382c3fe61f652e4780fcf",
+    "qwen-audio-4-live-model-guide": "ef7d6acd982a1379ca9efc8b11f171e7e54579d78a3d4a0c1d2508a63c5bd6fd",
+    "qwen-audio-4-asr-model-guide": "e9f659d2e784bb8aea11ef54823f76043e0bfa1eb10626e4f857c885e888a878",
+    "qwen-audio-4-asr-streaming-model-guide": "b5cae895f56b9f7f9929cb9106abbdc52e4f93b38e1c98d7034597ed8881fae6",
+    "qwen-audio-4-tts-model-guide": "2cae3634daa574178c967a941dafab3454477e6122020351699d4c49e80de61e",
+    "qwen3-7-text-embedding-model-guide": "8bc87a75efd90ba21afddf2d76d87e219d95fc1f8fc1aff336f434cfbbe763a4"
   },
   "model_introduction_editions": {
     "muse-wonder-model-guide": [
@@ -1581,7 +1591,12 @@
     "agnes-3-1-flash-model-guide": "4a7df6ada2fe2a0f3e6669dfb9e60b354d848efb7b6791d83b3f391c96e0e961",
     "telegram-tinyasr-model-guide": "805b7bd10d8572177de39e14ee88f4ceefbcaea820105c5cae4cd0ee8ec832b9",
     "bytedance-seedworld-1-0-preview-model-guide": "386045471a697e6235f1680da8405237837bb1547fd4ac717aeae3f139371c2b",
-    "xai-grok-5-beta-model-guide": "a66189f435b3560ae98d244e0f00599f73e9e0183cf382c3fe61f652e4780fcf"
+    "xai-grok-5-beta-model-guide": "a66189f435b3560ae98d244e0f00599f73e9e0183cf382c3fe61f652e4780fcf",
+    "qwen-audio-4-live-model-guide": "ef7d6acd982a1379ca9efc8b11f171e7e54579d78a3d4a0c1d2508a63c5bd6fd",
+    "qwen-audio-4-asr-model-guide": "e9f659d2e784bb8aea11ef54823f76043e0bfa1eb10626e4f857c885e888a878",
+    "qwen-audio-4-asr-streaming-model-guide": "b5cae895f56b9f7f9929cb9106abbdc52e4f93b38e1c98d7034597ed8881fae6",
+    "qwen-audio-4-tts-model-guide": "2cae3634daa574178c967a941dafab3454477e6122020351699d4c49e80de61e",
+    "qwen3-7-text-embedding-model-guide": "8bc87a75efd90ba21afddf2d76d87e219d95fc1f8fc1aff336f434cfbbe763a4"
   },
   "model_introduction_purpose_editions": {
     "lfm-2-5-24b-a2b-model-guide": [
@@ -2204,7 +2219,12 @@
     "agnes-3-1-flash-model-guide": "4a7df6ada2fe2a0f3e6669dfb9e60b354d848efb7b6791d83b3f391c96e0e961",
     "telegram-tinyasr-model-guide": "805b7bd10d8572177de39e14ee88f4ceefbcaea820105c5cae4cd0ee8ec832b9",
     "bytedance-seedworld-1-0-preview-model-guide": "386045471a697e6235f1680da8405237837bb1547fd4ac717aeae3f139371c2b",
-    "xai-grok-5-beta-model-guide": "a66189f435b3560ae98d244e0f00599f73e9e0183cf382c3fe61f652e4780fcf"
+    "xai-grok-5-beta-model-guide": "a66189f435b3560ae98d244e0f00599f73e9e0183cf382c3fe61f652e4780fcf",
+    "qwen-audio-4-live-model-guide": "ef7d6acd982a1379ca9efc8b11f171e7e54579d78a3d4a0c1d2508a63c5bd6fd",
+    "qwen-audio-4-asr-model-guide": "e9f659d2e784bb8aea11ef54823f76043e0bfa1eb10626e4f857c885e888a878",
+    "qwen-audio-4-asr-streaming-model-guide": "b5cae895f56b9f7f9929cb9106abbdc52e4f93b38e1c98d7034597ed8881fae6",
+    "qwen-audio-4-tts-model-guide": "2cae3634daa574178c967a941dafab3454477e6122020351699d4c49e80de61e",
+    "qwen3-7-text-embedding-model-guide": "8bc87a75efd90ba21afddf2d76d87e219d95fc1f8fc1aff336f434cfbbe763a4"
   },
   "model_introduction_reader_editions": {
     "nemotron-3-5-super-vl-model-guide": [
@@ -2745,6 +2765,21 @@
     ],
     "xai-grok-5-beta-model-guide": [
       "a66189f435b3560ae98d244e0f00599f73e9e0183cf382c3fe61f652e4780fcf"
+    ],
+    "qwen-audio-4-live-model-guide": [
+      "ef7d6acd982a1379ca9efc8b11f171e7e54579d78a3d4a0c1d2508a63c5bd6fd"
+    ],
+    "qwen-audio-4-asr-model-guide": [
+      "e9f659d2e784bb8aea11ef54823f76043e0bfa1eb10626e4f857c885e888a878"
+    ],
+    "qwen-audio-4-asr-streaming-model-guide": [
+      "b5cae895f56b9f7f9929cb9106abbdc52e4f93b38e1c98d7034597ed8881fae6"
+    ],
+    "qwen-audio-4-tts-model-guide": [
+      "2cae3634daa574178c967a941dafab3454477e6122020351699d4c49e80de61e"
+    ],
+    "qwen3-7-text-embedding-model-guide": [
+      "8bc87a75efd90ba21afddf2d76d87e219d95fc1f8fc1aff336f434cfbbe763a4"
     ]
   }
 }
